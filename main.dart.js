@@ -9187,8 +9187,8 @@ r=A.I("Ein kleines Dankesch\xf6n f\xfcr Unterst\xfctzer:innen \u2615",p,p,p,p,A.
 if(o.z){q=o.Q
 if(q==null)q=o.e}else q=o.d
 s.Re(A.aU6(new A.FG(o.w,"Ansehen",new A.aP5(a),p),p,p,q,B.mp,B.G,p,r,p,B.Sb,p,p,p,B.T0,p,p,p,new A.cN(A.cX(30),B.B),p,p))},
-bfH(){var s,r=A.c4("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).ip("6beb8e6-20261220210854")
-if(r==null)return"Build 6beb8e6-20261220210854"
+bfH(){var s,r=A.c4("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).ip("351b7f8-20261220211254")
+if(r==null)return"Build 351b7f8-20261220211254"
 s=r.b
 return"Build "+A.l(s[4])+"."+A.l(s[3])+"."+A.l(s[2])+" "+A.l(s[5])+":"+A.l(s[6])+" \xb7 "+A.l(s[1])},
 WU:function WU(a){this.a=a},
@@ -50792,7 +50792,7 @@ var $async$t7=A.B(function(b,c){if(b===1)return A.x(c,r)
 for(;;)switch(s){case 0:s=3
 return A.o(A.a9W(),$async$t7)
 case 3:o=c
-if(o==null||o==="6beb8e6-20261220210854"){s=1
+if(o==null||o==="351b7f8-20261220211254"){s=1
 break}if(a&&A.b32(o,!1)){s=1
 break}if(p.c!=null)p.L(new A.azx(p,o))
 case 1:return A.y(q,r)}})
@@ -53099,7 +53099,7 @@ s.push(A.I("Danke, dass du CashColumn nutzt!",r,r,r,r,A.L(r,r,c,r,r,r,r,r,r,r,r,
 s.push(B.bn)
 s.push(A.I("Ich entwickle dieses Projekt als Student nebenbei und freue mich sehr, dass sie dir weiterhilft.",r,r,r,r,A.L(r,r,c,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.ac,r,r))
 s.push(B.qB)
-s.push(A.I("Version 2.7.0",r,r,r,r,A.L(r,r,c,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.ac,r,r))
+s.push(A.I("Version 2.7.1",r,r,r,r,A.L(r,r,c,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.ac,r,r))
 s.push(A.I(A.bfH(),r,r,r,r,A.L(r,r,c.ar(0.7),r,r,r,r,r,r,r,r,10,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.ac,r,r))
 s.push(A.bX(r,A.aQ(a,B.eq,t.l).w.a.b*0.55,r))
 s.push(A.I("Test-Bereich",r,r,r,r,A.L(r,r,c,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.ac,r,r))
