@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=8404ba2-20261221004152">
-  <link rel="icon" type="image/png" href="favicon.png?v=8404ba2-20261221004152"/>
-  <link rel="manifest" href="manifest.json?v=8404ba2-20261221004152">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=cfaa857-20261221005800">
+  <link rel="icon" type="image/png" href="favicon.png?v=cfaa857-20261221005800"/>
+  <link rel="manifest" href="manifest.json?v=cfaa857-20261221005800">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -197,7 +197,7 @@
       var go = function () { sp.classList.remove('cc-wait'); };
       var waited = setTimeout(go, 450);
       try {
-        var mine = '8404ba2-20261221004152';
+        var mine = 'cfaa857-20261221005800';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -233,15 +233,17 @@
       }
       // Neue Instanz pro Durchgang: Safari mag kein zweites start() auf
       // derselben Instanz (z. B. direkt nach der Mikro-Freigabe).
-      var began = 0;
+      var began = 0, live = false;
       function begin() {
         began = Date.now();
         rec = new Rec();
         rec.lang = 'de-DE';
         rec.interimResults = true;
         rec.continuous = true;
-        // Mikro läuft wirklich (nach der Freigabe): Zeitgeber in der App neu starten.
-        rec.onaudiostart = function () { if (cb) cb(text()); };
+        // Mikro läuft wirklich: Zeitgeber in der App neu starten.
+        function alive() { live = true; if (cb) cb(text()); }
+        rec.onstart = alive;
+        rec.onaudiostart = alive;
         rec.onresult = function (ev) {
           interim = '';
           for (var i = ev.resultIndex; i < ev.results.length; i++) {
@@ -253,21 +255,21 @@
         rec.onerror = function (ev) {
           if (ev.error === 'no-speech' || ev.error === 'aborted') return;
           if (!want) return; // nach stop(): onend liefert das Ergebnis
-          // Direkt nach der Freigabe meldet Safari manchmal kurz „not-allowed“:
-          // einmal still neu versuchen, bevor wir aufgeben.
-          if (want && restarts < 2 && !text() && ev.error !== 'service-not-allowed') {
+          // Mitten im Zuhören (Neustart nach einer Pause) still weiter.
+          if (live && restarts < 2 && !text() && ev.error === 'not-allowed') {
             restarts++;
             return;
           }
           want = false;
           if (onErr) onErr(String(ev.error || 'error'));
         };
-        // Safari beendet gern nach einer Pause oder nach der Freigabe;
-        // solange gewünscht, mit frischer Instanz weiter.
+        // Safari beendet gern nach einer Pause; solange gewünscht und das
+        // Mikro schon lief, mit frischer Instanz weiter. Lief es nie (z. B.
+        // direkt nach einer Freigabe-Abfrage), nicht still neu starten:
+        // ohne frischen Tipp lehnt iOS das ab.
         rec.onend = function () {
-          // Endet ein Durchgang sofort wieder, nicht endlos neu starten.
           if (want && Date.now() - began < 400 && ++restarts > 4) want = false;
-          if (want) {
+          if (want && live) {
             try { if (interim) { finals += ' ' + interim; interim = ''; } begin(); return; }
             catch (e) { want = false; }
           }
@@ -276,13 +278,40 @@
         };
         rec.start();
       }
+      // Nur die Freigaben holen (Mikro + Spracherkennung), ohne zuzuhören.
+      // Muss direkt aus einem Tipp aufgerufen werden.
+      function prime(done) {
+        var fin = false, ok = false, p;
+        function end(r) { if (fin) return; fin = true; try { p.abort(); } catch (e) {} done(r); }
+        try {
+          p = new Rec();
+          p.lang = 'de-DE';
+          p.interimResults = true;
+          p.continuous = true;
+          p.onstart = function () { ok = true; setTimeout(function () { end('ok'); }, 300); };
+          p.onaudiostart = function () { ok = true; end('ok'); };
+          p.onerror = function (ev) {
+            if (ev.error === 'aborted' || ev.error === 'no-speech') { if (ok) end('ok'); return; }
+            end(String(ev.error || 'error'));
+          };
+          p.onend = function () { end(ok ? 'ok' : 'ended'); };
+          p.start();
+        } catch (e) { end('start'); return; }
+        // Zeit für beide Abfragen von Safari; danach gilt es als blockiert.
+        setTimeout(function () { end(ok ? 'ok' : 'timeout'); }, 25000);
+      }
       window.ccSpeech = {
         supported: function () { return !!Rec; },
+        standalone: function () { return !!navigator.standalone || (window.matchMedia && matchMedia('(display-mode: standalone)').matches); },
+        prime: function (done) {
+          if (!Rec) { done('unsupported'); return; }
+          prime(function (r) { try { done(r); } catch (e) {} });
+        },
         start: function (onText, onError, onEnd) {
           if (!Rec) return false;
           want = false;
           try { if (rec) { rec.onend = null; rec.onerror = null; rec.abort(); } } catch (e) {}
-          finals = ''; interim = ''; want = true; cb = onText;
+          finals = ''; interim = ''; want = true; cb = onText; live = false;
           onErr = onError; onFin = onEnd; restarts = 0;
           try { begin(); } catch (e) { want = false; return false; }
           return true;
@@ -307,6 +336,6 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=8404ba2-20261221004152" async></script>
+  <script src="flutter_bootstrap.js?v=cfaa857-20261221005800" async></script>
 </body>
 </html>
