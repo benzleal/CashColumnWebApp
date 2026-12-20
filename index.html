@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=e2d7ffc-20261220191048">
-  <link rel="icon" type="image/png" href="favicon.png?v=e2d7ffc-20261220191048"/>
-  <link rel="manifest" href="manifest.json?v=e2d7ffc-20261220191048">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=9e6b4b7-20261220191928">
+  <link rel="icon" type="image/png" href="favicon.png?v=9e6b4b7-20261220191928"/>
+  <link rel="manifest" href="manifest.json?v=9e6b4b7-20261220191928">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -37,6 +37,9 @@
       align-items:center;justify-content:center;background:inherit;
       transition:opacity .18s ease-out}
     #cc-splash.cc-out{opacity:0;pointer-events:none}
+    /* Wartet kurz, ob ein Update ansteht; sonst liefe die Animation doppelt. */
+    #cc-splash.cc-wait{visibility:hidden}
+    #cc-splash.cc-wait *{animation-play-state:paused}
     #cc-splash svg{width:120px;height:134px;overflow:visible}
     #cc-splash .coin{animation:cc-drop .38s cubic-bezier(.5,0,.7,1.4) both}
     #cc-splash .name{margin-top:14px;font:600 22px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
@@ -64,7 +67,12 @@
       }
       window.ccBoot = { dark: dark };
       var de = document.documentElement;
-      de.style.background = bg[0] + ' linear-gradient(135deg,' + bg.join(',') + ') fixed';
+      var css = bg[0] + ' linear-gradient(135deg,' + bg.join(',') + ') fixed';
+      de.style.background = css;
+      // Auch body, sonst deckt der helle Standard-Verlauf das dunkle Theme zu.
+      var st = document.createElement('style');
+      st.textContent = 'html,body{background:' + css + ' !important}';
+      document.head.appendChild(st);
       var m = document.querySelector('meta[name="theme-color"]');
       if (m) m.setAttribute('content', bg[0]);
     })();
@@ -163,7 +171,7 @@
   </script>
 </head>
 <body>
-  <div id="cc-splash" aria-hidden="true">
+  <div id="cc-splash" class="cc-wait" aria-hidden="true">
     <svg viewBox="80 60 340 380" role="img" aria-label="CashColumn">
       <!-- Alex' App-Icon nachgezeichnet (assets/images/logo.png, 500er Raster) -->
       <defs><clipPath id="cc-slot"><rect x="0" y="0" width="500" height="159"/></clipPath></defs>
@@ -184,6 +192,25 @@
         sp.classList.add('cc-out');
         setTimeout(function () { sp.remove(); }, 250);
       }
+      // Erst prüfen, ob es einen neueren Stand gibt. Wenn ja, sofort neu
+      // laden, bevor irgendetwas animiert (nur EIN Startbildschirm).
+      var go = function () { sp.classList.remove('cc-wait'); };
+      var waited = setTimeout(go, 450);
+      try {
+        var mine = '9e6b4b7-20261220191928';
+        fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (j) {
+            var key = 'cashcolumn_reloaded_for';
+            if (j && j.build && j.build !== mine && sessionStorage.getItem(key) !== j.build) {
+              sessionStorage.setItem(key, j.build);
+              location.replace(location.pathname + '?v=' + j.build);
+              return;
+            }
+            clearTimeout(waited); go();
+          })
+          .catch(function () { clearTimeout(waited); go(); });
+      } catch (e) { go(); }
       // Sobald Flutter das erste Bild zeigt, sofort ausblenden.
       window.addEventListener('flutter-first-frame', hide, { once: true });
       setTimeout(hide, 8000); // Notfall, falls das Ereignis ausbleibt
@@ -200,7 +227,7 @@
       function text() { return (finals + ' ' + interim).replace(/\s+/g, ' ').trim(); }
       window.ccSpeech = {
         supported: function () { return !!Rec; },
-        start: function (onText, onError) {
+        start: function (onText, onError, onEnd) {
           if (!Rec) return false;
           try { if (rec) rec.abort(); } catch (e) {}
           finals = ''; interim = ''; want = true; cb = onText;
@@ -223,7 +250,10 @@
           };
           // Safari beendet gern nach einer Pause; solange gehalten wird, weiter.
           rec.onend = function () {
-            if (want) { try { rec.start(); } catch (e) {} }
+            if (want) {
+              try { rec.start(); return; } catch (e) { want = false; }
+            }
+            if (onEnd) onEnd(text());
           };
           try { rec.start(); } catch (e) { want = false; return false; }
           return true;
@@ -237,6 +267,6 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=e2d7ffc-20261220191048" async></script>
+  <script src="flutter_bootstrap.js?v=9e6b4b7-20261220191928" async></script>
 </body>
 </html>
