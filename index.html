@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=a1289b5-20261220161528">
-  <link rel="icon" type="image/png" href="favicon.png?v=a1289b5-20261220161528"/>
-  <link rel="manifest" href="manifest.json?v=a1289b5-20261220161528">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=b2b164d-20261220163909">
+  <link rel="icon" type="image/png" href="favicon.png?v=b2b164d-20261220163909"/>
+  <link rel="manifest" href="manifest.json?v=b2b164d-20261220163909">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}</style>
@@ -36,6 +36,42 @@
         }
         var cs = getComputedStyle(probe);
         return [parseFloat(cs.paddingTop) || 0, parseFloat(cs.paddingBottom) || 0];
+      };
+    })();
+    // iPhone: Haptik gibt es nur, wenn der Finger wirklich einen Schalter
+    // trifft (Programm-Klicks blockiert iOS). Darum liegt über dem Ziffernfeld
+    // ein unsichtbares Label mit verstecktem Switch. Der Tipp geht trotzdem
+    // an Flutter weiter (das Ereignis steigt bis zur App auf).
+    (function () {
+      var zones = {};
+      var ios = /iP(hone|ad|od)/.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      window.ccHapticZone = function (key, x, y, w, h) {
+        if (!ios) return;
+        var z = zones[key];
+        if (!w || !h) {
+          if (z) { z.remove(); delete zones[key]; }
+          return;
+        }
+        if (!z) {
+          var host = document.querySelector('flutter-view') || document.body;
+          z = document.createElement('label');
+          z.setAttribute('aria-hidden', 'true');
+          z.style.cssText = 'position:fixed;z-index:2;touch-action:none;-webkit-tap-highlight-color:transparent;' +
+            '-webkit-user-select:none;user-select:none;-webkit-touch-callout:none';
+          var input = document.createElement('input');
+          input.type = 'checkbox';
+          input.setAttribute('switch', '');
+          input.tabIndex = -1;
+          input.style.cssText = 'position:absolute;width:1px;height:1px;visibility:hidden;margin:0';
+          z.appendChild(input);
+          host.appendChild(z);
+          zones[key] = z;
+        }
+        z.style.left = x + 'px';
+        z.style.top = y + 'px';
+        z.style.width = w + 'px';
+        z.style.height = h + 'px';
       };
     })();
     // Leichtes Haptik-Feedback in der Web-App (von Dart aus aufgerufen).
@@ -81,6 +117,6 @@
 </head>
 <body>
   <!-- ?v=… sorgt dafür, dass nach einem Update kein alter Stand aus dem Cache lädt. -->
-  <script src="flutter_bootstrap.js?v=a1289b5-20261220161528" async></script>
+  <script src="flutter_bootstrap.js?v=b2b164d-20261220163909" async></script>
 </body>
 </html>
