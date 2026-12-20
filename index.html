@@ -16,12 +16,52 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=b2b164d-20261220163909">
-  <link rel="icon" type="image/png" href="favicon.png?v=b2b164d-20261220163909"/>
-  <link rel="manifest" href="manifest.json?v=b2b164d-20261220163909">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2ee56ad-20261220165019">
+  <link rel="icon" type="image/png" href="favicon.png?v=2ee56ad-20261220165019"/>
+  <link rel="manifest" href="manifest.json?v=2ee56ad-20261220165019">
 
   <title>CashColumn</title>
-  <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}</style>
+  <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
+  html.cc-fullh,html.cc-fullh body{height:var(--cc-h)!important;min-height:var(--cc-h)!important;bottom:auto!important}</style>
+  <script>
+    // iPhone-Web-App (Home-Bildschirm, Statusleiste durchsichtig): iOS meldet
+    // eine zu kleine Fensterhöhe, unten bleibt dann ein leerer Balken. Dann
+    // nehmen wir die echte Bildschirmhöhe, damit die App bis zur Kante reicht.
+    (function () {
+      if (!window.navigator.standalone) return;
+      var de = document.documentElement;
+      var desc = Object.getOwnPropertyDescriptor(Element.prototype, 'clientHeight');
+      function fullHeight() {
+        var portrait = window.innerWidth < window.innerHeight;
+        var h = portrait ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+        var w = portrait ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+        // Nur wenn die Breite passt (also wirklich Vollbild) und es fehlt was.
+        if (Math.abs(window.innerWidth - w) > 1) return 0;
+        return h - window.innerHeight > 1 ? h : 0;
+      }
+      function apply() {
+        var h = fullHeight();
+        if (h) {
+          de.style.setProperty('--cc-h', h + 'px');
+          de.classList.add('cc-fullh');
+        } else {
+          de.classList.remove('cc-fullh');
+        }
+      }
+      apply();
+      window.addEventListener('resize', apply);
+      try {
+        Object.defineProperty(de, 'clientHeight', {
+          configurable: true,
+          get: function () {
+            var real = desc.get.call(de);
+            var h = fullHeight();
+            return h > real ? h : real;
+          }
+        });
+      } catch (e) {}
+    })();
+  </script>
   <script>
     // Abstand für Uhr/Statusleiste und Home-Balken (Vollbild auf dem iPhone).
     (function () {
@@ -117,6 +157,6 @@
 </head>
 <body>
   <!-- ?v=… sorgt dafür, dass nach einem Update kein alter Stand aus dem Cache lädt. -->
-  <script src="flutter_bootstrap.js?v=b2b164d-20261220163909" async></script>
+  <script src="flutter_bootstrap.js?v=2ee56ad-20261220165019" async></script>
 </body>
 </html>
