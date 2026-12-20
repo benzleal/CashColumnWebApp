@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=18e8dcb-20261220190251">
-  <link rel="icon" type="image/png" href="favicon.png?v=18e8dcb-20261220190251"/>
-  <link rel="manifest" href="manifest.json?v=18e8dcb-20261220190251">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=e2d7ffc-20261220191048">
+  <link rel="icon" type="image/png" href="favicon.png?v=e2d7ffc-20261220191048"/>
+  <link rel="manifest" href="manifest.json?v=e2d7ffc-20261220191048">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -190,6 +190,53 @@
     })();
   </script>
   <!-- ?v=… sorgt dafür, dass nach einem Update kein alter Stand aus dem Cache lädt. -->
-  <script src="flutter_bootstrap.js?v=18e8dcb-20261220190251" async></script>
+  <script>
+    // Spracherkennung im Browser (Safari/Chrome: webkitSpeechRecognition).
+    // Nur Testmodus der Web-App: Safari schickt den Ton dafür an Apple.
+    // In der echten App läuft die Erkennung auf dem Gerät.
+    (function () {
+      var Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      var rec = null, want = false, finals = '', interim = '', cb = null;
+      function text() { return (finals + ' ' + interim).replace(/\s+/g, ' ').trim(); }
+      window.ccSpeech = {
+        supported: function () { return !!Rec; },
+        start: function (onText, onError) {
+          if (!Rec) return false;
+          try { if (rec) rec.abort(); } catch (e) {}
+          finals = ''; interim = ''; want = true; cb = onText;
+          rec = new Rec();
+          rec.lang = 'de-DE';
+          rec.interimResults = true;
+          rec.continuous = true;
+          rec.onresult = function (ev) {
+            interim = '';
+            for (var i = ev.resultIndex; i < ev.results.length; i++) {
+              var r = ev.results[i];
+              if (r.isFinal) finals += ' ' + r[0].transcript; else interim += ' ' + r[0].transcript;
+            }
+            if (cb) cb(text());
+          };
+          rec.onerror = function (ev) {
+            if (ev.error === 'no-speech' || ev.error === 'aborted') return;
+            want = false;
+            if (onError) onError(String(ev.error || 'error'));
+          };
+          // Safari beendet gern nach einer Pause; solange gehalten wird, weiter.
+          rec.onend = function () {
+            if (want) { try { rec.start(); } catch (e) {} }
+          };
+          try { rec.start(); } catch (e) { want = false; return false; }
+          return true;
+        },
+        stop: function () {
+          want = false;
+          if (interim) { finals += ' ' + interim; interim = ''; }
+          try { if (rec) rec.stop(); } catch (e) {}
+          return text();
+        }
+      };
+    })();
+  </script>
+  <script src="flutter_bootstrap.js?v=e2d7ffc-20261220191048" async></script>
 </body>
 </html>
