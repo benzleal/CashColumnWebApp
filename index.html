@@ -15,15 +15,49 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2d6e25a-20261220153750">
-  <link rel="icon" type="image/png" href="favicon.png?v=2d6e25a-20261220153750"/>
-  <link rel="manifest" href="manifest.json?v=2d6e25a-20261220153750">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=87bfc1d-20261220154455">
+  <link rel="icon" type="image/png" href="favicon.png?v=87bfc1d-20261220154455"/>
+  <link rel="manifest" href="manifest.json?v=87bfc1d-20261220154455">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;background:#E6E4FA}</style>
+  <script>
+    // Leichtes Haptik-Feedback in der Web-App (von Dart aus aufgerufen).
+    // Android: navigator.vibrate. iPhone (ab iOS 18): Antippen eines versteckten
+    // Switch-Schalters löst die System-Haptik aus.
+    (function () {
+      var label, input;
+      window.ccHaptic = function (strong) {
+        try {
+          if (typeof navigator.vibrate === 'function' && !/iP(hone|ad|od)/.test(navigator.userAgent)) {
+            navigator.vibrate(strong ? 18 : 8);
+            return;
+          }
+          if (!label) {
+            input = document.createElement('input');
+            input.type = 'checkbox';
+            input.setAttribute('switch', '');
+            input.id = 'cc-haptic';
+            input.tabIndex = -1;
+            label = document.createElement('label');
+            label.htmlFor = 'cc-haptic';
+            var box = document.createElement('div');
+            box.setAttribute('aria-hidden', 'true');
+            box.style.cssText = 'position:fixed;left:-200px;top:0;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none';
+            box.appendChild(input);
+            box.appendChild(label);
+            document.body.appendChild(box);
+          }
+          var prev = document.activeElement;
+          label.click();
+          if (prev && prev !== document.activeElement && prev.focus) prev.focus({ preventScroll: true });
+        } catch (e) {}
+      };
+    })();
+  </script>
 </head>
 <body>
   <!-- ?v=… sorgt dafür, dass nach einem Update kein alter Stand aus dem Cache lädt. -->
-  <script src="flutter_bootstrap.js?v=2d6e25a-20261220153750" async></script>
+  <script src="flutter_bootstrap.js?v=87bfc1d-20261220154455" async></script>
 </body>
 </html>
