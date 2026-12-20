@@ -6,31 +6,54 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="CashColumn: Ausgaben und Einnahmen blitzschnell erfassen. Deine Daten bleiben auf deinem Gerät.">
 
   <!-- Als App zum Home-Bildschirm hinzufügen (iPhone und Android) -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <!-- Inhalt (Farbverlauf) läuft hinter Uhr und Statusleiste -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=75509a0-20261220155243">
-  <link rel="icon" type="image/png" href="favicon.png?v=75509a0-20261220155243"/>
-  <link rel="manifest" href="manifest.json?v=75509a0-20261220155243">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=a1289b5-20261220161528">
+  <link rel="icon" type="image/png" href="favicon.png?v=a1289b5-20261220161528"/>
+  <link rel="manifest" href="manifest.json?v=a1289b5-20261220161528">
 
   <title>CashColumn</title>
-  <style>html,body{margin:0;background:#E6E4FA}</style>
+  <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}</style>
   <script>
+    // Abstand für Uhr/Statusleiste und Home-Balken (Vollbild auf dem iPhone).
+    (function () {
+      var probe;
+      window.ccSafeInsets = function () {
+        if (!document.body) return [0, 0];
+        if (!probe) {
+          probe = document.createElement('div');
+          probe.style.cssText = 'position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;' +
+            'padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)';
+          document.body.appendChild(probe);
+        }
+        var cs = getComputedStyle(probe);
+        return [parseFloat(cs.paddingTop) || 0, parseFloat(cs.paddingBottom) || 0];
+      };
+    })();
     // Leichtes Haptik-Feedback in der Web-App (von Dart aus aufgerufen).
     // Android: navigator.vibrate. iPhone (ab iOS 18): Antippen eines versteckten
     // Switch-Schalters löst die System-Haptik aus.
     (function () {
       var label, input;
-      window.ccHaptic = function (strong) {
+      // level 0 = Rad-Tick, 1 = Ziffer, 2 = Speichern/Bestätigen
+      function tick() {
+        var prev = document.activeElement;
+        label.click();
+        if (prev && prev !== document.activeElement && prev.focus) prev.focus({ preventScroll: true });
+      }
+      window.ccHaptic = function (level) {
         try {
+          level = level | 0;
           if (typeof navigator.vibrate === 'function' && !/iP(hone|ad|od)/.test(navigator.userAgent)) {
-            navigator.vibrate(strong ? 18 : 8);
+            navigator.vibrate(level >= 2 ? [18, 40, 18] : level === 1 ? 12 : 6);
             return;
           }
           if (!label) {
@@ -48,9 +71,9 @@
             box.appendChild(label);
             document.body.appendChild(box);
           }
-          var prev = document.activeElement;
-          label.click();
-          if (prev && prev !== document.activeElement && prev.focus) prev.focus({ preventScroll: true });
+          // iPhone kennt nur eine Stufe: Bestätigen bekommt einen Doppel-Tick.
+          tick();
+          if (level >= 2) setTimeout(tick, 90);
         } catch (e) {}
       };
     })();
@@ -58,6 +81,6 @@
 </head>
 <body>
   <!-- ?v=… sorgt dafür, dass nach einem Update kein alter Stand aus dem Cache lädt. -->
-  <script src="flutter_bootstrap.js?v=75509a0-20261220155243" async></script>
+  <script src="flutter_bootstrap.js?v=a1289b5-20261220161528" async></script>
 </body>
 </html>
