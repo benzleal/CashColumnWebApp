@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=feac111-20261220204104">
-  <link rel="icon" type="image/png" href="favicon.png?v=feac111-20261220204104"/>
-  <link rel="manifest" href="manifest.json?v=feac111-20261220204104">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=6beb8e6-20261220210854">
+  <link rel="icon" type="image/png" href="favicon.png?v=6beb8e6-20261220210854"/>
+  <link rel="manifest" href="manifest.json?v=6beb8e6-20261220210854">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -197,7 +197,7 @@
       var go = function () { sp.classList.remove('cc-wait'); };
       var waited = setTimeout(go, 450);
       try {
-        var mine = 'feac111-20261220204104';
+        var mine = '6beb8e6-20261220210854';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -225,7 +225,12 @@
       var Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
       var rec = null, want = false, finals = '', interim = '', cb = null;
       function text() { return (finals + ' ' + interim).replace(/\s+/g, ' ').trim(); }
-      var restarts = 0, onErr = null, onFin = null;
+      var restarts = 0, onErr = null, onFin = null, waiters = [];
+      // Wartende stop()-Aufrufe mit dem Endergebnis bedienen.
+      function flush() {
+        var w = waiters; waiters = [];
+        for (var i = 0; i < w.length; i++) { try { w[i](text()); } catch (e) {} }
+      }
       // Neue Instanz pro Durchgang: Safari mag kein zweites start() auf
       // derselben Instanz (z. B. direkt nach der Mikro-Freigabe).
       var began = 0;
@@ -247,6 +252,7 @@
         };
         rec.onerror = function (ev) {
           if (ev.error === 'no-speech' || ev.error === 'aborted') return;
+          if (!want) return; // nach stop(): onend liefert das Ergebnis
           // Direkt nach der Freigabe meldet Safari manchmal kurz „not-allowed“:
           // einmal still neu versuchen, bevor wir aufgeben.
           if (want && restarts < 2 && !text() && ev.error !== 'service-not-allowed') {
@@ -265,6 +271,7 @@
             try { if (interim) { finals += ' ' + interim; interim = ''; } begin(); return; }
             catch (e) { want = false; }
           }
+          flush();
           if (onFin) onFin(text());
         };
         rec.start();
@@ -285,10 +292,21 @@
           if (interim) { finals += ' ' + interim; interim = ''; }
           try { if (rec) rec.stop(); } catch (e) {}
           return text();
+        },
+        // Wie stop(), wartet aber auf das Endergebnis: Safari liefert den
+        // erkannten Text auf manchen iPhones erst nach dem Stoppen.
+        stopAsync: function () {
+          want = false;
+          return new Promise(function (resolve) {
+            if (!rec) { resolve(text()); return; }
+            waiters.push(resolve);
+            setTimeout(flush, 1500);
+            try { rec.stop(); } catch (e) { flush(); }
+          });
         }
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=feac111-20261220204104" async></script>
+  <script src="flutter_bootstrap.js?v=6beb8e6-20261220210854" async></script>
 </body>
 </html>
