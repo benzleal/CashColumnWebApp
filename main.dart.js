@@ -9200,8 +9200,8 @@ r=A.I("Ein kleines Dankesch\xf6n f\xfcr Unterst\xfctzer:innen \u2615",p,p,p,p,A.
 if(o.z){q=o.Q
 if(q==null)q=o.e}else q=o.d
 s.GS(A.aUL(new A.FH(o.w,"Ansehen",new A.aPr(a),p),p,p,q,B.mb,B.B,p,r,p,B.uc,p,p,p,B.T0,p,p,p,new A.cP(A.db(30),B.D),p,p))},
-bgD(){var s,r=A.c4("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).im("401c110-20261221011926")
-if(r==null)return"Build 401c110-20261221011926"
+bgD(){var s,r=A.c4("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).im("6ab19c5-20261221014533")
+if(r==null)return"Build 6ab19c5-20261221014533"
 s=r.b
 return"Build "+A.l(s[4])+"."+A.l(s[3])+"."+A.l(s[2])+" "+A.l(s[5])+":"+A.l(s[6])+" \xb7 "+A.l(s[1])},
 WU:function WU(a){this.a=a},
@@ -50697,7 +50697,7 @@ var $async$t1=A.A(function(b,c){if(b===1)return A.w(c,r)
 for(;;)switch(s){case 0:s=3
 return A.n(A.a9S(),$async$t1)
 case 3:o=c
-if(o==null||o==="401c110-20261221011926"){s=1
+if(o==null||o==="6ab19c5-20261221014533"){s=1
 break}if(a&&A.b42(o,!1)){s=1
 break}if(p.c!=null)p.N(new A.azT(p,o))
 case 1:return A.x(q,r)}})
@@ -53108,7 +53108,7 @@ g.push(A.I("Danke, dass du CashColumn nutzt!",f,f,f,f,A.K(f,f,h,f,f,f,f,f,f,f,f,
 g.push(B.b6)
 g.push(A.I("Ich entwickle dieses Projekt als Student nebenbei und freue mich sehr, dass sie dir weiterhilft.",f,f,f,f,A.K(f,f,h,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.aa,f,f))
 g.push(B.qy)
-g.push(A.I("Version 2.13.0",f,f,f,f,A.K(f,f,h,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.aa,f,f))
+g.push(A.I("Version 2.13.1",f,f,f,f,A.K(f,f,h,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.aa,f,f))
 g.push(A.I(A.bgD(),f,f,f,f,A.K(f,f,h.ak(0.7),f,f,f,f,f,f,f,f,10,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.aa,f,f))
 g.push(new A.aN(f,A.aO(a,B.dQ,t.l).w.a.b*0.55,f,f))
 g.push(A.I("Test-Bereich",f,f,f,f,A.K(f,f,h,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.aa,f,f))
@@ -55707,7 +55707,7 @@ if(q!=null)q.b8()
 s.f=A.bW(B.u7,new A.ajh(s,r))
 return}s.uA()},
 afg(){var s=null
-return A.b([new A.fi(new A.aiY(),"Los geht\u2019s mit einer \xdcbungsbuchung. Tipp einen Betrag ein, z. B. 4 5 0.",B.nY,s,!1,s,s),new A.fi(new A.aiZ(),"Jetzt wisch \xfcbers Ziffernfeld hoch oder runter. So dreht sich die S\xe4ule mit deinen Kategorien.",B.nZ,s,!1,s,s),new A.fi(new A.aj_(),"Deine Favoriten: Ein Tipp, und die S\xe4ule springt hin.",B.o_,s,!1,s,s),new A.fi(new A.aj6(),"Ausgabe oder Einnahme? Tipp auf \xb1.",B.u_,s,!1,s,s),new A.fi(new A.aj7(),"Speichern mit \u21b5.",B.u0,s,!1,s,s),new A.fi(new A.aj8(),"Gespeichert! Vertippt? Solange der Balken l\xe4uft, machst du die Buchung hier r\xfcckg\xe4ngig.",s,s,!1,s,s),new A.fi(new A.aj9(),"Tipp auf den Verlauf.",s,B.hv,!1,s,new A.aja(this)),new A.fi(new A.ajb(),"Hier stehen alle deine Buchungen. Mit dem Stift \xe4nderst du eine.",s,s,!1,s,s),new A.fi(new A.ajc(),"Die \xdcbungsbuchung l\xf6schen wir wieder: Tipp auf den Papierkorb.",s,s,!1,new A.ajd(this),s),new A.fi(new A.aj0(),"Weiter zu Bearbeiten.",s,B.fe,!1,s,new A.aj1(this)),new A.fi(new A.aj2(),"Hier verwaltest du deine Kategorien. Unten legst du neue an.",s,s,!1,s,s),new A.fi(new A.aj3(),u.O,s,s,!1,s,s),new A.fi(new A.aj4(),"W\xe4hl jetzt aus, welche Kategorien du brauchst.",s,s,!0,s,A.bjX()),new A.fi(new A.aj5(),"Fertig! Statistik und Einstellungen erkl\xe4ren sich, wenn du sie zum ersten Mal \xf6ffnest.",s,s,!1,s,s)],t.c9)}}
+return A.b([new A.fi(new A.aiY(),"Los geht\u2019s mit einer \xdcbungsbuchung. Tipp einen Betrag ein, z. B. 4 5 0.",B.nY,s,!1,s,s),new A.fi(new A.aiZ(),"Wisch hoch oder runter, um die Kategorie zu wechseln.",B.nZ,s,!1,s,s),new A.fi(new A.aj_(),"Deine Favoriten: Ein Tipp, und die S\xe4ule springt hin.",B.o_,s,!1,s,s),new A.fi(new A.aj6(),"Ausgabe oder Einnahme? Tipp auf \xb1.",B.u_,s,!1,s,s),new A.fi(new A.aj7(),"Speichern mit \u21b5.",B.u0,s,!1,s,s),new A.fi(new A.aj8(),"Gespeichert! Vertippt? Solange der Balken l\xe4uft, machst du die Buchung hier r\xfcckg\xe4ngig.",s,s,!1,s,s),new A.fi(new A.aj9(),"Tipp auf den Verlauf.",s,B.hv,!1,s,new A.aja(this)),new A.fi(new A.ajb(),"Hier stehen alle deine Buchungen. Mit dem Stift \xe4nderst du eine.",s,s,!1,s,s),new A.fi(new A.ajc(),"Die \xdcbungsbuchung l\xf6schen wir wieder: Tipp auf den Papierkorb.",s,s,!1,new A.ajd(this),s),new A.fi(new A.aj0(),"Weiter zu Bearbeiten.",s,B.fe,!1,s,new A.aj1(this)),new A.fi(new A.aj2(),"Hier verwaltest du deine Kategorien. Unten legst du neue an.",s,s,!1,s,s),new A.fi(new A.aj3(),u.O,s,s,!1,s,s),new A.fi(new A.aj4(),"W\xe4hl jetzt aus, welche Kategorien du brauchst.",s,s,!0,s,A.bjX()),new A.fi(new A.aj5(),"Fertig! Statistik und Einstellungen erkl\xe4ren sich, wenn du sie zum ersten Mal \xf6ffnest.",s,s,!1,s,s)],t.c9)}}
 A.aje.prototype={
 $1(a){return!this.a.e.m(0,a.a)},
 $S:25}
@@ -55839,11 +55839,11 @@ r=A.aO(a3,B.dQ,s).w.a
 q=A.aO(a3,B.aC,s).w.r
 p=a2.a.$0()
 if(p!=null){p=p.eq(new A.p(20,3,r.a-20,r.b-3))
-if(p.geC()<48){s=p.gbz()
+if(p.geC()<36){s=p.gbz()
 o=p.c-p.a
-if(o<48)o=48
+if(o<44)o=44
 n=p.d-p.b
-p=A.apJ(s,n<48?48:n,o)}if(p.gaj(0))p=a0}m=p==null
+p=A.apJ(s,n<44?44:n,o)}if(p.gaj(0))p=a0}m=p==null
 l=m?0:p.b-q.b
 k=m?0:r.b-p.d
 j=l>k
