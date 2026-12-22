@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=514857a-20261222023500">
-  <link rel="icon" type="image/png" href="favicon.png?v=514857a-20261222023500"/>
-  <link rel="manifest" href="manifest.json?v=514857a-20261222023500">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=bb8533d-20261222025410">
+  <link rel="icon" type="image/png" href="favicon.png?v=bb8533d-20261222025410"/>
+  <link rel="manifest" href="manifest.json?v=bb8533d-20261222025410">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -197,7 +197,7 @@
       var go = function () { sp.classList.remove('cc-wait'); };
       var waited = setTimeout(go, 450);
       try {
-        var mine = '514857a-20261222023500';
+        var mine = 'bb8533d-20261222025410';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -221,7 +221,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = '514857a-20261222023500', f = window.fetch;
+      var v = 'bb8533d-20261222025410', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -285,9 +285,21 @@
         me.continuous = true;
         note('begin #' + restarts);
         // Mikro läuft wirklich: Zeitgeber in der App neu starten.
-        function alive() { if (rec !== me) return; live = true; note('alive'); if (cb) cb(text()); }
-        me.onstart = alive;
-        me.onaudiostart = alive;
+        // Bereit erst, wenn wirklich Ton ankommt (audiostart). Kommt das
+        // auf einem Gerät nie, gilt start nach 1,2 s als bereit.
+        var fallback = null;
+        function alive(why) {
+          if (rec !== me || live) return;
+          clearTimeout(fallback);
+          live = true;
+          note('bereit (' + why + ') nach ' + (Date.now() - log.t0) + ' ms');
+          if (cb) cb(text());
+        }
+        me.onstart = function () {
+          note('onstart');
+          fallback = setTimeout(function () { alive('start'); }, 1200);
+        };
+        me.onaudiostart = function () { note('onaudiostart'); alive('audiostart'); };
         me.onresult = function (ev) {
           if (rec !== me) { note('late result ignored'); return; }
           // iOS: ein Ergebnis enthält oft den ganzen bisherigen Satz noch
@@ -481,7 +493,7 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=514857a-20261222023500" async></script>
+  <script src="flutter_bootstrap.js?v=bb8533d-20261222025410" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
