@@ -12213,8 +12213,8 @@ e.push(B.aY)
 e.push(A.cc(A.Jc(B.jo,B.cA8,new A.bcp(h,a),A.bi4(j,j,j,j,j,j,j,j,j,g,j,j,j,j,j,new A.bi(g.ad(0.4),1,B.O,-1),j,j,j,j)),j,j,j))
 e.push(A.aO(A.c([A.D("Test: Unterst\xfctzer:in",j,j,j,j,A.N(j,j,g,j,j,j,j,j,j,j,j,13,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),new A.mH(h.z,h.gaiS(),j)],f),B.m,j,B.aW,B.n,0))
 return e},
-bK5(){var s,r=A.aU("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).eT("3e9e754-20261222052826")
-if(r==null)return"Build 3e9e754-20261222052826"
+bK5(){var s,r=A.aU("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).eT("ee42202-20261222053715")
+if(r==null)return"Build ee42202-20261222053715"
 s=r.b
 return"Build "+A.q(s[4])+"."+A.q(s[3])+"."+A.q(s[2])+" "+A.q(s[5])+":"+A.q(s[6])+" \xb7 "+A.q(s[1])},
 a3e:function a3e(a){this.a=a},
@@ -13553,14 +13553,13 @@ _.c=a
 _.d=b
 _.e=c
 _.a=d},
-Po:function Po(a,b,c,d,e,f,g){var _=this
+Po:function Po(a,b,c,d,e,f){var _=this
 _.c=a
 _.d=b
 _.e=c
 _.f=d
 _.r=e
-_.w=f
-_.a=g},
+_.a=f},
 FE:function FE(a,b){this.c=a
 this.a=b},
 a8t:function a8t(a,b){this.b=a
@@ -68276,7 +68275,7 @@ var $async$wk=A.F(function(b,c){if(b===1)return A.G(c,r)
 for(;;)switch(s){case 0:s=3
 return A.x(A.ajN(),$async$wk)
 case 3:o=c
-if(o==null||o==="3e9e754-20261222052826"){s=1
+if(o==null||o==="ee42202-20261222053715"){s=1
 break}if(a&&A.bvv(o,!1)){s=1
 break}if(p.c!=null)p.K(new A.aPh(p,o))
 case 1:return A.H(q,r)}})
@@ -72678,7 +72677,7 @@ n=A.D(n,p,p,p,p,A.N(p,p,l,p,p,p,p,p,p,p,p,13,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.ad,
 k=r.z?"Du hilfst mir damit riesig!":"Ich entwickle das Projekt als Student nebenbei und freue mich sehr, wenn es dir hilft."
 k=A.cc(A.cc(new A.aa(B.a1Q,A.aP(A.c([n,B.aY,A.D(k,p,p,p,p,A.N(p,p,l,p,p,p,p,p,p,p,p,12,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.ad,p,p)],m),B.m,p,B.j,B.Z),p),p,p,p),p,p,p)
 n=r.z
-j=n?"cc_v2.50.0_supporter":"cc_v2.50.0"
+j=n?"cc_v2.51.0_supporter":"cc_v2.51.0"
 if(n)o=o.y?B.a_n:B.a04
 else o=l.ad(0.8)
 return A.ty(new A.dV(new A.aj(0,1/0,b.d,1/0),A.aP(A.c([s,k,A.bI(B.N,new A.aa(B.zH,A.D(j,p,p,p,p,A.N(p,p,o,p,p,p,p,p,"JetBrainsMono",p,p,11.5,p,p,p,p,p,!0,p,0.3,p,p,p,p,p,p),B.ad,p,p),p),B.x,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,new A.aHk(a),p,p,p,p,p,p,p,p,p,!1,B.S)],m),B.m,p,B.jN,B.n),p),B.b7,B.a4)},
@@ -72715,7 +72714,7 @@ A.aHi.prototype={
 $0(){return A.aJ0(this.a)},
 $S:0}
 A.aHk.prototype={
-$0(){return A.bQK("CashColumn","2.50.0",this.a)},
+$0(){return A.bQK("CashColumn","2.51.0",this.a)},
 $S:0}
 A.aH0.prototype={
 $4(a,b,c,d){var s=null,r=this.a,q=r.f,p=A.ay(a,q,s,s,s,s)
@@ -76961,7 +76960,7 @@ p=q?68:56
 o=q?g.w:B.F
 n=A.di(28)
 m=q?g.e:g.f
-l=A.bI(h,A.bw(h,!0,A.oI(new A.OV(A.ay(B.fD,q?g.e:g.f,h,h,24,h),"",m,h),B.G,new A.bU(o,h,h,n,h,h,B.aa),B.P,56,h,h,p),!1,h,h,h,!1,h,!1,h,h,h,h,h,h,h,h,"Mikrofon: gedr\xfcckt halten und sprechen",h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,B.I,h),B.x,!1,h,h,h,h,h,h,h,h,new A.aZZ(i),new A.b__(i),h,new A.b_0(i),h,h,h,h,h,h,h,h,h,f.d,h,h,h,h,h,h,h,h,h,!1,B.S)}else l=new A.Po(!0,B.r1,new A.FE(g.f,h),"Start",!1,new A.b_1(i),h)
+l=A.bI(h,A.bw(h,!0,A.oI(new A.OV(A.ay(B.fD,q?g.e:g.f,h,h,24,h),"",m,h),B.G,new A.bU(o,h,h,n,h,h,B.aa),B.P,56,h,h,p),!1,h,h,h,!1,h,!1,h,h,h,h,h,h,h,h,"Mikrofon: gedr\xfcckt halten und sprechen",h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,B.I,h),B.x,!1,h,h,h,h,h,h,h,h,new A.aZZ(i),new A.b__(i),h,new A.b_0(i),h,h,h,h,h,h,h,h,h,f.d,h,h,h,h,h,h,h,h,h,!1,B.S)}else l=new A.Po(B.r1,new A.FE(g.f,h),"Buchen",!1,new A.b_1(i),h)
 k=new A.fF(new A.b_2(i,A.aO(A.c([s.$4(B.hl,B.Bc,"Verlauf",$.bxo()),s.$4(B.eG,B.agc,"Bearbeiten",$.bxn()),d.$2($.bfM(),l),s.$4(B.iJ,B.acg,"Statistik",$.bxq()),s.$4(B.kK,B.a9q,"Einstellungen",$.bxp())],t.p),B.m,h,B.jN,B.n,0)),h)
 if(i.a.w)return new A.aa(B.cD,k,h)
 f=A.aD(a,B.ap,t.l).w.r.d>0?20:16
@@ -76975,7 +76974,7 @@ $2(a,b){return this.a?new A.dO(b,a):b},
 $S:887}
 A.b_3.prototype={
 $4(a,b,c,d){var s=this.a
-return this.b.$2(d,new A.R1(a,this.c,new A.Po(!1,b,null,c,s.a.c===a,new A.b_4(s,a),null),null))},
+return this.b.$2(d,new A.R1(a,this.c,new A.Po(b,null,c,s.a.c===a,new A.b_4(s,a),null),null))},
 $S:892}
 A.b_4.prototype={
 $0(){return this.a.PO(this.b)},
@@ -77065,8 +77064,8 @@ o=l.y
 p=p.ad(o?0.35:0.15)
 return A.akT(A.eP(A.cB(m,m,B.w,m,m,new A.bU(m,m,m,i,A.c([new A.dH(0,B.bQ,p,B.Pv,14),new A.dH(-2,B.bQ,A.bgx(255,255,255,o?0.12:0.5),B.k,6)],t.sq),new A.hc(B.bE,B.c1,B.bO,q,B.CD,m),B.aa),m,k,m,m,m,m,n.c),new A.vQ(j,1.3*r,l.cy,m),m,m,B.a2),B.G,B.cT,s)}}
 A.Po.prototype={
-H(a){var s=this,r=null,q=a.O(t.P).f,p=s.f,o=s.c?"":p,n=q.f,m=s.e
-return A.bw(r,!0,A.bI(B.N,A.oI(new A.OV(m==null?A.ay(s.d,n,r,r,24,r):m,o,n,r),B.G,new A.bU(B.F,r,r,r,r,r,B.cB),B.P,56,r,r,56),B.x,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,s.w,r,r,r,r,r,r,r,r,r,!1,B.S),!1,r,r,r,!1,r,!1,r,r,r,r,r,r,r,r,p,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,s.r,r,r,r,r,r,r,B.I,r)}}
+H(a){var s=this,r=null,q=s.e,p=a.O(t.P).f.f,o=s.d
+return A.bw(r,!0,A.bI(B.N,A.oI(new A.OV(o==null?A.ay(s.c,p,r,r,24,r):o,q,p,r),B.G,new A.bU(B.F,r,r,r,r,r,B.cB),B.P,56,r,r,56),B.x,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,s.r,r,r,r,r,r,r,r,r,r,!1,B.S),!1,r,r,r,!1,r,!1,r,r,r,r,r,r,r,r,q,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,s.f,r,r,r,r,r,r,B.I,r)}}
 A.FE.prototype={
 H(a){var s=null
 return A.eP(s,s,s,new A.a8t(this.c,s),new A.Q(24,24))}}
