@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=f988849-20261222021505">
-  <link rel="icon" type="image/png" href="favicon.png?v=f988849-20261222021505"/>
-  <link rel="manifest" href="manifest.json?v=f988849-20261222021505">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=b649371-20261222022829">
+  <link rel="icon" type="image/png" href="favicon.png?v=b649371-20261222022829"/>
+  <link rel="manifest" href="manifest.json?v=b649371-20261222022829">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -197,7 +197,7 @@
       var go = function () { sp.classList.remove('cc-wait'); };
       var waited = setTimeout(go, 450);
       try {
-        var mine = 'f988849-20261222021505';
+        var mine = 'b649371-20261222022829';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -221,7 +221,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'f988849-20261222021505', f = window.fetch;
+      var v = 'b649371-20261222022829', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -244,9 +244,30 @@
     // In der echten App läuft die Erkennung auf dem Gerät.
     (function () {
       var Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      // Text = abgeschlossene Durchgänge (finals) + aktueller Durchgang
+      // (session). Der Durchgang wird bei jedem Ergebnis aus der GANZEN
+      // Ergebnisliste neu gebaut, nie angehängt: iOS liefert dieselben
+      // Endergebnisse mehrfach, sonst stünde ein Satz doppelt da.
       var rec = null, want = false, finals = '', interim = '', cb = null;
+      var log = [];
+      function note(m) {
+        var t = ((Date.now() - (log.t0 || Date.now())) / 1000).toFixed(1);
+        log.push(t + 's ' + m);
+        if (log.length > 120) log.shift();
+      }
       function text() { return (finals + ' ' + interim).replace(/\s+/g, ' ').trim(); }
       var restarts = 0, onErr = null, onFin = null, waiters = [];
+      var lastSent = null;
+      function send() {
+        var t = text();
+        if (t === lastSent) return; // gleicher Text: nichts Neues
+        lastSent = t;
+        if (cb) cb(t);
+      }
+      // Durchgang abschließen: sein Text zählt ab jetzt fest (einmal).
+      function commit() {
+        if (interim) { finals += ' ' + interim; interim = ''; }
+      }
       // Wartende stop()-Aufrufe mit dem Endergebnis bedienen.
       function flush() {
         var w = waiters; waiters = [];
@@ -257,23 +278,38 @@
       var began = 0, live = false;
       function begin() {
         began = Date.now();
-        rec = new Rec();
-        rec.lang = 'de-DE';
-        rec.interimResults = true;
-        rec.continuous = true;
+        var me = new Rec();
+        rec = me;
+        me.lang = 'de-DE';
+        me.interimResults = true;
+        me.continuous = true;
+        note('begin #' + restarts);
         // Mikro läuft wirklich: Zeitgeber in der App neu starten.
-        function alive() { live = true; if (cb) cb(text()); }
-        rec.onstart = alive;
-        rec.onaudiostart = alive;
-        rec.onresult = function (ev) {
-          interim = '';
-          for (var i = ev.resultIndex; i < ev.results.length; i++) {
-            var r = ev.results[i];
-            if (r.isFinal) finals += ' ' + r[0].transcript; else interim += ' ' + r[0].transcript;
+        function alive() { if (rec !== me) return; live = true; note('alive'); if (cb) cb(text()); }
+        me.onstart = alive;
+        me.onaudiostart = alive;
+        me.onresult = function (ev) {
+          if (rec !== me) { note('late result ignored'); return; }
+          // iOS: ein Ergebnis enthält oft den ganzen bisherigen Satz noch
+          // einmal (kumulativ). Dann ersetzt es, statt angehängt zu werden.
+          var all = '';
+          for (var i = 0; i < ev.results.length; i++) {
+            var t = String(ev.results[i][0].transcript || '').replace(/\s+/g, ' ').trim();
+            if (!t) continue;
+            var a = all.toLowerCase(), b = t.toLowerCase();
+            if (!all || b.indexOf(a) === 0) all = t;
+            else if (a.slice(-b.length) === b) continue;
+            else all += ' ' + t;
           }
-          if (cb) cb(text());
+          interim = all;
+          var last = ev.results[ev.results.length - 1];
+          note('result i=' + ev.resultIndex + ' n=' + ev.results.length +
+            (last && last.isFinal ? ' final' : '') + ' "' + interim + '"');
+          send();
         };
-        rec.onerror = function (ev) {
+        me.onerror = function (ev) {
+          note('error ' + ev.error);
+          if (rec !== me) return;
           if (ev.error === 'no-speech' || ev.error === 'aborted') return;
           if (!want) return; // nach stop(): onend liefert das Ergebnis
           // Mitten im Zuhören (Neustart nach einer Pause) still weiter.
@@ -288,16 +324,21 @@
         // Mikro schon lief, mit frischer Instanz weiter. Lief es nie (z. B.
         // direkt nach einer Freigabe-Abfrage), nicht still neu starten:
         // ohne frischen Tipp lehnt iOS das ab.
-        rec.onend = function () {
+        me.onend = function () {
+          note('end');
+          if (rec !== me) return; // alte Instanz: schon erledigt
+          commit();
           if (want && Date.now() - began < 400 && ++restarts > 4) want = false;
-          if (want && live) {
-            try { if (interim) { finals += ' ' + interim; interim = ''; } begin(); return; }
-            catch (e) { want = false; }
+          if (want && live && restarts < 6) {
+            restarts++;
+            try { begin(); return; } catch (e) { want = false; }
           }
+          want = false;
           flush();
-          if (onFin) onFin(text());
+          var f = onFin; onFin = null; // höchstens einmal
+          if (f) f(text());
         };
-        rec.start();
+        me.start();
       }
       // Nur die Freigaben holen (Mikro + Spracherkennung), ohne zuzuhören.
       // Muss direkt aus einem Tipp aufgerufen werden.
@@ -333,13 +374,15 @@
           want = false;
           try { if (rec) { rec.onend = null; rec.onerror = null; rec.abort(); } } catch (e) {}
           finals = ''; interim = ''; want = true; cb = onText; live = false;
-          onErr = onError; onFin = onEnd; restarts = 0;
+          onErr = onError; onFin = onEnd; restarts = 0; lastSent = null;
+          log = []; log.t0 = Date.now(); note('start');
           try { begin(); } catch (e) { want = false; return false; }
           return true;
         },
+        log: function () { return log.join('\n'); },
         stop: function () {
           want = false;
-          if (interim) { finals += ' ' + interim; interim = ''; }
+          note('stop');
           try { if (rec) rec.stop(); } catch (e) {}
           return text();
         },
@@ -347,6 +390,7 @@
         // erkannten Text auf manchen iPhones erst nach dem Stoppen.
         stopAsync: function () {
           want = false;
+          note('stopAsync');
           return new Promise(function (resolve) {
             if (!rec) { resolve(text()); return; }
             waiters.push(resolve);
@@ -437,7 +481,7 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=f988849-20261222021505" async></script>
+  <script src="flutter_bootstrap.js?v=b649371-20261222022829" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
