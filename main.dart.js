@@ -12633,8 +12633,8 @@ o.push(j.$2$onTap("Sprach-Protokoll",new A.beS(a,m)))
 o.push(B.bO)
 o.push(A.z(A.bN5(),n,n,n,n,A.D(n,n,m.r.ag(0.7),n,n,n,n,n,n,n,n,10,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),B.ac,n,n))
 return o},
-bN5(){var s,r=A.aV("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).eY("97dc373-20261222161206")
-if(r==null)return"Build 97dc373-20261222161206"
+bN5(){var s,r=A.aV("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).eY("1d8a6f0-20261222161805")
+if(r==null)return"Build 1d8a6f0-20261222161805"
 s=r.b
 return"Build "+A.q(s[4])+"."+A.q(s[3])+"."+A.q(s[2])+" "+A.q(s[5])+":"+A.q(s[6])+" \xb7 "+A.q(s[1])},
 a3A:function a3A(a){this.a=a},
@@ -68838,7 +68838,7 @@ var $async$wq=A.E(function(b,c){if(b===1)return A.F(c,r)
 for(;;)switch(s){case 0:s=3
 return A.w(A.akb(),$async$wq)
 case 3:o=c
-if(o==null||o==="97dc373-20261222161206"){s=1
+if(o==null||o==="1d8a6f0-20261222161805"){s=1
 break}if(a&&A.bys(o,!1)){s=1
 break}if(p.c!=null)p.I(new A.aPL(p,o))
 case 1:return A.G(q,r)}})
@@ -71898,21 +71898,24 @@ if(l===0){s=1
 break}p.awh(l===1?"1 Buchung gespeichert":A.q(l)+" Buchungen gespeichert")
 case 1:return A.G(q,r)}})
 return A.H($async$pa,r)},
-aLT(a){var s,r,q,p,o=this
-o.O7()
-o.cd=o.cf=0
-o.a.toString
-s=o.c.cp(t.G).f
+aLT(a){var s,r,q,p,o,n,m=this
+m.O7()
+m.cd=m.cf=0
+m.a.toString
+s=m.c.cp(t.G).f
 if(s.cy.length<2)return
-r=o.c
+r=m.c
 r.toString
 q=A.aD(r,B.bX,t.l).w.a.a
 p=a.a.a
-if(s.fx&&p<q*0.16)o.cf=-1
-if(s.fy&&p>q*0.84)o.cf=1
-if(o.cf!==0){r=o.dK
+r=s.x
+o=r?28:q*0.16
+n=r?q*0.16:28
+if(s.fx&&p<o)m.cf=-1
+if(s.fy&&p>q-n)m.cf=1
+if(m.cf!==0){r=m.dK
 if(r!=null)r.ey()
-o.dt=o.cf}},
+m.dt=m.cf}},
 aJ2(){var s,r,q,p=this,o=p.cd
 if(Math.abs(o)>24){s=o>0?1:-1
 p.cd=o-s*48
@@ -74346,7 +74349,7 @@ n=A.z(n,p,p,p,p,A.D(p,p,l,p,p,p,p,p,p,p,p,13,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.ac,
 k=r.z?"Du hilfst mir damit riesig!":"Ich entwickle das Projekt als Student nebenbei und freue mich sehr, wenn es dir hilft."
 k=A.c4(A.c4(new A.a2(B.a2b,A.aE(A.c([n,B.bm,A.z(k,p,p,p,p,A.D(p,p,l,p,p,p,p,p,p,p,p,12,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.ac,p,p)],m),B.k,p,B.j,B.R),p),p,p,p),p,p,p)
 n=r.z
-j=n?"cc_v2.67.0_supporter":"cc_v2.67.0"
+j=n?"cc_v2.67.1_supporter":"cc_v2.67.1"
 if(n)o=o.y?B.a_N:B.a0u
 else o=l.ag(0.8)
 return A.xE(new A.dT(new A.ao(0,1/0,b.d,1/0),A.aE(A.c([s,k,A.bo(B.G,new A.a2(B.qk,A.z(j,p,p,p,p,A.D(p,p,o,p,p,p,p,p,"JetBrainsMono",p,p,11.5,p,p,p,p,p,!0,p,0.3,p,p,p,p,p,p),B.ac,p,p),p),B.w,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,new A.aHI(a),p,p,p,p,p,p,p,p,p,!1,B.I)],m),B.k,p,B.jY,B.n),p),B.b2,B.a5)},
@@ -74383,7 +74386,7 @@ A.aHG.prototype={
 $0(){return A.aJp(this.a)},
 $S:0}
 A.aHI.prototype={
-$0(){return A.bTO("CashColumn","2.67.0",this.a)},
+$0(){return A.bTO("CashColumn","2.67.1",this.a)},
 $S:0}
 A.aHr.prototype={
 $4(a,b,c,d){var s=null,r=this.a,q=r.f,p=A.ai(a,q,s,s,s,s)
