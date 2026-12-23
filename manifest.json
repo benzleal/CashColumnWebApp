@@ -1,8 +1,11 @@
 {
     "name": "CashColumn",
     "short_name": "CashColumn",
-    "start_url": ".",
+    "id": "./",
+    "start_url": "./",
+    "scope": "./",
     "display": "standalone",
+    "display_override": ["standalone"],
     "background_color": "#E6E4FA",
     "theme_color": "#E6E4FA",
     "description": "Ausgaben blitzschnell erfassen. Deine Daten bleiben auf deinem Gerät.",
