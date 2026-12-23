@@ -13009,8 +13009,8 @@ l.push(m.$2$onTap("Sprach-Protokoll",new A.by4(a,p)))
 l.push(B.c9)
 l.push(A.A(A.cfS(),r,r,r,r,r,A.E(r,r,p.r.a0(0.7),r,r,r,r,r,r,r,r,10,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.ai,r,r))
 return l},
-cfS(){var s,r=A.f("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).am("bf5900d-20261223183242")
-if(r==null)return"Build bf5900d-20261223183242"
+cfS(){var s,r=A.f("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1).am("4c8ed37-20261223185311")
+if(r==null)return"Build 4c8ed37-20261223185311"
 s=r.b
 return"Build "+A.e(s[4])+"."+A.e(s[3])+"."+A.e(s[2])+" "+A.e(s[5])+":"+A.e(s[6])+" \xb7 "+A.e(s[1])},
 buH(a,b){var s=0,r=A.N(t.H),q
@@ -72662,7 +72662,7 @@ var $async$x9=A.J(function(b,c){if(b===1)return A.K(c,r)
 for(;;)switch(s){case 0:s=3
 return A.B(A.alr(),$async$x9)
 case 3:o=c
-if(o==null||o==="bf5900d-20261223183242"){s=1
+if(o==null||o==="4c8ed37-20261223185311"){s=1
 break}if(a&&A.bUN(o,!1)){s=1
 break}if(p.c!=null)p.H(new A.b1y(p,o))
 case 1:return A.L(q,r)}})
@@ -78657,7 +78657,7 @@ n=A.A(n,p,p,p,p,p,A.E(p,p,l,p,p,p,p,p,p,p,p,13,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.a
 k=r.z?"Du hilfst mir damit riesig!":"Ich entwickle das Projekt als Student nebenbei und freue mich sehr, wenn es dir hilft."
 k=A.c4(A.c4(new A.a5(B.a6q,A.aF(A.c([n,B.bm,A.A(k,p,p,p,p,p,A.E(p,p,l,p,p,p,p,p,p,p,p,12,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),B.ai,p,p)],m),B.k,p,B.j,B.O),p),p,p,p),p,p,p)
 n=r.z
-j=n?"cc_v2.91.1_supporter":"cc_v2.91.1"
+j=n?"cc_v2.91.2_supporter":"cc_v2.91.2"
 if(n)o=o.y?B.a3t:B.a4G
 else o=l.a0(0.8)
 return A.yp(new A.dU(new A.at(0,1/0,b.d,1/0),A.aF(A.c([s,k,A.b9(B.B,new A.a5(B.qT,A.A(j,p,p,p,p,p,A.E(p,p,o,p,p,p,p,p,"JetBrainsMono",p,p,11.5,p,p,p,p,p,!0,p,0.3,p,p,p,p,p,p),B.ai,p,p),p),B.u,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,new A.aUb(a),p,p,p,p,p,p,p,p,p,!1,B.E)],m),B.k,p,B.kj,B.m),p),B.b6,B.ab)},
@@ -78700,7 +78700,7 @@ A.aU9.prototype={
 $0(){return A.aW7(this.a)},
 $S:0}
 A.aUb.prototype={
-$0(){return A.cnj("CashColumn","2.91.1",this.a)},
+$0(){return A.cnj("CashColumn","2.91.2",this.a)},
 $S:0}
 A.aTT.prototype={
 $4(a,b,c,d){var s=null,r=this.a,q=r.f,p=A.an(a,q,s,s,s,s)
