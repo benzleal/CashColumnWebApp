@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=fc9dc3d-20261223075143">
-  <link rel="icon" type="image/png" href="favicon.png?v=fc9dc3d-20261223075143"/>
-  <link rel="manifest" href="manifest.json?v=fc9dc3d-20261223075143">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=57b2908-20261223080656">
+  <link rel="icon" type="image/png" href="favicon.png?v=57b2908-20261223080656"/>
+  <link rel="manifest" href="manifest.json?v=57b2908-20261223080656">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -219,7 +219,7 @@
       // Nach dem Update-Neuladen nicht nochmal verstecken: sofort zeigen.
       var waited = setTimeout(go, justUpdated ? 0 : 450);
       try {
-        var mine = 'fc9dc3d-20261223075143';
+        var mine = '57b2908-20261223080656';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -243,7 +243,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'fc9dc3d-20261223075143', f = window.fetch;
+      var v = '57b2908-20261223080656', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -271,7 +271,7 @@
       // Ergebnisliste neu gebaut, nie angehängt: iOS liefert dieselben
       // Endergebnisse mehrfach, sonst stünde ein Satz doppelt da.
       var rec = null, want = false, finals = '', interim = '', cb = null;
-      var log = [];
+      var log = [], older = [], endedAt = 0;
       function note(m) {
         var t = ((Date.now() - (log.t0 || Date.now())) / 1000).toFixed(1);
         log.push(t + 's ' + m);
@@ -360,6 +360,7 @@
         // ohne frischen Tipp lehnt iOS das ab.
         me.onend = function () {
           note('end');
+          endedAt = Date.now();
           if (rec !== me) return; // alte Instanz: schon erledigt
           commit();
           if (want && Date.now() - began < 400 && ++restarts > 4) want = false;
@@ -409,11 +410,28 @@
           try { if (rec) { rec.onend = null; rec.onerror = null; rec.abort(); } } catch (e) {}
           finals = ''; interim = ''; want = true; cb = onText; live = false;
           onErr = onError; onFin = onEnd; restarts = 0; lastSent = null;
+          // Protokoll der letzten Durchgänge behalten (Fehlersuche auf
+          // dem iPhone: was passierte beim Mal davor?).
+          if (log.length) { older.push(log.join('\n')); if (older.length > 3) older.shift(); }
           log = []; log.t0 = Date.now(); note('start');
+          // Safari gibt das Mikro nach dem Ende eines Durchgangs nicht immer
+          // sofort frei: kurz Luft lassen, bevor die neue Instanz startet.
+          var gap = Date.now() - endedAt;
+          if (endedAt && gap < 400) {
+            note('warte ' + (400 - gap) + ' ms');
+            setTimeout(function () {
+              if (!want) return;
+              try { begin(); } catch (e) { want = false; if (onErr) onErr('start'); }
+            }, 400 - gap);
+            return true;
+          }
           try { begin(); } catch (e) { want = false; return false; }
           return true;
         },
-        log: function () { return log.join('\n'); },
+        log: function () {
+          var all = older.concat([log.join('\n')]);
+          return all.join('\n— nächster Durchgang —\n');
+        },
         stop: function () {
           want = false;
           note('stop');
@@ -538,7 +556,7 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=fc9dc3d-20261223075143" async></script>
+  <script src="flutter_bootstrap.js?v=57b2908-20261223080656" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
