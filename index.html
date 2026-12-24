@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=a0619ae-20261224012939">
-  <link rel="icon" type="image/png" href="favicon.png?v=a0619ae-20261224012939"/>
-  <link rel="manifest" href="manifest.json?v=a0619ae-20261224012939">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=fe8a036-20261224014134">
+  <link rel="icon" type="image/png" href="favicon.png?v=fe8a036-20261224014134"/>
+  <link rel="manifest" href="manifest.json?v=fe8a036-20261224014134">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -168,6 +168,10 @@
             input.setAttribute('switch', '');
             input.id = 'cc-haptic';
             input.tabIndex = -1;
+            // Unsichtbar heißt auch: nicht fokussierbar. Sonst nähme der Klick
+            // der App bei jedem Tick den Fokus weg, und beim Zurückgeben
+            // könnte ein Textfeld ihn bekommen (Tastatur blitzt auf).
+            input.style.visibility = 'hidden';
             label = document.createElement('label');
             label.htmlFor = 'cc-haptic';
             var box = document.createElement('div');
@@ -260,7 +264,7 @@
       // Nach dem Update-Neuladen nicht nochmal verstecken: sofort zeigen.
       var waited = setTimeout(go, justUpdated ? 0 : 450);
       try {
-        var mine = 'a0619ae-20261224012939';
+        var mine = 'fe8a036-20261224014134';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -284,7 +288,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'a0619ae-20261224012939', f = window.fetch;
+      var v = 'fe8a036-20261224014134', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -597,7 +601,7 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=a0619ae-20261224012939" async></script>
+  <script src="flutter_bootstrap.js?v=fe8a036-20261224014134" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
