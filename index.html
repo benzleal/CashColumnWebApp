@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=a3eb0d6-20261224003750">
-  <link rel="icon" type="image/png" href="favicon.png?v=a3eb0d6-20261224003750"/>
-  <link rel="manifest" href="manifest.json?v=a3eb0d6-20261224003750">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=75df793-20261224010104">
+  <link rel="icon" type="image/png" href="favicon.png?v=75df793-20261224010104"/>
+  <link rel="manifest" href="manifest.json?v=75df793-20261224010104">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -260,7 +260,7 @@
       // Nach dem Update-Neuladen nicht nochmal verstecken: sofort zeigen.
       var waited = setTimeout(go, justUpdated ? 0 : 450);
       try {
-        var mine = 'a3eb0d6-20261224003750';
+        var mine = '75df793-20261224010104';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -284,7 +284,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'a3eb0d6-20261224003750', f = window.fetch;
+      var v = '75df793-20261224010104', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -597,7 +597,7 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=a3eb0d6-20261224003750" async></script>
+  <script src="flutter_bootstrap.js?v=75df793-20261224010104" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
