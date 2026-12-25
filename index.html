@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=0187b2c-20261225054227">
-  <link rel="icon" type="image/png" href="favicon.png?v=0187b2c-20261225054227"/>
-  <link rel="manifest" href="manifest.json?v=0187b2c-20261225054227">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=689478a-20261225055650">
+  <link rel="icon" type="image/png" href="favicon.png?v=689478a-20261225055650"/>
+  <link rel="manifest" href="manifest.json?v=689478a-20261225055650">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -140,11 +140,29 @@
         if (!onBack || asking) return;
         // Genau ein Schritt. Lehnt die App ab, legt sync() ihn wieder an.
         asking = true;
-        onBack(function () { asking = false; sync(); });
+        onBack(function () { asking = false; sync(); }, ios);
       });
       // Tiefe der App, bei jeder Änderung sofort.
       window.ccDepth = function (n) { want = n; sync(); };
       window.ccOnBack = function (f) { onBack = f; };
+      // Beim Zurückwischen hält Safari die Seite an, bis seine Bewegung fertig
+      // ist, und gibt so lange keine Bilder (requestAnimationFrame). Danach
+      // blitzte kurz die alte Seite auf. ccDrawNow zeichnet das wartende Bild
+      // sofort, dann ist die richtige Seite schon da.
+      var waiting = new Map();
+      var raf = window.requestAnimationFrame.bind(window);
+      var caf = window.cancelAnimationFrame.bind(window);
+      window.requestAnimationFrame = function (f) {
+        var id = raf(function (t) { waiting.delete(id); f(t); });
+        waiting.set(id, f);
+        return id;
+      };
+      window.cancelAnimationFrame = function (id) { waiting.delete(id); caf(id); };
+      window.ccDrawNow = function () {
+        var now = Array.from(waiting);
+        waiting.clear();
+        now.forEach(function (w) { caf(w[0]); w[1](performance.now()); });
+      };
       // Neu laden (Update): erst ganz nach unten, dann ersetzen. Sonst bliebe
       // die alte Seite im Verlauf, und Zurück lüde sie wieder.
       window.ccReload = function (url) {
@@ -295,7 +313,7 @@
       var seenKey = 'cc_seen_build', seen = null;
       try { seen = localStorage.getItem(seenKey); } catch (e) {}
       var justUpdated = /[?&]v=/.test(location.search) ||
-        (!!seen && seen !== '0187b2c-20261225054227' && '0187b2c-20261225054227'.indexOf('__') !== 0);
+        (!!seen && seen !== '689478a-20261225055650' && '689478a-20261225055650'.indexOf('__') !== 0);
       // Nach einem Update: ein zufälliger Spruch, darunter klein, warum es
       // dauert. Dauert es länger als 3 s, kommt einmal weich ein neuer.
       if (justUpdated) {
@@ -347,7 +365,7 @@
         ];
         var i = Math.floor(Math.random() * says.length);
         // Testversion: gleich die neue Nummer (Alex, 3.12), Public: verständlich.
-        var ver = '3.16.0';
+        var ver = '3.16.1';
         var why = ver.indexOf('__') === 0 ? 'Neue Version'
           : 'test' === 'public' ? 'Neue Version · v' + ver : 'beta-v' + ver;
         msg.innerHTML = '<span class="say"></span><span class="why"></span>';
@@ -379,7 +397,7 @@
         if (left > 0) { setTimeout(hide, left); return; }
         hidden = true;
         // Diese Version ist jetzt wirklich zu sehen: gemerkt.
-        try { localStorage.setItem(seenKey, '0187b2c-20261225054227'); } catch (e) {}
+        try { localStorage.setItem(seenKey, '689478a-20261225055650'); } catch (e) {}
         sp.classList.add('cc-out');
         setTimeout(function () { sp.remove(); }, 250);
       }
@@ -389,7 +407,7 @@
       // Nach dem Update-Neuladen nicht nochmal verstecken: sofort zeigen.
       var waited = setTimeout(go, justUpdated ? 0 : 450);
       try {
-        var mine = '0187b2c-20261225054227';
+        var mine = '689478a-20261225055650';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -413,7 +431,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = '0187b2c-20261225054227', f = window.fetch;
+      var v = '689478a-20261225055650', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -727,7 +745,7 @@
       };
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=0187b2c-20261225054227" async></script>
+  <script src="flutter_bootstrap.js?v=689478a-20261225055650" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
