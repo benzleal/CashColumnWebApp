@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=ef8b220-20261225150851">
-  <link rel="icon" type="image/png" href="favicon.png?v=ef8b220-20261225150851"/>
-  <link rel="manifest" href="manifest.json?v=ef8b220-20261225150851">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=c814cfd-20261225151829">
+  <link rel="icon" type="image/png" href="favicon.png?v=c814cfd-20261225151829"/>
+  <link rel="manifest" href="manifest.json?v=c814cfd-20261225151829">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DEE8FC,#E8E4FB,#ECE9F8) fixed}
@@ -97,7 +97,7 @@
     // Dateispeicher auf dem Gerät (web/sw.js): Ein Start ohne Update wartet
     // nie auf das Netz, auch offline nicht.
     (function () {
-      var BUILD = 'ef8b220-20261225150851';
+      var BUILD = 'c814cfd-20261225151829';
       var sw = BUILD.indexOf('__') === 0 ? null : navigator.serviceWorker;
       window.ccUpdated = /[?&]v=/.test(location.search);
       // Die Kennung eines Updates wieder aus der Adresse nehmen: Sonst gälte
@@ -365,15 +365,21 @@
         want = want || bj.icon;
         if (want && icons[want]) pick = want;
       } catch (e) {}
-      // Kante: Lichtrand, bei hellen Icons (AppIconVariant.light) eine feine
-      // dunkle Linie.
+      // Kante wie AppIconEdge in der App: Licht schräg von oben links,
+      // schwächerer Gegenschein unten rechts, nach innen weich (8 Linien
+      // übereinander). Rundum eine sehr feine Linie, dunkel an hellen Icons
+      // (AppIconVariant.light), hell an den anderen.
       var pale = /^(weiss|spross|candy|karamell)$/.test(pick);
-      var stops = (pale ? [.12, .14, .2] : [.65, .34, .42]).map(function (o, i) {
-        return '<stop offset="' + i / 2 + '" stop-color="' + (pale ? '#000' : '#fff') + '" stop-opacity="' + o + '"/>';
+      var light = [[.07, .75], [.16, .65], [.25, .49], [.34, .26], [.42, .10], [.50, .08], [.66, .08], [.75, .29], [.84, .43], [.93, .51]];
+      var stops = light.map(function (l) {
+        return '<stop offset="' + l[0] + '" stop-color="#fff" stop-opacity="' + (1 - Math.pow(1 - l[1], 1 / 8)).toFixed(4) + '"/>';
       }).join('');
+      var rim = [.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5].map(function (n) {
+        return '<use href="#cc-rim" stroke="url(#cc-edge)" stroke-width="' + (120 * .022 * 2 * n / 8) + '"/>';
+      }).join('') + '<use href="#cc-rim" stroke="' + (pale ? '#000" stroke-opacity=".2' : '#fff" stroke-opacity=".1') + '" stroke-width="1"/>';
       sp.querySelector('.ico').innerHTML = icons[pick] +
-        '<svg class="edge" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cc-edge" x1="0" y1="0" x2="0" y2="1">' + stops +
-        '</linearGradient></defs><path d="M47.29 0H72.71C86.32 0 93.13 0 100.46 2.32 108.47 5.23 114.77 11.53 117.68 19.54 120 26.87 120 33.68 120 47.29V72.71C120 86.32 120 93.13 117.68 100.46 114.77 108.47 108.47 114.77 100.46 117.68 93.13 120 86.32 120 72.71 120H47.29C33.68 120 26.87 120 19.54 117.68 11.53 114.77 5.23 108.47 2.32 100.46 0 93.13 0 86.32 0 72.71V47.29C0 33.68 0 26.87 2.32 19.54 5.23 11.53 11.53 5.23 19.54 2.32 26.87 0 33.68 0 47.29 0Z" fill="none" stroke="url(#cc-edge)" stroke-width="3"/></svg>';
+        '<svg class="edge" viewBox="0 0 120 120" fill="none" aria-hidden="true"><defs><linearGradient id="cc-edge" x1="0" y1="0" x2="1" y2="1">' + stops +
+        '</linearGradient><path id="cc-rim" d="M47.29 0H72.71C86.32 0 93.13 0 100.46 2.32 108.47 5.23 114.77 11.53 117.68 19.54 120 26.87 120 33.68 120 47.29V72.71C120 86.32 120 93.13 117.68 100.46 114.77 108.47 108.47 114.77 100.46 117.68 93.13 120 86.32 120 72.71 120H47.29C33.68 120 26.87 120 19.54 117.68 11.53 114.77 5.23 108.47 2.32 100.46 0 93.13 0 86.32 0 72.71V47.29C0 33.68 0 26.87 2.32 19.54 5.23 11.53 11.53 5.23 19.54 2.32 26.87 0 33.68 0 47.29 0Z"/></defs>' + rim + '</svg>';
       var dark = window.ccBoot && window.ccBoot.dark;
       var fg = dark ? '#F4F5FA' : '#1C1C1E';
       sp.querySelector('.name').style.color = fg;
@@ -387,7 +393,7 @@
       var seenKey = 'cc_seen_build', seen = null;
       try { seen = localStorage.getItem(seenKey); } catch (e) {}
       var justUpdated = window.ccUpdated ||
-        (!!seen && seen !== 'ef8b220-20261225150851' && 'ef8b220-20261225150851'.indexOf('__') !== 0);
+        (!!seen && seen !== 'c814cfd-20261225151829' && 'c814cfd-20261225151829'.indexOf('__') !== 0);
       // Ein zufälliger Spruch: nach einem Update gleich, darunter klein, warum
       // es dauert. Sonst nur, wenn der Start sich zieht. Dauert es länger als
       // 3 s, kommt einmal weich ein neuer.
@@ -493,7 +499,7 @@
         return !ver || ver.indexOf('__') === 0 ? 'Neue Version'
           : 'test' === 'public' ? 'Neue Version · v' + ver : 'beta-v' + ver;
       }
-      if (justUpdated) speak(whyNew('3.17.6'));
+      if (justUpdated) speak(whyNew('3.17.7'));
       else setTimeout(function () { if (!hidden) speak(''); }, 1600);
       // Deckend in der Farbe des Themes und über der App: Flutter zeichnet
       // sonst schon darüber, und der Spruch nach einem Update war weg.
@@ -522,7 +528,7 @@
         if (left > 0) { setTimeout(hide, left); return; }
         hidden = true;
         // Diese Version ist jetzt wirklich zu sehen: gemerkt.
-        try { localStorage.setItem(seenKey, 'ef8b220-20261225150851'); } catch (e) {}
+        try { localStorage.setItem(seenKey, 'c814cfd-20261225151829'); } catch (e) {}
         sp.classList.add('cc-out');
         setTimeout(function () { sp.remove(); }, 250);
       }
@@ -540,7 +546,7 @@
         window.ccReload(location.pathname + '?v=' + j.build);
       }
       try {
-        var mine = 'ef8b220-20261225150851';
+        var mine = 'c814cfd-20261225151829';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -583,7 +589,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'ef8b220-20261225150851', f = window.fetch;
+      var v = 'c814cfd-20261225151829', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -908,7 +914,7 @@
           e.target !== a) e.preventDefault();
     }, true);
   </script>
-  <script src="flutter_bootstrap.js?v=ef8b220-20261225150851" async></script>
+  <script src="flutter_bootstrap.js?v=c814cfd-20261225151829" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
