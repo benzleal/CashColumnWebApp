@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=fc5cd0e-20261225063423">
-  <link rel="icon" type="image/png" href="favicon.png?v=fc5cd0e-20261225063423"/>
-  <link rel="manifest" href="manifest.json?v=fc5cd0e-20261225063423">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=c12ddc8-20261225064633">
+  <link rel="icon" type="image/png" href="favicon.png?v=c12ddc8-20261225064633"/>
+  <link rel="manifest" href="manifest.json?v=c12ddc8-20261225064633">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -313,7 +313,7 @@
       var seenKey = 'cc_seen_build', seen = null;
       try { seen = localStorage.getItem(seenKey); } catch (e) {}
       var justUpdated = /[?&]v=/.test(location.search) ||
-        (!!seen && seen !== 'fc5cd0e-20261225063423' && 'fc5cd0e-20261225063423'.indexOf('__') !== 0);
+        (!!seen && seen !== 'c12ddc8-20261225064633' && 'c12ddc8-20261225064633'.indexOf('__') !== 0);
       // Nach einem Update: ein zufälliger Spruch, darunter klein, warum es
       // dauert. Dauert es länger als 3 s, kommt einmal weich ein neuer.
       if (justUpdated) {
@@ -365,7 +365,7 @@
         ];
         var i = Math.floor(Math.random() * says.length);
         // Testversion: gleich die neue Nummer (Alex, 3.12), Public: verständlich.
-        var ver = '3.16.4';
+        var ver = '3.16.5';
         var why = ver.indexOf('__') === 0 ? 'Neue Version'
           : 'test' === 'public' ? 'Neue Version · v' + ver : 'beta-v' + ver;
         msg.innerHTML = '<span class="say"></span><span class="why"></span>';
@@ -397,7 +397,7 @@
         if (left > 0) { setTimeout(hide, left); return; }
         hidden = true;
         // Diese Version ist jetzt wirklich zu sehen: gemerkt.
-        try { localStorage.setItem(seenKey, 'fc5cd0e-20261225063423'); } catch (e) {}
+        try { localStorage.setItem(seenKey, 'c12ddc8-20261225064633'); } catch (e) {}
         sp.classList.add('cc-out');
         setTimeout(function () { sp.remove(); }, 250);
       }
@@ -407,7 +407,7 @@
       // Nach dem Update-Neuladen nicht nochmal verstecken: sofort zeigen.
       var waited = setTimeout(go, justUpdated ? 0 : 450);
       try {
-        var mine = 'fc5cd0e-20261225063423';
+        var mine = 'c12ddc8-20261225064633';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -431,7 +431,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'fc5cd0e-20261225063423', f = window.fetch;
+      var v = 'c12ddc8-20261225064633', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -756,7 +756,7 @@
           e.target !== a) e.preventDefault();
     }, true);
   </script>
-  <script src="flutter_bootstrap.js?v=fc5cd0e-20261225063423" async></script>
+  <script src="flutter_bootstrap.js?v=c12ddc8-20261225064633" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
