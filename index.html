@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=b95fa99-20261226000333">
-  <link rel="icon" type="image/png" href="favicon.png?v=b95fa99-20261226000333"/>
-  <link rel="manifest" href="manifest.json?v=b95fa99-20261226000333">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=c440fa2-20261226001425">
+  <link rel="icon" type="image/png" href="favicon.png?v=c440fa2-20261226001425"/>
+  <link rel="manifest" href="manifest.json?v=c440fa2-20261226001425">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DEE8FC,#E8E4FB,#ECE9F8) fixed}
@@ -106,7 +106,7 @@
     // Dateispeicher auf dem Gerät (web/sw.js): Ein Start ohne Update wartet
     // nie auf das Netz, auch offline nicht.
     (function () {
-      var BUILD = 'b95fa99-20261226000333';
+      var BUILD = 'c440fa2-20261226001425';
       var sw = BUILD.indexOf('__') === 0 ? null : navigator.serviceWorker;
       window.ccUpdated = /[?&]v=/.test(location.search);
       // Die Kennung eines Updates wieder aus der Adresse nehmen: Sonst gälte
@@ -404,10 +404,10 @@
       try { seen = localStorage.getItem(seenKey); } catch (e) {}
       // Diese Seite löst die alte ab, die schon Pille und Spruch zeigte.
       var cont = false;
-      try { cont = !!window.ccUpdated && sessionStorage.getItem('cashcolumn_reloaded_for') === 'b95fa99-20261226000333'; } catch (e) {}
+      try { cont = !!window.ccUpdated && sessionStorage.getItem('cashcolumn_reloaded_for') === 'c440fa2-20261226001425'; } catch (e) {}
       if (cont) sp.classList.add('cc-cont');
       var justUpdated = window.ccUpdated ||
-        (!!seen && seen !== 'b95fa99-20261226000333' && 'b95fa99-20261226000333'.indexOf('__') !== 0);
+        (!!seen && seen !== 'c440fa2-20261226001425' && 'c440fa2-20261226001425'.indexOf('__') !== 0);
       // Ein zufälliger Spruch: nach einem Update gleich, darunter klein, warum
       // es dauert. Sonst nur, wenn der Start sich zieht. Dauert es länger als
       // 3 s, kommt einmal weich ein neuer.
@@ -513,12 +513,30 @@
         return !ver || ver.indexOf('__') === 0 ? 'Neue Version'
           : 'test' === 'public' ? 'Neue Version · v' + ver : 'beta-v' + ver;
       }
-      if (justUpdated) speak(whyNew('3.17.22'));
+      if (justUpdated) speak(whyNew('3.17.23'));
       else setTimeout(function () { if (!hidden) speak(''); }, 1600);
       // Deckend in der Farbe des Themes und über der App: Flutter zeichnet
       // sonst schon darüber, und der Spruch nach einem Update war weg.
       var bgEl = sp.querySelector('.bg');
       bgEl.style.height = Math.max(screen.height || 0, innerHeight) + 'px';
+      // Installiert auf dem iPhone (navigator.standalone) ist das Fenster der
+      // ganze Bildschirm. Die gemeldete Höhe stimmt dort beim Start oft kurz
+      // nicht (um die Statusleiste zu klein), die Mitte lag dann höher, und
+      // Icon und Text sprangen. Dort richtet sich der Ladebildschirm nach der
+      // festen Bildschirmhöhe (iOS dreht screen.* nicht mit: Querformat =
+      // die kürzere Seite). Im Safari-Tab mit Leisten und auf Android bleibt
+      // er am Fenster.
+      if (navigator.standalone === true && screen.width && screen.height) {
+        var fit = function () {
+          var land = innerWidth > innerHeight;
+          var h = land ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+          sp.style.bottom = 'auto';
+          sp.style.height = h + 'px';
+          bgEl.style.height = h + 'px';
+        };
+        fit();
+        addEventListener('orientationchange', function () { setTimeout(fit, 50); });
+      }
       bgEl.style.background = (window.ccBoot && window.ccBoot.bg) || 'transparent';
       // Der Verlauf hängt sonst am Fenster (fixed) und wächst mit ihm.
       bgEl.style.backgroundAttachment = 'scroll';
@@ -547,7 +565,7 @@
         if (left > 0) { setTimeout(hide, left); return; }
         hidden = true;
         // Diese Version ist jetzt wirklich zu sehen: gemerkt.
-        try { localStorage.setItem(seenKey, 'b95fa99-20261226000333'); } catch (e) {}
+        try { localStorage.setItem(seenKey, 'c440fa2-20261226001425'); } catch (e) {}
         sp.classList.add('cc-out');
         setTimeout(function () { sp.remove(); }, 250);
       }
@@ -565,7 +583,7 @@
         window.ccReload(location.pathname + '?v=' + j.build);
       }
       try {
-        var mine = 'b95fa99-20261226000333';
+        var mine = 'c440fa2-20261226001425';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
@@ -608,7 +626,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = 'b95fa99-20261226000333', f = window.fetch;
+      var v = 'c440fa2-20261226001425', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -933,7 +951,7 @@
           e.target !== a) e.preventDefault();
     }, true);
   </script>
-  <script src="flutter_bootstrap.js?v=b95fa99-20261226000333" async></script>
+  <script src="flutter_bootstrap.js?v=c440fa2-20261226001425" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
