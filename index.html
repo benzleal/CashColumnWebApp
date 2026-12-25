@@ -16,9 +16,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="CashColumn">
   <meta name="theme-color" content="#E6E4FA">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=26e1ba5-20261225073420">
-  <link rel="icon" type="image/png" href="favicon.png?v=26e1ba5-20261225073420"/>
-  <link rel="manifest" href="manifest.json?v=26e1ba5-20261225073420">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=6424d05-20261225084442">
+  <link rel="icon" type="image/png" href="favicon.png?v=6424d05-20261225084442"/>
+  <link rel="manifest" href="manifest.json?v=6424d05-20261225084442">
 
   <title>CashColumn</title>
   <style>html,body{margin:0;min-height:100%;background:#E6E4FA linear-gradient(135deg,#DCE8FF,#F1E6FF,#FFE8DC) fixed}
@@ -87,6 +87,66 @@
       document.head.appendChild(st);
       var m = document.querySelector('meta[name="theme-color"]');
       if (m) m.setAttribute('content', bg[0]);
+    })();
+  </script>
+  <script>
+    // Dateispeicher auf dem Gerät (web/sw.js): Ein Start ohne Update wartet
+    // nie auf das Netz, auch offline nicht.
+    (function () {
+      var BUILD = '6424d05-20261225084442';
+      var sw = BUILD.indexOf('__') === 0 ? null : navigator.serviceWorker;
+      window.ccUpdated = /[?&]v=/.test(location.search);
+      // Die Kennung eines Updates wieder aus der Adresse nehmen: Sonst gälte
+      // sie auch noch, wenn der Browser die Seite später neu lädt.
+      if (window.ccUpdated) {
+        try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {}
+      }
+      var jobs = {};
+      // Lädt eine neue Version auf das Gerät, ohne die offene zu stören.
+      // true = liegt vollständig bereit, false = geht so nicht.
+      window.ccPrepare = function (build) {
+        if (!sw || !sw.controller) return Promise.resolve(false);
+        return jobs[build] = jobs[build] || sw.register('sw.js?v=' + build, { updateViaCache: 'none' })
+          .then(function (reg) {
+            var w = reg.installing || reg.waiting;
+            if (!w) return false;
+            if (w.state === 'installed') return true;
+            return new Promise(function (ok) {
+              w.addEventListener('statechange', function () {
+                if (w.state !== 'installing') ok(w.state !== 'redundant');
+              });
+            });
+          })
+          .catch(function () { return false; })
+          .then(function (ok) { if (!ok) delete jobs[build]; return ok; });
+      };
+      // Direkt vor dem Neuladen: auf die bereitliegende Version umschalten.
+      window.ccSwitch = function () {
+        if (!sw || !sw.controller) return Promise.resolve();
+        var turn = sw.getRegistration().then(function (reg) {
+          if (!reg || !reg.waiting) return;
+          return new Promise(function (ok) {
+            sw.addEventListener('controllerchange', ok, { once: true });
+            reg.waiting.postMessage({ cc: 'go' });
+          });
+        });
+        // Klappt es nicht, lädt die neue Seite eben direkt aus dem Netz.
+        var late = new Promise(function (ok) { setTimeout(ok, 1500); });
+        return Promise.race([turn, late]).catch(function () {});
+      };
+      // Allererster Start: Die App ist da, jetzt in Ruhe alles ablegen.
+      if (sw && !sw.controller) {
+        window.addEventListener('flutter-first-frame', function () {
+          setTimeout(function () {
+            sw.getRegistration().then(function (reg) {
+              return reg || sw.register('sw.js?v=' + BUILD, { updateViaCache: 'none' });
+            }).then(function () { return sw.ready; }).then(function (reg) {
+              reg.active.postMessage({ cc: 'keep', urls:
+                performance.getEntriesByType('resource').map(function (r) { return r.name; }) });
+            }).catch(function () {});
+          }, 3000);
+        }, { once: true });
+      }
     })();
   </script>
   <script>
@@ -166,10 +226,12 @@
       // Neu laden (Update): erst ganz nach unten, dann ersetzen. Sonst bliebe
       // die alte Seite im Verlauf, und Zurück lüde sie wieder.
       window.ccReload = function (url) {
-        target = url;
-        if (have <= base) return leave();
-        history.go(base - have);
-        setTimeout(leave, 600); // falls der Schritt ausbleibt
+        window.ccSwitch().then(function () {
+          target = url;
+          if (have <= base) return leave();
+          history.go(base - have);
+          setTimeout(leave, 600); // falls der Schritt ausbleibt
+        });
       };
 
       var s = history.state;
@@ -312,11 +374,18 @@
       // gesehene Version auf dem Gerät ist eine andere.
       var seenKey = 'cc_seen_build', seen = null;
       try { seen = localStorage.getItem(seenKey); } catch (e) {}
-      var justUpdated = /[?&]v=/.test(location.search) ||
-        (!!seen && seen !== '26e1ba5-20261225073420' && '26e1ba5-20261225073420'.indexOf('__') !== 0);
-      // Nach einem Update: ein zufälliger Spruch, darunter klein, warum es
-      // dauert. Dauert es länger als 3 s, kommt einmal weich ein neuer.
-      if (justUpdated) {
+      var justUpdated = window.ccUpdated ||
+        (!!seen && seen !== '6424d05-20261225084442' && '6424d05-20261225084442'.indexOf('__') !== 0);
+      // Ein zufälliger Spruch: nach einem Update gleich, darunter klein, warum
+      // es dauert. Sonst nur, wenn der Start sich zieht. Dauert es länger als
+      // 3 s, kommt einmal weich ein neuer.
+      var saidAt = 0;
+      function speak(why) {
+        if (saidAt) {
+          if (why) msg.querySelector('.why').textContent = why;
+          return;
+        }
+        saidAt = Date.now();
         var says = [
           'Münzen werden gezählt …',
           'Sparschwein wird geknackt …',
@@ -353,6 +422,27 @@
           'Cerchiamo sotto i cuscini del divano …',
           'Frughiamo nelle tasche dei cappotti …'
         ];
+        if (lang === 'pt') says = [
+          'A contar moedas …',
+          'A partir o mealheiro …',
+          'A passar os recibos a ferro …',
+          'À procura debaixo das almofadas …',
+          'A ver nos bolsos dos casacos …'
+        ];
+        if (lang === 'nl') says = [
+          'Muntjes tellen …',
+          'Spaarvarken openmaken …',
+          'Bonnetjes strijken …',
+          'Tussen de kussens van de bank zoeken …',
+          'Alle jaszakken nakijken …'
+        ];
+        if (lang === 'pl') says = [
+          'Liczymy monety …',
+          'Rozbijamy skarbonkę …',
+          'Prasujemy paragony …',
+          'Szukamy pod poduszkami kanapy …',
+          'Sprawdzamy kieszenie płaszczy …'
+        ];
         if (lang === 'en') says = [
           'Counting coins …',
           'Shaking the piggy bank …',
@@ -363,58 +453,104 @@
           'Stacking small change …',
           'Checking all the coat pockets …'
         ];
+        // Wird für ein Update neu geladen, bleibt derselbe Spruch stehen.
         var i = Math.floor(Math.random() * says.length);
-        // Testversion: gleich die neue Nummer (Alex, 3.12), Public: verständlich.
-        var ver = '3.16.10';
-        var why = ver.indexOf('__') === 0 ? 'Neue Version'
-          : 'test' === 'public' ? 'Neue Version · v' + ver : 'beta-v' + ver;
+        try {
+          var last = parseInt(sessionStorage.getItem('cc_say'), 10);
+          sessionStorage.removeItem('cc_say');
+          if (last >= 0 && last < says.length) i = last;
+        } catch (e) {}
+        window.ccSaid = i;
         msg.innerHTML = '<span class="say"></span><span class="why"></span>';
         msg.querySelector('.why').textContent = why;
         var say = msg.querySelector('.say');
         say.textContent = says[i];
-        // Gleich da statt verzögert eingeblendet, sonst sieht man den Spruch
-        // bei schnellem Laden kaum.
+        // Ab jetzt sichtbar, ohne weitere Verzögerung.
         msg.style.animation = 'cc-fade .25s ease-out both';
         setTimeout(function () {
           say.style.opacity = '0';
           setTimeout(function () {
-            say.textContent = says[(i + 1 + Math.floor(Math.random() * (says.length - 1))) % says.length];
+            window.ccSaid = (i + 1 + Math.floor(Math.random() * (says.length - 1))) % says.length;
+            say.textContent = says[window.ccSaid];
             say.style.opacity = '1';
           }, 250);
         }, 3000);
       }
+      // Testversion: gleich die neue Nummer (Alex, 3.12), Public: verständlich.
+      function whyNew(ver) {
+        return !ver || ver.indexOf('__') === 0 ? 'Neue Version'
+          : 'test' === 'public' ? 'Neue Version · v' + ver : 'beta-v' + ver;
+      }
+      if (justUpdated) speak(whyNew('3.17.0'));
+      else setTimeout(function () { if (!hidden) speak(''); }, 1600);
       // Deckend in der Farbe des Themes und über der App: Flutter zeichnet
       // sonst schon darüber, und der Spruch nach einem Update war weg.
       sp.style.background = (window.ccBoot && window.ccBoot.bg) || 'transparent';
+      // Samt Flecken und Zeichnung des Themes: Die App legt davon ein kleines
+      // Bild ab, sobald sie Ruhe hat (lib/widgets/boot_art.dart).
+      try {
+        var bt = JSON.parse(localStorage.getItem('cc_boot') || '{}');
+        var name = !bt.auto ? bt.art : dark ? bt.artDark : bt.artLight;
+        var art = JSON.parse(localStorage.getItem('cc_art') || '{}')[name];
+        if (art && innerWidth <= 440) {
+          sp.style.background = 'center/100% 100% no-repeat url(' + art.url + '),' + window.ccBoot.bg;
+        }
+      } catch (e) {}
       // Nach einem Update bleibt der Spruch mindestens so lange stehen,
       // dass man ihn lesen kann (die App lädt oft schneller).
       var shownAt = Date.now();
-      var minShow = justUpdated ? 2200 : 0;
-      var hidden = false;
+      var hidden = false, holding = false, wanted = false;
       function hide() {
         if (hidden) return;
-        var left = minShow - (Date.now() - shownAt);
+        wanted = true;
+        if (holding) return;
+        // Ein Spruch, der gerade erst kam, blitzt sonst nur auf.
+        var left = justUpdated ? 2200 - (Date.now() - shownAt)
+          : saidAt ? 700 - (Date.now() - saidAt) : 0;
         if (left > 0) { setTimeout(hide, left); return; }
         hidden = true;
         // Diese Version ist jetzt wirklich zu sehen: gemerkt.
-        try { localStorage.setItem(seenKey, '26e1ba5-20261225073420'); } catch (e) {}
+        try { localStorage.setItem(seenKey, '6424d05-20261225084442'); } catch (e) {}
         sp.classList.add('cc-out');
         setTimeout(function () { sp.remove(); }, 250);
       }
-      // Erst prüfen, ob es einen neueren Stand gibt. Wenn ja, sofort neu
-      // laden, bevor etwas zu sehen ist (nur EIN Startbildschirm).
       var go = function () { sp.classList.remove('cc-wait'); };
-      // Nach dem Update-Neuladen nicht nochmal verstecken: sofort zeigen.
-      var waited = setTimeout(go, justUpdated ? 0 : 450);
+      // Liegen die Dateien auf dem Gerät, sofort zeigen. Sonst erst kurz
+      // prüfen, ob es einen neueren Stand gibt: Dann lädt er neu, bevor etwas
+      // zu sehen ist (nur EIN Startbildschirm).
+      var local = !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+      var waited = setTimeout(go, justUpdated || local ? 0 : 450);
+      function update(j) {
+        try {
+          sessionStorage.setItem('cashcolumn_reloaded_for', j.build);
+          if (saidAt) sessionStorage.setItem('cc_say', window.ccSaid);
+        } catch (e) {}
+        window.ccReload(location.pathname + '?v=' + j.build);
+      }
       try {
-        var mine = '26e1ba5-20261225073420';
+        var mine = '6424d05-20261225084442';
         fetch('build.json?t=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (j) {
-            var key = 'cashcolumn_reloaded_for';
-            if (j && j.build && j.build !== mine && sessionStorage.getItem(key) !== j.build) {
-              sessionStorage.setItem(key, j.build);
-              window.ccReload(location.pathname + '?v=' + j.build);
+            var fresh = j && j.build && j.build !== mine &&
+              sessionStorage.getItem('cashcolumn_reloaded_for') !== j.build;
+            // Ist die App schon zu sehen, kümmert sie sich selbst darum.
+            if (fresh && !hidden && !wanted) {
+              if (!local) return update(j);
+              // Neue Version laden, solange der Startbildschirm steht. Dauert
+              // es zu lange, startet die bisherige, und die neue kommt im
+              // Hintergrund (die App meldet sich, wenn sie bereitliegt).
+              holding = true;
+              speak(whyNew(j.version));
+              var patience = setTimeout(function () {
+                holding = false;
+                if (wanted) hide();
+              }, 4000);
+              window.ccPrepare(j.build).then(function () {
+                if (!holding) return;
+                clearTimeout(patience);
+                update(j);
+              });
               return;
             }
             clearTimeout(waited); go();
@@ -423,7 +559,11 @@
       } catch (e) { go(); }
       // Sobald Flutter das erste Bild zeigt, sofort ausblenden.
       window.addEventListener('flutter-first-frame', hide, { once: true });
-      setTimeout(hide, 8000); // Notfall, falls das Ereignis ausbleibt
+      // Notfall, falls das Ereignis ausbleibt. Lädt die App noch, bleibt der
+      // Startbildschirm stehen, sonst wäre die Seite leer.
+      setTimeout(function late() {
+        if (document.querySelector('flutter-view')) hide(); else setTimeout(late, 1000);
+      }, 8000);
     })();
   </script>
   <script>
@@ -431,7 +571,7 @@
     // laden: Die Icon-Schriften werden beim Bauen gekürzt; ein alter Stand
     // aus dem Cache zeigt neue Icons sonst unsichtbar.
     (function () {
-      var v = '26e1ba5-20261225073420', f = window.fetch;
+      var v = '6424d05-20261225084442', f = window.fetch;
       if (!f || v.indexOf('__') === 0) return;
       window.fetch = function (u, o) {
         try {
@@ -756,7 +896,7 @@
           e.target !== a) e.preventDefault();
     }, true);
   </script>
-  <script src="flutter_bootstrap.js?v=26e1ba5-20261225073420" async></script>
+  <script src="flutter_bootstrap.js?v=6424d05-20261225084442" async></script>
   <script>
     // iOS Safari scrollt beim Fokus eines Felds manchmal die ganze Seite
     // nach oben. Flutter hebt die Eingabe selbst über die Tastatur, also
