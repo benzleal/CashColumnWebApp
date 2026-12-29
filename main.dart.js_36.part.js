@@ -2,5 +2,5 @@
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
 B=c[30]
-var z=a.updateTypes([]);(function constants(){B.a0A=new A.d("subscriptions","abonnement*,abo,abos,streaming,netflix,spotify")})()};
-(a=>{a["iFStfxWL0SfRVMvBnvemKxwRGNA="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){B.a0z=new A.d("subscriptions","abonnement*,abo,abos,streaming,netflix,spotify")})()};
+(a=>{a["ga8f9VCtwQ437yi29YYVzgneWmY="]=a.current})($__dart_deferred_initializers__);
