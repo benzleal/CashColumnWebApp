@@ -5,7 +5,7 @@ if(C.b.W(g).length!==0){x=$.lM.h(0,$.dU)
 if(x==null)x=null
 else{x=x.gO_()
 x=x.b.test(g)}if(x==null)if($.dU===C.cX){B.cs("en")
-x=H.egv(g)}else{x=$.dL3()
+x=H.egw(g)}else{x=$.dL3()
 x=x.b.test(g)}}else x=!0
 if(x)return!1
 x=A.pT(d,e)
@@ -207,7 +207,7 @@ f9.toString
 r=B.b("[\\d.,\\s]",!0,!1)
 f2=B.C(f9,r,"")}f9=C.h.ao(f1,2)
 f9=B.C(f9,".",",")
-r=e5.length===0?u:C.b.R(u,0,C.c.gV(e5).b.index)
+r=e5.length===0?u:C.b.P(u,0,C.c.gV(e5).b.index)
 f3=C.b.F(C.b.F(r,B.b("[\\s,]+$",!0,!1),""),w.r,"")
 f4=e5.length===0?"":C.b.a6(u,C.c.gV(e5).gbj())
 r=B.b("\\s*,(?!\\d)[\\s,]*|\\.(?=\\s|$)",!0,!1)
@@ -412,7 +412,7 @@ cNw:function cNw(){},
 cNu:function cNu(d){this.a=d},
 cNv:function cNv(d){this.a=d},
 cNt:function cNt(){},
-ejP(d,e,f,g,h){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i={}
+ejQ(d,e,f,g,h){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i={}
 if(e.length===1)return B.c([d],y.T)
 x=new A.cN0(g)
 w=new A.cN5(h,f,g,x)
@@ -519,7 +519,7 @@ s=v.$1(x.a)
 r=v.$1(q.eW(w.c).a)
 if(s==null||r==null||s.e.c)return!1
 if(!r.e.c)return s.ghL()!==r.ghL()
-return F.eBQ.j(0,s.ghL())&&s.ghL()!==r.ghL()},
+return F.eBX.j(0,s.ghL())&&s.ghL()!==r.ghL()},
 e1Y(d,e){var x=d.ay,w=x.eW(e),v=w.a,u=!1
 if(v.length<4)if(C.c.aM(v,new A.b90())){x=x.gre()
 v=w.gc0()
@@ -733,8 +733,8 @@ break
 case 4:case 1:return B.R(v,w)}})
 return B.S($async$EO,w)},
 dfX(d){if($.awa){B.cs("en")
-H.ejX(d)}},
-ekP(d){return A.dhK(d,$.dU===C.cX)},
+H.ejY(d)}},
+ekQ(d){return A.dhK(d,$.dU===C.cX)},
 pT(d,e){var x,w,v=$.lM.h(0,$.dU)
 if(v!=null){x=y.N
 w=y.v
@@ -780,7 +780,7 @@ if(w!=null)return A.e1Q(w,d)
 if($.dU===C.cX){B.cs("en")
 x=H.e_v(d)}else x=A.e1h(d)
 return x},
-ekM(d){var x,w,v,u=$.lM.h(0,$.dU)
+ekN(d){var x,w,v,u=$.lM.h(0,$.dU)
 if(u!=null){x=u.eW(d).a
 w=u.gev()
 v=u.gev().yt(u.gev().iQ(x),x)
@@ -790,33 +790,33 @@ w=v==null?null:v.a
 return w==null?"":w}if($.dU===C.cX){B.cs("en")
 w=H.e_w(d)}else w=G.d82(d)
 return w},
-ekL(d){var x,w=$.lM.h(0,$.dU)
+ekM(d){var x,w=$.lM.h(0,$.dU)
 if(w!=null)return A.e23(w,d)
 if($.dU===C.cX){B.cs("en")
-x=H.egz(d)}else x=A.ejV(d)
+x=H.egA(d)}else x=A.ejW(d)
 return x},
-ekK(d){var x=$.lM.h(0,$.dU)
+ekL(d){var x=$.lM.h(0,$.dU)
 if(x==null)x=null
 else{x=x.gON()
 x=x.b.test(d)}if(x==null)if($.dU===C.cX){B.cs("en")
-x=H.egu(d)}else{x=B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:am|zum)\\s+"+$.Ag()+"\\W*$",!1,!1)
+x=H.egv(d)}else{x=B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:am|zum)\\s+"+$.Ag()+"\\W*$",!1,!1)
 x=x.b.test(d)}return x},
-ekO(d){var x,w=$.lM.h(0,$.dU)
+ekP(d){var x,w=$.lM.h(0,$.dU)
 if(w==null){if($.awa){B.cs("en")
-x=H.egy(d)}else x=null
+x=H.egz(d)}else x=null
 return x}x=w.gRS().p(d)
 return x==null?null:x.b[1]},
-ekN(d){var x
+ekO(d){var x
 if(d instanceof A.QU)x=d.e8
 else if($.awa){B.cs("en")
-x=H.egA(d)}else x=!1
+x=H.egB(d)}else x=!1
 return x},
 cRn:function cRn(){},
 cRo:function cRo(){},
 dhK(d,e){var x,w=$.rM
 if(w.length===0)w=$.hx
 x=G.cZL(w)
-if(!x&&!F.eBZ.j(0,w))return d
+if(!x&&!F.eC5.j(0,w))return d
 return B.ap(d,$.dTK(),new A.cRq(d,x,e),null)},
 cRq:function cRq(d,e,f){this.a=d
 this.b=e
@@ -827,7 +827,7 @@ x=d.aT(C.j,v.a,null).a
 v.PZ(C.j,x)
 return x},
 LW(d){return d.length===0?d:d[0].toUpperCase()+C.b.a6(d,1)},
-ejV(d){var x,w,v,u=G.awC(d,new B.a5(Date.now(),0,!1),null,!0)
+ejW(d){var x,w,v,u=G.awC(d,new B.a5(Date.now(),0,!1),null,!0)
 if((u==null?null:u.a)!=null){x=B.b("\\d",!0,!1)
 w=u.b
 x=!x.b.test(w)}else x=!1
@@ -987,7 +987,7 @@ return x},
 aWN(){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=m.a,k=l.ay,j=m.c,i=k.gRJ().p(j)
 if(i==null)return null
 x=i.b
-w=C.b.R(j,0,x.index)
+w=C.b.P(j,0,x.index)
 x=x[1]
 x.toString
 x=k.eW(x).a
@@ -1049,9 +1049,9 @@ x=i.a
 w=x.ay
 v=w.gIk().p(d)
 if(v!=null){u=B.b("[a-z]",!0,!1)
-t=C.b.R(d,0,v.b.index)
+t=C.b.P(d,0,v.b.index)
 u=u.b.test(t)}else u=!1
-if(u){w=C.b.R(d,0,v.b.index)
+if(u){w=C.b.P(d,0,v.b.index)
 u=C.b.a6(d,v.gbj())
 t=i.d
 s=A.ZO(x,i.b,w,t).iU()
@@ -1066,7 +1066,7 @@ q=B.x(new B.n(x,J.d4T(w),q),q.i("w.E"))
 t=B.bx(s.c,t)
 t.C(0,r.c)
 return new B.I(w,q,t.du(B.ef(x,u.c)))}p=w.gQe().p(d)
-if(p!=null)x=J.dd(i.b,new A.c3O())||C.c.B(w.eW(C.b.R(d,0,p.b.index)).a,new A.c3P())
+if(p!=null)x=J.dd(i.b,new A.c3O())||C.c.B(w.eW(C.b.P(d,0,p.b.index)).a,new A.c3P())
 else x=!1
 if(x){x=p.b
 u=x[1]
@@ -1074,7 +1074,7 @@ u.toString
 u=C.b.W(u)
 t=B.b("[.,;!?\\s]+$",!0,!1)
 o=A.LW(B.C(u,t,""))
-d=C.b.R(d,0,x.index)}else o=null
+d=C.b.P(d,0,x.index)}else o=null
 n=w.eW(d)
 i.aWF(n)
 if(n.a.length!==0&&!i.aWy(n))i.aWC(n.a)
@@ -1334,7 +1334,7 @@ x=B.c([],y.X)
 for(t=0;t<u.length;++t)if(u[t].a===D.T)x.push(t)
 s=B.c([],y.R)
 if(x.length===0){if(J.dl(f.b)||e)C.c.C(v,new B.n(u,new A.c2V(),B.z(u).i("n<1>")))}else{w=f.a.ay
-r=A.ejP(u,x,w.gev(),w.gjP(w),A.eiH())
+r=A.ejQ(u,x,w.gev(),w.gjP(w),A.eiI())
 q=B.z(u)
 p=q.i("mg<1>")
 o=B.a0(new B.n(new B.mg(u,new A.c2W(),p),new A.c2X(),p.i("n<w.E>")))
@@ -1380,7 +1380,7 @@ else r=!1
 if(r)s.ax=n.a}},
 a_z(d,e,f){var x,w,v,u,t=d.e,s=!0
 if(t!=null)if(!d.r)if(!(t<100)){s=$.rM
-s=F.eCw.j(0,s.length===0?$.hx:s)}if(s)return d.d
+s=F.eCD.j(0,s.length===0?$.hx:s)}if(s)return d.d
 s=this.a.ay
 x=s.gev().yt(s.gev().iQ(e),e)
 s=f==null
@@ -1388,7 +1388,7 @@ if(s)w=x==null?null:x.e.b
 else w=f
 if(w==null)w=25
 v=$.rM
-v=F.dES.h(0,v.length===0?$.hx:v)
+v=F.dET.h(0,v.length===0?$.hx:v)
 w=new A.c6_(w*(v==null?1:v))
 v=d.f
 if(v&&s&&x==null)return d.d
@@ -1746,7 +1746,7 @@ if(a2.length===0)return a8
 a3=B.x(new B.n(x,new A.bEt(a2),w),r)
 x=u.goM()
 if(x.b.test(t))return a7.uS(a3)
-b1=C.b.F(C.b.R(t,0,b1.index),u.gjA(),a9)
+b1=C.b.F(C.b.P(t,0,b1.index),u.gjA(),a9)
 x=B.b(b0,!0,!1)
 return a7.XC(a3,C.b.W(B.C(b1,x,a9)),!0,!0)}a4=!1
 if(a1)if(l)if(!C.c.B(b1,new A.bEu())){b1=u.gQG()
@@ -2171,7 +2171,7 @@ m=t.a0K(n.c)
 if(m!=null)l=!p||w.d===n.b
 else l=!1
 if(l)return new B.aQ(m,!p||v.length===1?"":j.Xe(w,m,d),i)}if(q)return new B.aQ(i,u,i)
-if(w.ghL()==="food"&&!w.e.c&&h.gev().a0E(d))w=new E.n1(w.a,w.b,w.c,w.d,F.eMx)
+if(w.ghL()==="food"&&!w.e.c&&h.gev().a0E(d))w=new E.n1(w.a,w.b,w.c,w.d,F.eME)
 k=t.a0U(w)
 m=k.a
 return new B.aQ(m,j.Xe(w,m,d),k.b)},
@@ -2394,7 +2394,7 @@ if(!A.d8r(d,e,f)){u=u.eW(f).a
 u=new B.n(u,new A.b9j(),B.z(u).i("n<1>")).gt(0)<2}else u=!1
 return u},
 aKf(d,e,f){var x,w,v,u,t,s,r,q,p=this,o=p.fW
-if(o==null)o=F.eja
+if(o==null)o=F.ejg
 x=o.a
 w=o.b
 v=!0
@@ -2439,7 +2439,7 @@ u=$.lM.h(0,$.dU)
 if(u==null)u=null
 else{u=u.gCb()
 u=u.b.test(w)}if(u==null)if($.dU===C.cX){B.cs("en")
-w=H.egx(w)}else{u=$.dQy()
+w=H.egy(w)}else{u=$.dQy()
 w=u.b.test(w)}else w=u}if(!w){w=!1
 if(x.a!==0)if(x.c.length!==0){w=$.dUy()
 w=w.b.test(t.c)}if(!w){if(x.a!==0){w=$.dJG()
@@ -2470,7 +2470,7 @@ if(!x.b.test(w)){x=$.lM.h(0,$.dU)
 if(x==null)x=null
 else{x=x.gQ1()
 x=x.b.test(w)}if(x==null)if($.dU===C.cX){B.cs("en")
-x=H.egw(w)}else x=!1
+x=H.egx(w)}else x=!1
 if(!x)if(d.b==null)if(d.ax==null){x=d.c
 if(x.length!==0){v=$.dMk()
 if(!v.b.test(x)){x=$.d3c()
@@ -2612,9 +2612,9 @@ else t=v
 if(t)return null
 t=this.c
 x=C.b.W(C.b.a6(t.gc0(),d.gbj())).length===0
-if(x&&C.b.W(C.b.R(t.gc0(),0,u.index)).length===0)return null
+if(x&&C.b.W(C.b.P(t.gc0(),0,u.index)).length===0)return null
 u=B.c([],y.t)
-if(!x)u.push(F.eMC)
+if(!x)u.push(F.eMJ)
 return u},
 $S:z+3}
 A.c4y.prototype={
@@ -2668,7 +2668,7 @@ A.c4w.prototype={
 $1(d){return d.b.glw()===this.a[d.a]},
 $S:z+8}
 A.c4h.prototype={
-$2(d,e){var x,w,v=B.b("\\d",!0,!1),u=d.b,t=u.index,s=C.b.R(e,0,t)
+$2(d,e){var x,w,v=B.b("\\d",!0,!1),u=d.b,t=u.index,s=C.b.P(e,0,t)
 if(!v.b.test(s)){v=this.a
 x=!1
 if(J.dm(v.b))if(t===0){v=v.a.ay
@@ -2844,7 +2844,7 @@ $S:z+0}
 A.c5K.prototype={
 $1(d){var x=this.a,w=B.b("(?:^| )(?:"+d+") @",!0,!1).p(x)
 if(w==null)return null
-return this.b[C.b.b7("@",C.b.R(x,0,w.gbj()-1)).gt(0)].a},
+return this.b[C.b.b7("@",C.b.P(x,0,w.gbj()-1)).gt(0)].a},
 $S:76}
 A.c5M.prototype={
 $1(d){var x=this.a.a.ay,w=B.b("(?:^| )(?:"+d+") (?:"+x.gCe()+" )?("+x.gFG()+")(?= |$)",!0,!1).p(this.b)
@@ -3034,7 +3034,7 @@ $2(d,e){var x,w,v,u=this,t=u.a
 if(t.b!=="paypal"){x=u.b
 w=t.a!==x.cx.h(0,"cash")&&x.ay.gev().a37(t.b)!=null}else w=!1
 if(w){x=B.b("(?:^| )(?:"+u.b.ay.gHA()+")$",!0,!1)
-v=C.b.oK(C.b.R(u.c.gc0(),0,d.b.index))
+v=C.b.oK(C.b.P(u.c.gc0(),0,d.b.index))
 x=!x.b.test(v)}else x=!1
 if(x)return null
 return B.c([E.eN(D.IZ,E.fR(e),0,0,!1,"",!1,!1,!1,t.a,null,null,!1)],y.t)},
@@ -3294,7 +3294,7 @@ A.cRq.prototype={
 $1(d){var x,w=$.dW8(),v=d.h(0,0)
 v.toString
 if(w.b.test(v)){w=$.dPc()
-v=C.b.R(this.a,0,d.giI())
+v=C.b.P(this.a,0,d.giI())
 w=w.b.test(v)}else w=!1
 if(w){w=d.h(0,0)
 w.toString
@@ -3306,9 +3306,9 @@ if(!this.b&&x.length>3){w=d.h(0,0)
 w.toString
 return w}return this.c?x+".00":x+",00"},
 $S:0};(function installTearOffs(){var x=a.installStaticTearOff,w=a._instance_1u,v=a._static_1
-x(A,"eif",4,null,["$6$now$talk","$4","$5$talk"],["cZG",function(d,e,f,g){return A.cZG(d,e,f,g,null,null)},function(d,e,f,g,h){return A.cZG(d,e,f,g,null,h)}],18,0)
+x(A,"eig",4,null,["$6$now$talk","$4","$5$talk"],["cZG",function(d,e,f,g){return A.cZG(d,e,f,g,null,null)},function(d,e,f,g,h){return A.cZG(d,e,f,g,null,h)}],18,0)
 w(A.a9w.prototype,"gavo","zn",6)
-v(A,"eiH","lq",19)
+v(A,"eiI","lq",19)
 w(A.Hm.prototype,"gHa","cX",11)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(B.iQ,[A.cyF,A.cyG,A.cyH,A.cyI,A.cyJ,A.cyE,A.cyK,A.b5g,A.b5a,A.b5e,A.b5b,A.b5f,A.b56,A.b57,A.b58,A.b59,A.b5c,A.b5d,A.c5P,A.c5T,A.c5W,A.c5Q,A.c5R,A.c4S,A.c4T,A.c4U,A.c3O,A.c3P,A.c3Q,A.c3R,A.c2L,A.c2M,A.c40,A.c4B,A.c4C,A.c4D,A.c4y,A.c3p,A.c3q,A.c3m,A.c3n,A.c3o,A.c4u,A.c4w,A.c4f,A.c3l,A.c3k,A.c33,A.c34,A.c35,A.c36,A.c37,A.c38,A.c39,A.c3a,A.c3b,A.c3c,A.c4F,A.c4G,A.c4H,A.c4Q,A.c4R,A.c4O,A.c4P,A.c2T,A.c2U,A.c2V,A.c2W,A.c2X,A.c2Y,A.c2Q,A.c5s,A.c5t,A.c5u,A.c6_,A.c3E,A.c3F,A.c3G,A.c3v,A.c3w,A.c3x,A.c3y,A.c65,A.c4J,A.c5K,A.c5M,A.c5C,A.c5D,A.c5E,A.c5F,A.c5G,A.c5H,A.bEG,A.bE_,A.bE8,A.bE9,A.bEb,A.bEE,A.bEn,A.bEo,A.bEp,A.bEq,A.bEr,A.bEt,A.bEu,A.bEv,A.bDE,A.bDF,A.bE0,A.bEd,A.bEe,A.bDZ,A.bDJ,A.bDK,A.bDL,A.bDM,A.bDN,A.bDO,A.bDP,A.bDQ,A.bDR,A.bEh,A.bEi,A.b8E,A.b8F,A.b8J,A.b8w,A.b8v,A.b8G,A.b8H,A.b8K,A.b8B,A.b8C,A.b8D,A.b8u,A.cNr,A.cNs,A.cNw,A.cNu,A.cNv,A.cNt,A.cN0,A.cN3,A.cN4,A.cNb,A.cNc,A.cN6,A.cN7,A.cN8,A.cN9,A.cNa,A.cN2,A.b94,A.b95,A.b96,A.b97,A.b98,A.b99,A.b9a,A.b9b,A.b9c,A.b9f,A.b9g,A.b9i,A.b9j,A.b91,A.b8T,A.b8W,A.b8U,A.b8V,A.b9l,A.b8Z,A.b9m,A.b8X,A.b9_,A.b9k,A.b9d,A.b9e,A.b90,A.b8Q,A.b8R,A.b8S,A.b9n,A.b92,A.b93,A.b8Y,A.b9h,A.cRn,A.cRo,A.cRq])
 x(B.at,[A.a9w,A.c2I,A.jG,A.al2])
@@ -3319,37 +3319,37 @@ w(A.QU,G.pn)})()
 B.u9(b.typeUniverse,JSON.parse('{"Hm":{"qm":[]},"QU":{"pn":[]}}'))
 var y=(function rtii(){var x=B.a6
 return{M:x("a1<i>"),c:x("fV"),T:x("F<A<av>>"),R:x("F<aM>"),O:x("F<cc>"),o:x("F<+(i,cc)>"),r:x("F<+(u,A<l>)>"),L:x("F<+(l,aM)>"),A:x("F<+(i,cc,cS)>"),_:x("F<cS>"),s:x("F<i>"),t:x("F<av>"),X:x("F<l>"),m:x("F<i?>"),e:x("qm"),v:x("bJ<i,wq>"),g:x("Hm"),Y:x("i2<i>"),a:x("aM"),u:x("cc"),F:x("cE"),N:x("i"),I:x("i(dY)"),D:x("av"),p:x("n<cc>"),Z:x("n<l>"),S:x("l"),w:x("i?"),H:x("~")}})();(function constants(){var x=a.makeConstList
-F.a7u=A.eif()
+F.a7u=A.eig()
 F.cRr=x(["traspaso","transferencia","transfert","trasferimento","transferencia","overboeking","transfer","przelew","virement"],y.s)
 F.Om=x([],B.a6("F<n8>"))
 F.ku=x([],y.t)
-F.dH6={BRL:0,PLN:1}
-F.dES=new B.X(F.dH6,[4,4],B.a6("X<i,u>"))
-F.eja=new B.d(null,"")
+F.dH7={BRL:0,PLN:1}
+F.dET=new B.X(F.dH7,[4,4],B.a6("X<i,u>"))
+F.ejg=new B.d(null,"")
 F.a1x=new B.eG([D.cQ,D.h5,D.eu,D.iJ,D.cC,D.dy],B.a6("eG<fV>"))
-F.dHs={eat:0,fuel:1,parking:2,car:3,transit:4,travel:5,fun:6,sport:7,hair:8,health:9,housing:10,subs:11,insurance:12,phone:13}
-F.eBQ=new B.a1(F.dHs,14,y.M)
-F.dHP={CZK:0,DKK:1,NOK:2,SEK:3}
-F.eBZ=new B.a1(F.dHP,4,y.M)
-F.dIE={MXN:0,ARS:1,COP:2,CLP:3,UYU:4,PYG:5,CRC:6,DOP:7,NIO:8,HNL:9,CUP:10,VES:11,JPY:12,KRW:13,HUF:14,ISK:15,CZK:16,SEK:17,NOK:18,DKK:19,INR:20,THB:21,PHP:22,IDR:23,VND:24,TRY:25}
-F.eCw=new B.a1(F.dIE,26,y.M)
+F.dHt={eat:0,fuel:1,parking:2,car:3,transit:4,travel:5,fun:6,sport:7,hair:8,health:9,housing:10,subs:11,insurance:12,phone:13}
+F.eBX=new B.a1(F.dHt,14,y.M)
+F.dHQ={CZK:0,DKK:1,NOK:2,SEK:3}
+F.eC5=new B.a1(F.dHQ,4,y.M)
+F.dIF={MXN:0,ARS:1,COP:2,CLP:3,UYU:4,PYG:5,CRC:6,DOP:7,NIO:8,HNL:9,CUP:10,VES:11,JPY:12,KRW:13,HUF:14,ISK:15,CZK:16,SEK:17,NOK:18,DKK:19,INR:20,THB:21,PHP:22,IDR:23,VND:24,TRY:25}
+F.eCD=new B.a1(F.dIF,26,y.M)
 F.d3K=x(["eat"],y.s)
-F.eMx=new E.qQ(F.d3K,16,!1)
-F.eMC=new E.av(D.ez,"no","!!",0,null,!1,!1,!1,0,null,!1,null,!1,!1)
+F.eME=new E.qQ(F.d3K,16,!1)
+F.eMJ=new E.av(D.ez,"no","!!",0,null,!1,!1,!1,0,null,!1,null,!1,!1)
 F.a3F=new E.av(D.bj,",",",",0,null,!1,!1,!1,0,null,!1,null,!1,!1)})();(function staticFields(){$.lM=B.E(B.a6("nn"),B.a6("qW"))
 $.awa=!1})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"f4H","dUy",()=>B.b("^\\W*an\\s+(?:[a-z\xe4\xf6\xfc\xdf]+\\s+)?[a-z\xe4\xf6\xfc\xdf-]{3,}\\W*$",!1,!1))
-x($,"eT2","dJw",()=>B.b("^\\W*(?:(?:[Aa]ch|[Aa]chso|[Jj]a|[Oo]h)[\\s,]+)*(?:[Uu]nd|[Aa]u\xdferdem|[Pp]lus)\\s+(?:(?:noch|dann|auch|eine?|einen|das|der|die|f\xfcr)\\s+)*[A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf-]{2,}\\s+(?:f\xfcr\\s+)?\\d[\\d.,]*(?:\\s\\d\\d)?(?:\\s*(?:\u20ac|Euro|euro))?\\W*$",!0,!1))
-x($,"f1s","dRC",()=>B.b("^\\W*(?:und\\s+)?plus\\s+\\d[\\d.,]*(?:\\s\\d\\d)?(?:\\s*(?:\u20ac|euro))?\\s+f\xfcrs?\\s+[a-z\xe4\xf6\xfc\xdf]",!1,!1))
-x($,"eTb","d3c",()=>B.b("^(?:ebay|amazon|kleinanzeigen|etsy|temu|otto|metro|globus|galeria|karstadt|kaufhof|woolworth|vinted|aliexpress|tchibo|action|tedi|real)$",!1,!1))
-x($,"eTe","dJG",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])irgend(?:et)?was\\s+(?:f\xfcr\\s+)?\\d|\\d(?:\\s*\u20ac|\\s+euro)?\\s+f\xfcr\\s+irgend(?:et)?was",!1,!1))
-x($,"eWf","dMk",()=>B.b("[a-z\xe4\xf6\xfc\xdf](?:kasse|geld|geb\xfchr|beitrag|kosten|rechnung|spende)$|^(?:versand|umkleide|garderobe|schlie\xdffach|toilette|klo|standgeb\xfchr|einkaufswagen|montage|einbau|ausbau|aufbau|anfahrt|material|entsorgung|installation|wartung|anmeldung|leihgeb\xfchr)$",!1,!1))
-x($,"f0I","dQV",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])\\d+\\s+(?:davon\\s+)?(?:ausgegeben|verbraucht|geliehen|verliehen|gewonnen|verloren|gekauft|bezahlt|gezahlt|gespendet)(?![a-z\xe4\xf6\xfc\xdf])|^\\W*plus\\s+\\d+\\s+[a-z\xe4\xf6\xfc\xdf]{4,}\\W*$|^\\W*(?:der\\s+)?einsatz\\s+war(?:en)?\\s+\\d",!1,!1))
-x($,"eT8","dJD",()=>B.b("^\\W*(?:und\\s+)?(?:dann\\s+)?noch\\s+\\d{1,3}[ ,.]\\d\\d\\W*$|(?<![a-z\xe4\xf6\xfc\xdf])\\d+\\s+(?:davon\\s+)?(?:ausgegeben|verbraucht|gewonnen|bezahlt)\\W*$|^\\W*und\\s+(?:oma|opa|mama|papa|tante|onkel|bruder|schwester)(?:\\s+[a-z\xe4\xf6\xfc\xdf]{3,})?\\s+\\d+\\W*$",!1,!1))
-x($,"eZH","dPb",()=>B.b("[\u20ac$\xa3]|\\b(?:euros?|cents?|dollars?|bucks|quid|pounds?|pence)\\b|\\d[.,]\\d\\d|\\b\\d{3,4}\\b|^\\W*(?!(?:um|ab|bis|gegen|vor|nach|at|by|until|before|after)\\s)[a-z\xe4\xf6\xfc\xdf&-]{3,}\\s+\\d{1,3}\\s\\d\\d\\W*$",!1,!1))
-x($,"eUH","dL3",()=>B.b("^\\W*(?:um|gegen|ab|bis)\\s+\\d{1,2}(?:[\\s:.]\\d\\d)?(?:\\s*uhr)?\\W*$",!1,!1))
-x($,"f0i","dQy",()=>B.b("^\\W*(?:(?:ja|so|\xe4h|\xe4hm|\xf6h|also|und|das|waren|war|sind|macht|kostet|kostete|hat|gekostet|bezahlt|f\xfcr|glaub|glaube|ich|genau|ungef\xe4hr|circa|etwa|minus|bitte|es)\\W+)*\\d+(?:[.,\\s]\\d{1,2})?\\s*(?:\u20ac|euro\\b)?(?:\\s*\\d{1,2}(?:\\s*cent)?)?(?:\\W+(?:bitte|glaub|glaube|ich|war|waren|es|das|bezahlt|gekostet|hat|genau))*\\W*$",!1,!1))
-x($,"f3M","dTK",()=>B.b("(?<![\\d.,:/$\u20ac\xa3]|[a-z\xe4\xf6\xfc\xdf]-?)(?:\\d{1,3}(?:[.,]\\d{3})+|\\d{3,})(?![\\d:/]|[.,]\\d)(?!\\s*(?:\u20ac|\\$|\xa3|%|(?:euros?|cents?|dollars?|bucks|quid|pounds?|pfund|franken|fr\xe4nkli|stutz|rappen|z[l\u0142]otys?|kronen?|(?:schweizer|britische|tschechische|d\xe4nische|norwegische|schwedische)\\s+\\w+|chf|usd|gbp|pln|czk|dkk|nok|sek|eur|us-dollar|prozent|percent|uhr|st\xfcck|pieces|g|kg|gramm|grams?|ml|liter|litres?|liters?|km|kilometer|miles|kwh|watt|gb|jahre?|years?|tage?|days?)(?![a-z\xe4\xf6\xfc\xdf])))",!1,!1))
-x($,"f6w","dW8",()=>B.b("^(?:19|20)\\d\\d$",!0,!1))
-x($,"eZP","dPc",()=>B.b("(?:januar|februar|m\xe4rz|april|mai|juni|juli|august|september|oktober|november|dezember|january|february|march|may|june|july|october|december|jahr|year)\\s+$",!1,!1))})()};
-(a=>{a["lKC16Vn8Y5+LzX4HRT76RgK0kn0="]=a.current})($__dart_deferred_initializers__);
+x($,"f4I","dUy",()=>B.b("^\\W*an\\s+(?:[a-z\xe4\xf6\xfc\xdf]+\\s+)?[a-z\xe4\xf6\xfc\xdf-]{3,}\\W*$",!1,!1))
+x($,"eT3","dJw",()=>B.b("^\\W*(?:(?:[Aa]ch|[Aa]chso|[Jj]a|[Oo]h)[\\s,]+)*(?:[Uu]nd|[Aa]u\xdferdem|[Pp]lus)\\s+(?:(?:noch|dann|auch|eine?|einen|das|der|die|f\xfcr)\\s+)*[A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf-]{2,}\\s+(?:f\xfcr\\s+)?\\d[\\d.,]*(?:\\s\\d\\d)?(?:\\s*(?:\u20ac|Euro|euro))?\\W*$",!0,!1))
+x($,"f1t","dRC",()=>B.b("^\\W*(?:und\\s+)?plus\\s+\\d[\\d.,]*(?:\\s\\d\\d)?(?:\\s*(?:\u20ac|euro))?\\s+f\xfcrs?\\s+[a-z\xe4\xf6\xfc\xdf]",!1,!1))
+x($,"eTc","d3c",()=>B.b("^(?:ebay|amazon|kleinanzeigen|etsy|temu|otto|metro|globus|galeria|karstadt|kaufhof|woolworth|vinted|aliexpress|tchibo|action|tedi|real)$",!1,!1))
+x($,"eTf","dJG",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])irgend(?:et)?was\\s+(?:f\xfcr\\s+)?\\d|\\d(?:\\s*\u20ac|\\s+euro)?\\s+f\xfcr\\s+irgend(?:et)?was",!1,!1))
+x($,"eWg","dMk",()=>B.b("[a-z\xe4\xf6\xfc\xdf](?:kasse|geld|geb\xfchr|beitrag|kosten|rechnung|spende)$|^(?:versand|umkleide|garderobe|schlie\xdffach|toilette|klo|standgeb\xfchr|einkaufswagen|montage|einbau|ausbau|aufbau|anfahrt|material|entsorgung|installation|wartung|anmeldung|leihgeb\xfchr)$",!1,!1))
+x($,"f0J","dQV",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])\\d+\\s+(?:davon\\s+)?(?:ausgegeben|verbraucht|geliehen|verliehen|gewonnen|verloren|gekauft|bezahlt|gezahlt|gespendet)(?![a-z\xe4\xf6\xfc\xdf])|^\\W*plus\\s+\\d+\\s+[a-z\xe4\xf6\xfc\xdf]{4,}\\W*$|^\\W*(?:der\\s+)?einsatz\\s+war(?:en)?\\s+\\d",!1,!1))
+x($,"eT9","dJD",()=>B.b("^\\W*(?:und\\s+)?(?:dann\\s+)?noch\\s+\\d{1,3}[ ,.]\\d\\d\\W*$|(?<![a-z\xe4\xf6\xfc\xdf])\\d+\\s+(?:davon\\s+)?(?:ausgegeben|verbraucht|gewonnen|bezahlt)\\W*$|^\\W*und\\s+(?:oma|opa|mama|papa|tante|onkel|bruder|schwester)(?:\\s+[a-z\xe4\xf6\xfc\xdf]{3,})?\\s+\\d+\\W*$",!1,!1))
+x($,"eZI","dPb",()=>B.b("[\u20ac$\xa3]|\\b(?:euros?|cents?|dollars?|bucks|quid|pounds?|pence)\\b|\\d[.,]\\d\\d|\\b\\d{3,4}\\b|^\\W*(?!(?:um|ab|bis|gegen|vor|nach|at|by|until|before|after)\\s)[a-z\xe4\xf6\xfc\xdf&-]{3,}\\s+\\d{1,3}\\s\\d\\d\\W*$",!1,!1))
+x($,"eUI","dL3",()=>B.b("^\\W*(?:um|gegen|ab|bis)\\s+\\d{1,2}(?:[\\s:.]\\d\\d)?(?:\\s*uhr)?\\W*$",!1,!1))
+x($,"f0j","dQy",()=>B.b("^\\W*(?:(?:ja|so|\xe4h|\xe4hm|\xf6h|also|und|das|waren|war|sind|macht|kostet|kostete|hat|gekostet|bezahlt|f\xfcr|glaub|glaube|ich|genau|ungef\xe4hr|circa|etwa|minus|bitte|es)\\W+)*\\d+(?:[.,\\s]\\d{1,2})?\\s*(?:\u20ac|euro\\b)?(?:\\s*\\d{1,2}(?:\\s*cent)?)?(?:\\W+(?:bitte|glaub|glaube|ich|war|waren|es|das|bezahlt|gekostet|hat|genau))*\\W*$",!1,!1))
+x($,"f3N","dTK",()=>B.b("(?<![\\d.,:/$\u20ac\xa3]|[a-z\xe4\xf6\xfc\xdf]-?)(?:\\d{1,3}(?:[.,]\\d{3})+|\\d{3,})(?![\\d:/]|[.,]\\d)(?!\\s*(?:\u20ac|\\$|\xa3|%|(?:euros?|cents?|dollars?|bucks|quid|pounds?|pfund|franken|fr\xe4nkli|stutz|rappen|z[l\u0142]otys?|kronen?|(?:schweizer|britische|tschechische|d\xe4nische|norwegische|schwedische)\\s+\\w+|chf|usd|gbp|pln|czk|dkk|nok|sek|eur|us-dollar|prozent|percent|uhr|st\xfcck|pieces|g|kg|gramm|grams?|ml|liter|litres?|liters?|km|kilometer|miles|kwh|watt|gb|jahre?|years?|tage?|days?)(?![a-z\xe4\xf6\xfc\xdf])))",!1,!1))
+x($,"f6x","dW8",()=>B.b("^(?:19|20)\\d\\d$",!0,!1))
+x($,"eZQ","dPc",()=>B.b("(?:januar|februar|m\xe4rz|april|mai|juni|juli|august|september|oktober|november|dezember|january|february|march|may|june|july|october|december|jahr|year)\\s+$",!1,!1))})()};
+(a=>{a["ubr6wmjehTb0X4Uf7xnAqtdbibc="]=a.current})($__dart_deferred_initializers__);
