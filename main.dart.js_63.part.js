@@ -226,7 +226,7 @@ c8=!0
 c9=!1
 d0=0
 for(;d1=!1,d0<2;++d0){d2=d[d0]
-for(b4=C.b.gtX(d2),b5=b4.$ti,b4=new B.b1(b4,b4.gt(0),b5.i("b1<aN.E>")),b5=b5.i("aN.E");b4.k();){d3=b4.d
+for(b4=C.b.gtX(d2),b5=b4.$ti,b4=new B.b1(b4,b4.gt(0),b5.i("b1<aL.E>")),b5=b5.i("aL.E");b4.k();){d3=b4.d
 if(d3==null)d3=b5.a(d3)
 d4=A.rm(d3)
 if(d4==null)d4=f9.$1(d3.toLowerCase())
@@ -254,7 +254,7 @@ e2=C.b.dj(d2,D.a1Z.gb5(D.a1Z))
 if(e2>0&&!C.b.fB(d2,e2).B(0,new A.cUJ()))e2=-1
 if(e2>0){if(b4.length!==0&&b7!=null)e3=B.c([b7],r)
 else{b4=C.b.fB(d2,e2)
-e3=new B.i4(new B.au(b4,A.ej9(),b4.$ti.i("au<aN.E,u?>")),k)}b4=J.am(e3)
+e3=new B.i4(new B.au(b4,A.ej9(),b4.$ti.i("au<aL.E,u?>")),k)}b4=J.am(e3)
 if(b4.gaG(e3))b7=b4.ek(e3,C.jP)
 else if(C.b.fB(d2,e2).B(0,new A.cUK())){b4=b7==null?60:b7
 b7=Math.min(b4,60)}}for(b4=C.b.gI(d2);b4.k();){b5=b4.gu()
@@ -1147,7 +1147,7 @@ if(q.b.test(w)){q=$.x7()
 q=!q.b.test(v)||A.d_e(w,v)}else q=!0
 if(q)return!1
 q=B.c([],x.s)
-for(u=B.bb(d,0,B.d5(d.length-2,"count",x.S),B.z(d).c),t=u.$ti,u=new B.b1(u,u.gt(0),t.i("b1<aN.E>")),t=t.i("aN.E");u.k();){s=u.d
+for(u=B.bb(d,0,B.d2(d.length-2,"count",x.S),B.z(d).c),t=u.$ti,u=new B.b1(u,u.gt(0),t.i("b1<aL.E>")),t=t.i("aL.E");u.k();){s=u.d
 q.push((s==null?t.a(s):s).c)}r=C.c.bW(C.b.aa(q," ").toLowerCase(),B.b("[^a-z\xe4\xf6\xfc\xdf&-]+",!0,!1))
 q=$.kj()
 return new B.n(r,q.gb5(q),B.z(r).i("n<1>")).gt(0)<2},
@@ -1211,7 +1211,7 @@ t=!0
 if(u.e)if(u.a<0)t=u.x!=null&&u.w!=null||u.z!=null
 if(t)continue
 t=B.c([],x.R)
-for(w=w.dR(d,v+1),s=w.$ti,w=new B.b1(w,w.gt(0),s.i("b1<aN.E>")),s=s.i("aN.E");w.k();){r=w.d
+for(w=w.dR(d,v+1),s=w.$ti,w=new B.b1(w,w.gt(0),s.i("b1<aL.E>")),s=s.i("aL.E");w.k();){r=w.d
 if(r==null)r=s.a(r)
 if(r.e)t.push(r)}q=C.b.cb(t,0,new A.bp6(),x.S)
 w=!1
@@ -1322,7 +1322,7 @@ v=C.b.hS(w,new A.bpW())
 if(v<1)return!1
 t=new A.bpX(e,d)
 u=B.z(w).c
-return!B.bb(w,0,B.d5(v,"count",x.S),u).B(0,t)&&B.bb(w,v+1,null,u).B(0,t)},
+return!B.bb(w,0,B.d2(v,"count",x.S),u).B(0,t)&&B.bb(w,v+1,null,u).B(0,t)},
 ddZ(d,e){var w=$.d4O(),v=!1
 if(w.b.test(d)){w=B.b("\\d",!0,!1)
 if(w.b.test(e)){w=$.dtH()
@@ -1502,7 +1502,7 @@ if(u)s.push(v)}if(s.length===0)return d
 if($.d3v().b7(0,d).gt(0)>1){w=B.c([],x.s)
 for(v=s.length,t=0;t<s.length;s.length===v||(0,B.p)(s),++t)w.push(C.b.gE(s[t].c.split(" ")))
 if(C.b.aK(w,new A.b_2())&&B.eg(w,x.N).a===w.length)return B.ap(d,$.d3v(),new A.b_3(w,d),null)}return C.c.A(d,$.dpx(),new A.b_4(s,d))},
-aM(d){return B.b("^\\W*(?:(?:ach|und|bitte|also|nein|doch|ne|nee|oh)\\W+)*"+d+"\\W*$",!1,!1)},
+aN(d){return B.b("^\\W*(?:(?:ach|und|bitte|also|nein|doch|ne|nee|oh)\\W+)*"+d+"\\W*$",!1,!1)},
 db3(d){var w,v,u,t,s=d.length,r=!1
 if(s!==0)if(s>1)if(C.b.gE(d).gaS()==="buch"){s=d.length
 if(!(s>2&&d[1].a===D.W&&d[2].a===D.X))s=!(d[1].a===D.W&&s>3&&C.b.gG(d).a===D.W)&&B.bb(d,1,null,B.z(d).c).B(0,new A.aYO())
@@ -1552,7 +1552,7 @@ u=w.c
 w=D.eK0.j(0,u===$?w.c=w.b.toLowerCase():u)}else w=!1
 if(!w)break;++v}if(v<d.length&&d[v].gaS()==="dazu")return!0
 w=B.z(d).c
-return B.bb(d,0,B.d5(e,"count",x.S),w).B(0,new A.aYe())&&!B.bb(d,e,null,w).B(0,new A.aYf())},
+return B.bb(d,0,B.d2(e,"count",x.S),w).B(0,new A.aYe())&&!B.bb(d,e,null,w).B(0,new A.aYf())},
 db4(d){var w,v,u,t,s,r,q,p,o,n,m
 for(w=0;w<d.length;++w){if(d[w].a!==D.S||!A.e4t(d,w))continue
 v=w+1
@@ -1585,7 +1585,7 @@ if(e>=d.length)return!0
 w=d[e]
 v=w.a
 if(v===D.X)return w.r>=2
-if(v===D.W){for(v=B.bb(d,e+1,null,B.z(d).c),u=v.$ti,v=new B.b1(v,v.gt(0),u.i("b1<aN.E>")),u=u.i("aN.E");v.k();){t=v.d
+if(v===D.W){for(v=B.bb(d,e+1,null,B.z(d).c),u=v.$ti,v=new B.b1(v,v.gt(0),u.i("b1<aL.E>")),u=u.i("aL.E");v.k();){t=v.d
 if(t==null)t=u.a(t)
 s=t.a
 if(s===D.X||s===D.W)return!1
@@ -1734,7 +1734,7 @@ else w=!1
 if(w)return!0
 if(o.$1(D.eJ1))return!0
 if((o.$1(D.eIC)&&o.$1(D.eKM)||C.b.B(d,$.do8().ghE()))&&!o.$1(D.eK_))return!1
-if(B.bb(d,0,B.d5(2,"count",x.S),B.z(d).c).B(0,$.doA().ghE())&&i&&!o.$1(D.eKQ)&&o.$1(D.eJ4))return!0
+if(B.bb(d,0,B.d2(2,"count",x.S),B.z(d).c).B(0,$.doA().ghE())&&i&&!o.$1(D.eKQ)&&o.$1(D.eJ4))return!0
 if(C.b.j(d,"zur\xfcckgezahlt")&&!m&&!o.$1(D.eIW))return!1
 if(o.$1(D.eJX))return!0
 if(C.b.j(d,"kleinanzeigen")&&o.$1(D.eKW))return!0
@@ -1791,7 +1791,7 @@ if(w<d.length){v=$.d3z()
 w=B.bb(d,w,null,B.z(d).c).aa(0," ")
 w=v.b.test(w)}else w=!1
 if(w)return!0}w=!1
-if(C.b.j(d,n))if(C.b.j(d,m)){w=B.bb(d,0,B.d5(C.b.bt(d,n),"count",x.S),B.z(d).c)
+if(C.b.j(d,n))if(C.b.j(d,m)){w=B.bb(d,0,B.d2(C.b.bt(d,n),"count",x.S),B.z(d).c)
 v=B.aK(["mir","uns"],x.N)
 v=w.B(0,v.gb5(v))
 w=v}if(w)return!1
@@ -1843,7 +1843,7 @@ w=$.cVI().ghE()
 u=C.b.B(d,w)
 t=C.b.j(d,l)||C.b.j(d,"uns")
 s=C.b.j(d,o)||C.b.j(d,"hab")||C.b.j(d,"habe")
-if(u&&t){r=B.bb(d,0,B.d5(C.b.dj(d,w),"count",x.S),B.z(d).c)
+if(u&&t){r=B.bb(d,0,B.d2(C.b.dj(d,w),"count",x.S),B.z(d).c)
 if((r.j(0,l)||r.j(0,"uns"))&&!r.B(0,D.a2G.gb5(D.a2G)))return!0}q=C.b.dj(d,new A.b5i())
 w=!s
 if(w&&q>0&&!C.b.B(d,D.a2g.gb5(D.a2g))&&D.eK5.j(0,d[q-1]))return!0
@@ -1901,7 +1901,7 @@ w=d.length
 if(w>=5)for(u=B.aK([A.cYP(d),A.cYP(v)],x.N),u=B.c2(u,u.r,u.$ti.c),t=u.$ti.c;u.k();){s=u.d
 if(s==null)s=t.a(s)
 if(s!==d&&s!==v&&s.length>=4&&$.x5().ac(s))return new B.d(s,1)}if(e)return D.Ag
-if(C.c.j(d,"-"))for(u=x.H,t=new B.d0(B.c(d.split("-"),x.s),u),t=new B.b1(t,t.gt(0),u.i("b1<aN.E>")),u=u.i("aN.E");t.k();){s=t.d
+if(C.c.j(d,"-"))for(u=x.H,t=new B.d0(B.c(d.split("-"),x.s),u),t=new B.b1(t,t.gt(0),u.i("b1<aL.E>")),u=u.i("aL.E");t.k();){s=t.d
 if(s==null)s=u.a(s)
 if(s.length>=2&&$.x5().ac(s))return new B.d(s,0.9)}if(w>=7){u=B.c([],x.s)
 for(r=0;r<4;++r){q=D.dmg[r]
@@ -2152,8 +2152,8 @@ m=B.Jb(m,8,B.G(m).i("w.E"))
 m=B.x(m,B.G(m).i("w.E"))
 l=B.z(m).i("d0<1>")
 m=new B.d0(m,l)
-m=new B.b1(m,m.gt(0),l.i("b1<aN.E>"))
-l=l.i("aN.E")
+m=new B.b1(m,m.gt(0),l.i("b1<aL.E>"))
+l=l.i("aL.E")
 while(m.k()){f=m.d
 p.push((f==null?l.a(f):f).b.index)}for(m=p.length,l=!g,f=!h,e=0;e<p.length;p.length===m||(0,B.p)(p),++e){d=p[e]
 a0=C.c.R(i,0,d)
@@ -2437,7 +2437,7 @@ if(f.length===1)return A.dgs(d,e,C.b.gT(f),g,h)
 if(C.c.j(g,$.q1())&&!C.c.j(g,B.b("\\d\\.$",!0,!1)))return null
 w=B.c([],x.R)
 v=B.H(x.a)
-for(u=B.z(f).i("d0<1>"),t=new B.d0(f,u),t=new B.b1(t,t.gt(0),u.i("b1<aN.E>")),u=u.i("aN.E"),s=e;t.k();){r=t.d
+for(u=B.z(f).i("d0<1>"),t=new B.d0(f,u),t=new B.b1(t,t.gt(0),u.i("b1<aL.E>")),u=u.i("aL.E"),s=e;t.k();){r=t.d
 q=A.dgs(d,s,r==null?u.a(r):r,g,h)
 if(q==null)return null
 s=q.a
@@ -5613,7 +5613,7 @@ t=B.x(new B.n(B.c(B.C(f,w," ").split(" "),v),new A.cF5(),u),u.i("w.E"))
 if(!C.b.B(t,D.AD.gb5(D.AD)))return g
 f=B.aK(["mehr","weniger","noch","davon","dazu"],x.N)
 if(C.b.B(t,f.gb5(f)))return g
-for(f=[C.a0w,C.a0x],w=f.length,u=B.z(d).i("d0<1>"),s=u.i("b1<aN.E>"),r=u.i("aN.E"),q=0;q<w;++q){p=f[q]
+for(f=[C.a0w,C.a0x],w=f.length,u=B.z(d).i("d0<1>"),s=u.i("b1<aL.E>"),r=u.i("aL.E"),q=0;q<w;++q){p=f[q]
 o=p.a
 n=p.b
 p=e[o].b[0]
@@ -6243,7 +6243,7 @@ if(w.length>1)return v*100+B.ar(w[1],null)
 return C.b.gE(w).length>2&&!C.c.j(d,B.b("\u20ac|euro",!1,!1))?v:v*100},
 cxO(d){return""+C.e.a7(d,100)+","+C.c.bS(C.e.n(C.e.S(d,100)),2,"0")},
 wT(d){return C.c.F(C.c.F(C.c.A(C.c.A(C.c.F(C.c.A(C.c.A(d,B.b("^\\W*(?:(?:der|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)\\s+(?:hat|haben)\\s+(?:(?:uns|mich|insgesamt|zusammen)\\s+)*(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+gekostet",!1,!1),new A.cv1()),B.b("^\\W*(?:ich\\s+)?(?:hab|habe)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:(?:ausgelegt|vorgestreckt|bezahlt|gezahlt|ausgegeben)\\s+)?(?:f\xfcrs?|beim?)\\s+(?:(?:die|das|den|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)(?:\\s+(?:ausgelegt|vorgestreckt|bezahlt|gezahlt|ausgegeben))?(?=[\\s,.]*$)",!1,!1),new A.cv2()),B.b("(?<=\\d)\\s+(?:ausgelegt|vorgestreckt)(?=[\\s,.]*$)",!1,!1),""),B.b("^\\W*(?:(?:ich|wir)\\s+)?(?:hab|habe|haben)\\s+(?:(?:uns|mir|gestern|heute|zusammen)\\s+)*(?:beim?|im|in|f\xfcr)\\s+(?:(?:der|die|das|den|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bezahlt|gezahlt|ausgegeben)",!1,!1),new A.cv3()),B.b("^\\W*(?:ich\\s+)?(?:hab|habe)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?=[\\s,.]*$)",!1,!1),new A.cv4()),B.b("(?<=\\d(?:\\s?\u20ac|\\seuro)?)[\\s,.]+(?:(?:und|achso|ach\\s+so|\xfcbrigens)(?:\\s+|$))*(?:(?:das\\s+)?(?:war|ist|waren)\\s+f\xfcr\\s+(?:mich|uns)(?:\\s+und\\s+[a-z\xe4\xf6\xfc\xdf]+)?|f\xfcr\\s+(?:uns\\s+)?alle|f\xfcr\\s+uns)?(?:\\s+zusammen)?[\\s,.]*$",!1,!1),""),B.b("[\\s,.]+$",!0,!1),"")},
-d4(d){return B.b(d,!1,!1)},
+d5(d){return B.b(d,!1,!1)},
 axo(d){var w=C.c.F(C.c.F(d,$.d69(),""),$.d6Y(),""),v=A.cuh(w)
 return v===w?A.cuh(d):v},
 cuh(c2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9=null,c0=" geteilt durch 2",c1={}
@@ -7974,7 +7974,7 @@ v=x.R
 u=B.c([],v)
 for(t=J.a_(b4[w].b);t.k();)u.push(t.gu().aT())
 t=B.c([],x.s)
-for(r=B.bb(b4,w,b1,B.z(b4).c),q=r.$ti,r=new B.b1(r,r.gt(0),q.i("b1<aN.E>")),q=q.i("aN.E");r.k();){p=r.d
+for(r=B.bb(b4,w,b1,B.z(b4).c),q=r.$ti,r=new B.b1(r,r.gt(0),q.i("b1<aL.E>")),q=q.i("aL.E");r.k();){p=r.d
 t.push((p==null?q.a(p):p).c)}u=s.qi(b2,u,C.b.aa(t," "),b6).a
 t=J.am(u)
 if(t.gt(u)===J.aE(b4[w].b)+1){b0.n6(s)
@@ -7988,7 +7988,7 @@ if(b4.length>1){u=J.am(b3)
 if(u.gt(b3)>1)if(J.aE(b4[b4.length-2].b)===u.gt(b3)-2)if(J.aE(b5.a)===u.gt(b3)+1){v=B.b("^\\W*(?:also\\s+)?und\\s",!1,!1)
 u=C.b.gG(b4)
 v=v.b.test(u.c)}}if(v){v=B.c([],x.t)
-for(u=J.am(b3),t=J.ux(b5.a,u.gt(b3)-2),r=t.$ti,t=new B.b1(t,t.gt(0),r.i("b1<aN.E>")),r=r.i("aN.E");t.k();){q=t.d
+for(u=J.am(b3),t=J.ux(b5.a,u.gt(b3)-2),r=t.$ti,t=new B.b1(t,t.gt(0),r.i("b1<aL.E>")),r=r.i("aL.E");t.k();){q=t.d
 v.push((q==null?r.a(q):q).a)}t=v.length===3
 l=b1
 k=b1
@@ -8103,10 +8103,10 @@ o=A.ag2(q,J.aE(C.b.gE(b4).b),b1)===0
 n=B.c([],x.n)
 for(m=1;m<b4.length;++m)n.push(A.dkr(b4[m-1].c,b4[m].c,a9))
 l=x.d3
-k=B.bb(new B.d0(n,l),1,a7,l.i("aN.E")).fB(0,4).mY(0,new A.bre()).gt(0)
+k=B.bb(new B.d0(n,l),1,a7,l.i("aL.E")).fB(0,4).mY(0,new A.bre()).gt(0)
 l=k>2
 if(!l){j=x.H
-j=B.bb(new B.d0(b1,j),1,a7,j.i("aN.E")).fB(0,2).B(0,$.d4D().ghE())}else j=!0
+j=B.bb(new B.d0(b1,j),1,a7,j.i("aL.E")).fB(0,2).B(0,$.d4D().ghE())}else j=!0
 j=j?0.6:0
 a8.a=b4.length-1
 i=new A.brm(a8,n,0.5-j,b4,b2)
@@ -10988,7 +10988,7 @@ return new B.I(b0,m.b,b2)}else if(j.a===v[u]&&b2.length===0)a7.ah=t}return m}if(
 a2=A.ddU(b0,!0)
 if(a2!=null&&a2<v.length&&r.h(b0,a2).a===v[a2]){j=r.h(b0,a2)
 u=B.c([],x.R)
-for(s=r.dR(b0,a2+1),a3=s.$ti,s=new B.b1(s,s.gt(0),a3.i("b1<aN.E>")),a3=a3.i("aN.E");s.k();){a4=s.d
+for(s=r.dR(b0,a2+1),a3=s.$ti,s=new B.b1(s,s.gt(0),a3.i("b1<aL.E>")),a3=a3.i("aL.E");s.k();){a4=s.d
 if(a4==null)a4=a3.a(a4)
 if(a4.e)u.push(a4)}s=!1
 if(j.c.length!==0)if(u.length>1)if(C.b.B(u,new A.bus()))if(!C.b.aK(u,new A.but())){u=B.b("\\d(?:.*[a-z\xe4\xf6\xfc\xdf].*|,\\s+)\\d",!0,!1)
@@ -11004,7 +11004,7 @@ return new B.I(b0,m.b,b2)}}if(f.length>2){u=$.cWi()
 u=u.b.test(b6)}else u=!1
 if(u){j=r.h(b0,C.b.gE(f))
 u=B.c([],b2)
-for(s=B.bb(f,1,a8,d),a3=s.$ti,s=new B.b1(s,s.gt(0),a3.i("b1<aN.E>")),a3=a3.i("aN.E");s.k();){a4=s.d
+for(s=B.bb(f,1,a8,d),a3=s.$ti,s=new B.b1(s,s.gt(0),a3.i("b1<aL.E>")),a3=a3.i("aL.E");s.k();){a4=s.d
 if(a4==null)a4=a3.a(a4)
 if(r.h(b0,a4).b==null&&r.h(b0,a4).y==null)u.push(r.h(b0,a4).a)}a5=C.b.cb(u,0,new A.buu(),d)
 u=B.b("\\d[\\d.,]*",!0,!1).q(b6)
@@ -12813,9 +12813,9 @@ break
 default:s=2
 break}r=n.length
 if(s<r){q=B.z(n).c
-p=C.c.ad(o[1].toLowerCase(),"erst")?B.bb(n,s,null,q):B.bb(n,0,B.d5(r-s,"count",x.S),q)
+p=C.c.ad(o[1].toLowerCase(),"erst")?B.bb(n,s,null,q):B.bb(n,0,B.d2(r-s,"count",x.S),q)
 o=B.c([],x.s)
-for(s=p.$ti,r=new B.b1(p,p.gt(0),s.i("b1<aN.E>")),s=s.i("aN.E");r.k();){q=r.d
+for(s=p.$ti,r=new B.b1(p,p.gt(0),s.i("b1<aL.E>")),s=s.i("aL.E");r.k();){q=r.d
 o.push(w.$2(q==null?s.a(q):q,""))}if(!C.b.j(o,""))return"l\xf6sch "+C.b.aa(o," und ")}}return C.c.A(v,B.b("^(\\W*(?:(?:nee|nein|ach|und|bei|beim|der|die|das|moment)\\s+)*)([a-z\xe4\xf6\xfc\xdf]{4,})(?=\\s+(?:war|waren|ist|weg|raus|kann|hat)(?![a-z\xe4\xf6\xfc\xdf]))",!1,!1),new A.b0l(this,n))},
 aI4(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=null,g=J.bK(d,new A.aWh()),f=B.x(g,g.$ti.i("w.E"))
 if(f.length===0)return e
@@ -13869,7 +13869,7 @@ m=$.e_5()
 if(!m.b.test(b7)){m=$.d7A()
 m=m.b.test(b7)}else m=!0
 if(m){C.b.gE(n).a=C.b.cb(n,0,new A.aV6(),x.S)
-for(w=x.a,u=B.bb(n,1,b4,w),m=u.$ti,u=new B.b1(u,u.gt(0),m.i("b1<aN.E>")),m=m.i("aN.E");u.k();){l=u.d;(l==null?m.a(l):l).e=!1}u=B.x(b6,w)
+for(w=x.a,u=B.bb(n,1,b4,w),m=u.$ti,u=new B.b1(u,u.gt(0),m.i("b1<aL.E>")),m=m.i("aL.E");u.k();){l=u.d;(l==null?m.a(l):l).e=!1}u=B.x(b6,w)
 return new B.I(u,C.j,B.bx(n,w))}j=Math.abs(C.b.cb(n,0,new A.aVa(),x.S))
 m=$.e_m().q(b7)
 i=m==null?b4:m.b[1]
@@ -13882,7 +13882,7 @@ if(h!=null&&h>0&&C.b.aK(n,new A.aVc(n))){g=C.h.a5(h*100)
 w=C.b.gE(n)
 i.toString
 w.br(!C.c.j(i,B.b("[,.\\s]",!0,!1))&&h>=100&&g>j*20?C.h.a5(h):g)
-for(w=x.a,u=B.bb(n,1,b4,w),m=u.$ti,u=new B.b1(u,u.gt(0),m.i("b1<aN.E>")),m=m.i("aN.E");u.k();){l=u.d;(l==null?m.a(l):l).e=!1}u=B.x(b6,w)
+for(w=x.a,u=B.bb(n,1,b4,w),m=u.$ti,u=new B.b1(u,u.gt(0),m.i("b1<aL.E>")),m=m.i("aL.E");u.k();){l=u.d;(l==null?m.a(l):l).e=!1}u=B.x(b6,w)
 return new B.I(u,C.j,B.bx(n,w))}}f=$.e_o().q(b7)
 if(f!=null){m=x.i
 e=B.x(new B.n(n,new A.aVd(b3,f),m),m.i("w.E"))
@@ -14284,8 +14284,8 @@ return new B.I(w,g,D.aP)}}if(J.dp(d)){g=$.doG().b7(0,e)
 g=B.x(g,B.G(g).i("w.E"))
 w=B.z(g).i("d0<1>")
 g=new B.d0(g,w)
-g=new B.b1(g,g.gt(0),w.i("b1<aN.E>"))
-w=w.i("aN.E")
+g=new B.b1(g,g.gt(0),w.i("b1<aL.E>"))
+w=w.i("aL.E")
 while(g.k()){u=g.d
 u=(u==null?w.a(u):u).b
 t=u.index
@@ -14959,8 +14959,8 @@ w.p(0,q,b1.cf(q).toLowerCase())}v=m.b
 q=A.dO(v[2].toLowerCase(),w)
 if(q==null){b3=B.x(b6,b3)
 return new B.I(b3,C.j,D.aP)}l=C.b.bt(b4,q)
-k=v[1].toLowerCase()==="vor"?B.bb(b4,0,B.d5(l,"count",x.S),b3):B.bb(b4,l+1,b2,b3)
-for(b4=k.$ti,w=new B.b1(k,k.gt(0),b4.i("b1<aN.E>")),b4=b4.i("aN.E");w.k();){v=w.d;(v==null?b4.a(v):v).e=!1}b3=B.x(b6,b3)
+k=v[1].toLowerCase()==="vor"?B.bb(b4,0,B.d2(l,"count",x.S),b3):B.bb(b4,l+1,b2,b3)
+for(b4=k.$ti,w=new B.b1(k,k.gt(0),b4.i("b1<aL.E>")),b4=b4.i("aL.E");w.k();){v=w.d;(v==null?b4.a(v):v).e=!1}b3=B.x(b6,b3)
 return new B.I(b3,C.j,k.iw(0))}j=$.dq7().q(b5)
 if(j!=null){w=x.a
 v=B.D(w,x.N)
@@ -15069,7 +15069,7 @@ for(v=w.length,r=0;r<w.length;w.length===v||(0,B.p)(w),++r){q=w[r]
 if(C.b.B(A.eh(q.c),s.gb5(s)))o.push(q)}p=o.length>1?o:w
 if(p.length<2||C.b.B(p,new A.aZR(o,p))){o=B.x(e,x.a)
 return new B.I(o,C.j,D.aP)}C.b.gE(p).br(C.b.cb(p,0,new A.aZS(),x.S))
-for(o=B.z(p).c,w=B.bb(p,1,null,o),v=w.$ti,w=new B.b1(w,w.gt(0),v.i("b1<aN.E>")),v=v.i("aN.E");w.k();){u=w.d;(u==null?v.a(u):u).e=!1}w=B.x(e,x.a)
+for(o=B.z(p).c,w=B.bb(p,1,null,o),v=w.$ti,w=new B.b1(w,w.gt(0),v.i("b1<aL.E>")),v=v.i("aL.E");w.k();){u=w.d;(u==null?v.a(u):u).e=!1}w=B.x(e,x.a)
 return new B.I(w,C.j,B.eg(p,o))},
 b8u(d,e){var w,v,u,t,s,r,q,p,o=null,n=B.b("[.!]+\\s*$",!0,!1)
 n=C.c.bW(B.C(d,n,""),B.b("\\s*,\\s*|\\s+und\\s+|\\s+(?=[A-Z\xc4\xd6\xdc])",!0,!1))
@@ -15145,11 +15145,11 @@ h=e.b.test(f)}if(J.aE(u)<2||h)return b0
 if(!J.dh(u,new A.aWL(v)))return b0
 a2=$.dnr().q(J.hU(u))
 if(a2!=null){l=u
-i=B.d5(J.aE(u)-1,b1,x.S)
+i=B.d2(J.aE(u)-1,b1,x.S)
 l=B.bb(l,0,i,B.z(l).c).aK(0,new A.aWM())
 a3=a2}else{a3=b0
 l=!1}if(l){l=B.c([],m)
-for(i=u,i=B.bb(i,0,B.d5(J.aE(u)-1,b1,x.S),B.z(i).c),f=i.$ti,i=new B.b1(i,i.gt(0),f.i("b1<aN.E>")),f=f.i("aN.E");i.k();){e=i.d
+for(i=u,i=B.bb(i,0,B.d2(J.aE(u)-1,b1,x.S),B.z(i).c),f=i.$ti,i=new B.b1(i,i.gt(0),f.i("b1<aL.E>")),f=f.i("aL.E");i.k();){e=i.d
 if(e==null)e=f.a(e)
 e=$.cVE().q(e).b[1]
 e.toString
@@ -15173,7 +15173,7 @@ l=a5.b[1]
 l.toString
 J.kk(u,a4,B.h2(m,a7,l,0))}}a8=$.d3N().q(J.hU(u))
 if(a8!=null){n=B.H(n)
-for(m=u,m=B.bb(m,0,B.d5(J.aE(u)-1,b1,x.S),B.z(m).c),l=m.$ti,m=new B.b1(m,m.gt(0),l.i("b1<aN.E>")),l=l.i("aN.E");m.k();){i=m.d
+for(m=u,m=B.bb(m,0,B.d2(J.aE(u)-1,b1,x.S),B.z(m).c),l=m.$ti,m=new B.b1(m,m.gt(0),l.i("b1<aL.E>")),l=l.i("aL.E");m.k();){i=m.d
 if(i==null)i=l.a(i)
 n.C(0,v.$1(i))}J.ayF(u)
 for(m=p.length,l=a8.b,k=0;k<p.length;p.length===m||(0,B.p)(p),++k){j=p[k]
@@ -15969,7 +15969,7 @@ w=this.FM(w,e).c
 return w.gaG(w)},
 aTU(d,e,f,g){var w,v,u=B.b("^(?:das|es) (?:war|waren|warn|sind|macht|machte) #\\d+$",!0,!1)
 if(!u.b.test(g))return!1
-w=C.b.b_(d,Math.max(e,C.b.hS(B.bb(d,0,B.d5(f,"count",x.S),B.z(d).c).dA(0),new A.b_a())+1),f)
+w=C.b.b_(d,Math.max(e,C.b.hS(B.bb(d,0,B.d2(f,"count",x.S),B.z(d).c).dA(0),new A.b_a())+1),f)
 if(C.b.B(w,new A.b_b()))return!1
 if(C.b.B(w,new A.b_c())&&C.b.B(w,new A.b_d(this)))return!0
 v=C.b.dj(w,new A.b_e())
@@ -16204,7 +16204,7 @@ if(w){h=r.b
 g=h[2]
 d=g==="drei"||g==="3"?3:2
 g=B.z(b0).c
-m.C(0,h[1]==="ersten"?B.bb(b0,0,B.d5(d,"count",x.S),g):B.bb(b0,Math.max(0,b0.length-d),a6,g))}else if(m.a===0){a0=B.b("\\b(erste|zweite|dritte|letzte)[nrs]?\\b",!0,!1).q(s)
+m.C(0,h[1]==="ersten"?B.bb(b0,0,B.d2(d,"count",x.S),g):B.bb(b0,Math.max(0,b0.length-d),a6,g))}else if(m.a===0){a0=B.b("\\b(erste|zweite|dritte|letzte)[nrs]?\\b",!0,!1).q(s)
 if(a0!=null)m.C(0,a5.h3("die "+B.e(a0.b[1]),b0,!0))}if(m.a===0){h=B.b("\\b(?:alle|alles|allen)\\b",!0,!1)
 h=h.b.test(s)}else h=!1
 if(h)m.C(0,new B.n(b0,new A.aY9(l),B.z(b0).i("n<1>")))
@@ -16463,7 +16463,7 @@ if(J.dp(j.Q)&&!C.b.B(d,new A.b3x()))return!0
 if(!C.b.B(v,new A.b3y()))return!1
 h=x.S
 w=B.z(d).c
-u=C.b.hS(B.bb(d,0,B.d5(e,i,h),w).dA(0),new A.b3z())+1
+u=C.b.hS(B.bb(d,0,B.d2(e,i,h),w).dA(0),new A.b3z())+1
 if(C.b.B(C.b.b_(d,Math.max(f,u),Math.max(g,u)),new A.b3E()))return!1
 if(C.b.B(C.b.b_(d,Math.max(f,e-4),e),new A.b3F()))return!1
 if(C.b.B(C.b.b_(d,Math.max(0,e-10),e),new A.b3G()))return!1
@@ -16476,8 +16476,8 @@ else u=!1
 if(u)return!1}if(C.b.B(C.b.b_(d,e,g),new A.b3I())&&!C.b.B(C.b.b_(d,e,g),new A.b3J()))return!1
 if(!C.b.B(d,new A.b3K())){q=B.aD(J.bK(j.Q,new A.b3L()))
 if(q==null||j.z)return!0
-return!q.f&&q.b!=null&&!A.cYN(q.r,a1)}p=C.b.hS(B.bb(d,0,B.d5(e,i,h),w).dA(0),new A.b3A())
-if(p>=0){o=C.b.hS(B.bb(d,0,B.d5(p,i,h),w).dA(0),new A.b3B())+1
+return!q.f&&q.b!=null&&!A.cYN(q.r,a1)}p=C.b.hS(B.bb(d,0,B.d2(e,i,h),w).dA(0),new A.b3A())
+if(p>=0){o=C.b.hS(B.bb(d,0,B.d2(p,i,h),w).dA(0),new A.b3B())+1
 n=e}else{n=g
 o=a0}h=B.c([],x.X)
 for(w=C.b.b_(d,o,n),u=w.length,m=0;m<w.length;w.length===u||(0,B.p)(w),++m){l=w[m]
@@ -16488,7 +16488,7 @@ if(k)h.push(l)}w=x.q
 if(A.cYN(new B.au(h,new A.b3C(),w).aa(0," "),a1))return!1
 return j.cZ(new B.au(h,new A.b3D(),w).aa(0," "))!=null},
 b8_(d,e,f,g,h){var w,v,u,t,s,r=B.z(d).c
-if(!B.bb(d,0,B.d5(e,"count",x.S),r).B(0,new A.b4H()))return!1
+if(!B.bb(d,0,B.d2(e,"count",x.S),r).B(0,new A.b4H()))return!1
 if(h>=d.length)return!1
 w=B.bb(d,g,null,r).mY(0,new A.b4I())
 r=B.a3(w)
@@ -17004,12 +17004,12 @@ c4.D(0,u)}return c2.length}l=C.b.dj(c2,new A.aXD())
 t=!1
 if(l>0)if(l+2===c2.length)if(c2[l+1].a===D.W)if(!c2[l].w){t=x.S
 r=B.z(c2).c
-t=B.bb(c2,0,B.d5(l,c1,t),r).B(0,new A.aXN())&&B.bb(c2,0,B.d5(l,c1,t),r).aK(0,new A.aXO())}if(t)C.b.dK(c2,l)
+t=B.bb(c2,0,B.d2(l,c1,t),r).B(0,new A.aXN())&&B.bb(c2,0,B.d2(l,c1,t),r).aK(0,new A.aXO())}if(t)C.b.dK(c2,l)
 if(u.y!=null&&!c5){k=C.b.kn(c2,A.a2L(),new A.aXP())
 if(k.a===D.S&&C.b.B(c2,new A.aXQ())){c0.v5(u,new A.cS(D.dC,A.ls(k.b),0,!1,0,0,!0))
 c4.D(0,u)
 return c2.length}}j=C.b.dj(c2,new A.aXR())
-if(j>0&&B.bb(c2,0,B.d5(j,c1,x.S),B.z(c2).c).aK(0,new A.aXS()))C.b.m6(c2,0,j)
+if(j>0&&B.bb(c2,0,B.d2(j,c1,x.S),B.z(c2).c).aK(0,new A.aXS()))C.b.m6(c2,0,j)
 i=C.b.gE(c2).a===D.dm
 h=i?1:0
 t=c2.length
@@ -17115,9 +17115,9 @@ C.b.m6(c2,b0+1,b0+3)}k=B.x(new B.n(c2,A.a2L(),n),n.i("w.E"))
 w=k.length>1&&C.b.aK(k,new A.aXK())
 t=x.S
 r=B.z(k).c
-b4=w?B.bb(k,0,B.d5(3,c1,t),r):B.bb(k,0,B.d5(1,c1,t),r)
+b4=w?B.bb(k,0,B.d2(3,c1,t),r):B.bb(k,0,B.d2(1,c1,t),r)
 w=B.c([],x.s)
-for(t=b4.$ti,r=new B.b1(b4,b4.gt(0),t.i("b1<aN.E>")),t=t.i("aN.E");r.k();){q=r.d
+for(t=b4.$ti,r=new B.b1(b4,b4.gt(0),t.i("b1<aL.E>")),t=t.i("aL.E");r.k();){q=r.d
 w.push((q==null?t.a(q):q).b)}c0.v5(b3,new A.cS(D.dC,A.ls(C.b.aa(w," ")),0,!1,0,0,!0))
 c4.D(0,b3)
 return c2.length}if(i&&u.y!=null&&r.length===1){c0.v5(u,new A.cS(D.dC,A.ls(C.b.gT(r).b),0,!1,0,0,!0))
@@ -17175,10 +17175,10 @@ t=t<d.length&&d[t].a===D.X&&B.bb(d,v+2,p,B.z(d).c).B(0,w)}else t=!1
 if(t)u=v+1
 t=B.c([],x.X)
 s=B.z(d).c
-s=u>0?B.bb(d,u+1,p,s):B.bb(d,0,B.d5(o,"count",x.S),s)
+s=u>0?B.bb(d,u+1,p,s):B.bb(d,0,B.d2(o,"count",x.S),s)
 r=s.$ti
-s=new B.b1(s,s.gt(0),r.i("b1<aN.E>"))
-r=r.i("aN.E")
+s=new B.b1(s,s.gt(0),r.i("b1<aL.E>"))
+r=r.i("aL.E")
 while(s.k()){q=s.d
 if(q==null)q=r.a(q)
 if(w.$1(q))t.push(q)}return t.length===0?p:new B.d(d[v],t)},
@@ -17226,7 +17226,7 @@ return c1.Vu(c5,c6)}if(c4.length===0)return B.c([],x.R)
 t=B.c([],x.m)
 for(s=c5.length,h=0;h<c5.length;c5.length===s||(0,B.p)(c5),++h)t.push(c1.aQw(c5[h]))
 s=x.S
-g=B.bb(t,0,B.d5(C.b.gE(c4),"count",s),x.aU).B(0,new A.aXe())
+g=B.bb(t,0,B.d2(C.b.gE(c4),"count",s),x.aU).B(0,new A.aXe())
 f=c4.length
 e=B.cp(f+1,0,!1,s)
 e[f]=c5.length
@@ -17349,10 +17349,10 @@ w=B.c([],b2)
 for(t=b3.length,v=0;v<b3.length;b3.length===t||(0,B.p)(b3),++v){u=b3[v]
 if(u.a===D.S)w.push(u)}r=C.b.hS(b3,new A.aXj())
 if(r>=0){t=B.c([],b2)
-for(q=B.z(b3).c,p=B.bb(b3,r,b0,q),o=p.$ti,p=new B.b1(p,p.gt(0),o.i("b1<aN.E>")),o=o.i("aN.E");p.k();){n=p.d
+for(q=B.z(b3).c,p=B.bb(b3,r,b0,q),o=p.$ti,p=new B.b1(p,p.gt(0),o.i("b1<aL.E>")),o=o.i("aL.E");p.k();){n=p.d
 if(n==null)n=o.a(n)
 if(n.a===D.S)t.push(n)}p=B.c([],b1)
-for(q=B.bb(b3,0,B.d5(r,"count",x.S),q),o=q.$ti,q=new B.b1(q,q.gt(0),o.i("b1<aN.E>")),o=o.i("aN.E");q.k();){n=q.d
+for(q=B.bb(b3,0,B.d2(r,"count",x.S),q),o=q.$ti,q=new B.b1(q,q.gt(0),o.i("b1<aL.E>")),o=o.i("aL.E");q.k();){n=q.d
 if(n==null)n=o.a(n)
 if(n.a===D.S){m=n.c
 p.push(m===$?n.c=n.b.toLowerCase():m)}}l=C.b.aa(p," ")
@@ -18303,7 +18303,7 @@ return B.e(d.h(0,1))+","+B.e(d.h(0,2))+" \u20ac"},
 $S:0}
 A.cUu.prototype={
 $1(d){return!A.d0M(d.b[0].toLowerCase())},
-$S:58}
+$S:59}
 A.cUZ.prototype={
 $1(d){var w,v
 if(d.b[0].length<=2){w=$.d6p()
@@ -18313,15 +18313,15 @@ if(w){w=$.ayw()
 v=C.c.a8(this.a.a,d.gbm())
 w=!w.b.test(v)}else w=!1
 return w},
-$S:58}
+$S:59}
 A.cUy.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return!A.d0M(w)},
-$S:58}
+$S:59}
 A.cUz.prototype={
 $1(d){return!A.d0M(d.b[0].toLowerCase())},
-$S:58}
+$S:59}
 A.cUA.prototype={
 $1(d){var w,v,u,t,s=this.b.b.index,r=!1
 if(d.gbm()<=s){w=B.b("^20[23]\\d$",!0,!1)
@@ -18348,10 +18348,10 @@ if(t!=null){r=$.dSs()
 s=!r.b.test(t+"|"+s)&&A.rm(t)!=null}else s=r}else s=!0}else s=!0
 else s=r}else s=r}else s=r}else s=r
 return s},
-$S:58}
+$S:59}
 A.cUB.prototype={
 $1(d){return d.b.index>=this.a.gbm()},
-$S:58}
+$S:59}
 A.cV_.prototype={
 $1(d){var w,v,u,t,s=B.c([],x.s),r=$.MR(),q=B.b("\\bKategorie(?:\\s+(?:namens\\s+)?[A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf]+)?",!0,!1)
 r=r.b7(0,B.C(d,q," "))
@@ -18367,12 +18367,12 @@ u=u
 u.toString
 u=t.toUpperCase()+C.c.a8(u,1)}else{u=u[0]
 u.toString}s.push(u)}}return s},
-$S:264}
+$S:251}
 A.cUC.prototype={
 $1(d){var w=B.b("^[A-Z\xc4\xd6\xdc]",!0,!1),v=d.b[0]
 v.toString
 return w.b.test(v)},
-$S:58}
+$S:59}
 A.cUD.prototype={
 $1(d){return d!=="f\xfcr"},
 $S:3}
@@ -18397,12 +18397,12 @@ $S:3}
 A.cUL.prototype={
 $2(d,e){var w=d==null?0:d
 return Math.max(w,e)},
-$S:1200}
+$S:1199}
 A.cUM.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return this.a.j(0,B.aZ(w,null))},
-$S:58}
+$S:59}
 A.cUN.prototype={
 $1(d){var w=A.rm(d)
 return(w==null?A.A3(d):w)!=null},
@@ -18426,7 +18426,7 @@ if(v.index!==this.a.b.index)if(w>100){v=this.b
 v=v<w*3&&v>w/3}else v=u
 else v=u
 return v},
-$S:58}
+$S:59}
 A.cUS.prototype={
 $1(d){return d.toLowerCase()==="handy"},
 $S:3}
@@ -18477,7 +18477,7 @@ $1(d){return d.f&&d.a===this.a.b},
 $S:6}
 A.aEF.prototype={
 $2(d,e){return d==null||e==null||d.length===0||e.length===0||d===e},
-$S:1202}
+$S:1201}
 A.aEB.prototype={
 $1(d){return $.MT().h(0,d)!=="EUR"},
 $S:3}
@@ -18539,13 +18539,13 @@ $1(d){return d+1},
 $S:27}
 A.aED.prototype={
 $0(){return 0},
-$S:50}
+$S:52}
 A.aEE.prototype={
 $1(d){return Math.abs(d.a)===this.a},
 $S:2}
 A.aEA.prototype={
 $1(d){return d.a===this.a},
-$S:105}
+$S:106}
 A.cDL.prototype={
 $1(d){return B.e(d.b[1])+", "},
 $S:0}
@@ -18612,7 +18612,7 @@ $S:z+1}
 A.cLe.prototype={
 $1(d){var w=this.a
 return B.a3(new B.n(w,new A.cLf(d),B.z(w).i("n<1>")))},
-$S:1204}
+$S:1203}
 A.cLf.prototype={
 $1(d){return!d.f&&this.a.$1(d.b.toLowerCase())},
 $S:6}
@@ -18697,7 +18697,7 @@ return w}return B.e(v[1])+" zur\xfcckbekommen "+B.e(v[2])},
 $S:0}
 A.cKQ.prototype={
 $2(d,e){return e.length-d.length},
-$S:60}
+$S:61}
 A.cIU.prototype={
 $1(d){return B.e(d.b[1])+" und "},
 $S:0}
@@ -18803,7 +18803,7 @@ u=C.c.R(v,0,e)
 if(w.b.test(u)){t=B.b("^\\d[\\d.,]*(?:\\s*\u20ac|\\s+euro)?\\s+(?:f\xfcr\\s+)?"+B.f4(s)+"(?![a-z\xe4\xf6\xfc\xdf])",!1,!1)
 v=C.c.a8(v,e)
 t=t.b.test(v)}}return t},
-$S:1206}
+$S:1205}
 A.cpA.prototype={
 $1(d){var w,v,u,t,s=B.b("^eine?n?$",!1,!1),r=d.h(0,1)
 r.toString
@@ -18833,10 +18833,10 @@ return w},
 $S:0}
 A.cLm.prototype={
 $1(d){return d.b.test(this.a)},
-$S:87}
+$S:84}
 A.cTt.prototype={
 $1(d){return d.b.test(this.a)},
-$S:87}
+$S:84}
 A.cVd.prototype={
 $1(d){var w=$.ayx(),v=d.h(0,0)
 v.toString
@@ -19062,7 +19062,7 @@ $.Vr.p(0,d,w)}return w},
 $S:3}
 A.bre.prototype={
 $1(d){return d>0.5},
-$S:197}
+$S:178}
 A.brm.prototype={
 $0(){var w,v,u=this,t=u.a,s=t.a,r=!1
 if(s>0)if(u.b[s-1]>u.c){w=$.dAz()
@@ -19099,7 +19099,7 @@ $S:2}
 A.brp.prototype={
 $1(d){var w=this.a
 return J.aE(d)===J.aE(w)&&B.bl(d,0,x.a).aK(0,new A.brq(w))},
-$S:244}
+$S:263}
 A.brq.prototype={
 $1(d){var w=d.b,v=this.a,u=d.a,t=J.am(v)
 return A.hZ(w,t.h(v,u))&&w.b==t.h(v,u).b},
@@ -19107,7 +19107,7 @@ $S:28}
 A.brt.prototype={
 $1(d){var w=J.am(d)
 return w.gt(d)>1&&w.gG(d).c===w.h(d,w.gt(d)-2).c&&w.gG(d).b==w.h(d,w.gt(d)-2).b},
-$S:244}
+$S:263}
 A.bri.prototype={
 $1(d){return d.e},
 $S:2}
@@ -19122,7 +19122,7 @@ A.brr.prototype={
 $1(d){var w,v,u=B.c([],x.t)
 for(w=J.a_(d);w.k();){v=w.gu()
 if(v.e)u.push(v.a)}return C.b.cb(u,0,new A.brs(),x.S)},
-$S:106}
+$S:110}
 A.brs.prototype={
 $2(d,e){return d+e},
 $S:23}
@@ -19136,7 +19136,7 @@ A.bsh.prototype={
 $1(d){var w,v=B.c([],x.R)
 for(w=J.a_(d);w.k();)v.push(w.gu().aT())
 return v},
-$S:130}
+$S:119}
 A.bsg.prototype={
 $1(d){var w,v=!1
 if(this.a)if(d.length>2)if(d===d.toLowerCase()){w=$.d54()
@@ -19147,7 +19147,7 @@ $S:3}
 A.bry.prototype={
 $1(d){var w=$.cWa()
 return w.b.test(d.c)},
-$S:1212}
+$S:1211}
 A.brx.prototype={
 $1(d){var w,v=!1
 if(this.a)if(d.length>2)if(d===d.toLowerCase()){w=$.d54()
@@ -19636,7 +19636,7 @@ return w},
 $S:2}
 A.btM.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.btN.prototype={
 $1(d){return d.e},
 $S:2}
@@ -19672,7 +19672,7 @@ A.bu2.prototype={
 $1(d){var w=B.c((""+C.h.a5(d*100)).split(""),x.s)
 C.b.h1(w)
 return C.b.hr(w)},
-$S:172}
+$S:189}
 A.brC.prototype={
 $1(d){return d.e&&this.b.cs(d,this.a.a.toLowerCase())},
 $S:2}
@@ -19962,7 +19962,7 @@ A.btD.prototype={
 $1(d){var w=this.a.b
 w=B.a3(new B.n(w,new A.btE(d),B.z(w).i("n<1>")))
 return w==null?null:w.a},
-$S:75}
+$S:81}
 A.btE.prototype={
 $1(d){return C.c.ad(d.b.toLowerCase(),this.a.toLowerCase())},
 $S:12}
@@ -20125,7 +20125,7 @@ return w},
 $S:2}
 A.bup.prototype={
 $2(d,e){return d+this.a[e]},
-$S:1214}
+$S:1213}
 A.buq.prototype={
 $1(d){return J.ck(this.a,d).e},
 $S:20}
@@ -20147,13 +20147,13 @@ for(w=J.a_(d);w.k();){v=w.gu()
 if(v.e)u=!(v.x!=null&&v.w!=null)
 else u=!1
 if(u)t.push(v.a)}return C.b.cb(t,0,new A.bux(),x.S)},
-$S:106}
+$S:110}
 A.bux.prototype={
 $2(d,e){return d+e},
 $S:23}
 A.bp6.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.bp7.prototype={
 $1(d){return d.a<0&&d.z==null},
 $S:2}
@@ -20220,7 +20220,7 @@ $1(d){return d.e},
 $S:2}
 A.bp3.prototype={
 $1(d){return J.bK(d,new A.bp4()).cb(0,0,new A.bp5(),x.S)},
-$S:1215}
+$S:1214}
 A.bp4.prototype={
 $1(d){var w=!1
 if(d.e)if(!(d.x!=null&&d.w!=null))if(!d.at)if(d.y==null)if(d.as==null)w=d.b==null||d.f
@@ -20228,10 +20228,10 @@ return w},
 $S:2}
 A.bp5.prototype={
 $2(d,e){return d+(e.c.length===0?3:1)},
-$S:34}
+$S:35}
 A.bp1.prototype={
 $1(d){return J.bK(d,new A.bp2()).gt(0)},
-$S:106}
+$S:110}
 A.bp2.prototype={
 $1(d){return d.e&&d.y!=null},
 $S:2}
@@ -20266,7 +20266,7 @@ if(e!=null)return B.ar(d,null)*100+B.ar(C.c.nz(e,2,"0"),null)
 w=B.ar(d,null)
 v=w*100
 return v>Math.abs(this.a.a)&&w>=100?w:v},
-$S:1216}
+$S:1215}
 A.br9.prototype={
 $1(d){return C.b.gG(d.split(" ")).toLowerCase()===this.a.a.b[1].toLowerCase()},
 $S:3}
@@ -20274,7 +20274,7 @@ A.bra.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.brb.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -20288,7 +20288,7 @@ A.bpo.prototype={
 $1(d){var w,v=B.c([],x.R)
 for(w=J.a_(d);w.k();)v.push(w.gu().aT())
 return v},
-$S:130}
+$S:119}
 A.bpj.prototype={
 $1(d){return d.e&&this.b.cs(d,this.a.a.b[1].toLowerCase())},
 $S:2}
@@ -20311,7 +20311,7 @@ A.bpp.prototype={
 $1(d){var w=J.bK(d,new A.bpq())
 w=B.x(w,w.$ti.i("w.E"))
 return w},
-$S:130}
+$S:119}
 A.bpq.prototype={
 $1(d){return d.e},
 $S:2}
@@ -20419,7 +20419,7 @@ return w},
 $S:2}
 A.bs1.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.bs2.prototype={
 $1(d){return this.b.cs(d,this.a.a.b[1].toLowerCase())},
 $S:2}
@@ -20459,7 +20459,7 @@ A.bun.prototype={
 $1(d){var w,v=B.c([],x.R)
 for(w=J.a_(d);w.k();)v.push(w.gu().aT())
 return v},
-$S:130}
+$S:119}
 A.buo.prototype={
 $1(d){var w,v,u=B.c([],x.t)
 for(w=J.a_(d);w.k();){v=w.gu()
@@ -20527,7 +20527,7 @@ t=w.b
 if(d.y==null)if(!d.Q)u=(d.b==t||d.f)&&C.b.B(this.a.a,new A.b57(v))}if(u){v=v.a
 d.b=v
 if(d.c===C.c.a8(v,7))d.c=""}this.$1(d.db)},
-$S:1219}
+$S:1218}
 A.b57.prototype={
 $1(d){return d.a===this.a.a},
 $S:6}
@@ -20573,7 +20573,7 @@ else t=s
 else t=s}else t=s
 if(t)d.as=v},
 $1(d){return this.$2$old(d,!1)},
-$S:1220}
+$S:1219}
 A.b59.prototype={
 $1(d){return A.vu(d,this.a.toLowerCase())},
 $S:3}
@@ -20702,7 +20702,7 @@ $S:0}
 A.aUh.prototype={
 $1(d){var w=d.b[1].toLowerCase()
 return $.kj().j(0,w)&&!$.hT().ac(w)},
-$S:58}
+$S:59}
 A.aUi.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" hat mir "+B.e(w[2])+" geliehen"},
@@ -20778,7 +20778,7 @@ $S:2}
 A.aUt.prototype={
 $2(d,e){var w=this.a
 return C.e.bl(Math.abs(Math.abs(d.a)-w),Math.abs(Math.abs(e.a)-w))},
-$S:149}
+$S:148}
 A.aUu.prototype={
 $1(d){var w=!1
 if(d.e)if(Math.abs(d.a)===this.a)w=d===J.hU(this.b)||d.db!=null||d.dy
@@ -20821,7 +20821,7 @@ $S:2}
 A.aZO.prototype={
 $1(d){var w=this.b,v=B.aD(J.bK(w,new A.aZP(this.a,d)))
 return v==null?A.cYM(w,this.c,d):v},
-$S:150}
+$S:154}
 A.aZP.prototype={
 $1(d){return this.a.cs(d,this.b)},
 $S:2}
@@ -20873,7 +20873,7 @@ $1(d){return this.a.cs(d,this.b.h(0,0).toLowerCase())},
 $S:2}
 A.aZF.prototype={
 $2(d,e){return d.db=e},
-$S:1223}
+$S:1222}
 A.b3N.prototype={
 $1(a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=x.R,a0=B.c([],d),a1=x.a,a2=B.H(a1)
 for(w=B.bl(e.b,0,x.N),v=J.a_(w.a),w=w.b,u=new B.bP(v,w),t=e.a,s=e.c,r=e.d,q=J.am(r),p=a3;u.k();){o=u.c
@@ -20903,7 +20903,7 @@ C.b.C(a0,j.b)
 a2.C(0,j.c)}d=B.c([],d)
 for(w=a0.length,v=J.am(p),g=0;g<a0.length;a0.length===w||(0,B.p)(a0),++g){f=a0[g]
 if(v.j(p,f))d.push(f)}return new B.I(p,d,a2.dn(B.eg(a0,a1)))},
-$S:270}
+$S:269}
 A.b3O.prototype={
 $1(d){return d.dy},
 $S:2}
@@ -20932,7 +20932,7 @@ A.b0Q.prototype={
 $2(d,e){var w=!1
 if(d!==e)if(d.a===e.a){w=this.a
 w=w.cf(d)===w.cf(e)}return w},
-$S:1225}
+$S:1224}
 A.b0O.prototype={
 $1(d){return C.b.B(this.a,new A.b0M(this.b,d))},
 $S:2}
@@ -20994,7 +20994,7 @@ $3$fresh(d,e,f){var w,v,u,t=this,s=new A.aY2(t.a,d,t.b,f,e),r=B.c([],x.R)
 for(w=t.c,v=w.length,u=0;u<w.length;w.length===v||(0,B.p)(w),++u)r.push(w[u].aT())
 if(s.$1(r)==null)return null
 return s.$1(t.d)},
-$S:1227}
+$S:1226}
 A.aY2.prototype={
 $1(d){var w,v,u,t,s,r,q=this,p=q.a,o=q.c,n=p.n1(d,q.b,o),m=n.b,l=J.am(m),k=q.d
 if(l.gaG(m)!==k)return null
@@ -21015,7 +21015,7 @@ u=B.bx(u,x.a)
 o=r.c
 u.C(0,new B.n(o,new A.aY3(n),B.G(o).i("n<1>")))
 return new B.I(p,m,u)},
-$S:270}
+$S:269}
 A.aY3.prototype={
 $1(d){return!J.oC(this.a.b,d)},
 $S:2}
@@ -21070,7 +21070,7 @@ $1(d){return d.dy},
 $S:2}
 A.b4_.prototype={
 $2(d,e){return B.b("^\\W*(?:(?:nee|nein|ach|und|das|es|sind|ist|waren|war|kostet|doch|quatsch)\\s+)*"+d+"[\\s,]+(?:(?:und|das|es|zwar|ist|kostet|waren|sind|war)\\s+)*"+e+"\\W*$",!1,!1).q(this.a)},
-$S:1228}
+$S:1227}
 A.aYm.prototype={
 $1(d){var w,v,u=d.b,t=u[0]
 t.toString
@@ -21108,7 +21108,7 @@ v=B.a3(new B.n(v,new A.aRx(d),B.z(v).i("n<1>")))
 v=v==null?null:v.b
 if(v==null)v=""
 return w.b.test(v)},
-$S:88}
+$S:86}
 A.aRx.prototype={
 $1(d){return d.a===this.a},
 $S:12}
@@ -21149,7 +21149,7 @@ w=w.gaG(w)}else w=!1
 if(w)return new B.d(d,e)
 t=$.cVL().q(e)
 return t!=null&&s.gt(d)===1&&e!=="das war "+B.e(t.b[0])?this.$2(d,"das war "+B.e(t.b[0])):null},
-$S:1230}
+$S:1229}
 A.b3T.prototype={
 $1(d){return d.e},
 $S:2}
@@ -21191,7 +21191,7 @@ if(!(d.x!=null&&d.w!=null))if(u.length!==0){if(!C.c.j(u," ")){w=this.b
 w=new B.n(w,new A.b0n(v,u),B.z(w).i("n<1>")).gt(0)===1
 v=w}else v=t
 t=v}return t?u:e},
-$S:1231}
+$S:1230}
 A.b0n.prototype={
 $1(d){return this.a.cf(d).toLowerCase()===this.b.toLowerCase()},
 $S:2}
@@ -21226,7 +21226,7 @@ v=this.b.$2(w,v)}return v},
 $S:0}
 A.b0g.prototype={
 $2(d,e){return C.e.bl(Math.abs(d.a),Math.abs(e.a))},
-$S:149}
+$S:148}
 A.b0k.prototype={
 $1(d){var w=this.b,v=d.b
 if(new B.n(w,new A.b0f(this.a,d),B.z(w).i("n<1>")).gt(0)===1){w=v[1]
@@ -21262,21 +21262,21 @@ $1(d){return d.e&&d.a!==0},
 $S:2}
 A.aWl.prototype={
 $1(d){return B.b("^\\W*(?:(?:nee|nein|ne|ach|moment|quatsch|sorry|und|also|oh|warte)\\s+)*(?:"+d+")\\W*$",!1,!1).q(this.a)},
-$S:271}
+$S:270}
 A.aWm.prototype={
 $2(d,e){var w,v=this.a,u=v.cf(d),t=!1
 if(u.length!==0)if(!(d.x!=null&&d.w!=null)){w=this.b
 w=new B.n(w,new A.aWn(v,u),B.z(w).i("n<1>")).gt(0)===1
 t=w}v=d===C.b.gG(this.b)||!t?"das":u
 return v+" waren "+C.e.a7(e,100)+","+C.c.bS(C.e.n(C.e.S(e,100)),2,"0")},
-$S:1233}
+$S:1232}
 A.aWn.prototype={
 $1(d){return this.a.cf(d).toLowerCase()===this.b.toLowerCase()},
 $S:2}
 A.aWo.prototype={
 $1(d){var w=this.a,v=B.z(w).i("n<1>"),u=B.x(new B.n(w,new A.aWp(d),v),v.i("w.E"))
 return u.length===1?C.b.gT(u):null},
-$S:272}
+$S:271}
 A.aWp.prototype={
 $1(d){return C.e.a7(Math.abs(d.a),100)===this.a},
 $S:2}
@@ -21304,7 +21304,7 @@ $1(d){return d.dy},
 $S:2}
 A.b4j.prototype={
 $2(d,e){return d.db=e},
-$S:1235}
+$S:1234}
 A.b0S.prototype={
 $1(d){var w
 if(d.e)w=!(d.x!=null&&d.w!=null)&&d.a===this.b&&this.a.cf(d)===this.c
@@ -21313,7 +21313,7 @@ return w},
 $S:2}
 A.aUT.prototype={
 $1(d){return B.ar(B.C(d,",",""),null)},
-$S:80}
+$S:77}
 A.aUU.prototype={
 $1(d){var w,v
 if(d.x!=null&&d.w!=null){w=d.a
@@ -21325,7 +21325,7 @@ return w},
 $S:2}
 A.aUV.prototype={
 $1(d){return Math.abs(d.a)===this.a},
-$S:64}
+$S:62}
 A.aUW.prototype={
 $1(d){return B.e(d.h(0,1))+", "},
 $S:0}
@@ -21334,7 +21334,7 @@ $1(d){return"Taschengeld f\xfcr "+B.e(d.b[1])},
 $S:0}
 A.aV2.prototype={
 $1(d){return B.aD(J.bK(this.b,new A.aV3(this.a,d)))},
-$S:150}
+$S:154}
 A.aV3.prototype={
 $1(d){return d.e&&this.a.cf(d).toLowerCase()===this.b.toLowerCase()},
 $S:2}
@@ -21460,7 +21460,7 @@ $1(d){return d.a!==0},
 $S:2}
 A.b4S.prototype={
 $1(d){return D.X3.h(0,d)},
-$S:274}
+$S:273}
 A.b4T.prototype={
 $1(d){return d.e&&this.b.j(0,this.a.cf(d).toLowerCase())},
 $S:2}
@@ -21469,7 +21469,7 @@ $1(d){return d.e&&d.a!==0},
 $S:2}
 A.b4V.prototype={
 $1(d){return d.gbm()<=this.a.c},
-$S:58}
+$S:59}
 A.b4M.prototype={
 $1(d){var w,v
 if(this.a.j(0,d.b)){w=$.a3_()
@@ -21509,7 +21509,7 @@ $1(d){return A.djM(this.a.a,d)!=null},
 $S:3}
 A.aZq.prototype={
 $1(d){return A.djM(this.a.a,d)},
-$S:1239}
+$S:1238}
 A.aZr.prototype={
 $1(d){return!C.c.ad(d.a,"\xfcblich:")},
 $S:6}
@@ -21534,7 +21534,7 @@ return B.e(w==null?d.h(0,1):w)},
 $S:0}
 A.aUR.prototype={
 $1(d){return d!=null&&C.b.B(this.a.a,new A.aUS(d))},
-$S:88}
+$S:86}
 A.aUS.prototype={
 $1(d){return d.b.toLowerCase()===this.a.toLowerCase()},
 $S:6}
@@ -21609,7 +21609,7 @@ $1(d){return d.e},
 $S:2}
 A.b0I.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.b0J.prototype={
 $1(d){var w=!0
 if(!(d.x!=null&&d.w!=null))if(d.a<=0)w=d.b==null&&!this.a
@@ -21634,7 +21634,7 @@ if(!(w.length===0&&d.b==null))v=$.kj().j(0,w.toLowerCase())&&!$.hT().ac(d.c.toLo
 $S:2}
 A.b04.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.aYx.prototype={
 $1(d){return d.x!=null&&d.w!=null},
 $S:2}
@@ -21654,7 +21654,7 @@ if(!(w.length===0&&d.b==null))v=$.kj().j(0,w.toLowerCase())&&!$.hT().ac(d.c.toLo
 $S:2}
 A.aYB.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.aYC.prototype={
 $1(d){return Math.abs(d.a)===this.a},
 $S:2}
@@ -21696,16 +21696,16 @@ $1(d){var w=B.dj(B.C(d,",","."))
 w=B.c([C.h.a5((w==null?0:w)*100)],x.t)
 if(d.length>2&&!C.c.j(d,B.b("[.,]",!0,!1)))w.push(B.ar(d,null))
 return w},
-$S:1242}
+$S:1241}
 A.b10.prototype={
 $1(d){return B.a3(J.bK(this.a,new A.b11(d)))},
-$S:272}
+$S:271}
 A.b11.prototype={
 $1(d){return Math.abs(d.a)===this.a},
 $S:2}
 A.b0Y.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.b0Z.prototype={
 $1(d){var w
 if(d.a<0)w=!(d.x!=null&&d.w!=null)
@@ -21725,10 +21725,10 @@ $1(d){return"Neue Kategorie "+B.e(d.b[1])},
 $S:0}
 A.aV6.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.aVa.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.aVb.prototype={
 $1(d){var w=B.b("[,\\s]+",!0,!1)
 w=B.dj(B.C(this.a,w,"."))
@@ -21774,7 +21774,7 @@ A.b5_.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.b0a.prototype={
 $1(d){var w
 if(d.e)w=!(d.x!=null&&d.w!=null)&&!d.at&&d.a<0
@@ -21783,10 +21783,10 @@ return w},
 $S:2}
 A.b0b.prototype={
 $1(d){return J.bK(d,this.a).cb(0,0,new A.b0c(),x.S)},
-$S:106}
+$S:110}
 A.b0c.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.b05.prototype={
 $1(d){return d.a===this.a.a},
 $S:2}
@@ -21801,7 +21801,7 @@ $1(d){return!$.hT().ac(d.c.toLowerCase())&&!C.b.gE($.j8()).a.j(0,d.c.toLowerCase
 $S:2}
 A.b09.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.b4t.prototype={
 $1(d){return d.x!=null&&d.w!=null||d.at||d.a>=0},
 $S:2}
@@ -21810,7 +21810,7 @@ $1(d){return C.e.S(d.a,100)===0},
 $S:2}
 A.b4v.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.aYE.prototype={
 $1(d){return d.e},
 $S:2}
@@ -21825,7 +21825,7 @@ $1(d){var w,v=d.b[0]
 v.toString
 w=B.b("[.,\\s]",!0,!1)
 return B.C(v,w,"")},
-$S:84}
+$S:83}
 A.aYI.prototype={
 $1(d){var w=""+this.a
 return d===w||d+"00"===w},
@@ -21846,7 +21846,7 @@ for(w=this.b,v=w.length,u=this.a,t=this.c,s=0;s<w.length;w.length===v||(0,B.p)(w
 q=!0
 if(!J.dg(r.b)){p=r.c
 if(p.gt(p)<=1)q=p.gaG(p)&&!p.j(0,o)}if(q)return!1}return!0},
-$S:244}
+$S:263}
 A.aYN.prototype={
 $1(d){return d.e},
 $S:2}
@@ -21868,7 +21868,7 @@ A:{if("paypal"===v){u="mit PayPal"
 break A}if("bar"===v||"bargeld"===v){u="war bar"
 break A}u="vom Konto"
 break A}this.a.aU(w,u,this.b)},
-$S:1243}
+$S:1242}
 A.b4G.prototype={
 $1(d){return d.e},
 $S:2}
@@ -21905,7 +21905,7 @@ A.b_w.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return this.a.$1(w)},
-$S:84}
+$S:83}
 A.b_x.prototype={
 $1(d){var w,v=this.a
 if(d!==v){w=!1
@@ -21938,7 +21938,7 @@ A.b4L.prototype={
 $0(){var w,v=B.c([],x.R)
 for(w=J.a_(this.a);w.k();)v.push(w.gu().aT())
 return v},
-$S:252}
+$S:228}
 A.b4K.prototype={
 $1(d){return d.at},
 $S:2}
@@ -21972,7 +21972,7 @@ else{w=this.a.a
 w=B.a3(new B.n(w,new A.aW9(v),B.z(w).i("n<1>")))
 w=w==null?null:w.b
 w=A.ej6(w==null?"":w)}return w},
-$S:275}
+$S:274}
 A.aW9.prototype={
 $1(d){return d.a===this.a},
 $S:6}
@@ -21981,7 +21981,7 @@ $1(d){var w,v,u,t,s,r,q
 for(w=this.b,v=w.length,u=this.a,t=null,s=0;s<w.length;w.length===v||(0,B.p)(w),++s){r=w[s]
 if(C.b.j(C.c.bW(u.cf(r).toLowerCase(),B.b("[\\s-]+",!0,!1)),d)){q=t==null?0:t
 t=Math.max(q,Math.abs(r.a)/100)}}return t},
-$S:275}
+$S:274}
 A.b_n.prototype={
 $1(d){var w
 if(d.e){w=this.a
@@ -22376,7 +22376,7 @@ $1(d){return d.a<0},
 $S:2}
 A.aS_.prototype={
 $2(d,e){return C.e.bl(d.a,e.a)},
-$S:149}
+$S:148}
 A.aSY.prototype={
 $1(d){return"das waren "+B.e(d.b[1])+" \u20ac"},
 $S:0}
@@ -22704,7 +22704,7 @@ return w||d.a<0!==C.b.gE(this.b).a<0},
 $S:2}
 A.aZS.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:34}
+$S:35}
 A.b50.prototype={
 $1(d){return C.c.W(d).length!==0},
 $S:3}
@@ -22718,7 +22718,7 @@ s=(t==null?u.a(t):t).b[0]
 s.toString
 s=A.dO(s,v)
 if(s!=null)r.D(0,s)}return r},
-$S:1245}
+$S:1244}
 A.aWL.prototype={
 $1(d){var w
 if(this.a.$1(d).a===0){w=$.cVN()
@@ -22791,7 +22791,7 @@ else h=!1
 if(h)return a0}J.MV(a1,p.b)
 J.MV(a3,p.c)
 a4=p.a}return new B.I(a4,a1,a3)},
-$S:270}
+$S:269}
 A.aWP.prototype={
 $1(d){var w=d.b
 if(A.dO(w[1].toLowerCase(),this.a)==null){w=w[0]
@@ -22800,14 +22800,14 @@ return w},
 $S:0}
 A.aWQ.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.b_6.prototype={
 $1(d){var w,v,u,t,s=B.c([],x.R)
 for(w=this.a,v=new B.fo(w,w.r,w.e);v.k();){u=v.d
 t=w.h(0,u)
 t.toString
 if(d.$1(t))s.push(u)}return s},
-$S:1246}
+$S:1245}
 A.b_7.prototype={
 $1(d){var w=this.a
 return d===w||C.b.j(A.eh(d),w)},
@@ -22820,7 +22820,7 @@ return w||A.qz(d)===A.qz(v)},
 $S:3}
 A.b4F.prototype={
 $1(d){return d},
-$S:406}
+$S:417}
 A.aVN.prototype={
 $0(){var w=this.a,v=w.a,u=v.a===0
 if(u&&w.b.a===0)return!0
@@ -22837,7 +22837,7 @@ A:{if(u.length===1){w=u[0].b
 v=w
 break A}v=null
 break A}return v},
-$S:75}
+$S:81}
 A.aVL.prototype={
 $1(d){var w,v,u,t=this.b.h(0,d)
 if(t!=null)return t
@@ -22846,7 +22846,7 @@ if(w==="kategorie"||w==="ohne")return null
 v=this.a
 u=v.hy(w)
 return C.b.B(v.a,new A.aVM(u))?u:null},
-$S:236}
+$S:234}
 A.aVM.prototype={
 $1(d){return d.a===this.a&&!d.f},
 $S:6}
@@ -22866,7 +22866,7 @@ $1(d){return C.b.j(A.eh(d.r),this.a)},
 $S:2}
 A.aVQ.prototype={
 $2(d,e){return this.a.ag1(this.b,d,e)},
-$S:262}
+$S:260}
 A.b3h.prototype={
 $1(d){var w=d.a
 return w===D.hV||w===D.dm},
@@ -22879,7 +22879,7 @@ w=w.toLowerCase()}else{w=this.a.a
 w=B.a3(new B.n(w,new A.b3s(d),B.z(w).i("n<1>")))
 w=w==null?null:w.b.toLowerCase()
 if(w==null)w=""}return w},
-$S:276}
+$S:275}
 A.b3s.prototype={
 $1(d){return d.a===this.a.b},
 $S:6}
@@ -22904,8 +22904,8 @@ if(w)return null
 w=this.b
 v=this.a
 u=new B.n(w,new A.b3v(v,d),B.z(w).i("n<1>"))
-return u.gt(0)===1&&B.bb(v,0,B.d5(d,"count",x.S),B.z(v).c).aK(0,new A.b3w())?u.gT(0):null},
-$S:272}
+return u.gt(0)===1&&B.bb(v,0,B.d2(d,"count",x.S),B.z(v).c).aK(0,new A.b3w())?u.gT(0):null},
+$S:271}
 A.b3v.prototype={
 $1(d){return Math.abs(d.a)===this.a[this.b].d},
 $S:2}
@@ -22922,7 +22922,7 @@ $1(d){return Math.abs(d.a)===this.a.d},
 $S:2}
 A.b3t.prototype={
 $1(d){return A.dO(d,this.a)},
-$S:150}
+$S:154}
 A.b3g.prototype={
 $0(){var w=this,v=w.a,u=v.a,t=u.a===0
 if(t&&!v.b&&!v.d&&v.c.a===0)return!0
@@ -22947,14 +22947,14 @@ if(w){if(!v.f||u||!this.b.$0())return!1
 v.f=!0}else if(u)v.f=!0
 v.c.p(0,d,e)
 return!0},
-$S:171}
+$S:190}
 A.b3p.prototype={
 $1(d){var w,v
 if(d==="kategorie"||d==="ohne")return null
 w=this.a
 v=w.hy(d)
 return C.b.B(w.a,new A.b3q(v))?v:null},
-$S:75}
+$S:81}
 A.b3q.prototype={
 $1(d){return d.a===this.a&&!d.f},
 $S:6}
@@ -22967,13 +22967,13 @@ $S:458}
 A.b3l.prototype={
 $2(d,e){var w=e.c
 return d+w.gt(w)},
-$S:1249}
+$S:1248}
 A.b3m.prototype={
 $1(d){return!this.a.j(0,d)},
 $S:2}
 A.b3n.prototype={
 $2(d,e){return this.a.ag1(this.b,d,e)},
-$S:262}
+$S:260}
 A.aYu.prototype={
 $1(d){var w
 if(d.length>1){w=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+B.f4(d.toLowerCase())+"(?![a-z\xe4\xf6\xfc\xdf])",!0,!1)
@@ -22985,7 +22985,7 @@ $1(d){var w,v,u,t,s,r,q,p,o=d.c.toLowerCase()
 for(w=A.eh(this.a),v=w.length,u=o.length,t=this.b,s=B.z(t).i("n<1>"),r=0;r<w.length;w.length===v||(0,B.p)(w),++r){q=w[r]
 p=q.length
 if(p>=4&&u>=p+3&&C.c.ad(o,q)&&new B.n(t,new A.aYw(q),s).gt(0)===1)return q}return""},
-$S:276}
+$S:275}
 A.aYw.prototype={
 $1(d){return C.c.ad(d.c.toLowerCase(),this.a)},
 $S:2}
@@ -22994,7 +22994,7 @@ $1(d){return d.a===this.a.b},
 $S:6}
 A.aYt.prototype={
 $0(){return new B.I(this.a,C.j,B.aK([this.b],x.a))},
-$S:1250}
+$S:1249}
 A.aYs.prototype={
 $1(d){var w=!1
 if(d.length>3)if(!this.b.j(0,d))if(!$.dv().j(0,d))w=($.hT().ac(d)||C.b.B($.j8(),new A.aYq(d)))&&this.a.cZ(d)!=this.c.b
@@ -23057,7 +23057,7 @@ $1(d){var w=$.axY(),v=d.b[2]
 v.toString
 v=C.c.W(v)
 return w.b.test(v)},
-$S:58}
+$S:59}
 A.aWT.prototype={
 $1(d){return C.c.W(d).length!==0},
 $S:3}
@@ -23090,9 +23090,9 @@ $1(d){return A.vu(this.a,d)},
 $S:3}
 A.b17.prototype={
 $1(d){return C.b.gE(d.c.split(" "))},
-$S:276}
+$S:275}
 A.b14.prototype={
-$1(d){var w=d.b,v=this.a,u=w[1].toLowerCase()==="ersten"?B.bb(v,0,B.d5(2,"count",x.S),B.z(v).c).dA(0):C.b.dH(v,v.length-2)
+$1(d){var w=d.b,v=this.a,u=w[1].toLowerCase()==="ersten"?B.bb(v,0,B.d2(2,"count",x.S),B.z(v).c).dA(0):C.b.dH(v,v.length-2)
 v=this.b
 if(C.b.B(u,new A.b13(v))){w=w[0]
 w.toString}else w=B.e(v.$1(u[0]))+" und "+B.e(v.$1(u[1]))+" "
@@ -23112,7 +23112,7 @@ $1(d){return this.a.h3(d.toLowerCase(),this.b,!0).length===1},
 $S:3}
 A.b4x.prototype={
 $2(d,e){return C.b.B(this.a,new A.b4y(e,d))},
-$S:171}
+$S:190}
 A.b4y.prototype={
 $1(d){var w=d.c,v=!1
 if(w.length>1)if(w.toLowerCase()!==this.a.toLowerCase()){w=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+B.f4(w.toLowerCase())+"(?![a-z\xe4\xf6\xfc\xdf])",!0,!1)
@@ -23983,7 +23983,7 @@ $S:z+0}
 A.aZh.prototype={
 $1(d){var w=!1
 if(d.a===D.S)if(!d.ghP()){w=this.b
-w=B.bb(w,0,B.d5(this.a.c,"count",x.S),B.z(w).c).B(0,new A.aZ3(d))}return w},
+w=B.bb(w,0,B.d2(this.a.c,"count",x.S),B.z(w).c).B(0,new A.aZ3(d))}return w},
 $S:z+0}
 A.aZ3.prototype={
 $1(d){return d.a===D.S&&A.vu(d.gaS(),this.a.gaS())},
@@ -24014,16 +24014,16 @@ $1(d){return d.a===D.W},
 $S:z+0}
 A.aW7.prototype={
 $2(d,e){return new A.aW8(d,e)},
-$S:1251}
+$S:1250}
 A.aW8.prototype={
 $1(d){var w,v,u,t,s
 for(w=this.a,v=w.length,u=this.b,t=0;t<w.length;w.length===v||(0,B.p)(w),++t){s=w[t]
 u.$1(s)
 d.D(0,s)}},
-$S:1252}
+$S:1251}
 A.aVT.prototype={
 $1(d){return B.ar(C.c.a8(d,1),null)},
-$S:80}
+$S:77}
 A.aVU.prototype={
 $1(d){return d.e=!1},
 $S:9}
@@ -24098,7 +24098,7 @@ $1(d){return d.a===this.a.b},
 $S:6}
 A.b4b.prototype={
 $2(d,e){return C.b.B(this.a,new A.b4d(d,e))},
-$S:1254}
+$S:1253}
 A.b4d.prototype={
 $1(d){return C.b.B(this.a,new A.b4c(this.b,d))},
 $S:3}
@@ -24110,7 +24110,7 @@ $1(d){return this.a.$2(this.b.$1(d),new A.b41())},
 $S:2}
 A.b41.prototype={
 $2(d,e){return d===e},
-$S:171}
+$S:190}
 A.b47.prototype={
 $1(d){return this.a.$2(this.b.$1(d),A.dk1())},
 $S:2}
@@ -24214,7 +24214,7 @@ $1(d){return d.gaS()==="zwischen"},
 $S:z+0}
 A.aXe.prototype={
 $1(d){return d.b},
-$S:277}
+$S:276}
 A.aXf.prototype={
 $1(d){return d.a===D.b7},
 $S:z+0}
@@ -24232,10 +24232,10 @@ $1(d){return d.a===D.X},
 $S:z+0}
 A.aVj.prototype={
 $1(d){return!d.b},
-$S:277}
+$S:276}
 A.aVk.prototype={
 $1(d){return d.b},
-$S:277}
+$S:276}
 A.aXj.prototype={
 $1(d){return d.a===D.dm},
 $S:z+0}
@@ -24293,7 +24293,7 @@ return w},
 $S:6}
 A.aZU.prototype={
 $1(d){return C.b.B(this.a,d.gb5(d))},
-$S:1256}
+$S:1255}
 A.aZV.prototype={
 $1(d){var w=$.axX()
 if(w.b.test(d))w=d!=="zur\xfcckgegeben"||C.b.B(this.a,new A.aZT())
@@ -24378,7 +24378,7 @@ if(v!=null){v=this.b.h(0,v)
 v.toString
 v=e>v+0.01}else v=!0
 if(v)w.a=d},
-$S:1257}
+$S:1256}
 A.aVu.prototype={
 $2(d,e){var w=e.a,v=this.a
 if(w>v.b){v.b=w
@@ -24398,7 +24398,7 @@ if(t==null)t=0
 if(!f){u=u?null:v.b
 u=u===!0}else u=!0
 w.p(0,d,new A.wA(t+e,u))},
-$S:1258}
+$S:1257}
 A.aZv.prototype={
 $1(d){return A.aZZ(this.a,d)},
 $S:3}
@@ -24408,7 +24408,7 @@ return C.c.ad(d,"=")?w===C.c.a8(d,1):C.b.j(A.eh(w),d)},
 $S:3}
 A.aZx.prototype={
 $2(d,e){return this.a.$3(d,1-e*0.05,!1)},
-$S:253}
+$S:223}
 A.b0D.prototype={
 $1(d){var w,v=D.mJ.h(0,d)
 if(v==null)return!1
@@ -24448,13 +24448,13 @@ $2(d,e){var w,v=A.qz(d)
 if(v.length>=4&&!D.a1L.j(0,v))this.a.cI(v,new A.b4k(e))
 w=A.cYP(v)
 if(w!==v&&w.length>=6)this.a.cI(w,new A.b4l(e))},
-$S:1260}
+$S:1259}
 A.b4k.prototype={
 $0(){return this.a},
-$S:198}
+$S:193}
 A.b4l.prototype={
 $0(){return this.a},
-$S:198}
+$S:193}
 A.aY0.prototype={
 $1(d){return $.x5().ac(d)||$.hT().ac(d)},
 $S:3}
@@ -24491,7 +24491,7 @@ $1(d){return!d.a.j(0,this.a)},
 $S:z+2}
 A.aXc.prototype={
 $2(d,e){return C.e.bl(e.length,d.length)},
-$S:60}
+$S:61}
 A.aYh.prototype={
 $1(d){return d.length>=7},
 $S:3}
@@ -24554,10 +24554,10 @@ return B.C(d.toLowerCase(),w,"")},
 $S:24}
 A.b5n.prototype={
 $1(d){return d.b!==this.a.a},
-$S:105}
+$S:106}
 A.b5o.prototype={
 $1(d){return d.b!==this.a.b},
-$S:105}
+$S:106}
 A.b5u.prototype={
 $1(d){var w,v,u,t,s
 for(w=d.b7(0,this.b),w=new B.dL(w.a,w.b,w.c),v=this.a,u=x.F;w.k();){t=w.d
@@ -24566,7 +24566,7 @@ s.toString
 if(v.la(s).length!==0)continue
 if($.dv().j(0,s)||v.cZ(s)!=null)continue
 return"missing:"+A.ls(s)}return null},
-$S:1263}
+$S:1262}
 A.b5p.prototype={
 $1(d){return d.a===this.a.a},
 $S:12}
@@ -24604,15 +24604,15 @@ w.a=B.c([],x.s)},
 $S:1}
 A.c9V.prototype={
 $1(d){return x._.b(d)&&d.b},
-$S:370}
+$S:371}
 A.c9W.prototype={
 $1(d){return d.a==null},
-$S:1264}
+$S:1263}
 A.c9X.prototype={
 $2(d,e){var w=e.a
 w.toString
 return d+w},
-$S:1265}
+$S:1264}
 A.c9Y.prototype={
 $1(d){return!d.f&&d.b.toLowerCase()===this.a.toLowerCase()},
 $S:6}
@@ -24622,11 +24622,11 @@ $S:6}
 A.ca_.prototype={
 $1(d){var w=d.a
 return w[1]==null&&!w[2]},
-$S:99}
+$S:101}
 A.ca6.prototype={
 $1(d){var w=C.h.ao(this.a*d/100,2)
 return B.C(w,".",",")+" \u20ac "},
-$S:172}
+$S:189}
 A.ca3.prototype={
 $1(d){return"davon die H\xe4lfte "+B.e(d.b[1])+" und die andere H\xe4lfte "},
 $S:0}
@@ -24644,10 +24644,10 @@ return this.a.$1(B.ar(w,null)/100)},
 $S:0}
 A.ca1.prototype={
 $2(d,e){return d+(e==null?0:e)},
-$S:1267}
+$S:1266}
 A.ca2.prototype={
 $1(d){return d.a[0]==this.a.b},
-$S:99}
+$S:101}
 A.ca7.prototype={
 $1(d){var w=d.b
 return B.e(w[2])+" "+B.e(w[1])+", davon "},
@@ -24661,19 +24661,19 @@ return d+(w==null?0:w)},
 $S:465}
 A.caa.prototype={
 $1(d){return d.a[1]==null},
-$S:99}
+$S:101}
 A.cab.prototype={
 $1(d){return d.a[0]==null},
-$S:99}
+$S:101}
 A.cac.prototype={
 $1(d){return d.a[0]==null},
-$S:99}
+$S:101}
 A.cad.prototype={
 $1(d){return d.a[0]==this.a.b},
-$S:99}
+$S:101}
 A.cae.prototype={
 $2(d,e){return d.a=e},
-$S:1269}
+$S:1268}
 A.c9U.prototype={
 $1(d){var w,v,u
 if(d.f)return!1
@@ -24705,7 +24705,7 @@ $1(d){return d.a===D.W},
 $S:z+0}
 A.caj.prototype={
 $1(d){return d.a[0]!=null},
-$S:99}
+$S:101}
 A.cak.prototype={
 $1(d){var w=d.a,v=!0
 if(w!==D.W)if(w!==D.X){w=$.d63()
@@ -24716,7 +24716,7 @@ return w},
 $S:z+0}
 A.cal.prototype={
 $1(d){return d.a[0]==null},
-$S:99}
+$S:101}
 A.cam.prototype={
 $2(d,e){var w=e.a[1]
 return d+(w==null?0:w)},
@@ -24739,7 +24739,7 @@ $1(d){return d.f||d.b==null},
 $S:2}
 A.cnp.prototype={
 $1(d){return J.bK(d,new A.cnq()).cb(0,0,new A.cnr(),x.S)},
-$S:106}
+$S:110}
 A.cnq.prototype={
 $1(d){var w
 if(d.e)w=!(d.x!=null&&d.w!=null)
@@ -24748,12 +24748,12 @@ return w},
 $S:2}
 A.cnr.prototype={
 $2(d,e){return d+e.a},
-$S:34}
+$S:35}
 A.cnn.prototype={
 $1(d){var w=J.bK(d,new A.cno())
 w=B.x(w,w.$ti.i("w.E"))
 return w},
-$S:130}
+$S:119}
 A.cno.prototype={
 $1(d){return d.e},
 $S:2}
@@ -24815,7 +24815,7 @@ $1(d){var w,v,u,t,s
 for(w=d.length,v=this.a,u=this.b,t=0;t<w;++t){s=d[t]
 if(s!==v.a)u.a+=s
 v.a=s}},
-$S:19}
+$S:21}
 A.cuL.prototype={
 $1(d){var w=d.h(0,1)
 w.toString
@@ -24826,7 +24826,7 @@ $1(d){return C.c.bJ(this.a,"a")&&C.c.bJ(d,"er")?C.c.R(d,0,d.length-2)+"a":d},
 $S:24}
 A.cph.prototype={
 $2(d,e){if(!this.a.j(0,d))this.b.push(new B.d(d,e))},
-$S:280}
+$S:279}
 A.cpi.prototype={
 $1(d){return C.c.ad(d.b.toLowerCase(),this.a)},
 $S:12}
@@ -24837,7 +24837,7 @@ A.cvf.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.cvg.prototype={
 $1(d){var w=$.ayq()
 return w.b.test(d)||D.AN.j(0,d)||D.rh.j(0,d)||d==="lassen"},
@@ -24881,7 +24881,7 @@ $1(d){return!A.cHd(d)&&C.c.j(d.b.toLowerCase(),"konto")},
 $S:12}
 A.cPZ.prototype={
 $1(d){return B.b(d,!1,!1)},
-$S:185}
+$S:184}
 A.cPV.prototype={
 $1(d){var w=d.b,v=w[1],u=w[3]
 return B.e(v)+" "+B.e(u)+" und "+B.e(w[2])+" "+B.e(u)},
@@ -25382,7 +25382,7 @@ $S:0}
 A.csy.prototype={
 $2(d,e){var w=this.a,v=w.a
 return w.a=B.C(v,d,e)},
-$S:173}
+$S:183}
 A.cGT.prototype={
 $1(d){var w=C.e.a7(this.a,2),v=d.b
 return"davon "+C.e.a7(w,100)+","+C.c.bS(""+C.e.S(w,100),2,"0")+" "+B.e(v[1])+", Rest mit "+B.e(v[2])},
@@ -25437,7 +25437,7 @@ $1(d){var w,v=B.C(d,",","."),u=B.dj(B.C(v," ","."))
 if(u==null)return null
 w=C.h.a5(u*100)
 return w>this.a*9&&!C.c.j(d,B.b("[., ]",!0,!1))?C.e.a7(w,100):w},
-$S:274}
+$S:273}
 A.cAZ.prototype={
 $1(d){return"war bar"},
 $S:0}
@@ -25803,7 +25803,7 @@ u.toString}return u},
 $S:0}
 A.cTs.prototype={
 $1(d){return C.h.a5(B.cF(B.C(d,",","."))*100)},
-$S:80}
+$S:77}
 A.cTp.prototype={
 $1(d){var w=d.b[0]
 w.toString
@@ -25878,7 +25878,7 @@ return r},
 $S:470}
 A.csC.prototype={
 $2(d,e){return e.length-d.length},
-$S:60}
+$S:61}
 A.cr7.prototype={
 $1(d){return d.toLowerCase()===this.a.a},
 $S:3}
@@ -25902,28 +25902,28 @@ break
 default:w=C.br
 break}if(w===C.e7&&C.e.S(v,7)===0)return new B.d(C.aO,C.e.a7(v,7))
 return new B.d(w,v)},
-$S:101}
+$S:98}
 A.csr.prototype={
 $1(d){return E.l3},
-$S:101}
+$S:98}
 A.css.prototype={
 $1(d){return E.l4},
-$S:101}
+$S:98}
 A.cst.prototype={
 $1(d){return E.l2},
-$S:101}
+$S:98}
 A.csu.prototype={
 $1(d){return E.fb},
-$S:101}
+$S:98}
 A.csv.prototype={
 $1(d){return E.l1},
-$S:101}
+$S:98}
 A.csw.prototype={
 $1(d){return E.l5},
-$S:101}
+$S:98}
 A.csx.prototype={
 $1(d){return E.l0},
-$S:101}
+$S:98}
 A.cp8.prototype={
 $1(d){return B.e(d.h(0,0))+" jeden Monat"},
 $S:0}
@@ -25981,14 +25981,14 @@ return w},
 $S:0}
 A.cPa.prototype={
 $1(d){return d.a},
-$S:1276}
+$S:1275}
 A.cPb.prototype={
 $1(d){var w=this.a
 return w.gbm()<=d.a||w.b.index>=d.b},
 $S:472}
 A.cPc.prototype={
 $2(d,e){return C.e.bl(d.a,e.a)},
-$S:1278}
+$S:1277}
 A.cGU.prototype={
 $1(d){var w,v=this.a,u=d.q(v.a)
 if(u==null)return null
@@ -25996,7 +25996,7 @@ w=u.b.index
 if(w<v.b)v.b=w
 v.a=C.c.de(v.a,w,u.gbm(),C.c.aZ(" ",u.gbm()-w))
 return u},
-$S:1279}
+$S:1278}
 A.czN.prototype={
 $1(d){return"ich "+d.b[1].toLowerCase()+" "},
 $S:0}
@@ -26007,26 +26007,26 @@ return w},
 $S:0}
 A.cU8.prototype={
 $1(d){return C.b.bt(C.mp,d.toLowerCase())+1},
-$S:129}
+$S:122}
 A.cPu.prototype={
 $1(d){var w,v,u,t,s=B.c([],x.s)
 for(w=$.dZa().b7(0,d.toLowerCase()),w=new B.dL(w.a,w.b,w.c),v=x.F;w.k();){u=w.d
 t=(u==null?v.a(u):u).b[0]
 t.toString
 s.push(t)}return s},
-$S:264}
+$S:251}
 A.cPv.prototype={
 $1(d){return C.b.B(d,new A.cPw())},
-$S:1280}
+$S:1279}
 A.cPw.prototype={
 $1(d){return d[0]==="N"},
 $S:3}
 A.cPx.prototype={
 $2(d,e){return e[0]==="N"?e:d},
-$S:120}
+$S:130}
 A.coT.prototype={
 $1(d){return B.b("^\\W*(?:"+d+")",!1,!1)},
-$S:185}
+$S:184}
 A.coU.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" auf "+B.e(w[2])+" aufgerundet"},
@@ -26145,7 +26145,7 @@ $S:0}
 A.cTk.prototype={
 $1(d){var w=B.b("[^\\d.,]",!0,!1)
 return A.kf(B.C(d,w,""))},
-$S:80}
+$S:77}
 A.cSN.prototype={
 $1(d){var w=d.b
 return B.e(w[3])+" "+B.e(w[2])},
@@ -26290,12 +26290,12 @@ t.toString}return t},
 $S:0}
 A.cvr.prototype={
 $1(d){return d.gbm()>=C.c.oT(this.a).length-1},
-$S:58}
+$S:59}
 A.cIV.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return C.b.j(A.awZ(w),this.a)},
-$S:58}
+$S:59}
 A.cIW.prototype={
 $1(d){var w=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+d+"(?![a-z\xe4\xf6\xfc\xdf])",!1,!1)
 return w.b.test(this.a)},
@@ -26306,13 +26306,13 @@ return!A.egI(C.c.R(w,0,d),C.c.a8(w,d))},
 $S:20}
 A.cmt.prototype={
 $1(d){return B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|quatsch|stopp|halt|falsch|sorry|moment|warte|und|aber|ja|oh|ups)[\\s,.]+)*(?:"+d+")\\W*$",!1,!1).q(this.a)},
-$S:271}
+$S:270}
 A.cmr.prototype={
 $1(d){return!C.b.B(this.a,new A.cms(d))&&!D.fH.j(0,d.toLowerCase())&&this.b.$1(d)!=null},
 $S:3}
 A.cms.prototype={
 $1(d){return d.c.toLowerCase()===this.a.toLowerCase()},
-$S:64}
+$S:62}
 A.cMc.prototype={
 $2(d,e){var w,v,u=this.a
 if(u.a!=null)return
@@ -26322,7 +26322,7 @@ v=e.$1(w)
 if(v==null||v<0||v>=this.c)return
 u.a=w
 u.b=v},
-$S:1281}
+$S:1280}
 A.cM3.prototype={
 $1(d){var w=d.b,v=w[2].toLowerCase(),u=this.a,t=C.b.dj(u,new A.cM1(v))
 if(t<0)t=C.b.dj(u,new A.cM2(this.b.$1(v)))
@@ -26332,11 +26332,11 @@ w=u}return w},
 $S:473}
 A.cM1.prototype={
 $1(d){return C.b.j(B.c(d.c.toLowerCase().split(" "),x.s),this.a)},
-$S:64}
+$S:62}
 A.cM2.prototype={
 $1(d){var w=this.a
 return w!=null&&d.b===w},
-$S:64}
+$S:62}
 A.cM4.prototype={
 $1(d){return this.a-3},
 $S:94}
@@ -26357,7 +26357,7 @@ A.cM9.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.cMa.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -26368,7 +26368,7 @@ A.cAX.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.cF5.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -26381,34 +26381,34 @@ return d!==w&&A.mC(w,d,4)},
 $S:20}
 A.cmD.prototype={
 $1(d){return d!=null&&C.b.B(this.a,new A.cmE(d))},
-$S:88}
+$S:86}
 A.cmE.prototype={
 $1(d){return d.c.toLowerCase()===this.a.toLowerCase()},
-$S:64}
+$S:62}
 A.cmC.prototype={
 $1(d){return B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|quatsch|stopp|halt|falsch|sorry|moment|warte|und|aber|ja|oh|ups|achso|achja)[\\s,.]+)*(?:"+d+")\\W*$",!1,!1).q(this.a)},
-$S:271}
+$S:270}
 A.cmy.prototype={
 $1(d){var w,v,u,t,s,r=B.c([],x.s)
 for(w=this.a,v=w.length,u=0;u<w.length;w.length===v||(0,B.p)(w),++u){t=w[u]
 s=d.$1(t)
 r.push(t.c+" waren "+(""+C.e.a7(s,100)+","+C.c.bS(C.e.n(C.e.S(s,100)),2,"0")))}return C.b.aa(r," und ")},
-$S:1283}
+$S:1282}
 A.cmz.prototype={
 $1(d){return Math.abs(d.a)*2},
 $S:474}
 A.cmA.prototype={
 $2(d,e){return d+Math.abs(e.a)},
-$S:1285}
+$S:1284}
 A.cmB.prototype={
 $2(d,e){return Math.abs(e.a)>Math.abs(d.a)?e:d},
-$S:284}
+$S:283}
 A.cug.prototype={
 $1(d){return B.b("^\\W*(?:(?:oh|ach|ah|moment|warte|mal|halt|ups|nee|nein|und|so|hm|sorry|mist|also|aber|ja)[\\s,.]+)*(?:bitte\\s+)?(?:"+d+")\\W*$",!1,!1)},
-$S:185}
+$S:184}
 A.cuc.prototype={
 $1(d){return d.c.toLowerCase()===this.a},
-$S:64}
+$S:62}
 A.cud.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" durch "+B.e(w[2])},
@@ -26427,7 +26427,7 @@ $1(d){return"nee "+B.e(d.b[1])+" waren "},
 $S:0}
 A.cJx.prototype={
 $1(d){return d.c.length!==0},
-$S:64}
+$S:62}
 A.cJE.prototype={
 $1(d){var w=d.b
 switch(this.a.length){case 2:w=B.e(w[1])+"das erste"
@@ -26452,22 +26452,22 @@ w.toString}return w},
 $S:0}
 A.cJu.prototype={
 $1(d){return d.c.toLowerCase()===this.a.b[1].toLowerCase()},
-$S:64}
+$S:62}
 A.cJI.prototype={
 $1(d){return d.c.toLowerCase()===this.a.b[1].toLowerCase()},
-$S:64}
+$S:62}
 A.cJJ.prototype={
 $1(d){return d.length!==0},
 $S:3}
 A.cJN.prototype={
 $2(d,e){return"statt "+A.la(d)+" bitte "+A.la(e)},
-$S:1287}
+$S:1286}
 A.cJK.prototype={
 $1(d){var w=Math.abs(d.a),v=this.a
 if(w!==A.kf(v))w=v.length>2&&!C.c.j(v,B.b("[.,]",!0,!1))&&w===B.ar(v,null)
 else w=!0
 return w},
-$S:64}
+$S:62}
 A.cJO.prototype={
 $1(d){var w=this.a&&A.mC(Math.abs(d.a),B.ar(this.b,null),2),v=this.b
 return w?B.ar(v,null):A.kf(v)},
@@ -26477,32 +26477,32 @@ $1(d){var w,v=Math.abs(d.a),u=this.a.$1(d)
 if(v===0||u===0)w=99
 else w=v>u?v/u:u/v
 return w},
-$S:1288}
+$S:1287}
 A.cJL.prototype={
 $2(d,e){var w=this.a
 return w.$1(e)<=w.$1(d)?e:d},
-$S:284}
+$S:283}
 A.cJy.prototype={
 $1(d){return d.c.toLowerCase()===this.a},
-$S:64}
+$S:62}
 A.cJz.prototype={
 $1(d){return d.c.toLowerCase()===this.a.toLowerCase()},
-$S:64}
+$S:62}
 A.cJA.prototype={
 $1(d){var w=d.b[1]
 return B.e(C.c.ad(w.toLowerCase(),"ein")?"das":w)+" vorletzte"},
 $S:0}
 A.cJB.prototype={
 $1(d){return C.c.j(d.c.toLowerCase(),this.a)},
-$S:64}
+$S:62}
 A.cJC.prototype={
 $1(d){var w=this.b?1.6:1.2
 return A.mC(Math.abs(d.a),this.a,w)},
-$S:64}
+$S:62}
 A.cJD.prototype={
 $2(d,e){var w=this.a
 return Math.abs(Math.abs(d.a)-w)<=Math.abs(Math.abs(e.a)-w)?d:e},
-$S:284}
+$S:283}
 A.cJP.prototype={
 $1(d){return"ab "+B.e(d.b[1])},
 $S:0}
@@ -26997,7 +26997,7 @@ for(w=this.a,v=[B.M(w),B.M(w)-1],u=v.length,t=w.a,w=w.b,s=0;s<u;++s){r=d.$1(v[s]
 q=r.a
 p=C.e.a7(w-r.b+1000*(t-q),36e8)/24
 if(p>=0&&p<60)return"am "+B.ac(r)+"."+B.V(r)+"."}return null},
-$S:1290}
+$S:1289}
 A.cFc.prototype={
 $1(d){var w=this.a,v=B.ac(B.al(B.M(w),B.V(w),0,0,0,0,0)),u=B.ac(w)<v?B.ac(w):v
 return"am "+u+"."+B.V(B.al(B.M(w),B.V(w)-1,1,0,0,0,0))+"."},
@@ -27018,7 +27018,7 @@ case"ende":v=B.al(d,w+1,0,0,0,0,0)
 break
 default:v=B.al(d,w,1,0,0,0,0)
 break}return v},
-$S:132}
+$S:125}
 A.cFe.prototype={
 $1(d){var w=this.a.$1(new A.cF9(this.b,d))
 if(w==null){w=d.b[0]
@@ -27028,7 +27028,7 @@ A.cF9.prototype={
 $1(d){var w=D.dHW.h(0,this.b.b[1].toLowerCase())
 w.toString
 return this.a.$2(d,w)},
-$S:132}
+$S:125}
 A.cFf.prototype={
 $1(d){var w,v,u,t={},s=d.b,r=s[1].toLowerCase()
 t.a=t.b=null
@@ -27053,7 +27053,7 @@ $S:0}
 A.cF8.prototype={
 $1(d){var w=this.a
 return B.al(d,w.b,w.a,0,0,0,0)},
-$S:132}
+$S:125}
 A.cFg.prototype={
 $1(d){var w,v=d.b[1].toLowerCase()
 A:{if("zwei"===v||"2"===v){w="vor 14 Tagen"
@@ -27065,7 +27065,7 @@ A.cni.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.cv1.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" "+B.e(w[2])},
@@ -27810,7 +27810,7 @@ if(!t.b.j(0,w)){v=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+B.f4(w)+"(?![a-z\xe4\xf6\xfc\
 u=C.c.R(t.a,0,e)
 v=v.b.test(u)}else v=!0
 return v},
-$S:295}
+$S:310}
 A.cBL.prototype={
 $1(d){return B.e(d.h(0,1))+" es"},
 $S:0}
@@ -27894,7 +27894,7 @@ $1(d){var w,v=B.b("[^\\d.,]",!0,!1),u=B.C(d,v,"")
 v=!1
 if(u===C.c.W(d)){w=B.b("^\\d{3,4}$",!0,!1)
 if(w.b.test(u))v=u.length===4||C.e.S(B.ar(u,null),10)!==0}return v?B.ar(u,null):A.rk(u)},
-$S:80}
+$S:77}
 A.coL.prototype={
 $1(d){var w,v,u,t=d.b,s=t[1]
 s.toString
@@ -28033,7 +28033,7 @@ A.csF.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.csG.prototype={
 $1(d){return C.c.j(d,",")},
 $S:3}
@@ -28052,7 +28052,7 @@ for(p=C.c.W(C.c.a8(s,r+1)).split(" "),o=p.length,n=0;n<o;++n)m.cI(p[n],new A.cTA
 $S:461}
 A.cTA.prototype={
 $0(){return this.a},
-$S:198}
+$S:193}
 A.cP4.prototype={
 $1(d){return!(d.a===D.S&&D.eJu.j(0,d.gaS()))},
 $S:z+0}
@@ -28068,13 +28068,13 @@ m.p(0,o,n)
 o=n}else o=n
 J.dG(o,new B.d(p,s))}}for(w=new B.e9(m,m.r,m.e);w.k();)J.a3v(w.d,new A.csI())
 return m},
-$S:1291}
+$S:1290}
 A.csI.prototype={
 $2(d,e){return C.e.bl(J.aE(e.a),J.aE(d.a))},
-$S:1292}
+$S:1291}
 A.csh.prototype={
 $1(d){return B.b("(?<![a-z\xe4\xf6\xfc\xdf0-9.,])(?:"+d+")",!1,!1)},
-$S:185}
+$S:184}
 A.cAR.prototype={
 $1(d){return B.e(d.h(0,0))+", "},
 $S:0}
@@ -28088,7 +28088,7 @@ A.cAT.prototype={
 $1(d){var w=this.a.h(0,d)
 w.toString
 return B.cF(B.C(w,",","."))},
-$S:93}
+$S:89}
 A.cTF.prototype={
 $1(d){return B.e(d.h(0,1))+" mal "+B.e(d.h(0,2))+" Euro "},
 $S:0}
@@ -28183,7 +28183,7 @@ A.cTU.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:84}
+$S:83}
 A.cTV.prototype={
 $1(d){return this.a.$1(d)&&!D.eLu.j(0,d.toLowerCase())},
 $S:3}
@@ -28357,7 +28357,7 @@ v=d.b[0]
 v.toString
 v=this.b.$1(v)
 return v/(w?100:1)},
-$S:1293}
+$S:1292}
 A.cuF.prototype={
 $1(d){return B.e(d.h(0,1))+", "+B.e(d.h(0,3))+" \u20ac pro "+B.e(d.h(0,2))},
 $S:0}
@@ -28387,7 +28387,7 @@ return B.e(v)+B.e(u)+B.e(w[3])+" pro "+B.e(u)},
 $S:0}
 A.cAP.prototype={
 $1(d){return C.h.a5(B.cF(B.C(d,",","."))*100)},
-$S:80}
+$S:77}
 A.cAQ.prototype={
 $2(d,e){return d+e},
 $S:23}
@@ -28610,7 +28610,7 @@ A.cyN.prototype={
 $1(d){var w=this.a.h(0,d)
 w.toString
 return B.cF(B.C(w,",","."))},
-$S:93}
+$S:89}
 A.cpU.prototype={
 $1(d){return d.a.j(0,this.a)},
 $S:z+2}
@@ -28685,7 +28685,7 @@ $1(d){return B.e(d.h(0,1))+","+B.e(d.h(0,2))},
 $S:0}
 A.cn7.prototype={
 $1(d){return D.zG.h(0,d.h(0,2).toLowerCase()).a===this.a.a},
-$S:1294}
+$S:1293}
 A.cA7.prototype={
 $1(d){return d!==""},
 $S:3};(function installTearOffs(){var w=a._static_1,v=a._static_2,u=a._instance_1u
@@ -30836,12 +30836,12 @@ w($,"etp","doi",()=>B.b("(als\\s+geschenk)\\s+f\xfcr\\s+(?:(?:meine?n?|die|den|d
 w($,"erX","dnd",()=>B.b("\\s+und\\s+zwar\\s+(?=\\S)",!1,!1))
 w($,"euF","dpk",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:nummer|buchung|eintrag|zeile|position|posten)\\s+(eins|zwei|drei|1|2|3)(?![\\d.,a-z\xe4\xf6\xfc\xdf]|\\s*(?:\u20ac|euro))",!1,!1))
 w($,"euv","dpb",()=>B.b("^(.*\\d.*\\s(?:be|ge)zahlt|.*\\d.*\\sgekostet)[\\s,]+(?:und\\s+)?nicht\\s+\\d+(?:[.,]\\d+)?(?:\\s*\u20ac|\\s+euro)?\\W*$",!1,!1))
-w($,"erR","dn7",()=>A.aM("([^\\d]+?)\\s+(?:streichen|l\xf6schen|weg|raus)\\s+und\\s+([^\\d]+?)\\s+(?:auch|ebenfalls)"))
+w($,"erR","dn7",()=>A.aN("([^\\d]+?)\\s+(?:streichen|l\xf6schen|weg|raus)\\s+und\\s+([^\\d]+?)\\s+(?:auch|ebenfalls)"))
 w($,"eus","dp9",()=>B.b("^(.*(?:tag|woch|gestern|samstag|sonnabend).*?)[\\s,]+(?:und\\s+)?nicht\\s+(?:heute|gestern)\\W*$",!1,!1))
 w($,"ewS","dr9",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:erh\xf6h\\w*|drauf\\w*|dazurechn\\w*|dazuz\xe4hl\\w*|(?:rechne?|z\xe4hle?|leg|pack)\\s.*\\s(?:dazu|drauf)|addier\\w*|aufschlag\\w*|zu\\s+wenig|mehr)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"esT","dnV",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:zieh\\w*\\s.*\\sab|abzieh\\w*|abgezogen|verringer\\w*|reduzier\\w*|senk\\w*|k\xfcrz\\w*|runter|zu\\s+viel|weniger|dazugegeben|zugeschossen)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"erE","d3n",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:noch|nochmal|auch|dazu|au\xdferdem|zus\xe4tzlich|plus|wieder|zweite[rsn]?|anderer?|andere[ns]?|weitere[rsn]?|sp\xe4ter|danach|vorher|dann|dabei|davon|pfand|(?<!(?:mit|ohne)\\s)trinkgeld)(?![a-z\xe4\xf6\xfc\xdf])|^\\W*und\\s",!1,!1))
-w($,"esQ","dnS",()=>A.aM("(?:[a-z\xe4\xf6\xfc\xdf&-]+\\s+){0,4}(?:nicht|nichts)\\s+(?:wieder\\s+)?(?:l\xf6schen|streichen|entfernen|rausnehmen|vergessen|\xe4ndern|anfassen)"))
+w($,"esQ","dnS",()=>A.aN("(?:[a-z\xe4\xf6\xfc\xdf&-]+\\s+){0,4}(?:nicht|nichts)\\s+(?:wieder\\s+)?(?:l\xf6schen|streichen|entfernen|rausnehmen|vergessen|\xe4ndern|anfassen)"))
 w($,"etV","d3E",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:behalte?n?|bleibt|bleiben|stehen\\s+lassen|nicht\\s+(?:weg|l\xf6schen|streichen|raus)|statt|sondern|au\xdfer|ausser|bis\\s+auf|nur|kategorie|nochmal|geschenk)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"esU","d3u",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:versehen|versehentlich|irrtum|irrt\xfcmlich|storn\\w*|gratis|umsonst|kostenlos|geschenkt\\s+bekommen|spendiert|eingeladen|einladung|aufs\\s+haus|zur\xfcck(?:gegeben|gebracht|geschickt)|retour\\w*|(?:z\xe4hl\\w*|rechne?)\\s.*nicht|z\xe4hlt\\s+nicht|ignorier\\w*|nicht\\s+(?:auf(?:schreiben|schreibst)|eintragen|gekauft|genommen|mitgenommen|bezahlt|gebraucht|dabei|mitz\xe4hlen|mitrechnen|ber\xfccksichtigen|gewollt|passiert|gegeben|ich|von\\s+mir)|doppelt\\s+(?:drin|eingetragen|gebucht|erfasst)|zu\\s+viel\\s+(?:drin|eingetragen)|(?:gab|gabs)\\s+(?:es\\s+)?(?:doch\\s+|gar\\s+|ja\\s+)*nicht|nie\\s+(?:gekauft|gehabt|da)|kann(?:st\\s+du)?\\s.*(?:weg|vergessen|streichen|l\xf6schen|rauswerfen|rausschmei\xdfen)|schmei\xdf\\w*|wirf\\w*|hau\\w*\\s.*\\s(?:raus|weg)|tilg\\w*|entfall\\w*|entf\xe4llt|f\xe4llt\\s+weg|ausgefallen|abgesagt|nimm\\s.*\\srunter)(?![a-z\xe4\xf6\xfc\xdf])|(?<![a-z\xe4\xf6\xfc\xdf])(?:schon|bereits)\\s+(?:eingetragen|gebucht|drin|erfasst|notiert|aufgeschrieben|eingegeben)|^\\W*(?:doch\\s+)?kein(?:e|en)?\\s+[a-z\xe4\xf6\xfc\xdf-]+\\W*$",!1,!1))
 w($,"ew0","d3O",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:behalt\\w*|bleib\\w*|stattdessen|daf\xfcr|nicht|kein|keine|keinen|au\xdfer|ausser|bis\\s+auf|statt|anstatt|sondern|nur|noch|nochmal|dazu|au\xdferdem|und\\s+zwar|neue[rsn]?|eigene[rsn]?|notiz|notiere?|schreibe?|hei\xdft|umbenennen|davon|wieder|ersetz\\w*|durch|gegen|vertauscht?|tausch\\w*|umgekehrt|stimm\\w*|passt|passen|richtig|rechne?|ohne|anlegen|erstell\\w*|lege?|(?:eine|die)\\s+kategorie\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+(?:anlegen|erstellen)|(?:eine|ne)\\s+kategorie)(?![a-z\xe4\xf6\xfc\xdf])|\\?",!1,!1))
@@ -30851,8 +30851,8 @@ w($,"esW","dnX",()=>B.b("^\\W*(?:(?:bitte|doch)\\s+)*(?:(?:l\xf6sch\\w*|streich\
 w($,"evO","dqh",()=>B.b("(?:auch\\s+)?(?:in|zu)\\s+(?:die|der|dieselbe|derselben)\\s*(?:gleiche[n]?|selbe[n]?)?\\s*kategorie(?:\\s+wie\\s+(?:(?:der|die|das|den|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+))?(?=\\W*$)",!1,!1))
 w($,"esX","dnY",()=>B.b("(?<=\\S)[\\s,]+(?:mann|man|alter|digga|digger|bro|ey|junge|kollege|mensch|verdammt|du|gell|ne|oder|wei\xdft\\s+du)\\W*$",!1,!1))
 w($,"ex8","drm",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])((?:minus|plus)\\s+)([a-z\xe4\xf6\xfc\xdf]+)(?:\\s+euro)?(?=\\W*$)",!1,!1))
-w($,"esi","dnv",()=>A.aM("(?:(?:nenn|nenne|benenn|benenne)\\s+(?:bitte\\s+)?die\\s+(?:neue\\s+)?kategorie\\s+(?:(?:bitte|lieber|doch|besser|um\\s+in|in)\\s+)*|die\\s+(?:neue\\s+)?kategorie\\s+(?:soll|sollte|muss)\\s+(?:(?:bitte|lieber|doch|besser|eigentlich)\\s+)*|die\\s+(?:neue\\s+)?kategorie\\s+(?:hei\xdft|lieber|bitte)\\s+(?:(?:lieber|doch|eigentlich)\\s+)*|(?:benenn|benenne)\\s+die\\s+(?:neue\\s+)?kategorie\\s+um\\s+in\\s+)([a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+(?!hei\xdfen|nennen|um)[a-z\xe4\xf6\xfc\xdf&-]+)?)(?:\\s+(?:hei\xdfen|nennen|um|umbenennen))?"))
-w($,"eum","dp3",()=>A.aM("(?:(?:ach|nee|nein|doch|bitte|also)[\\s,]+)*keine\\s+neue\\s+kategorie[\\s,]+(?:(?:sondern|pack|packe|tu|nimm|mach|setz|leg|es|das|lieber|einfach|bitte|zu|in|unter|dann|bei)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf&-]+)?)"))
+w($,"esi","dnv",()=>A.aN("(?:(?:nenn|nenne|benenn|benenne)\\s+(?:bitte\\s+)?die\\s+(?:neue\\s+)?kategorie\\s+(?:(?:bitte|lieber|doch|besser|um\\s+in|in)\\s+)*|die\\s+(?:neue\\s+)?kategorie\\s+(?:soll|sollte|muss)\\s+(?:(?:bitte|lieber|doch|besser|eigentlich)\\s+)*|die\\s+(?:neue\\s+)?kategorie\\s+(?:hei\xdft|lieber|bitte)\\s+(?:(?:lieber|doch|eigentlich)\\s+)*|(?:benenn|benenne)\\s+die\\s+(?:neue\\s+)?kategorie\\s+um\\s+in\\s+)([a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+(?!hei\xdfen|nennen|um)[a-z\xe4\xf6\xfc\xdf&-]+)?)(?:\\s+(?:hei\xdfen|nennen|um|umbenennen))?"))
+w($,"eum","dp3",()=>A.aN("(?:(?:ach|nee|nein|doch|bitte|also)[\\s,]+)*keine\\s+neue\\s+kategorie[\\s,]+(?:(?:sondern|pack|packe|tu|nimm|mach|setz|leg|es|das|lieber|einfach|bitte|zu|in|unter|dann|bei)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf&-]+)?)"))
 w($,"esg","dnt",()=>B.b("^\\W*(?:bitte\\s+)?(?:au\xdfer|ausser|bis\\s+auf)\\s+(\\D+?)[\\s,]+(?:bitte\\s+)?alles?\\s+(\\S.*?)\\W*$",!1,!1))
 w($,"eww","dqS",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(zwei|drei|vier|[2-4])\\s+(letzten|ersten)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"ev0","dpB",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(die\\s+(?:anderen|\xfcbrigen|restlichen)\\s+(?:waren|sind))\\s+alle\\s+",!1,!1))
@@ -30860,23 +30860,23 @@ w($,"ev1","dpC",()=>B.b("^\\W*die\\s+(?:anderen|\xfcbrigen|restlichen)\\s+(?:(?:
 w($,"esV","dnW",()=>B.b("^\\W*(?:bitte\\s+)?l\xf6sch\\w*\\s+([^\\d,]+?)[\\s,]+(?:und\\s+|aber\\s+)?nicht\\s+(?:(?:den|die|das)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+\\W*$",!1,!1))
 w($,"ewX","drb",()=>B.b("^\\W*ich\\s+(?:wollte|will|m\xf6chte)\\s+(?:eigentlich\\s+|doch\\s+)?nur\\s+(\\D+?)\\s+(?:buchen|eintragen|haben|behalten|speichern)\\W*$",!1,!1))
 w($,"evW","dqp",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf\\d])(einen?|zwei|drei|vier|f\xfcnf|sechs|\\d)\\s+tage?\\s+(fr\xfcher|vorher|davor|eher|sp\xe4ter|danach)(?:\\s+(?:gewesen|bitte|buchen|legen|setzen))*\\W*$",!1,!1))
-w($,"erJ","dn_",()=>A.aM("(alles?\\s+(?:(?:war|waren|ist|auf|mit|per|von|in|am|bitte)\\s+)*(?:bar|bargeld|paypal|konto|karte|heute|gestern|vorgestern|[a-z\xe4\xf6\xfc]+tag|mittwoch)(?:\\s+(?:bezahlt|gezahlt))?)[\\s,]+(?:nur|aber|blo\xdf|au\xdfer)\\s+(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+((?:(?:war|waren|ist|auf|mit|per|von|in|am|bitte)\\s+)*(?:bar|bargeld|paypal|konto|karte|heute|gestern|vorgestern|[a-z\xe4\xf6\xfc]+tag|mittwoch)(?:\\s+(?:bezahlt|gezahlt))?)"))
+w($,"erJ","dn_",()=>A.aN("(alles?\\s+(?:(?:war|waren|ist|auf|mit|per|von|in|am|bitte)\\s+)*(?:bar|bargeld|paypal|konto|karte|heute|gestern|vorgestern|[a-z\xe4\xf6\xfc]+tag|mittwoch)(?:\\s+(?:bezahlt|gezahlt))?)[\\s,]+(?:nur|aber|blo\xdf|au\xdfer)\\s+(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+((?:(?:war|waren|ist|auf|mit|per|von|in|am|bitte)\\s+)*(?:bar|bargeld|paypal|konto|karte|heute|gestern|vorgestern|[a-z\xe4\xf6\xfc]+tag|mittwoch)(?:\\s+(?:bezahlt|gezahlt))?)"))
 w($,"erQ","dn6",()=>B.b("^\\s*(?:also\\s+)?([Aa]lles?\\s+(?:war\\s+|ist\\s+|bitte\\s+)*(?:bar|(?:in|mit|per|von)\\s+[A-Za-z\xe4\xf6\xfc\xc4\xd6\xdc\xdf]+|(?:am\\s+)?(?:gestern|vorgestern|heute|[A-Za-z]+tag|Mittwoch))(?:\\s+bezahlt)?)[\\s,]+(?=(?:(?:und|der|die|das)\\s+)*(?!(?:be|ge)zahlt|au\xdfer|ausser|nur|aber|blo\xdf|bis|ohne|und|ist|war)[a-z\xe4\xf6\xfc\xdf-]{3,}\\s+(?:war|waren|auf|weg|raus|l\xf6schen|\\d))",!1,!1))
 w($,"erK","dn0",()=>B.b("^\\W*(?:und\\s+|bitte\\s+|das\\s+)*alles?\\s.*(?<![a-z\xe4\xf6\xfc\xdf])(?:au\xdfer|ausser|bis\\s+auf|nur|aber|ohne)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"esh","dnu",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:au\xdfer|ausser|bis\\s+auf|(?:nur|aber|blo\xdf)(?:\\s+nicht|(?=\\s.*\\snicht\\W*$))|ohne)\\s+",!1,!1))
 w($,"esO","dnQ",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:weg|raus|l\xf6sch\\w*|streich\\w*|entfern\\w*|verwerf\\w*|behalten|vergiss)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"evr","dpY",()=>B.b("^(?:die|der|das|den|dem|mit)$",!0,!1))
 w($,"euE","d3I",()=>B.b("^(erst|zweit|dritt|viert|vorletzt|letzt)(?:e|er|es|en|em)$",!0,!1))
-w($,"erL","dn1",()=>A.aM("(?:das\\s+)?alles?\\s+(?:(?:bitte|kommt|geh\xf6rt|soll|packen|pack)\\s+)*(?:in|zu)\\s+(?:(?:eine|die|der)\\s+)?neue\\s+kategorie\\s+(?:namens\\s+)?([a-z\xe4\xf6\xfc\xdf-]{2,}(?:\\s+(?:und\\s+)?[A-Z\xc4\xd6\xdc][A-Za-z\xe4\xf6\xfc\xdf-]+)?)(?:\\s+(?:packen|rein|anlegen|tun))?"))
-w($,"ewA","dqW",()=>A.aM("(?:mach\\w*\\s+|nimm\\s+)?(?:(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war\\s+|waren\\s+|bitte\\s+)?(drei|vier|f\xfcnf)\\s?mal|(drei|vier|f\xfcnf)\\s?mal\\s+(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+))"))
-w($,"es9","dnn",()=>A.aM("(?:(?:l\xf6sche?|streiche?|entferne?)\\s+)?alles\\s+(vor|nach|hinter)\\s+(?:dem|der|den)?\\s*([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:l\xf6schen|weg|raus))?"))
-w($,"evC","dq7",()=>A.aM("(?:benenn\\w*\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:umbenennen|um)\\s+(?:in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf&-]+){1,3})"))
-w($,"ewQ","d3U",()=>A.aM("(?:(?:fass|fasse|leg|lege|pack|packe|mach|mache|rechne?)\\s+)?(?:bitte\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:und|mit)\\s+(?:(?:der|den|die|das|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:zusammen(?:legen|fassen|rechnen|packen|f\xfchren|z\xe4hlen)?|vereinen|verbinden|(?:zu|in)\\s+eine[mnr]?\\s+(?:eintrag|buchung|posten)(?:\\s+machen)?)"))
-w($,"ewR","dr8",()=>A.aM("(?:(?:rechne?|pack|packe|leg|lege|schlag|schieb|schiebe|tu|tue|f\xfcge?)\\s+)?(?:bitte\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:zu|zum|zur|auf|mit\\s+(?:zu|in))\\s+(?:(?:dem|der|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:dazu|drauf|mit\\s+rein|hinzu)(?:rechnen|packen|legen|z\xe4hlen|f\xfcgen|schlagen)?"))
-w($,"etH","dov",()=>A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ist|sind|war|waren)\\s+(?:(?:schon|bereits|ja)\\s+)*(?:in\\s+den\\s+\\d+(?:[.,]\\d{1,2})?(?:\\s*\u20ac|\\s+euro)?\\s+)?(?:bei|beim|in|im|vom|von)\\s+(?:(?:dem|der|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:schon|bereits|ja|mit)\\s+)*(?:drin|dabei|enthalten|drinnen|inbegriffen)"))
-w($,"eu1","doN",()=>A.aM("(?:([a-z\xe4\xf6\xfc\xdf]+)\\s+)?(?:bitte\\s+)?alles\\s+(\xfcber|unter|ab)\\s+(\\d+(?:[.,]\\d{1,2})?|[a-z\xe4\xf6\xfc\xdf]+(?=\\s*\u20ac|\\s+euro))(?:\\s*\u20ac|\\s+euro)?\\s+(\\S.*?)"))
+w($,"erL","dn1",()=>A.aN("(?:das\\s+)?alles?\\s+(?:(?:bitte|kommt|geh\xf6rt|soll|packen|pack)\\s+)*(?:in|zu)\\s+(?:(?:eine|die|der)\\s+)?neue\\s+kategorie\\s+(?:namens\\s+)?([a-z\xe4\xf6\xfc\xdf-]{2,}(?:\\s+(?:und\\s+)?[A-Z\xc4\xd6\xdc][A-Za-z\xe4\xf6\xfc\xdf-]+)?)(?:\\s+(?:packen|rein|anlegen|tun))?"))
+w($,"ewA","dqW",()=>A.aN("(?:mach\\w*\\s+|nimm\\s+)?(?:(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war\\s+|waren\\s+|bitte\\s+)?(drei|vier|f\xfcnf)\\s?mal|(drei|vier|f\xfcnf)\\s?mal\\s+(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+))"))
+w($,"es9","dnn",()=>A.aN("(?:(?:l\xf6sche?|streiche?|entferne?)\\s+)?alles\\s+(vor|nach|hinter)\\s+(?:dem|der|den)?\\s*([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:l\xf6schen|weg|raus))?"))
+w($,"evC","dq7",()=>A.aN("(?:benenn\\w*\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:umbenennen|um)\\s+(?:in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+[a-z\xe4\xf6\xfc\xdf&-]+){1,3})"))
+w($,"ewQ","d3U",()=>A.aN("(?:(?:fass|fasse|leg|lege|pack|packe|mach|mache|rechne?)\\s+)?(?:bitte\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:und|mit)\\s+(?:(?:der|den|die|das|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:zusammen(?:legen|fassen|rechnen|packen|f\xfchren|z\xe4hlen)?|vereinen|verbinden|(?:zu|in)\\s+eine[mnr]?\\s+(?:eintrag|buchung|posten)(?:\\s+machen)?)"))
+w($,"ewR","dr8",()=>A.aN("(?:(?:rechne?|pack|packe|leg|lege|schlag|schieb|schiebe|tu|tue|f\xfcge?)\\s+)?(?:bitte\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:zu|zum|zur|auf|mit\\s+(?:zu|in))\\s+(?:(?:dem|der|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:dazu|drauf|mit\\s+rein|hinzu)(?:rechnen|packen|legen|z\xe4hlen|f\xfcgen|schlagen)?"))
+w($,"etH","dov",()=>A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ist|sind|war|waren)\\s+(?:(?:schon|bereits|ja)\\s+)*(?:in\\s+den\\s+\\d+(?:[.,]\\d{1,2})?(?:\\s*\u20ac|\\s+euro)?\\s+)?(?:bei|beim|in|im|vom|von)\\s+(?:(?:dem|der|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:schon|bereits|ja|mit)\\s+)*(?:drin|dabei|enthalten|drinnen|inbegriffen)"))
+w($,"eu1","doN",()=>A.aN("(?:([a-z\xe4\xf6\xfc\xdf]+)\\s+)?(?:bitte\\s+)?alles\\s+(\xfcber|unter|ab)\\s+(\\d+(?:[.,]\\d{1,2})?|[a-z\xe4\xf6\xfc\xdf]+(?=\\s*\u20ac|\\s+euro))(?:\\s*\u20ac|\\s+euro)?\\s+(\\S.*?)"))
 w($,"ewy","dqU",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:schmei\xdf|schmeiss|wirf|werf|nimm|l\xf6sch|l\xf6sche|streich|streiche)\\w*(?![a-z\xe4\xf6\xfc\xdf])|(?<![a-z\xe4\xf6\xfc\xdf])(?:raus|weg|l\xf6schen|streichen)(?![a-z\xe4\xf6\xfc\xdf])",!0,!1))
-w($,"ewI","dr1",()=>A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+und\\s+(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:waren|kosten|kosteten|haben)\\s+zusammen|zusammen(?:\\s+(?:waren|kosten|kosteten|sind))?)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+gekostet)?(?:[\\s,]+(?:passt|stimmt)(?:\\s+(?:das|so))?)?"))
+w($,"ewI","dr1",()=>A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+und\\s+(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:waren|kosten|kosteten|haben)\\s+zusammen|zusammen(?:\\s+(?:waren|kosten|kosteten|sind))?)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+gekostet)?(?:[\\s,]+(?:passt|stimmt)(?:\\s+(?:das|so))?)?"))
 w($,"ewj","dqG",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:ver)?tauschen?|vertauscht|getauscht|verwechselt|andersrum|umgekehrt)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"eu9","doU",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:zusammen\\s+(?:in|zu|als|auf)\\s+ein\\w*|zusammenfassen|zusammenlegen|zusammenziehen|zusammenrechnen|zusammenz\xe4hlen|fass\\w*\\s.*zusammen|leg\\w*\\s.*zusammen|(?:nur\\s+)?(?:eine|einen|ein)\\s+(?:einzige[nr]?\\s+)?(?:buchung|eintrag|posten)\\s+(?:draus|daraus|machen)|mach\\w*\\s.*(?:eine|einen|ein)\\s+(?:einzige[nr]?\\s+)?(?:buchung|eintrag|posten))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"ew1","dqs",()=>B.b("^(?:war|waren|wars|kostet\\w*|gekostet|auf|bitte|setz\\w*|\xe4nder\\w*|korrigier\\w*|stell\\w*|mach\\w*|gewesen|eigentlich|doch|insgesamt|genau|bezahlt|gezahlt|ist|sind|es|hat|hab|habe|ich|der|die|das|den|und)$",!0,!1))
@@ -30889,7 +30889,7 @@ w($,"ex_","dre",()=>B.b("^\\s*(?:(?:nee|nein|ach|moment|halt)[\\s,]+)*(?:(?:der|
 w($,"ewi","d3Q",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:waren|sind)\\s+(?:zwei|drei|vier)|zusammen|mehr|weniger|teurer|billiger|g\xfcnstiger|zu\\s+(?:viel|wenig|zweit|dritt|viert)|plus|minus|abz\xfcglich|rabatt|gutschein|mal|je|jeweils|h\xe4lfte|prozent|zur\xfcck\\w*|pfand|trinkgeld|auch|beide|beides|bekommen|gekriegt|geschenkt|dann|danach|sp\xe4ter|vorher|f\xfcr|bei|im|am|cent|pro|st\xfcck|kilo|gramm|liter|zieh\\w*|abzieh\\w*|abgezogen|erh\xf6h\\w*|drauf\\w*|fehl\\w*|fehlt|und\\s+ein\\w*)(?![a-z\xe4\xf6\xfc\xdf])|%|^\\W*und\\s",!1,!1))
 w($,"evJ","dqd",()=>B.b("^(?:rest|andere|anderen|anderes|\xfcbrige|\xfcbrigen|sonstige)$",!0,!1))
 w($,"exf","drs",()=>B.b("^(?:(?:der|die|das|den|und)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(ja|nein|nee|n\xf6|nicht|okay|ok|stimmt|passt|richtig|weg)$",!1,!1))
-w($,"euB","dph",()=>A.aM("(?:(?:der|die|das|den|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+notiz\\s+(\\S.*?)"))
+w($,"euB","dph",()=>A.aN("(?:(?:der|die|das|den|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+notiz\\s+(\\S.*?)"))
 w($,"evU","dqn",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:aufteilen|aufgeteilt|aufteilung)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"esd","dnr",()=>B.b("^(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(\\d+(?:[.,]\\d{1,2})?(?:\\s*\u20ac|\\s+euro)?)\\s+(?:(?:waren|sind)(?:\\s+beide)?|beide|beides)\\s+(\\S.*)$",!1,!1))
 w($,"erT","dn9",()=>B.b("^(?:(?:der|die|das|den|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|waren|ist)\\s+)?(?:auch|ebenfalls|genauso)(?:\\s+so)?$",!1,!1))
@@ -30916,16 +30916,16 @@ w($,"ewe","axY",()=>B.b("^(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+\\s
 w($,"evV","dqo",()=>B.b("^\\s*(?:(?:ich|wir)\\s+(?:m\xf6chte|will|m\xf6chten|wollen|h\xe4tte\\s+gern)\\s+)?(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+und\\s+(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+((?:(?:bitte|beide|soll|sollen|geh\xf6rt|geh\xf6ren|kommt|kommen|sind)\\s+)*(?:in|zu|unter|nach|zur)\\s+(?:(?:die|eine|neue)\\s+)*(?:kategorie\\s+)?[a-z\xe4\xf6\xfc\xdf]+(?:\\s+(?:packen|machen|haben|tun|setzen|verschieben))?|(?:(?:war|waren|sind|beide|hab|habe|ich|wir|haben|auch|bitte|schon)\\s+)*(?:(?:am|letzten|vom|mit|in|per|\xfcber|auf|von)\\s+)*[a-z\xe4\xf6\xfc\xdf]+(?:\\s+(?:gewesen|bezahlt|gezahlt|passiert|setzen))?)[\\s.!]*$",!1,!1))
 w($,"esc","dnq",()=>B.b("^\\s*(?:die\\s+)?(ersten|letzten)\\s+beiden\\s+(?=\\S)",!1,!1))
 w($,"esE","d3s",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:heute|gestern|vorgestern|\\w*tag|sonnabend|mittwoch|bar|bargeld|paypal|karte)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
-w($,"ewh","dqF",()=>A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:auf|war|waren|kostet|kostete|ist|sind)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)[\\s,]+(?:und\\s+)?(?:(?:das|war|waren|hab|habe|ich|auch|mit)\\s+)*([^\\d,]+)"))
-w($,"ewa","dqz",()=>A.aM("(?:(?:mach|mache|teil|teile)\\s+)?(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:zu|in|als|auf)\\s+(?:zwei|2)\\s+(?:buchungen|eintr\xe4ge|eintr\xe4gen|teile|posten)\\s+(?:zu\\s+)?(?:je|jeweils|\xe0|zu)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:auf|teilen|aufteilen))?"))
-w($,"eur","dp8",()=>A.aM("(?:(?:das|es)\\s+war\\s+)?nicht\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+sondern\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:f\xfcr\\s+|und\\s+(?:zwar\\s+)?)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
-w($,"euY","dpy",()=>A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist)\\s+(?:ein\\s+|eine\\s+)?([a-z\xe4\xf6\xfc\xdf&-]{3,})\\s+und\\s+(?:hat\\s+|es\\s+)?(?:kostete|kostet|war|waren)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+gekostet)?"))
+w($,"ewh","dqF",()=>A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:auf|war|waren|kostet|kostete|ist|sind)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)[\\s,]+(?:und\\s+)?(?:(?:das|war|waren|hab|habe|ich|auch|mit)\\s+)*([^\\d,]+)"))
+w($,"ewa","dqz",()=>A.aN("(?:(?:mach|mache|teil|teile)\\s+)?(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:zu|in|als|auf)\\s+(?:zwei|2)\\s+(?:buchungen|eintr\xe4ge|eintr\xe4gen|teile|posten)\\s+(?:zu\\s+)?(?:je|jeweils|\xe0|zu)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:auf|teilen|aufteilen))?"))
+w($,"eur","dp8",()=>A.aN("(?:(?:das|es)\\s+war\\s+)?nicht\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+sondern\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:f\xfcr\\s+|und\\s+(?:zwar\\s+)?)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"euY","dpy",()=>A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist)\\s+(?:ein\\s+|eine\\s+)?([a-z\xe4\xf6\xfc\xdf&-]{3,})\\s+und\\s+(?:hat\\s+|es\\s+)?(?:kostete|kostet|war|waren)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+gekostet)?"))
 w($,"ex4","drj",()=>B.b("^\\s*(?:(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:in|bitte|soll|eine|kommt)\\s+)*neue\\s+kategorie\\s+([a-z\xe4\xf6\xfc\xdf&-]+)|(?:eine\\s+)?neue\\s+kategorie\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+f\xfcr\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+))[\\s,.]+((?:und\\s+|dann\\s+|noch\\s+)*(?!f\xfcr|namens)[a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf\\s-]*\\d.*)$",!1,!1))
-w($,"evD","dq8",()=>A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:auf|in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\xe4ndern|umbenennen|korrigieren|machen)[\\s,]+(?:und\\s+)?(?:auf\\s+|f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"evD","dq8",()=>A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:auf|in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\xe4ndern|umbenennen|korrigieren|machen)[\\s,]+(?:und\\s+)?(?:auf\\s+|f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
 w($,"es5","dnl",()=>B.b("^\\s*(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|wieder\\s+|doch\\s+)*(?:l\xf6schen|l\xf6sch|weg|raus|streichen|entfernen|rausnehmen|wegmachen)[\\s,.]+(?:und\\s+)?((?:daf\xfcr|stattdessen|dann|aber|noch|und)\\s+(?:noch\\s+)?)?(.*\\d.*)$",!1,!1))
-w($,"ewY","drc",()=>A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren)\\s+(?:eigentlich\\s+|doch\\s+|in\\s+wirklichkeit\\s+)?(?:eine?\\s+)?(?!(?:f\xfcr|nur|doch|eigentlich|aber|bei|das|es|mit|zu|gestern|heute)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+f\xfcr\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
-w($,"etL","doz",()=>A.aM("(?<![a-z\xe4\xf6\xfc\xdf])(?:statt|anstatt|anstelle)\\s+(?:(?:das|den|die|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:(?:doch|lieber|ein|eine|einen)\\s+)*([a-z\xe4\xf6\xfc\xdf-]{3,})[\\s,]+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
-w($,"etK","doy",()=>A.aM("(?:(?:das|den|die|der|eine?)\\s+)?([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?:statt|anstatt|anstelle)\\s+(?:(?:das|den|die|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"ewY","drc",()=>A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren)\\s+(?:eigentlich\\s+|doch\\s+|in\\s+wirklichkeit\\s+)?(?:eine?\\s+)?(?!(?:f\xfcr|nur|doch|eigentlich|aber|bei|das|es|mit|zu|gestern|heute)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+f\xfcr\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"etL","doz",()=>A.aN("(?<![a-z\xe4\xf6\xfc\xdf])(?:statt|anstatt|anstelle)\\s+(?:(?:das|den|die|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:(?:doch|lieber|ein|eine|einen)\\s+)*([a-z\xe4\xf6\xfc\xdf-]{3,})[\\s,]+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"etK","doy",()=>A.aN("(?:(?:das|den|die|der|eine?)\\s+)?([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?:statt|anstatt|anstelle)\\s+(?:(?:das|den|die|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
 w($,"ex2","drh",()=>B.b("^\\s*(.*kategorie.*?)[\\s,.]+(?:und\\s+)?(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|wieder\\s+|doch\\s+)*(?:l\xf6schen|l\xf6sch|weg|raus|streichen|entfernen|rausnehmen|wegmachen)[\\s.!]*$",!1,!1))
 w($,"es6","dnm",()=>B.b("^\\s*(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|wieder\\s+|doch\\s+)*(?:l\xf6schen|l\xf6sch|weg|raus|streichen|entfernen|rausnehmen|wegmachen)[\\s,.]+(?:und\\s+)?(.*kategorie.*)$",!1,!1))
 w($,"ewr","dqO",()=>B.b("^\\s*(.*\\d.*?)[\\s,.]+(?:und\\s+)?(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|wieder\\s+|doch\\s+)*(?:l\xf6schen|l\xf6sch|weg|raus|streichen|entfernen|rausnehmen|wegmachen)[\\s.!]*$",!1,!1))
@@ -30935,34 +30935,34 @@ w($,"evo","dpW",()=>B.b("(?<=\\S)[\\s,.]+(?:bitte|danke|bittesch\xf6n|dankesch\x
 w($,"es3","dnj",()=>B.b("(?:(?:leg|lege|erstell|erstelle|mach|mache)\\s+)?(?:bitte\\s+|mir\\s+)*((?:[a-z\xe4\xf6\xfc\xdf-]+\\s*,\\s*)*[a-z\xe4\xf6\xfc\xdf-]+\\s+und\\s+[a-z\xe4\xf6\xfc\xdf-]+)\\s+als\\s+(?:neue\\s+)?kategorien(?:\\s+(?:an|auf|anlegen|erstellen))?(?=\\s*(?:$|[.,]))",!1,!1))
 w($,"evT","dqm",()=>B.b("(?:(?:leg|lege|erstell|erstelle|mach|mache)\\s+)?(?:(?:bitte|mal|mir|die|neue|zwei|drei)\\s+)*kategorien[\\s,:]+(?:und\\s+zwar\\s+|namens\\s+)?([a-z\xe4\xf6\xfc\xdf-]+(?:(?:(?:\\s*,\\s*|\\s+)(?!und\\s)[a-z\xe4\xf6\xfc\xdf-]+)*,?\\s+und\\s+[a-z\xe4\xf6\xfc\xdf-]+|(?:(?:\\s*,\\s*|\\s+)(?!(?:an|auf|anlegen|erstellen|bitte|f\xfcr|von|vom|bei|beim|in|im|mit|zu|zum|der|die|das|w\xe4ren|sind|br\xe4uchte\\w*|brauch\\w*)(?![a-z\xe4\xf6\xfc\xdf]))[a-z\xe4\xf6\xfc\xdf-]+)+(?=(?:\\s+(?:an|auf|anlegen|erstellen))?\\W*$)))(?:\\s+(?:an|auf|anlegen|erstellen))?(?=\\s*(?:$|[.,]))",!1,!1))
 w($,"evj","dpS",()=>B.b("^(?:(?:den|die|das|der)\\s+)?(erst|zweit|dritt|letzt)e[ns]?(\\s+beiden)?(?:\\s+(?:eintrag|eintr\xe4ge|buchung|buchungen|posten))?$",!1,!1))
-w($,"etW","doH",()=>B.c([A.aM("(?:l\xf6sch\\w*|streich\\w*|entfern\\w*|verwirf|nimm|weg\\s+mit)\\s+(?:bitte\\s+)?alles?\\s+(?:raus\\s+|weg\\s+)?(?:au\xdfer|ausser|bis\\s+auf)\\s+(.+?)(?:\\s+(?:raus|weg|bitte))?"),A.aM("alles?\\s+(?:au\xdfer|ausser|bis\\s+auf)\\s+(.+?)\\s+(?:l\xf6schen|streichen|entfernen|weg|raus|verwerfen|kann\\s+weg)"),A.aM("(?:behalte?\\s+|lass\\s+|nimm\\s+|buche?\\s+)?nur\\s+(.+?)(?:\\s+(?:behalten|lassen|buchen|\xfcbernehmen|nehmen|stehen\\s+lassen|soll\\s+bleiben|bleibt|bitte|drin))+"),A.aM("behalte?\\s+nur\\s+(.+?)")],x.Y))
+w($,"etW","doH",()=>B.c([A.aN("(?:l\xf6sch\\w*|streich\\w*|entfern\\w*|verwirf|nimm|weg\\s+mit)\\s+(?:bitte\\s+)?alles?\\s+(?:raus\\s+|weg\\s+)?(?:au\xdfer|ausser|bis\\s+auf)\\s+(.+?)(?:\\s+(?:raus|weg|bitte))?"),A.aN("alles?\\s+(?:au\xdfer|ausser|bis\\s+auf)\\s+(.+?)\\s+(?:l\xf6schen|streichen|entfernen|weg|raus|verwerfen|kann\\s+weg)"),A.aN("(?:behalte?\\s+|lass\\s+|nimm\\s+|buche?\\s+)?nur\\s+(.+?)(?:\\s+(?:behalten|lassen|buchen|\xfcbernehmen|nehmen|stehen\\s+lassen|soll\\s+bleiben|bleibt|bitte|drin))+"),A.aN("behalte?\\s+nur\\s+(.+?)")],x.Y))
 w($,"erU","dna",()=>B.b("(?:noch|au\xdferdem|zus\xe4tzlich)\\s+(?:bitte\\s+)?(?:die|eine|ne)\\s+(?:neue\\s+|weitere\\s+)?kategorie\\s",!1,!1))
-w($,"evB","dq6",()=>A.aM("(?:(.+?)\\s+)?(?:(?:war|waren|ist|sind|kostet|kostete|hat|das|es|doch|noch|aber)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(mehr|teurer|weniger|billiger|g\xfcnstiger)(?:\\s+(?:gekostet|gewesen))?"))
-w($,"eua","doV",()=>A.aM("(?:bei|beim)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:fehlt|fehlen)\\s+(?:noch\\s+)?(\\d+(?:[.,]\\d+)?|ein|einen|zwei|drei|vier|f\xfcnf)\\s+(?:\u20ac|euro)"))
-w($,"et9","do6",()=>A.aM("(plus|zuz\xfcglich|minus|abz\xfcglich)\\s+(?:noch\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(versand|versandkosten|porto|lieferung|liefergeb\xfchr|trinkgeld|rabatt|skonto|gutschein)"))
+w($,"evB","dq6",()=>A.aN("(?:(.+?)\\s+)?(?:(?:war|waren|ist|sind|kostet|kostete|hat|das|es|doch|noch|aber)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(mehr|teurer|weniger|billiger|g\xfcnstiger)(?:\\s+(?:gekostet|gewesen))?"))
+w($,"eua","doV",()=>A.aN("(?:bei|beim)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:fehlt|fehlen)\\s+(?:noch\\s+)?(\\d+(?:[.,]\\d+)?|ein|einen|zwei|drei|vier|f\xfcnf)\\s+(?:\u20ac|euro)"))
+w($,"et9","do6",()=>A.aN("(plus|zuz\xfcglich|minus|abz\xfcglich)\\s+(?:noch\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(versand|versandkosten|porto|lieferung|liefergeb\xfchr|trinkgeld|rabatt|skonto|gutschein)"))
 w($,"esn","dnz",()=>B.b("(?<![\\d.,])(\\d{1,2})\\s*cents?(?=\\s+(?:mehr|teurer|weniger|billiger|g\xfcnstiger))",!1,!1))
-w($,"ewk","dqH",()=>A.aM("(?:(?:das|war|ist|genau|ich|meinte|es)\\s+)*(?:anders\\s?(?:he)?rum|umgekehrt|falsch\\s?(?:he)?rum|andere\\s+richtung)(?:\\s+(?:meinte|ich|bitte|war|das|gemeint))*"))
-w($,"evP","dqi",()=>A.aM("(?:das\\s+gleiche|das\\s+selbe|dasselbe|noch\\s?mal)\\s+(?:auch\\s+|nochmal\\s+)?(\\S+(?:\\s+\\S+)?)"))
-w($,"erG","dmX",()=>B.c([A.aM("(?:noch\\s?mal|nochmals|noch\\s+einmal|dasselbe|das\\s+gleiche)(?:\\s+(?:das|den|die|der))?(?:\\s+(.+?))?"),A.aM("(?:das|den|die|der)?\\s*(.+?)\\s+(?:noch\\s?mal|nochmals|noch\\s+einmal|doppelt|zweimal|zwei\\s+mal|verdoppeln|duplizieren)"),A.aM("(?:das\\s+)?(?:verdoppeln|verdopple|doppelt|zweimal)()?"),A.aM("noch\\s+(?:einen?|ein|nen|ne)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)")],x.Y))
-w($,"etN","doB",()=>A.aM("(?:(?:das|der|die|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\xe4ndern|um\xe4ndern|umbenennen|korrigieren|verbessern)"))
-w($,"evy","dq3",()=>A.aM("(?:(?:das|der|die|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:lieber|besser|eher|bitte)\\s+([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:&|und)\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)"))
-w($,"euh","dp_",()=>A.aM("((?:(?:das|den|die|der)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)\\s+(plus|minus|abz\xfcglich|zuz\xfcglich|(?:war|waren|ist|sind)\\s+um)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:versand|versandkosten|lieferung|liefergeb\xfchr|lieferkosten|montage|porto|geb\xfchr|zuschlag|trinkgeld|rabatt|gutschein|reduziert|runtergesetzt|billiger|g\xfcnstiger))?"))
-w($,"ev_","dpA",()=>A.aM("(?:(?:das\\s+)?(?:war|ging|kam|sollte|soll)\\s+)?(von|vom|aus|auf|aufs|nach|zu|zum|ins)\\s+(?:dem\\s+|das\\s+)?([a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf\\s-]*?)(?:\\s+(?:gehen|kommen|nat\xfcrlich|bitte|gemeint))?"))
-w($,"etz","dop",()=>A.aM("(?:(?:beim?|vom|von|das|den|die|der)?\\s*(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+)??(?:(?:hab|habe|hat|haben|war|waren|ich|wir|es|zahle?|mir|davon|aber|doch|bitte)\\s+)*(?:nur\\s+)?(?:die\\s+h\xe4lfte|halbiere?n?|halb)(?:\\s+(?:davon|gezahlt|bezahlt|gewesen|gekostet))*"))
-w($,"exc","drq",()=>A.aM("(?:(?:das|den|die|der)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+\\s+(?:stimmt|stimmen|passt|passen)\\s+(?:so\\s+|noch\\s+|aber\\s+)*nicht(?:\\s+(?:ganz|so))?"))
-w($,"exe","drr",()=>A.aM("(?:die\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:sind|ist|waren|war|stimmen|stimmt)\\s+(?:aber\\s+)?(?:falsch|nicht|nicht\\s+richtig|verkehrt)"))
+w($,"ewk","dqH",()=>A.aN("(?:(?:das|war|ist|genau|ich|meinte|es)\\s+)*(?:anders\\s?(?:he)?rum|umgekehrt|falsch\\s?(?:he)?rum|andere\\s+richtung)(?:\\s+(?:meinte|ich|bitte|war|das|gemeint))*"))
+w($,"evP","dqi",()=>A.aN("(?:das\\s+gleiche|das\\s+selbe|dasselbe|noch\\s?mal)\\s+(?:auch\\s+|nochmal\\s+)?(\\S+(?:\\s+\\S+)?)"))
+w($,"erG","dmX",()=>B.c([A.aN("(?:noch\\s?mal|nochmals|noch\\s+einmal|dasselbe|das\\s+gleiche)(?:\\s+(?:das|den|die|der))?(?:\\s+(.+?))?"),A.aN("(?:das|den|die|der)?\\s*(.+?)\\s+(?:noch\\s?mal|nochmals|noch\\s+einmal|doppelt|zweimal|zwei\\s+mal|verdoppeln|duplizieren)"),A.aN("(?:das\\s+)?(?:verdoppeln|verdopple|doppelt|zweimal)()?"),A.aN("noch\\s+(?:einen?|ein|nen|ne)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)")],x.Y))
+w($,"etN","doB",()=>A.aN("(?:(?:das|der|die|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\xe4ndern|um\xe4ndern|umbenennen|korrigieren|verbessern)"))
+w($,"evy","dq3",()=>A.aN("(?:(?:das|der|die|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:lieber|besser|eher|bitte)\\s+([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:&|und)\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)"))
+w($,"euh","dp_",()=>A.aN("((?:(?:das|den|die|der)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)\\s+(plus|minus|abz\xfcglich|zuz\xfcglich|(?:war|waren|ist|sind)\\s+um)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:versand|versandkosten|lieferung|liefergeb\xfchr|lieferkosten|montage|porto|geb\xfchr|zuschlag|trinkgeld|rabatt|gutschein|reduziert|runtergesetzt|billiger|g\xfcnstiger))?"))
+w($,"ev_","dpA",()=>A.aN("(?:(?:das\\s+)?(?:war|ging|kam|sollte|soll)\\s+)?(von|vom|aus|auf|aufs|nach|zu|zum|ins)\\s+(?:dem\\s+|das\\s+)?([a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf\\s-]*?)(?:\\s+(?:gehen|kommen|nat\xfcrlich|bitte|gemeint))?"))
+w($,"etz","dop",()=>A.aN("(?:(?:beim?|vom|von|das|den|die|der)?\\s*(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+)??(?:(?:hab|habe|hat|haben|war|waren|ich|wir|es|zahle?|mir|davon|aber|doch|bitte)\\s+)*(?:nur\\s+)?(?:die\\s+h\xe4lfte|halbiere?n?|halb)(?:\\s+(?:davon|gezahlt|bezahlt|gewesen|gekostet))*"))
+w($,"exc","drq",()=>A.aN("(?:(?:das|den|die|der)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+\\s+(?:stimmt|stimmen|passt|passen)\\s+(?:so\\s+|noch\\s+|aber\\s+)*nicht(?:\\s+(?:ganz|so))?"))
+w($,"exe","drr",()=>A.aN("(?:die\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:sind|ist|waren|war|stimmen|stimmt)\\s+(?:aber\\s+)?(?:falsch|nicht|nicht\\s+richtig|verkehrt)"))
 w($,"ewf","dqD",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:l\xf6schen?|raus|weg|streichen|entfernen|rausnehmen|weglassen)[\\s.!]*$",!1,!1))
 w($,"eun","dp4",()=>B.b("\\d|(?<![a-z\xe4\xf6\xfc\xdf])(?:alles?|nur|au\xdfer|ausser|bis\\s+auf|und|nicht|kategorie|erste\\w*|zweite\\w*|dritte\\w*|letzte\\w*)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
-w($,"esR","dnT",()=>A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist|sind|kostet|kostete)\\s+(?:genau\\s+)?(?:doppelt|zweimal)\\s+so\\s+(?:teuer|viel|hoch)"))
-w($,"etj","doe",()=>A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|noch\\s+|teilen\\s+)*(?:geteilt\\s+)?durch\\s+(zwei|drei|vier|f\xfcnf|sechs|\\d{1,2})(?:\\s+(?:teilen|geteilt))?"))
-w($,"evg","dpP",()=>A.aM("(?:(?:bei|beim|auf|vom|von|das|den|die|der)\\s+)*(?:([a-z\xe4\xf6\xfc\xdf&-]+)\\s+)??(?:(?:minus|abz\xfcglich|noch|gab|es|gabs|hatte|war|waren|mit)\\s+)*(\\d{1,2})\\s*(?:%|prozent)(?:\\s+(?:rabatt|abziehen|ab|weniger|runter|billiger|g\xfcnstiger|reduziert|skonto))*"))
+w($,"esR","dnT",()=>A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist|sind|kostet|kostete)\\s+(?:genau\\s+)?(?:doppelt|zweimal)\\s+so\\s+(?:teuer|viel|hoch)"))
+w($,"etj","doe",()=>A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|noch\\s+|teilen\\s+)*(?:geteilt\\s+)?durch\\s+(zwei|drei|vier|f\xfcnf|sechs|\\d{1,2})(?:\\s+(?:teilen|geteilt))?"))
+w($,"evg","dpP",()=>A.aN("(?:(?:bei|beim|auf|vom|von|das|den|die|der)\\s+)*(?:([a-z\xe4\xf6\xfc\xdf&-]+)\\s+)??(?:(?:minus|abz\xfcglich|noch|gab|es|gabs|hatte|war|waren|mit)\\s+)*(\\d{1,2})\\s*(?:%|prozent)(?:\\s+(?:rabatt|abziehen|ab|weniger|runter|billiger|g\xfcnstiger|reduziert|skonto))*"))
 w($,"ewM","dr4",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])((?:erste|zweite|dritte|vierte|vorletzte|letzte)n?)\\s+und\\s+(?:(?:das|den|die|der)\\s+)?((?:erste|zweite|dritte|vierte|vorletzte|letzte)n?)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
-w($,"ewl","dqI",()=>A.aM("(?:tausch\\w*|vertausch\\w*|dreh\\w*)\\s+(?:bitte\\s+|mal\\s+)*(?:die|beide)\\s*(?:beiden\\s+)?(?:betr\xe4ge|summen|preise|zahlen)(?:\\s+(?:um|aus))?"))
-w($,"esv","dnE",()=>A.aM("(?:das|es)\\s+(?:waren|sind)\\s+(?:\\d{1,2}|zwei|drei|vier|f\xfcnf|sechs)\\s+(?!euro|\u20ac)([a-z\xe4\xf6\xfc\xdf-]{3,}),?\\s+(?:also|macht|insgesamt|zusammen)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"ewl","dqI",()=>A.aN("(?:tausch\\w*|vertausch\\w*|dreh\\w*)\\s+(?:bitte\\s+|mal\\s+)*(?:die|beide)\\s*(?:beiden\\s+)?(?:betr\xe4ge|summen|preise|zahlen)(?:\\s+(?:um|aus))?"))
+w($,"esv","dnE",()=>A.aN("(?:das|es)\\s+(?:waren|sind)\\s+(?:\\d{1,2}|zwei|drei|vier|f\xfcnf|sechs)\\s+(?!euro|\u20ac)([a-z\xe4\xf6\xfc\xdf-]{3,}),?\\s+(?:also|macht|insgesamt|zusammen)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
 w($,"esq","d3q",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:\xe4nder\\w*|verschieb\\w*|verleg\\w*|ge\xe4ndert|korrig\\w*|berichtig\\w*|verbesser\\w*|setze?n?|muss|m\xfcssen|soll|sollen|sollte|sollten|statt|anstatt|sondern|falsch|verkehrt|vertan|geirrt|vertippt|versprochen|stimmt nicht|stimmen nicht|nicht richtig|passt nicht|nicht korrekt)(?![a-z\xe4\xf6\xfc\xdf])",!0,!1))
 w($,"esN","a2X",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:l\xf6sch\\w*|gel\xf6scht|streich\\w*|entfern\\w*|weg|raus|ohne|rausnehmen|weglassen|wegnehmen|verwirf|verwerfen|vergiss|gar nicht|doch nicht|nicht gekauft|nicht gebraucht|umsonst|gratis|kostenlos|geh\xf6rt (?:da |hier )?nicht(?: da| hier)?(?: rein| dazu| hin)?$|brauch\\w* ich nicht|war nicht)(?![a-z\xe4\xf6\xfc\xdf])",!0,!1))
 w($,"erY","dne",()=>B.b("^(.*(?<![a-z\xe4\xf6\xfc\xdf])(?:war|waren|statt|auf|sondern|l\xf6sch\\w*|kostet|gekostet)(?![a-z\xe4\xf6\xfc\xdf]).*)\\s+und\\s+(?:(?:der|die|das|den)\\s+)?([^\\d,]+?)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\W*$",!1,!1))
-w($,"evY","dqq",()=>B.c([new B.d(A.aM("(?:(?:beim?|im)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe|haben|fehlen|fehlt)\\s+(?:(?:ich|wir|noch|die|das)\\s+)*\\d[\\d.,]*(?:\\s*\u20ac|\\s+euro)?\\s+(?:trinkgeld|versand|pfand)(?:\\s+(?:vergessen|gegeben|bezahlt|drauf|dazu))?[\\s,]+(?:(?:also|macht|sind|waren|zusammen|insgesamt|dann|jetzt)\\s+)+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1b()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+[^\\d,]*?[\\s,]+(?:also|macht|deshalb|bitte|hei\xdft)\\s+(?:(?:bitte|geteilt|das)\\s+)*durch\\s+(zwei|drei|vier|f\xfcnf|sechs|2|3|4|5|6)(?:\\s+(?:teilen|geteilt))?"),new A.b1c()),new B.d(A.aM("((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:(?:bitte|doch|erst\\s?mal|noch|lieber|jetzt)\\s+)*nicht\\s+(?:mit)?(?:buchen|eintragen|\xfcbernehmen|speichern|verbuchen)"),new A.b1d()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ist\\s+|war\\s+|waren\\s+|bitte\\s+)*doppelt\\s+so\\s+(?:teuer|viel|hoch)"),new A.b1P()),new B.d(A.aM("(?:(?:der|den|die|das|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren)\\s+(?:(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?))?[\\s,]*(?:und\\s+|aber\\s+)?(?:davon\\s+)?mein\\s+(?:anteil|teil)\\s+(?:(?:war|waren|ist|sind|nur|davon)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2_()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+[^\\d,]+?[\\s,.]+(?:also\\s+)?(?:l\xf6sche?|streiche?|entferne?|nimm)\\s+(?:den|die|das)(?:\\s+(?:bitte|wieder|mal|raus|weg))*"),new A.b2a()),new B.d(A.aM("(?:beim?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hatte|hab|habe)\\s+ich\\s+[^\\d]*?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)[\\s-]+(?:gutschein|rabatt|coupon)(?:\\s+(?:hatte|gehabt|eingel\xf6st|benutzt|drauf|bekommen))?"),new A.b2l()),new B.d(A.aM("(?:ich\\s+(?:hab|habe)\\s+)?(?:beim?|mit)\\s+(?:(?:der|dem|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+\\s+(?:(?:hab|habe|ich|noch|ja|einen|nen|satte)\\s+)*(?:(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)|zehner|zwanziger|f\xfcnfziger|f\xfcnfer)\\s+gespart"),new A.b2w()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben|war|waren)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+gekostet)?[\\s,]+(?:aber\\s+|und\\s+|doch\\s+)*(?:(?:ich|hab|habe|davon|nur|zahle?|mir|geh\xf6rt)\\s+)*die\\s+h\xe4lfte(?:\\s+(?:davon|gezahlt|bezahlt|\xfcbernommen))*"),new A.b2H()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|gab\\s+es|gabs|hab\\s+ich)\\s+)?(?:zum|f\xfcr\\s+den|f\xfcr)\\s+halben\\s+preis(?:\\s+bekommen)?"),new A.b2S()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe)\\s+ich\\s+mir\\s+(?:dann\\s+|doch\\s+)?gespart(?:[\\s,]+(?:die|den|das)\\s+(?:l\xf6sche?|streiche?)(?:\\s+(?:mal|bitte|wieder))?)?"),new A.b32()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:(?:das|es)\\s+)?(?:war|waren)\\s+mit\\s+[a-z\xe4\xf6\xfc\xdf-]{3,}\\s+(?:zusammen|insgesamt)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1e()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+plus\\s+(?:(?:einen?|eine|der|die|das|den)\\s+)?(?!pfand|rabatt)[a-z\xe4\xf6\xfc\xdf-]{3,}\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1p()),new B.d(A.aM("(?:(?:der|die|das)\\s+)?(?!(?:das|es)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|ist)\\s+(?:eigentlich\\s+)?(?:eine?)\\s+([a-z\xe4\xf6\xfc\xdf-]+)"),new A.b1A()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?(?!(?:das|es|die|der)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist|geh\xf6rt\\s+zu|kommt\\s+in)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:und\\s+)?nicht\\s+(?:zu\\s+|in\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+"),new A.b1I()),new B.d(A.aM("(?:beim?\\s+)?(?:(?:den|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben|gab|hab|habe)\\s+(?:(?:mir|uns|es|ich|noch|auch)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:rabatt|nachlass|skonto)(?:\\s+(?:gegeben|bekommen|gekriegt|drauf))?"),new A.b1J()),new B.d(A.aM("(?:(?:es|das)\\s+(?:waren|sind)\\s+)?(?:eigentlich\\s+)?(zwei|drei|vier|f\xfcnf)\\s+(?:st\xfcck|davon|portionen|mal)"),new A.b1K()),new B.d(A.aM("(?:f\xfcr|zu)\\s+(?:zwei|drei|vier|f\xfcnf|[2-5]|zweit|dritt|viert)(?:\\s+(?:personen|leute|mann))?[\\s,]+(?:(?:also|macht|zusammen|insgesamt|dann|waren|sind|es)\\s+)+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1L()),new B.d(A.aM("(?:war\\s+)?(?:mit|inklusive|samt)\\s+(?!paypal|karte|bargeld|rabatt|gutschein|pfand)(?:(?:einem|einer|dem|der)\\s+)?[a-z\xe4\xf6\xfc\xdf-]{3,}[\\s,]+(?:(?:also|macht|zusammen|insgesamt|dann|waren|sind|es)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1M()),new B.d(A.aM("(?:ich\\s+)?(?:hab|habe)\\s+(?:(?:ich|ihm|ihr|dem|der|einen|nen|kellner|fahrer)\\s+)*(\\d+|zehn|zwanzig|f\xfcnfzig|hundert)(?:er)?(?:\\s*-?\\s*schein)?\\s+(?:gegeben|bezahlt|gezahlt|hingelegt)[\\s,]+(?:und\\s+)?(?:der\\s+)?rest\\s+(?:war\\s+|ist\\s+|als\\s+)?trinkgeld"),new A.b1N()),new B.d(A.aM("(?:und\\s+)?(?:dann\\s+)?noch\\s+(?:einen|eine|eins|einer)(?:\\s+f\xfcr\\s+(?:mein\\w*\\s+|den\\s+|die\\s+|das\\s+)?[a-z\xe4\xf6\xfc\xdf]+)?"),new A.b1O()),new B.d(A.aM("(?<![a-z\xe4\xf6\xfc\xdf])(?:an)?statt\\s+(?:(?:dem|der|den|das|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:muss|soll|sollte|m\xfcsste|geh\xf6rt|kommt)\\s+(?:(?:da|dort|hier|es|eigentlich)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:stehen|hin|rein|hei\xdfen|sein|hinkommen)"),new A.b1Q()),new B.d(A.aM("(?:beim?|vom)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:fehlen|fehlten)\\s+(?:(?:noch|ja|da)\\s+)*(?:die|ein\\s+paar)\\s+cent[\\s,.]+(?:(?:es|das)\\s+)?(?:(?:waren|sind)\\s+)?(?:genau\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1R()),new B.d(A.aM("(?:(?:bitte|davon|das)\\s+)*(?:gar\\s+)?(?:nichts|nix|keins|keine)\\s+(?:(?:davon|bitte|von\\s+allem)\\s*)*(?:buchen|eintragen|speichern|\xfcbernehmen|behalten)?"),new A.b1S()),new B.d(A.aM("(?:beim?|im)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:waren|war|sind|gab\\s+es|gabs)\\s+\\d[\\d.,]*(?:\\s*\u20ac|\\s+euro)?\\s+[^\\d]*?(?:also|macht|sind|waren|bleiben)\\s+(?:(?:nur|noch|dann|es|insgesamt)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1T()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:inklusive|inkl\\.?|mit|samt|plus)\\s+(?:dem\\s+)?(?:pfand|versand|trinkgeld|lieferung)\\s+(?:waren\\s+|sind\\s+|also\\s+|dann\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1U()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?(?!ich\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:teile?|teilen|hab|habe|haben)\\s+(?:ich|wir|uns)\\s+(?:(?:mir|uns|ja|noch)\\s+)*mit\\s+(?:(?:der|dem|meine[rm]?)\\s+)?[a-z\xe4\xf6\xfc\xdf]+(?:\\s+geteilt)?"),new A.b1V()),new B.d(A.aM("(?:ich|wir)\\s+(?:teile?|teilen)\\s+(?:(?:mir|uns)\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+mit\\s+(?:(?:der|dem|meine[rm]?)\\s+)?[a-z\xe4\xf6\xfc\xdf]+"),new A.b1W()),new B.d(A.aM("(?:(?:der|den|die|das|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|hatte|hab|habe|kam|gab)\\s+(?!nicht)[^\\d,]+?[\\s,]+(?:und\\s+)?(?:(?:das|es)\\s+)?(?:macht|machte|sind\\s+(?:also|dann|zusammen)|also|insgesamt|zusammen)\\s+(?:(?:dann|also|zusammen|insgesamt|nur)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1X()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ohne|minus|abz\xfcglich)\\s+(?:(?:die|den|das|der)\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:pfand|rabatt|gutschein|versand|trinkgeld)"),new A.b1Y()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:geh\xf6rt|geh\xf6ren|passt|hat|haben|soll|sollte)\\s+(?:da\\s+|hier\\s+)?(?:nicht|nichts|gar\\s+nicht)\\s+(?:hierher|hier\\s*rein|dahin|dazu|rein|verloren|hier|drin|in\\s+die\\s+liste|auf\\s+die\\s+liste)(?:\\s+(?:verloren|stehen|sein|rein))?"),new A.b1Z()),new B.d(A.aM("(?:mache?\\s+)?aus\\s+(?:(?:dem|der)\\s+)?(?!bargeld|paypal|konto)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:(?:mach|mache|wird|machen\\s+wir)\\s+)?(?:bitte\\s+|eine?n?\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b20()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben)\\s+(?:jemand|wer|ein|eine|die)\\s+(?:anders|anderer|andere|anderen)\\s+(?:gezahlt|bezahlt|\xfcbernommen)"),new A.b21()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:nur\\s+|bitte\\s+|z\xe4hlt\\s+)*(?:halb|halbieren|zur\\s+h\xe4lfte)(?:[\\s,]+[a-z\xe4\xf6\xfc\xdf&-]+\\s+ganz)?"),new A.b22()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\xfcbernimmt|zahlt|bezahlt|\xfcbernahm|zahlte|bezahlte|erstattet)\\s+(?!ich|wir)(?:mir\\s+)?(?:(?:der|die|das|mein\\w*|unser\\w*)\\s+)?[a-z\xe4\xf6\xfc\xdf]+"),new A.b23()),new B.d(A.aM("(?:beim?|im)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe|haben|war|waren|kam|kamen)\\s+(?:(?:ich|wir|ja|auch|noch|dann)\\s+)+[a-z\xe4\xf6\xfc\xdf\\s-]+?[\\s,]+(?:und\\s+)?(?:(?:sind|waren|macht|also|insgesamt|zusammen|jetzt|dann|das|es)\\s+)+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b24()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+hei\xdft\\s+(?:eigentlich\\s+|doch\\s+|jetzt\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+\\s+[a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b25()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe|haben|wurde|wird|ist|geht)\\s+(?:(?:ich|wir|heute|gestern|gleich|wieder|schon|inzwischen|dann|doch|ja|\xfcbrigens|sp\xe4ter|morgen)\\s+)*(?:umgetauscht|zur\xfcckgebracht|zur\xfcckgegeben|zur\xfcckgeschickt|zur\xfcck|storniert|retourniert|reklamiert|abbestellt)"),new A.b26()),new B.d(A.aM("(?:beim?|vom|von)\\s+(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:fehlt|fehlen|kommt|kommen|geht|gehen|gab\\s+es|gabs)\\s+(?:(?:noch|ja|aber|auch)\\s+)*(?:(?:das|der|den|ein|einen)\\s+)?(?:pfand|rabatt|gutschein|coupon)[\\s,]+(?:von\\s+|also\\s+)?(?:minus\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:ab|weg|runter|zur\xfcck))?"),new A.b27()),new B.d(A.aM("die\\s+h\xe4lfte\\s+(?:vom|von|der|des)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+?)s?(?:[\\s-]+(?:einkauf|rechnung))?\\s+(?:zahlt|bezahlt|\xfcbernimmt|kriege?|bekomme?|geht\\s+auf|ist\\s+f\xfcr|war\\s+f\xfcr|geh\xf6rt)\\s+(?:(?:ich|mir|von|der|die|dem|mein\\w*|auch|noch)\\s+)*[a-z\xe4\xf6\xfc\xdf]+(?:\\s+(?:zur\xfcck|wieder))?"),new A.b28()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:zahlen|teilen|bezahlen|machen|haben|hatten|geht|gehen|war|wird)\\s+(?:(?:wir|uns|ja|immer|durch|wurde|noch)\\s+)*(?:zu\\s+)?(zweit|dritt|viert|zwei|drei|vier)(?:\\s+(?:geteilt|bezahlt|gezahlt))?"),new A.b29()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:zahl\\w*\\s+ich\\s+|(?:war|ist|nur|bitte|z\xe4hlt|geht)\\s+)*(?:nur\\s+)?(?:zur|zu\\s+einer)\\s+h\xe4lfte"),new A.b2b()),new B.d(A.aM("(?:lass|lasse|behalte?)\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)(?:\\s+(?:drin|stehen|so))?[\\s,]+(?:und\\s+|aber\\s+)?(?:l\xf6sche?|streiche?|entferne?)\\s+(?:den|die|das)?\\s*(?:rest|anderen?|andere|\xfcbrigen?)"),new A.b2c()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben)\\s+(?!ich)(?:(?:mir|mein\\w*|der|die|unser\\w*)\\s+)*(?!ich)[a-z\xe4\xf6\xfc\xdf-]+\\s+(?:(?:schon|dann|doch|ja|mir)\\s+)*(?:bezahlt|gezahlt|\xfcbernommen|spendiert|ausgegeben)"),new A.b2d()),new B.d(A.aM("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ging|geht)\\s+auf\\s+(?!mich|paypal|konto|gestern)(?:(?:mein\\w*|den|die)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+"),new A.b2e()),new B.d(A.aM("(?:zum|zur|beim|bei)\\s+(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:wurde|war|bin|wurden|waren)\\s+(?:ich|wir)\\s+(?:doch\\s+|ja\\s+)*eingeladen(?:\\s+worden)?"),new A.b2f()),new B.d(A.aM("(?:(?:der|die|das)\\s+)?(?:erste|zweite|dritte|letzte|[a-z\xe4\xf6\xfc\xdf-]+)(?:\\s+(?:eintrag|posten))?\\s+(?:war|ist)\\s+nicht\\s+(?!heute|gestern|vorgestern|am\\s)([a-z\xe4\xf6\xfc\xdf&-]+)[,\\s]+sondern\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2g()),new B.d(A.aM("(?:runde?|hebe?|setze?|stelle?|\xe4ndere?|korrigiere?)\\s+(?:(?:bitte|mal|den|die|das)\\s+)*(?!betrag|preis|summe|datum|kategorie)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|mal\\s+)*auf\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:auf|ab|an|hoch|runter|rauf|fest))?"),new A.b2h()),new B.d(A.aM("(?:bei|beim|vom|von|f\xfcr)\\s+(?:(?:der|dem|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:hab|habe|bekomm|bekomme|krieg|kriege)\\s+ich|(?:hat|zahlt|gibt|\xfcbernimmt)\\s+(?:mir\\s+)?(?:mein\\w*\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)\\s+(?:mir\\s+|noch\\s+)*die\\s+h\xe4lfte.*"),new A.b2i()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:minus|abz\xfcglich|ohne)\\s+(?:den|das|dem)?\\s*(?:pfand|gutschein|rabatt|skonto)\\s+(?:von\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2j()),new B.d(A.aM("(?:noch\\s+)?(?:eine?|einen)\\s+(?:zweite[rsn]?|weitere[rsn]?)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:auch|noch|dazu|bitte))*"),new A.b2k()),new B.d(A.aM("(?:erstelle?|lege?|mache?)\\s+(?:mal\\s+|bitte\\s+)*(?!das|die|den|alles|beides)([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+an)?[\\s,]+(?:und\\s+)?(?:tue?|packe?|schiebe?|setze?|stecke?|buche?|mache?)\\s+(?:(?:das|den|die|bitte|mal)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:da|dort)\\s*(?:mit\\s+)?(?:rein|hinein|hin)"),new A.b2m()),new B.d(A.aM("(?:(?:das|der|die|den)\\s+)?(?!es\\s|das\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|ist|waren|sind)\\s+keine?n?\\s+[a-z\xe4\xf6\xfc\xdf-]+[,\\s]+sondern\\s+(?:eine?n?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2n()),new B.d(A.aM("(?:(?:schreibe?|nimm|setze?|mache?)\\s+)?(?:statt|anstatt|anstelle\\s+von)\\s+(?:(?:der|die|das|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|lieber\\s+|besser\\s+)*(?:eine?n?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2o()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|waren|haben|wir|ging|geteilt)\\s+)*zu\\s+(zweit|dritt|viert)(?:\\s+(?:geteilt|bezahlt))?"),new A.b2p()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:geht\\s+|ging\\s+|ist\\s+|war\\s+)*(?:wieder\\s+)?(?:retour|retoure|zur\xfcckgegangen)"),new A.b2q()),new B.d(A.aM("(?:bei|beim|auf|f\xfcr|vom|von)\\s+(?:(?:der|dem|den|das|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:hab|habe|ich|gab|es|gabs|waren|war|kommen|gehen)\\s+)*(?:noch\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:rabatt|nachlass|skonto|gutschein)(?:\\s+(?:bekommen|gekriegt|ab|weg|eingel\xf6st|abgezogen))*"),new A.b2r()),new B.d(A.aM("(?:bei|beim|zum|zur)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:kommen|kommt|fehlen)\\s+(?:noch\\s+|auch\\s+)*(\\d{1,2})\\s+cent(?:\\s+(?:dazu|drauf|hinzu))?"),new A.b2s()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ging|ist)\\s+(?:[a-z\xe4\xf6\xfc\xdf]+[\\s,]+){0,5}(?:mal\\s+(?:zwei|2)|doppelt|zweimal)"),new A.b2t()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|waren|ging|hab|habe|ich|wurde|mir|ist)\\s+)*(?:(?:eine\\s+)?einladung|(?:spendiert|geschenkt)\\s+(?:bekommen|worden)|aufs\\s+haus|ausgegeben\\s+bekommen|(?:wieder\\s+)?(?:zur\xfcckgebracht|zur\xfcckgegeben|zur\xfcckgeschickt|umgetauscht))"),new A.b2u()),new B.d(A.aM("(?:ersetze?|tausche?)?\\s*(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:durch|gegen)\\s+(?:eine?n?\\s+)?(?!zwei|drei|vier|f\xfcnf|sechs)([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:ersetzen|austauschen|tauschen|aus))?"),new A.b2v()),new B.d(B.b("^\\W*(?:[Dd](?:as|ie|er|en)\\s+)?([A-Z\xc4\xd6\xdca-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|doch\\s+|lieber\\s+)*nicht\\s+(?:mit)?(?:z\xe4hlen|rechnen|buchen|ber\xfccksichtigen|aufnehmen|eintragen|aufschreiben|speichern|\xfcbernehmen|notieren)\\W*$",!0,!1),new A.b2x()),new B.d(A.aM("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+hei\xdft\\s+(?:eigentlich\\s+|doch\\s+|jetzt\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2y()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:auch|ebenfalls|genauso)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2z()),new B.d(A.aM("(?:mache?|\xe4nder\\w*)\\s+(?:bitte\\s+|mal\\s+)?aus\\s+(?:(?:dem|der|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|mal\\s+)?(?:ein(?:e|en)?\\s+)?(?!neue|kategorie|gestern|heute|vorgestern)([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2A()),new B.d(A.aM("(?:schreibe?|notiere?|f\xfcge?)\\s+(?:(?:bitte|mal|noch)\\s+)*(?:beim|bei|zum|zur)\\s+(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:bitte|mal|noch|auch)\\s+)*(?:dazu|hinzu|rein|hin)[:,]?\\s+(?:dass?\\s+)?([a-z\xe4\xf6\xfc\xdf][^\\d,]*)"),new A.b2B()),new B.d(A.aM("(?:alles|alle)\\s+(?:verwerfen|vergessen|zur\xfccksetzen|wegwerfen)"),new A.b2C()),new B.d(A.aM("(?:(?:komm|okay)\\W+)?(?:(?:alles|ich|wir|fang|fange|fangen|mach|machen|lass|uns|das)\\s+)*(?:noch\\s?mal|noch\\s+einmal|wieder)\\s+(?:ganz\\s+)?(?:von\\s+(?:vorne?|anfang(?:\\s+an)?)|neu)(?:\\s+(?:an|anfangen|beginnen|starten))?"),new A.b2D()),new B.d(A.aM("(?:l\xf6sch\\w*|streich\\w*|entfern\\w*|vergiss|nimm)\\s+(?:den|die|das)\\s+(ersten|zweiten|dritten|vierten|letzten)(?:\\s+(?:eintrag|posten|weg|raus))*"),new A.b2E()),new B.d(A.aM("(?:den|die|das)\\s+(ersten|zweiten|dritten|vierten|letzten)(?:\\s+(?:eintrag|posten))?\\s+(?:bitte\\s+)?(?:l\xf6schen|streichen|entfernen|weg|raus)"),new A.b2F()),new B.d(A.aM("(?:ich|wir)\\s+(?:hab|habe|haben|hatte|hatten)\\s+(?:(?:doch|ja|gar|heute|aber)\\s+)*keine?n?\\s+([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:getrunken|gekauft|gegessen|gehabt|bezahlt|genommen|geholt|bestellt))?"),new A.b2G()),new B.d(A.aM("(?:bei|beim)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:.*(?:vergessen|gefehlt|dazu)|[^\\d]*),?\\s+(?:und\\s+)?(?:also|macht|insgesamt|zusammen)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2I()),new B.d(A.aM("ordne?\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:zu|der|die|in|kategorie)\\s+)*([^\\d,]+?)\\s+zu"),new A.b2J()),new B.d(A.aM("(?:(?:der|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist|sind)\\s+f\xfcr\\s+(?:mein\\w*\\s+)?[a-z\xe4\xf6\xfc\xdf-]+,?\\s+also\\s+(?:ein\\s+|zu\\s+|in\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2K()),new B.d(A.aM("(?:(?:der|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren)\\s+(?:mit|inklusive|inklusiv)\\s+[a-z\xe4\xf6\xfc\xdf\\s-]+[,\\s]\\s*(?:also\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2L()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:statt|anstatt|anstelle\\s+von)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2M()),new B.d(A.aM("(?:hab|habe)\\s+ich\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+gesagt\\W+(?:ich\\s+)?(?:meinte|meine|mein)\\s+(?:ich\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2N()),new B.d(A.aM("(?:bei\\s+)?(?:allem|allen)\\s+(?:(?:bitte|mit|per|\xfcber)\\s+)*(paypal|bar|bargeld)"),new A.b2O()),new B.d(A.aM("(?:ich\\s+)?(?:nehme?|ziehe?)\\s+(?:das\\s+)?alles\\s+(?:wieder\\s+)?zur\xfcck"),new A.b2P()),new B.d(A.aM("(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:umbenennen|um\xe4ndern)\\s+(?:in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2Q()),new B.d(A.aM("aus\\s+(?:(?:dem|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+wird\\s+(?:ein\\s+|eine\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2R()),new B.d(A.aM("(?:ich|wir)\\s+(?:will|m\xf6chte|wollen|m\xf6chten|brauche|brauchen)\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:doch\\s+|gar\\s+|lieber\\s+)*nicht(?:\\s+(?:mehr|drin|dabei|haben|buchen|eintragen|mitbuchen))*"),new A.b2T()),new B.d(A.aM("(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|doch\\s+|lieber\\s+)*nicht\\s+(?:mit)?(?:buchen|eintragen|speichern|aufnehmen)"),new A.b2U()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?),?\\s+(?:und\\s+)?nicht\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2V()),new B.d(A.aM("((?:(?:das|der|die|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)\\s+(?:war|ist)\\s+(?:ein\\s+|doch\\s+)*(?:quatsch|bl\xf6dsinn|unsinn|versehen|irrtum)"),new A.b2W()),new B.d(B.b("(?<=\\s(?:war|waren)\\s(?:ich\\s)?)mit\\s+(?:meine[mnr]?\\s+|de[mnr]\\s+)?(?:papa|mama|vater|mutter|oma|opa|bruder|schwester|freundin|freund|freunden|kollegen|kollegin|kindern|familie|mann|frau|eltern|sohn|tochter)\\s+(?=(?:am|im|gestern|vorgestern|heute)(?![a-z\xe4\xf6\xfc\xdf]))",!1,!1),new A.b2X()),new B.d(A.aM("(?:bei|beim|im)\\s+[a-z\xe4\xf6\xfc\xdf-]+\\s+(?:war|waren)\\s+(?:noch\\s+|auch\\s+)*(?:eine?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:mit\\s+)?dabei,?\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2Y()),new B.d(A.aM("(?:und\\s+)?(?:dann\\s+)?noch\\s+(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+zur\xfcck,?\\s+(?:auch\\s+|wieder\\s+|nochmal\\s+)*(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2Z()),new B.d(A.aM("(?:mach\\w*\\s+|nimm\\s+|das\\s+sind\\s+)?(?:bitte\\s+)?(?:zweimal|2\\s?mal|2x)\\s+(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b3_()),new B.d(A.aM("mach\\w*\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:mal\\s+|bitte\\s+)*(?:teurer|billiger|g\xfcnstiger|h\xf6her|niedriger),?\\s+(?:auf\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b30()),new B.d(A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|doch\\s+|eigentlich\\s+)+(?:nur|blo\xdf)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b31()),new B.d(A.aM("nenne?\\s+(?:(?:das|den|die)\\s+(?=[a-z\xe4\xf6\xfc\xdf-]+\\s+[a-z\xe4\xf6\xfc\xdf-]))?(?!(?:sie|es|das|die|den|ihn|mal|bitte|kategorie)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:lieber\\s+|bitte\\s+)?([a-z\xe4\xf6\xfc\xdf-]{3,})"),new A.b33()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:gibts|gibt\\s+es|stimmt|war)\\s+(?:da\\s+)?(?:nicht|falsch)[\\s,]+(?:sondern\\s+)?(?:das|es)\\s+(?:war|ist|hei\xdft)\\s+(?:eine?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b34()),new B.d(A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:muss|m\xfcsste|sollte)\\s+(?!(?:gestern|heute|vorgestern|weg|raus|in|zu|auf)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:sein|hei\xdfen)"),new A.b35()),new B.d(A.aM("(?:ersetz|ersetze|tausch|tausche)\\s+(?:bitte\\s+)?(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:durch|gegen)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b36()),new B.d(A.aM("mache?\\s+(?:bitte\\s+)?aus\\s+(?:(?:dem|den|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?!(?:eine?|das|die)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})"),new A.b37()),new B.d(A.aM("(?:das\\s+)?(?:alles|alle)\\s+(?:war|waren|ist)?\\s*heute[\\s,]+(?:nur|au\xdfer|bis\\s+auf|aber)\\s+(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:(?:das|der|die|es)\\s+)?(?:war|waren)\\s+(.+)"),new A.b38()),new B.d(A.aM("(?:das\\s+)?(?:alles|alle)\\s+(?:war|waren|ist)\\s+((?:am\\s+|letzten\\s+)?[a-z\xe4\xf6\xfc\xdf]+)[\\s,]+(?:nur|au\xdfer|bis\\s+auf|aber)\\s+(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:war|waren))?(?:\\s+(?:heute|nicht))?"),new A.b39()),new B.d(A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:vergessen|lassen|streichen)\\s+wir(?:\\s+(?:mal|weg|einfach|raus|lieber))*"),new A.b3a()),new B.d(A.aM("(?:das|es)\\s+(?:war|ist)\\s+(?:kein|keine|nicht)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:sondern\\s+)?(?:das|es)\\s+(?:war|ist)\\s+(?:eine?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b3b()),new B.d(A.aM("(?:(?:das|den|die|der)\\s+)?(?!(?:hab|habe|ich|was|noch|etwas|hatte|haben|fast)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|einfach\\s+)*(?:ignorieren|auslassen|\xfcberspringen|vergessen)"),new A.b3c()),new B.d(A.aM("(?:leg|lege|erstell|erstelle)\\s+(?!eine?\\s|die\\s|neue\\s|daf\xfcr\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:an\\s+)?f\xfcr\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+an)?"),new A.b1f()),new B.d(A.aM("(?!(?:eine|ich|und|noch|bitte|f\xfcr|in|als)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?!(?:keine|eine|als|in|die)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+neue\\s+kategorie"),new A.b1g()),new B.d(A.aM("(?:falsche\\s+kategorie|kategorie\\s+falsch)\\s+(?:bei|beim|f\xfcr|von)\\s+(?:(?:der|dem|das|die|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+),?\\s+(?:das\\s+ist\\s+|es\\s+ist\\s+|geh\xf6rt\\s+(?:zu|in)\\s+|eher\\s+|richtig\\s+(?:ist|w\xe4re)\\s+)*([a-z\xe4\xf6\xfc\xdf &-]+)"),new A.b1h()),new B.d(A.aM("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+mal\\s+(?:zwei|2)"),new A.b1i()),new B.d(A.aM("(?:die\\s+)?kategorie\\s+(?:f\xfcr|von|bei|beim)\\s+(?:(?:das|den|die|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ist|w\xe4re|soll|auf|in|zu|lautet)\\s+(?:eigentlich\\s+|doch\\s+)?([a-z\xe4\xf6\xfc\xdf &-]+?)(?:\\s+sein)?"),new A.b1j()),new B.d(A.aM("(?!(?:kategorie|die|das|der|sie|es)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hei\xdft|ist)\\s+(?:eigentlich|in\\s+wirklichkeit|richtig|korrekt)\\s+(?!(?:in|zu|bei|ein|eine|unter|nicht|falsch)(?![a-z\xe4\xf6\xfc\xdf]))([a-z\xe4\xf6\xfc\xdf-]{3,})"),new A.b1k()),new B.d(A.aM("(?!kategorie|die|das|der|sie|es)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+soll(?:te)?\\s+(?:lieber\\s+|bitte\\s+|eigentlich\\s+)?(?!die|kategorie)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+hei\xdfen"),new A.b1l()),new B.d(A.aM("(?:beim?|bei\\s+(?:der|dem))\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe)\\s+ich\\s+mich\\s+(?:verguckt|vertan|verlesen|geirrt|verrechnet|vertippt|versprochen|verh\xf6rt),?\\s+(?:(?:das|es|waren|sind|war)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1m()),new B.d(A.aM("(?:die|bei\\s+der)\\s+(erste|zweite|dritte|vierte|letzte)n?\\s+(?:buchung|ausgabe|zeile)\\s+(?:(?:ist|war|waren|sind|auf|doch|bitte)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1n()),new B.d(A.aM("(?:(?:das|den|die|es)\\s+)?(?:([a-z\xe4\xf6\xfc\xdf&-]+)\\s+)?(?:hab|habe|haben)\\s+(?:ich|wir)\\s+(?:aber\\s+|wieder\\s+|doch\\s+|schon\\s+)*(?:zur\xfcckgegeben|zur\xfcckgebracht|zur\xfcckgeschickt|storniert)"),new A.b1o()),new B.d(A.aM("(?:eigentlich\\s+|doch\\s+|ach\\s+)?(?:es\\s+waren|waren\\s+es)\\s+(?:eigentlich\\s+|doch\\s+)?zwei(?:\\s+(?:st\xfcck|davon))?"),new A.b1q()),new B.d(A.aM("schreibe?\\s+(?:da\\s+|bitte\\s+|lieber\\s+|stattdessen\\s+)*([a-z\xe4\xf6\xfc\xdf-]{3,})(?:\\s+hin)?"),new A.b1r()),new B.d(A.aM("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:genauer\\s+gesagt|ganz\\s+genau|genau|exakt)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1s()),new B.d(A.aM("mach\\w*\\s+(?:aus|f\xfcr)\\s+(?:(?:dem|der|den|das|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?eine\\s+(?:eigene|neue|extra)\\s+kategorie\\s*([a-z\xe4\xf6\xfc\xdf -]*)"),new A.b1t()),new B.d(A.aM("(?:hat\\s+)?(?:kostete|kostet|gekostet)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1u()),new B.d(A.aM("([^\\d,]+?)\\s+als\\s+([a-z\xe4\xf6\xfc\xdf &-]+?)\\s+(?:buchen|eintragen|speichern|verbuchen)"),new A.b1v()),new B.d(A.aM("(?:l\xf6sch|streich|vergiss)\\w*\\s+(?:das|den|die)\\s*(?:,|und)\\s*(?:nimm|mach|buch|trag|schreib)e?\\s+(?:lieber\\s+|daf\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:ein|draus))?"),new A.b1w()),new B.d(A.aM("(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:waren|sind|war)\\s+(?:es|das)(?:\\s+gewesen)?"),new A.b1x()),new B.d(A.aM("(?:bei|beim)\\s+(?:(?:der|dem|den)\\s+)?([^\\d,]+?)\\s+(?:fehlt|fehlte)\\s+(?:noch\\s+)?(?:was|etwas),?\\s+(?:(?:das|es|waren|war|sind)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1y()),new B.d(A.aM("(?:das|die|den)\\s+(?:geld\\s+)?(?:hab|habe)\\s+ich\\s+(?:von\\s+\\S+\\s+)?(?:bekommen|gekriegt|erhalten|geschenkt\\s+bekommen)"),new A.b1z()),new B.d(A.aM("(?:l\xf6sch\\w*|streich\\w*|entfern\\w*)\\s+([^\\d,]+?)(?:,|\\s+und)\\s+([^\\d,]+?)"),new A.b1B()),new B.d(A.aM("([^\\d,\\s]+(?:\\s[^\\d,\\s]+)?)\\s+und\\s+([^\\d,\\s]+(?:\\s[^\\d,\\s]+)?)\\s+(?:bitte\\s+)?(?:l\xf6schen|streichen|entfernen|weg|raus|k\xf6nnen\\s+weg)"),new A.b1C()),new B.d(A.aM("(.+?)\\s+hat\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+gekostet,?\\s+(?:und\\s+)?nicht\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1D()),new B.d(A.aM("(?:die|der|das)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:sind|ist|war|waren|stimmt|stimmen)\\s+(?:falsch|nicht(?:\\s+richtig)?|verkehrt),?\\s+(?:(?:es|das|sondern|waren|war|sind|richtig|ist)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1E()),new B.d(A.aM("(?:mach|setz|schreib|trag)e?\\s+(?:bei|beim|f\xfcr)\\s+(?:(?:der|dem|den|das|die)\\s+)?([^\\d]+?)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:draus|daraus|ein|hin))?"),new A.b1F()),new B.d(A.aM("(?:bei|beim)\\s+(?:(?:der|dem)\\s+)?([^\\d,]+?)\\s+(?:hab|habe)\\s+ich\\s+mich\\s+(?:vertan|versprochen|geirrt|verrechnet|vertippt),?\\s+(?:(?:das|es|waren|war|sind)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1G()),new B.d(A.aM("(.+\\s(?:statt|anstatt|nicht)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?))\\s+und\\s+([^\\d,]+?)\\s+(?:war\\s+|waren\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1H())],x.k))
+w($,"evY","dqq",()=>B.c([new B.d(A.aN("(?:(?:beim?|im)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe|haben|fehlen|fehlt)\\s+(?:(?:ich|wir|noch|die|das)\\s+)*\\d[\\d.,]*(?:\\s*\u20ac|\\s+euro)?\\s+(?:trinkgeld|versand|pfand)(?:\\s+(?:vergessen|gegeben|bezahlt|drauf|dazu))?[\\s,]+(?:(?:also|macht|sind|waren|zusammen|insgesamt|dann|jetzt)\\s+)+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1b()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+[^\\d,]*?[\\s,]+(?:also|macht|deshalb|bitte|hei\xdft)\\s+(?:(?:bitte|geteilt|das)\\s+)*durch\\s+(zwei|drei|vier|f\xfcnf|sechs|2|3|4|5|6)(?:\\s+(?:teilen|geteilt))?"),new A.b1c()),new B.d(A.aN("((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:(?:bitte|doch|erst\\s?mal|noch|lieber|jetzt)\\s+)*nicht\\s+(?:mit)?(?:buchen|eintragen|\xfcbernehmen|speichern|verbuchen)"),new A.b1d()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ist\\s+|war\\s+|waren\\s+|bitte\\s+)*doppelt\\s+so\\s+(?:teuer|viel|hoch)"),new A.b1P()),new B.d(A.aN("(?:(?:der|den|die|das|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren)\\s+(?:(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?))?[\\s,]*(?:und\\s+|aber\\s+)?(?:davon\\s+)?mein\\s+(?:anteil|teil)\\s+(?:(?:war|waren|ist|sind|nur|davon)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2_()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+[^\\d,]+?[\\s,.]+(?:also\\s+)?(?:l\xf6sche?|streiche?|entferne?|nimm)\\s+(?:den|die|das)(?:\\s+(?:bitte|wieder|mal|raus|weg))*"),new A.b2a()),new B.d(A.aN("(?:beim?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hatte|hab|habe)\\s+ich\\s+[^\\d]*?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)[\\s-]+(?:gutschein|rabatt|coupon)(?:\\s+(?:hatte|gehabt|eingel\xf6st|benutzt|drauf|bekommen))?"),new A.b2l()),new B.d(A.aN("(?:ich\\s+(?:hab|habe)\\s+)?(?:beim?|mit)\\s+(?:(?:der|dem|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+\\s+(?:(?:hab|habe|ich|noch|ja|einen|nen|satte)\\s+)*(?:(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)|zehner|zwanziger|f\xfcnfziger|f\xfcnfer)\\s+gespart"),new A.b2w()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben|war|waren)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+gekostet)?[\\s,]+(?:aber\\s+|und\\s+|doch\\s+)*(?:(?:ich|hab|habe|davon|nur|zahle?|mir|geh\xf6rt)\\s+)*die\\s+h\xe4lfte(?:\\s+(?:davon|gezahlt|bezahlt|\xfcbernommen))*"),new A.b2H()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|gab\\s+es|gabs|hab\\s+ich)\\s+)?(?:zum|f\xfcr\\s+den|f\xfcr)\\s+halben\\s+preis(?:\\s+bekommen)?"),new A.b2S()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe)\\s+ich\\s+mir\\s+(?:dann\\s+|doch\\s+)?gespart(?:[\\s,]+(?:die|den|das)\\s+(?:l\xf6sche?|streiche?)(?:\\s+(?:mal|bitte|wieder))?)?"),new A.b32()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:(?:das|es)\\s+)?(?:war|waren)\\s+mit\\s+[a-z\xe4\xf6\xfc\xdf-]{3,}\\s+(?:zusammen|insgesamt)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1e()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+plus\\s+(?:(?:einen?|eine|der|die|das|den)\\s+)?(?!pfand|rabatt)[a-z\xe4\xf6\xfc\xdf-]{3,}\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1p()),new B.d(A.aN("(?:(?:der|die|das)\\s+)?(?!(?:das|es)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|ist)\\s+(?:eigentlich\\s+)?(?:eine?)\\s+([a-z\xe4\xf6\xfc\xdf-]+)"),new A.b1A()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?(?!(?:das|es|die|der)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist|geh\xf6rt\\s+zu|kommt\\s+in)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:und\\s+)?nicht\\s+(?:zu\\s+|in\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+"),new A.b1I()),new B.d(A.aN("(?:beim?\\s+)?(?:(?:den|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben|gab|hab|habe)\\s+(?:(?:mir|uns|es|ich|noch|auch)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:rabatt|nachlass|skonto)(?:\\s+(?:gegeben|bekommen|gekriegt|drauf))?"),new A.b1J()),new B.d(A.aN("(?:(?:es|das)\\s+(?:waren|sind)\\s+)?(?:eigentlich\\s+)?(zwei|drei|vier|f\xfcnf)\\s+(?:st\xfcck|davon|portionen|mal)"),new A.b1K()),new B.d(A.aN("(?:f\xfcr|zu)\\s+(?:zwei|drei|vier|f\xfcnf|[2-5]|zweit|dritt|viert)(?:\\s+(?:personen|leute|mann))?[\\s,]+(?:(?:also|macht|zusammen|insgesamt|dann|waren|sind|es)\\s+)+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1L()),new B.d(A.aN("(?:war\\s+)?(?:mit|inklusive|samt)\\s+(?!paypal|karte|bargeld|rabatt|gutschein|pfand)(?:(?:einem|einer|dem|der)\\s+)?[a-z\xe4\xf6\xfc\xdf-]{3,}[\\s,]+(?:(?:also|macht|zusammen|insgesamt|dann|waren|sind|es)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1M()),new B.d(A.aN("(?:ich\\s+)?(?:hab|habe)\\s+(?:(?:ich|ihm|ihr|dem|der|einen|nen|kellner|fahrer)\\s+)*(\\d+|zehn|zwanzig|f\xfcnfzig|hundert)(?:er)?(?:\\s*-?\\s*schein)?\\s+(?:gegeben|bezahlt|gezahlt|hingelegt)[\\s,]+(?:und\\s+)?(?:der\\s+)?rest\\s+(?:war\\s+|ist\\s+|als\\s+)?trinkgeld"),new A.b1N()),new B.d(A.aN("(?:und\\s+)?(?:dann\\s+)?noch\\s+(?:einen|eine|eins|einer)(?:\\s+f\xfcr\\s+(?:mein\\w*\\s+|den\\s+|die\\s+|das\\s+)?[a-z\xe4\xf6\xfc\xdf]+)?"),new A.b1O()),new B.d(A.aN("(?<![a-z\xe4\xf6\xfc\xdf])(?:an)?statt\\s+(?:(?:dem|der|den|das|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:muss|soll|sollte|m\xfcsste|geh\xf6rt|kommt)\\s+(?:(?:da|dort|hier|es|eigentlich)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:stehen|hin|rein|hei\xdfen|sein|hinkommen)"),new A.b1Q()),new B.d(A.aN("(?:beim?|vom)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:fehlen|fehlten)\\s+(?:(?:noch|ja|da)\\s+)*(?:die|ein\\s+paar)\\s+cent[\\s,.]+(?:(?:es|das)\\s+)?(?:(?:waren|sind)\\s+)?(?:genau\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1R()),new B.d(A.aN("(?:(?:bitte|davon|das)\\s+)*(?:gar\\s+)?(?:nichts|nix|keins|keine)\\s+(?:(?:davon|bitte|von\\s+allem)\\s*)*(?:buchen|eintragen|speichern|\xfcbernehmen|behalten)?"),new A.b1S()),new B.d(A.aN("(?:beim?|im)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:waren|war|sind|gab\\s+es|gabs)\\s+\\d[\\d.,]*(?:\\s*\u20ac|\\s+euro)?\\s+[^\\d]*?(?:also|macht|sind|waren|bleiben)\\s+(?:(?:nur|noch|dann|es|insgesamt)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1T()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:inklusive|inkl\\.?|mit|samt|plus)\\s+(?:dem\\s+)?(?:pfand|versand|trinkgeld|lieferung)\\s+(?:waren\\s+|sind\\s+|also\\s+|dann\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1U()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?(?!ich\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:teile?|teilen|hab|habe|haben)\\s+(?:ich|wir|uns)\\s+(?:(?:mir|uns|ja|noch)\\s+)*mit\\s+(?:(?:der|dem|meine[rm]?)\\s+)?[a-z\xe4\xf6\xfc\xdf]+(?:\\s+geteilt)?"),new A.b1V()),new B.d(A.aN("(?:ich|wir)\\s+(?:teile?|teilen)\\s+(?:(?:mir|uns)\\s+)?(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+mit\\s+(?:(?:der|dem|meine[rm]?)\\s+)?[a-z\xe4\xf6\xfc\xdf]+"),new A.b1W()),new B.d(A.aN("(?:(?:der|den|die|das|beim?)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|hatte|hab|habe|kam|gab)\\s+(?!nicht)[^\\d,]+?[\\s,]+(?:und\\s+)?(?:(?:das|es)\\s+)?(?:macht|machte|sind\\s+(?:also|dann|zusammen)|also|insgesamt|zusammen)\\s+(?:(?:dann|also|zusammen|insgesamt|nur)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1X()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ohne|minus|abz\xfcglich)\\s+(?:(?:die|den|das|der)\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:pfand|rabatt|gutschein|versand|trinkgeld)"),new A.b1Y()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:geh\xf6rt|geh\xf6ren|passt|hat|haben|soll|sollte)\\s+(?:da\\s+|hier\\s+)?(?:nicht|nichts|gar\\s+nicht)\\s+(?:hierher|hier\\s*rein|dahin|dazu|rein|verloren|hier|drin|in\\s+die\\s+liste|auf\\s+die\\s+liste)(?:\\s+(?:verloren|stehen|sein|rein))?"),new A.b1Z()),new B.d(A.aN("(?:mache?\\s+)?aus\\s+(?:(?:dem|der)\\s+)?(?!bargeld|paypal|konto)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:(?:mach|mache|wird|machen\\s+wir)\\s+)?(?:bitte\\s+|eine?n?\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b20()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben)\\s+(?:jemand|wer|ein|eine|die)\\s+(?:anders|anderer|andere|anderen)\\s+(?:gezahlt|bezahlt|\xfcbernommen)"),new A.b21()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:nur\\s+|bitte\\s+|z\xe4hlt\\s+)*(?:halb|halbieren|zur\\s+h\xe4lfte)(?:[\\s,]+[a-z\xe4\xf6\xfc\xdf&-]+\\s+ganz)?"),new A.b22()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\xfcbernimmt|zahlt|bezahlt|\xfcbernahm|zahlte|bezahlte|erstattet)\\s+(?!ich|wir)(?:mir\\s+)?(?:(?:der|die|das|mein\\w*|unser\\w*)\\s+)?[a-z\xe4\xf6\xfc\xdf]+"),new A.b23()),new B.d(A.aN("(?:beim?|im)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe|haben|war|waren|kam|kamen)\\s+(?:(?:ich|wir|ja|auch|noch|dann)\\s+)+[a-z\xe4\xf6\xfc\xdf\\s-]+?[\\s,]+(?:und\\s+)?(?:(?:sind|waren|macht|also|insgesamt|zusammen|jetzt|dann|das|es)\\s+)+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b24()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+hei\xdft\\s+(?:eigentlich\\s+|doch\\s+|jetzt\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+\\s+[a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b25()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe|haben|wurde|wird|ist|geht)\\s+(?:(?:ich|wir|heute|gestern|gleich|wieder|schon|inzwischen|dann|doch|ja|\xfcbrigens|sp\xe4ter|morgen)\\s+)*(?:umgetauscht|zur\xfcckgebracht|zur\xfcckgegeben|zur\xfcckgeschickt|zur\xfcck|storniert|retourniert|reklamiert|abbestellt)"),new A.b26()),new B.d(A.aN("(?:beim?|vom|von)\\s+(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:fehlt|fehlen|kommt|kommen|geht|gehen|gab\\s+es|gabs)\\s+(?:(?:noch|ja|aber|auch)\\s+)*(?:(?:das|der|den|ein|einen)\\s+)?(?:pfand|rabatt|gutschein|coupon)[\\s,]+(?:von\\s+|also\\s+)?(?:minus\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:ab|weg|runter|zur\xfcck))?"),new A.b27()),new B.d(A.aN("die\\s+h\xe4lfte\\s+(?:vom|von|der|des)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+?)s?(?:[\\s-]+(?:einkauf|rechnung))?\\s+(?:zahlt|bezahlt|\xfcbernimmt|kriege?|bekomme?|geht\\s+auf|ist\\s+f\xfcr|war\\s+f\xfcr|geh\xf6rt)\\s+(?:(?:ich|mir|von|der|die|dem|mein\\w*|auch|noch)\\s+)*[a-z\xe4\xf6\xfc\xdf]+(?:\\s+(?:zur\xfcck|wieder))?"),new A.b28()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:zahlen|teilen|bezahlen|machen|haben|hatten|geht|gehen|war|wird)\\s+(?:(?:wir|uns|ja|immer|durch|wurde|noch)\\s+)*(?:zu\\s+)?(zweit|dritt|viert|zwei|drei|vier)(?:\\s+(?:geteilt|bezahlt|gezahlt))?"),new A.b29()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:zahl\\w*\\s+ich\\s+|(?:war|ist|nur|bitte|z\xe4hlt|geht)\\s+)*(?:nur\\s+)?(?:zur|zu\\s+einer)\\s+h\xe4lfte"),new A.b2b()),new B.d(A.aN("(?:lass|lasse|behalte?)\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)(?:\\s+(?:drin|stehen|so))?[\\s,]+(?:und\\s+|aber\\s+)?(?:l\xf6sche?|streiche?|entferne?)\\s+(?:den|die|das)?\\s*(?:rest|anderen?|andere|\xfcbrigen?)"),new A.b2c()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hat|haben)\\s+(?!ich)(?:(?:mir|mein\\w*|der|die|unser\\w*)\\s+)*(?!ich)[a-z\xe4\xf6\xfc\xdf-]+\\s+(?:(?:schon|dann|doch|ja|mir)\\s+)*(?:bezahlt|gezahlt|\xfcbernommen|spendiert|ausgegeben)"),new A.b2d()),new B.d(A.aN("(?:(?:der|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ging|geht)\\s+auf\\s+(?!mich|paypal|konto|gestern)(?:(?:mein\\w*|den|die)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+"),new A.b2e()),new B.d(A.aN("(?:zum|zur|beim|bei)\\s+(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:wurde|war|bin|wurden|waren)\\s+(?:ich|wir)\\s+(?:doch\\s+|ja\\s+)*eingeladen(?:\\s+worden)?"),new A.b2f()),new B.d(A.aN("(?:(?:der|die|das)\\s+)?(?:erste|zweite|dritte|letzte|[a-z\xe4\xf6\xfc\xdf-]+)(?:\\s+(?:eintrag|posten))?\\s+(?:war|ist)\\s+nicht\\s+(?!heute|gestern|vorgestern|am\\s)([a-z\xe4\xf6\xfc\xdf&-]+)[,\\s]+sondern\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2g()),new B.d(A.aN("(?:runde?|hebe?|setze?|stelle?|\xe4ndere?|korrigiere?)\\s+(?:(?:bitte|mal|den|die|das)\\s+)*(?!betrag|preis|summe|datum|kategorie)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|mal\\s+)*auf\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:auf|ab|an|hoch|runter|rauf|fest))?"),new A.b2h()),new B.d(A.aN("(?:bei|beim|vom|von|f\xfcr)\\s+(?:(?:der|dem|den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:hab|habe|bekomm|bekomme|krieg|kriege)\\s+ich|(?:hat|zahlt|gibt|\xfcbernimmt)\\s+(?:mir\\s+)?(?:mein\\w*\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)\\s+(?:mir\\s+|noch\\s+)*die\\s+h\xe4lfte.*"),new A.b2i()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:minus|abz\xfcglich|ohne)\\s+(?:den|das|dem)?\\s*(?:pfand|gutschein|rabatt|skonto)\\s+(?:von\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2j()),new B.d(A.aN("(?:noch\\s+)?(?:eine?|einen)\\s+(?:zweite[rsn]?|weitere[rsn]?)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:auch|noch|dazu|bitte))*"),new A.b2k()),new B.d(A.aN("(?:erstelle?|lege?|mache?)\\s+(?:mal\\s+|bitte\\s+)*(?!das|die|den|alles|beides)([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+an)?[\\s,]+(?:und\\s+)?(?:tue?|packe?|schiebe?|setze?|stecke?|buche?|mache?)\\s+(?:(?:das|den|die|bitte|mal)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:da|dort)\\s*(?:mit\\s+)?(?:rein|hinein|hin)"),new A.b2m()),new B.d(A.aN("(?:(?:das|der|die|den)\\s+)?(?!es\\s|das\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|ist|waren|sind)\\s+keine?n?\\s+[a-z\xe4\xf6\xfc\xdf-]+[,\\s]+sondern\\s+(?:eine?n?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2n()),new B.d(A.aN("(?:(?:schreibe?|nimm|setze?|mache?)\\s+)?(?:statt|anstatt|anstelle\\s+von)\\s+(?:(?:der|die|das|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|lieber\\s+|besser\\s+)*(?:eine?n?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2o()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|waren|haben|wir|ging|geteilt)\\s+)*zu\\s+(zweit|dritt|viert)(?:\\s+(?:geteilt|bezahlt))?"),new A.b2p()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:geht\\s+|ging\\s+|ist\\s+|war\\s+)*(?:wieder\\s+)?(?:retour|retoure|zur\xfcckgegangen)"),new A.b2q()),new B.d(A.aN("(?:bei|beim|auf|f\xfcr|vom|von)\\s+(?:(?:der|dem|den|das|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:hab|habe|ich|gab|es|gabs|waren|war|kommen|gehen)\\s+)*(?:noch\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:rabatt|nachlass|skonto|gutschein)(?:\\s+(?:bekommen|gekriegt|ab|weg|eingel\xf6st|abgezogen))*"),new A.b2r()),new B.d(A.aN("(?:bei|beim|zum|zur)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:kommen|kommt|fehlen)\\s+(?:noch\\s+|auch\\s+)*(\\d{1,2})\\s+cent(?:\\s+(?:dazu|drauf|hinzu))?"),new A.b2s()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ging|ist)\\s+(?:[a-z\xe4\xf6\xfc\xdf]+[\\s,]+){0,5}(?:mal\\s+(?:zwei|2)|doppelt|zweimal)"),new A.b2t()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:war|waren|ging|hab|habe|ich|wurde|mir|ist)\\s+)*(?:(?:eine\\s+)?einladung|(?:spendiert|geschenkt)\\s+(?:bekommen|worden)|aufs\\s+haus|ausgegeben\\s+bekommen|(?:wieder\\s+)?(?:zur\xfcckgebracht|zur\xfcckgegeben|zur\xfcckgeschickt|umgetauscht))"),new A.b2u()),new B.d(A.aN("(?:ersetze?|tausche?)?\\s*(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:durch|gegen)\\s+(?:eine?n?\\s+)?(?!zwei|drei|vier|f\xfcnf|sechs)([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:ersetzen|austauschen|tauschen|aus))?"),new A.b2v()),new B.d(B.b("^\\W*(?:[Dd](?:as|ie|er|en)\\s+)?([A-Z\xc4\xd6\xdca-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|doch\\s+|lieber\\s+)*nicht\\s+(?:mit)?(?:z\xe4hlen|rechnen|buchen|ber\xfccksichtigen|aufnehmen|eintragen|aufschreiben|speichern|\xfcbernehmen|notieren)\\W*$",!0,!1),new A.b2x()),new B.d(A.aN("(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+hei\xdft\\s+(?:eigentlich\\s+|doch\\s+|jetzt\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2y()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:auch|ebenfalls|genauso)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2z()),new B.d(A.aN("(?:mache?|\xe4nder\\w*)\\s+(?:bitte\\s+|mal\\s+)?aus\\s+(?:(?:dem|der|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|mal\\s+)?(?:ein(?:e|en)?\\s+)?(?!neue|kategorie|gestern|heute|vorgestern)([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2A()),new B.d(A.aN("(?:schreibe?|notiere?|f\xfcge?)\\s+(?:(?:bitte|mal|noch)\\s+)*(?:beim|bei|zum|zur)\\s+(?:(?:der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:bitte|mal|noch|auch)\\s+)*(?:dazu|hinzu|rein|hin)[:,]?\\s+(?:dass?\\s+)?([a-z\xe4\xf6\xfc\xdf][^\\d,]*)"),new A.b2B()),new B.d(A.aN("(?:alles|alle)\\s+(?:verwerfen|vergessen|zur\xfccksetzen|wegwerfen)"),new A.b2C()),new B.d(A.aN("(?:(?:komm|okay)\\W+)?(?:(?:alles|ich|wir|fang|fange|fangen|mach|machen|lass|uns|das)\\s+)*(?:noch\\s?mal|noch\\s+einmal|wieder)\\s+(?:ganz\\s+)?(?:von\\s+(?:vorne?|anfang(?:\\s+an)?)|neu)(?:\\s+(?:an|anfangen|beginnen|starten))?"),new A.b2D()),new B.d(A.aN("(?:l\xf6sch\\w*|streich\\w*|entfern\\w*|vergiss|nimm)\\s+(?:den|die|das)\\s+(ersten|zweiten|dritten|vierten|letzten)(?:\\s+(?:eintrag|posten|weg|raus))*"),new A.b2E()),new B.d(A.aN("(?:den|die|das)\\s+(ersten|zweiten|dritten|vierten|letzten)(?:\\s+(?:eintrag|posten))?\\s+(?:bitte\\s+)?(?:l\xf6schen|streichen|entfernen|weg|raus)"),new A.b2F()),new B.d(A.aN("(?:ich|wir)\\s+(?:hab|habe|haben|hatte|hatten)\\s+(?:(?:doch|ja|gar|heute|aber)\\s+)*keine?n?\\s+([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:getrunken|gekauft|gegessen|gehabt|bezahlt|genommen|geholt|bestellt))?"),new A.b2G()),new B.d(A.aN("(?:bei|beim)\\s+(?:(?:der|dem|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:.*(?:vergessen|gefehlt|dazu)|[^\\d]*),?\\s+(?:und\\s+)?(?:also|macht|insgesamt|zusammen)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2I()),new B.d(A.aN("ordne?\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:zu|der|die|in|kategorie)\\s+)*([^\\d,]+?)\\s+zu"),new A.b2J()),new B.d(A.aN("(?:(?:der|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren|ist|sind)\\s+f\xfcr\\s+(?:mein\\w*\\s+)?[a-z\xe4\xf6\xfc\xdf-]+,?\\s+also\\s+(?:ein\\s+|zu\\s+|in\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2K()),new B.d(A.aN("(?:(?:der|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:war|waren)\\s+(?:mit|inklusive|inklusiv)\\s+[a-z\xe4\xf6\xfc\xdf\\s-]+[,\\s]\\s*(?:also\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2L()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:statt|anstatt|anstelle\\s+von)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2M()),new B.d(A.aN("(?:hab|habe)\\s+ich\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+gesagt\\W+(?:ich\\s+)?(?:meinte|meine|mein)\\s+(?:ich\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2N()),new B.d(A.aN("(?:bei\\s+)?(?:allem|allen)\\s+(?:(?:bitte|mit|per|\xfcber)\\s+)*(paypal|bar|bargeld)"),new A.b2O()),new B.d(A.aN("(?:ich\\s+)?(?:nehme?|ziehe?)\\s+(?:das\\s+)?alles\\s+(?:wieder\\s+)?zur\xfcck"),new A.b2P()),new B.d(A.aN("(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?:umbenennen|um\xe4ndern)\\s+(?:in|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2Q()),new B.d(A.aN("aus\\s+(?:(?:dem|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+wird\\s+(?:ein\\s+|eine\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b2R()),new B.d(A.aN("(?:ich|wir)\\s+(?:will|m\xf6chte|wollen|m\xf6chten|brauche|brauchen)\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:doch\\s+|gar\\s+|lieber\\s+)*nicht(?:\\s+(?:mehr|drin|dabei|haben|buchen|eintragen|mitbuchen))*"),new A.b2T()),new B.d(A.aN("(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|doch\\s+|lieber\\s+)*nicht\\s+(?:mit)?(?:buchen|eintragen|speichern|aufnehmen)"),new A.b2U()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?),?\\s+(?:und\\s+)?nicht\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2V()),new B.d(A.aN("((?:(?:das|der|die|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)\\s+(?:war|ist)\\s+(?:ein\\s+|doch\\s+)*(?:quatsch|bl\xf6dsinn|unsinn|versehen|irrtum)"),new A.b2W()),new B.d(B.b("(?<=\\s(?:war|waren)\\s(?:ich\\s)?)mit\\s+(?:meine[mnr]?\\s+|de[mnr]\\s+)?(?:papa|mama|vater|mutter|oma|opa|bruder|schwester|freundin|freund|freunden|kollegen|kollegin|kindern|familie|mann|frau|eltern|sohn|tochter)\\s+(?=(?:am|im|gestern|vorgestern|heute)(?![a-z\xe4\xf6\xfc\xdf]))",!1,!1),new A.b2X()),new B.d(A.aN("(?:bei|beim|im)\\s+[a-z\xe4\xf6\xfc\xdf-]+\\s+(?:war|waren)\\s+(?:noch\\s+|auch\\s+)*(?:eine?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:mit\\s+)?dabei,?\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2Y()),new B.d(A.aN("(?:und\\s+)?(?:dann\\s+)?noch\\s+(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+zur\xfcck,?\\s+(?:auch\\s+|wieder\\s+|nochmal\\s+)*(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b2Z()),new B.d(A.aN("(?:mach\\w*\\s+|nimm\\s+|das\\s+sind\\s+)?(?:bitte\\s+)?(?:zweimal|2\\s?mal|2x)\\s+(?:(?:der|die|das|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b3_()),new B.d(A.aN("mach\\w*\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:mal\\s+|bitte\\s+)*(?:teurer|billiger|g\xfcnstiger|h\xf6her|niedriger),?\\s+(?:auf\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b30()),new B.d(A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|doch\\s+|eigentlich\\s+)+(?:nur|blo\xdf)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b31()),new B.d(A.aN("nenne?\\s+(?:(?:das|den|die)\\s+(?=[a-z\xe4\xf6\xfc\xdf-]+\\s+[a-z\xe4\xf6\xfc\xdf-]))?(?!(?:sie|es|das|die|den|ihn|mal|bitte|kategorie)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:lieber\\s+|bitte\\s+)?([a-z\xe4\xf6\xfc\xdf-]{3,})"),new A.b33()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:gibts|gibt\\s+es|stimmt|war)\\s+(?:da\\s+)?(?:nicht|falsch)[\\s,]+(?:sondern\\s+)?(?:das|es)\\s+(?:war|ist|hei\xdft)\\s+(?:eine?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b34()),new B.d(A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:muss|m\xfcsste|sollte)\\s+(?!(?:gestern|heute|vorgestern|weg|raus|in|zu|auf)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:sein|hei\xdfen)"),new A.b35()),new B.d(A.aN("(?:ersetz|ersetze|tausch|tausche)\\s+(?:bitte\\s+)?(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:durch|gegen)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b36()),new B.d(A.aN("mache?\\s+(?:bitte\\s+)?aus\\s+(?:(?:dem|den|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?(?!(?:eine?|das|die)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})"),new A.b37()),new B.d(A.aN("(?:das\\s+)?(?:alles|alle)\\s+(?:war|waren|ist)?\\s*heute[\\s,]+(?:nur|au\xdfer|bis\\s+auf|aber)\\s+(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:(?:das|der|die|es)\\s+)?(?:war|waren)\\s+(.+)"),new A.b38()),new B.d(A.aN("(?:das\\s+)?(?:alles|alle)\\s+(?:war|waren|ist)\\s+((?:am\\s+|letzten\\s+)?[a-z\xe4\xf6\xfc\xdf]+)[\\s,]+(?:nur|au\xdfer|bis\\s+auf|aber)\\s+(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+(?:war|waren))?(?:\\s+(?:heute|nicht))?"),new A.b39()),new B.d(A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:vergessen|lassen|streichen)\\s+wir(?:\\s+(?:mal|weg|einfach|raus|lieber))*"),new A.b3a()),new B.d(A.aN("(?:das|es)\\s+(?:war|ist)\\s+(?:kein|keine|nicht)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,]+(?:sondern\\s+)?(?:das|es)\\s+(?:war|ist)\\s+(?:eine?\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)"),new A.b3b()),new B.d(A.aN("(?:(?:das|den|die|der)\\s+)?(?!(?:hab|habe|ich|was|noch|etwas|hatte|haben|fast)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+|einfach\\s+)*(?:ignorieren|auslassen|\xfcberspringen|vergessen)"),new A.b3c()),new B.d(A.aN("(?:leg|lege|erstell|erstelle)\\s+(?!eine?\\s|die\\s|neue\\s|daf\xfcr\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:an\\s+)?f\xfcr\\s+(?:(?:das|den|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)(?:\\s+an)?"),new A.b1f()),new B.d(A.aN("(?!(?:eine|ich|und|noch|bitte|f\xfcr|in|als)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?!(?:keine|eine|als|in|die)\\s)([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+neue\\s+kategorie"),new A.b1g()),new B.d(A.aN("(?:falsche\\s+kategorie|kategorie\\s+falsch)\\s+(?:bei|beim|f\xfcr|von)\\s+(?:(?:der|dem|das|die|den)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+),?\\s+(?:das\\s+ist\\s+|es\\s+ist\\s+|geh\xf6rt\\s+(?:zu|in)\\s+|eher\\s+|richtig\\s+(?:ist|w\xe4re)\\s+)*([a-z\xe4\xf6\xfc\xdf &-]+)"),new A.b1h()),new B.d(A.aN("(?:(?:das|den|die|der)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+mal\\s+(?:zwei|2)"),new A.b1i()),new B.d(A.aN("(?:die\\s+)?kategorie\\s+(?:f\xfcr|von|bei|beim)\\s+(?:(?:das|den|die|der|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:ist|w\xe4re|soll|auf|in|zu|lautet)\\s+(?:eigentlich\\s+|doch\\s+)?([a-z\xe4\xf6\xfc\xdf &-]+?)(?:\\s+sein)?"),new A.b1j()),new B.d(A.aN("(?!(?:kategorie|die|das|der|sie|es)\\s)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hei\xdft|ist)\\s+(?:eigentlich|in\\s+wirklichkeit|richtig|korrekt)\\s+(?!(?:in|zu|bei|ein|eine|unter|nicht|falsch)(?![a-z\xe4\xf6\xfc\xdf]))([a-z\xe4\xf6\xfc\xdf-]{3,})"),new A.b1k()),new B.d(A.aN("(?!kategorie|die|das|der|sie|es)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+soll(?:te)?\\s+(?:lieber\\s+|bitte\\s+|eigentlich\\s+)?(?!die|kategorie)([a-z\xe4\xf6\xfc\xdf&-]+)\\s+hei\xdfen"),new A.b1l()),new B.d(A.aN("(?:beim?|bei\\s+(?:der|dem))\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:hab|habe)\\s+ich\\s+mich\\s+(?:verguckt|vertan|verlesen|geirrt|verrechnet|vertippt|versprochen|verh\xf6rt),?\\s+(?:(?:das|es|waren|sind|war)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1m()),new B.d(A.aN("(?:die|bei\\s+der)\\s+(erste|zweite|dritte|vierte|letzte)n?\\s+(?:buchung|ausgabe|zeile)\\s+(?:(?:ist|war|waren|sind|auf|doch|bitte)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1n()),new B.d(A.aN("(?:(?:das|den|die|es)\\s+)?(?:([a-z\xe4\xf6\xfc\xdf&-]+)\\s+)?(?:hab|habe|haben)\\s+(?:ich|wir)\\s+(?:aber\\s+|wieder\\s+|doch\\s+|schon\\s+)*(?:zur\xfcckgegeben|zur\xfcckgebracht|zur\xfcckgeschickt|storniert)"),new A.b1o()),new B.d(A.aN("(?:eigentlich\\s+|doch\\s+|ach\\s+)?(?:es\\s+waren|waren\\s+es)\\s+(?:eigentlich\\s+|doch\\s+)?zwei(?:\\s+(?:st\xfcck|davon))?"),new A.b1q()),new B.d(A.aN("schreibe?\\s+(?:da\\s+|bitte\\s+|lieber\\s+|stattdessen\\s+)*([a-z\xe4\xf6\xfc\xdf-]{3,})(?:\\s+hin)?"),new A.b1r()),new B.d(A.aN("([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:genauer\\s+gesagt|ganz\\s+genau|genau|exakt)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1s()),new B.d(A.aN("mach\\w*\\s+(?:aus|f\xfcr)\\s+(?:(?:dem|der|den|das|die)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:bitte\\s+)?eine\\s+(?:eigene|neue|extra)\\s+kategorie\\s*([a-z\xe4\xf6\xfc\xdf -]*)"),new A.b1t()),new B.d(A.aN("(?:hat\\s+)?(?:kostete|kostet|gekostet)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1u()),new B.d(A.aN("([^\\d,]+?)\\s+als\\s+([a-z\xe4\xf6\xfc\xdf &-]+?)\\s+(?:buchen|eintragen|speichern|verbuchen)"),new A.b1v()),new B.d(A.aN("(?:l\xf6sch|streich|vergiss)\\w*\\s+(?:das|den|die)\\s*(?:,|und)\\s*(?:nimm|mach|buch|trag|schreib)e?\\s+(?:lieber\\s+|daf\xfcr\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:ein|draus))?"),new A.b1w()),new B.d(A.aN("(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:waren|sind|war)\\s+(?:es|das)(?:\\s+gewesen)?"),new A.b1x()),new B.d(A.aN("(?:bei|beim)\\s+(?:(?:der|dem|den)\\s+)?([^\\d,]+?)\\s+(?:fehlt|fehlte)\\s+(?:noch\\s+)?(?:was|etwas),?\\s+(?:(?:das|es|waren|war|sind)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1y()),new B.d(A.aN("(?:das|die|den)\\s+(?:geld\\s+)?(?:hab|habe)\\s+ich\\s+(?:von\\s+\\S+\\s+)?(?:bekommen|gekriegt|erhalten|geschenkt\\s+bekommen)"),new A.b1z()),new B.d(A.aN("(?:l\xf6sch\\w*|streich\\w*|entfern\\w*)\\s+([^\\d,]+?)(?:,|\\s+und)\\s+([^\\d,]+?)"),new A.b1B()),new B.d(A.aN("([^\\d,\\s]+(?:\\s[^\\d,\\s]+)?)\\s+und\\s+([^\\d,\\s]+(?:\\s[^\\d,\\s]+)?)\\s+(?:bitte\\s+)?(?:l\xf6schen|streichen|entfernen|weg|raus|k\xf6nnen\\s+weg)"),new A.b1C()),new B.d(A.aN("(.+?)\\s+hat\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+gekostet,?\\s+(?:und\\s+)?nicht\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1D()),new B.d(A.aN("(?:die|der|das)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)\\s+(?:sind|ist|war|waren|stimmt|stimmen)\\s+(?:falsch|nicht(?:\\s+richtig)?|verkehrt),?\\s+(?:(?:es|das|sondern|waren|war|sind|richtig|ist)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1E()),new B.d(A.aN("(?:mach|setz|schreib|trag)e?\\s+(?:bei|beim|f\xfcr)\\s+(?:(?:der|dem|den|das|die)\\s+)?([^\\d]+?)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)(?:\\s+(?:draus|daraus|ein|hin))?"),new A.b1F()),new B.d(A.aN("(?:bei|beim)\\s+(?:(?:der|dem)\\s+)?([^\\d,]+?)\\s+(?:hab|habe)\\s+ich\\s+mich\\s+(?:vertan|versprochen|geirrt|verrechnet|vertippt),?\\s+(?:(?:das|es|waren|war|sind)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1G()),new B.d(A.aN("(.+\\s(?:statt|anstatt|nicht)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?))\\s+und\\s+([^\\d,]+?)\\s+(?:war\\s+|waren\\s+)?(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"),new A.b1H())],x.k))
 w($,"esx","Ap",()=>B.b("^(?:anleg\\w*|angelegt|anzulegen|erstell\\w*|leg|lege|legst|mach|mache|machen|machst|er\xf6ffn\\w*|hinzuf\xfcg\\w*|hinzuzuf\xfcg\\w*|f\xfcge?|erzeug\\w*|aufmach\\w*|einricht\\w*|brauch\\w*|br\xe4uchte|bau(?:e|en|st|t)?|einf\xfcg\\w*|aufnehm\\w*|start(?:e|en|est)?)$",!0,!1))
 w($,"eu2","doO",()=>B.b("^(?:daf\xfcr|davon|draus|daraus|damit|hierf\xfcr|dazu|rein|reinpacken|reinkommen|reinmachen|einsortieren|zuordnen|dahin|dorthin|trage?|buche?|packe?|passt|keine)$",!0,!1))
 w($,"euj","a2Z",()=>B.b("^(?:namens|name|namen|hei\xdft|heisst|hei\xdfen|heissen|nennen|nenn|nenne|nennt|genannt|lautet|zwar|n\xe4mlich|titel)$",!0,!1))
@@ -31049,17 +31049,17 @@ s=u.b
 if(C.c.j(s," "))r.p(0,s,C.c.blb(t[0])+C.c.a8(t,1))}return r})
 w($,"ewp","dqM",()=>B.b("^\\s*(?:und\\s+|bitte\\s+)?(?:die|das|den)\\s+(\\d+(?:[.,]\\d{1,2})?)(?:\\s*\u20ac|\\s+euro)\\s+((?:bitte\\s+|war\\s+|waren\\s+|sind\\s+|geh\xf6rt\\s+|geh\xf6ren\\s+)*(?:unter|zu|in|mit|per|\xfcber|bar|gestern|vorgestern|am|vom|von|als)(?![a-z\xe4\xf6\xfc\xdf])[^\\d]*)$",!1,!1))
 w($,"ewn","dqK",()=>B.b("(?<=[a-z\xe4\xf6\xfc\xdf\\d]\\s+\\S+\\s+\\S+\\s.*)[\\s,.]+(?:(?:nein|nee|ne|ach|quatsch|moment|halt|das\\s+war)[\\s,.]+)*(?:umgekehrt|andersrum|andersherum|anders\\s+rum|vertauscht)[\\s.!]*$",!1,!1))
-w($,"etX","doI",()=>B.c([A.aM("(?:l\xf6sche?\\s+alles|alles\\s+(?:l\xf6schen|weg|raus))[\\s,]+(?:und\\s+|aber\\s+)?nur\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:behalten|nicht|bleibt|bleiben|lassen|soll\\s+bleiben|sollen\\s+bleiben)"),A.aM("(?:ich\\s+will|ich\\s+m\xf6chte|wir\\s+wollen|lass|lasse|behalte?)\\s+(?:bitte\\s+)?nur\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)(?:\\s+(?:behalten|stehen|drin|\xfcbrig|haben|buchen))?"),A.aM("((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:bleiben|bleibt|behalten|stimmen|stimmt|lassen)[\\s,]+(?:und\\s+|aber\\s+)?(?:der\\s+rest|den\\s+rest|alles\\s+andere)\\s+(?:kann\\s+|bitte\\s+)*(?:weg|l\xf6schen|raus|streichen)"),A.aM("(?:der\\s+rest|alles\\s+andere)\\s+(?:kann\\s+|bitte\\s+)*(?:weg|l\xf6schen|raus)[\\s,]+(?:und\\s+)?(?:nur\\s+)?((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:bleiben|bleibt|behalten)")],x.Y))
-w($,"euQ","dpr",()=>A.aM("nur\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)*)(?:\\s+(?:bitte|buchen|behalten))*"))
-w($,"euD","dpj",()=>A.aM("(?:(?:das|es)\\s+)?(?:(?:waren|sind)\\s+)?(?:zwei|drei|vier|f\xfcnf|\\d)\\s+([a-z\xe4\xf6\xfc\xdf-]{3,})[\\s,]+(?:also|macht|zusammen|insgesamt|sind\\s+dann)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
-w($,"evw","dq1",()=>A.aM("(?:(?:das|geh\xf6rt|ist|passt|w\xe4re)\\s+)*(?:lieber|besser|eher)\\s+(?:(?:zu|in|unter|als)\\s+)?([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:&|und)\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)"))
-w($,"erI","dmZ",()=>A.aM("(?:das\\s+)?(?:alles|alle)\\s+(?:(?:das|sind|waren|war|ist|als)\\s+)*([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:&|und)\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)"))
-w($,"ex5","drk",()=>A.aM("(?:mit|inklusive|inklusiv|samt)\\s+trinkgeld\\s+(?:(?:waren|warens|es|war|das|sind|macht|dann|zusammen)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
-w($,"euR","dps",()=>A.aM("(?:(?:nur|blo\xdf|doch|eigentlich|also|genau|sogar|ach|nee)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
-w($,"evN","dqg",()=>A.aM("(?:noch\\s+(?:mal\\s+)?(?:so\\s+)?(?:eine|einer|einen|eins|einmal)|(?:(?:und|dann|bitte|noch\\s?mal|noch\\s+einmal|nochmals|buche?|mach)\\s+)*(?:das\\s+gleiche|dasselbe|das\\s+selbe|genau\\s+so)(?:\\s+(?:bitte|noch\\s?mal|noch\\s+einmal))*)"))
-w($,"ewz","dqV",()=>A.aM("(?:(?:hin\\s+und\\s+(?:zur\xfcck|r\xfcckfahrt|r\xfcckweg)|das|also|und|bitte|ganze|war|waren|es|nehmen)[\\s,]+)*(?:mal\\s+(zwei|drei|vier|f\xfcnf|sechs|[2-9])|(doppelt|zweimal|das\\s+doppelte|verdoppeln)|(dreimal|dreifach)|(viermal|vierfach))(?:\\s+(?:bitte|rechnen|nehmen|gewesen))*"))
-w($,"ew9","dqy",()=>A.aM("(?:(?:teil|teile|rechne?|mach|mal|den|die|der|betrag|preis|summe|wir|haben|hatten|hab|habe|ich|das|wird|werden|bitte|uns|es|also|aber|und|war|waren)\\s+)*(?:(?:geteilt|teilen)\\s+)?(?:zu\\s+(zweit|dritt|viert|f\xfcnft|sechst)|durch\\s+(zwei|drei|vier|f\xfcnf|sechs|[2-9]))(?:\\s+(?:geteilt|teilen|gezahlt|bezahlt|bitte|haben|wir))*"))
-w($,"etx","don",()=>A.aM("(?:(?:und|aber|davon|also)\\s+)*(?:halbe[\\s-]+halbe|fifty[\\s-]+fifty|(?:die\\s+h\xe4lfte|die\\s+andere\\s+h\xe4lfte)\\s+(?:davon\\s+)?(?:zahlt|zahlte|bezahlt|\xfcbernimmt|\xfcbernahm|gibt|gab|hat|kommt\\s+von|krieg\\w*\\s+ich\\s+von|bekomm\\w*\\s+ich\\s+von|geht\\s+auf)\\s+(?!mich)(?:mir\\s+)?(?:mein\\w*\\s+)?[a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:gezahlt|bezahlt|\xfcbernommen|zur\xfcck|wieder|gegeben|mir))*)"))
+w($,"etX","doI",()=>B.c([A.aN("(?:l\xf6sche?\\s+alles|alles\\s+(?:l\xf6schen|weg|raus))[\\s,]+(?:und\\s+|aber\\s+)?nur\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:behalten|nicht|bleibt|bleiben|lassen|soll\\s+bleiben|sollen\\s+bleiben)"),A.aN("(?:ich\\s+will|ich\\s+m\xf6chte|wir\\s+wollen|lass|lasse|behalte?)\\s+(?:bitte\\s+)?nur\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)(?:\\s+(?:behalten|stehen|drin|\xfcbrig|haben|buchen))?"),A.aN("((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:bleiben|bleibt|behalten|stimmen|stimmt|lassen)[\\s,]+(?:und\\s+|aber\\s+)?(?:der\\s+rest|den\\s+rest|alles\\s+andere)\\s+(?:kann\\s+|bitte\\s+)*(?:weg|l\xf6schen|raus|streichen)"),A.aN("(?:der\\s+rest|alles\\s+andere)\\s+(?:kann\\s+|bitte\\s+)*(?:weg|l\xf6schen|raus)[\\s,]+(?:und\\s+)?(?:nur\\s+)?((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf&-]+)*?)\\s+(?:bleiben|bleibt|behalten)")],x.Y))
+w($,"euQ","dpr",()=>A.aN("nur\\s+((?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+(?:(?:\\s*,\\s*|\\s+und\\s+)(?:(?:der|die|das|den)\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)*)(?:\\s+(?:bitte|buchen|behalten))*"))
+w($,"euD","dpj",()=>A.aN("(?:(?:das|es)\\s+)?(?:(?:waren|sind)\\s+)?(?:zwei|drei|vier|f\xfcnf|\\d)\\s+([a-z\xe4\xf6\xfc\xdf-]{3,})[\\s,]+(?:also|macht|zusammen|insgesamt|sind\\s+dann)\\s+(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"evw","dq1",()=>A.aN("(?:(?:das|geh\xf6rt|ist|passt|w\xe4re)\\s+)*(?:lieber|besser|eher)\\s+(?:(?:zu|in|unter|als)\\s+)?([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:&|und)\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)"))
+w($,"erI","dmZ",()=>A.aN("(?:das\\s+)?(?:alles|alle)\\s+(?:(?:das|sind|waren|war|ist|als)\\s+)*([a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:&|und)\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)"))
+w($,"ex5","drk",()=>A.aN("(?:mit|inklusive|inklusiv|samt)\\s+trinkgeld\\s+(?:(?:waren|warens|es|war|das|sind|macht|dann|zusammen)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"euR","dps",()=>A.aN("(?:(?:nur|blo\xdf|doch|eigentlich|also|genau|sogar|ach|nee)\\s+)*(\\d+(?:[.,]\\d+)?(?:\\s*(?:\u20ac|euro)(?:\\s*\\d\\d)?)?)"))
+w($,"evN","dqg",()=>A.aN("(?:noch\\s+(?:mal\\s+)?(?:so\\s+)?(?:eine|einer|einen|eins|einmal)|(?:(?:und|dann|bitte|noch\\s?mal|noch\\s+einmal|nochmals|buche?|mach)\\s+)*(?:das\\s+gleiche|dasselbe|das\\s+selbe|genau\\s+so)(?:\\s+(?:bitte|noch\\s?mal|noch\\s+einmal))*)"))
+w($,"ewz","dqV",()=>A.aN("(?:(?:hin\\s+und\\s+(?:zur\xfcck|r\xfcckfahrt|r\xfcckweg)|das|also|und|bitte|ganze|war|waren|es|nehmen)[\\s,]+)*(?:mal\\s+(zwei|drei|vier|f\xfcnf|sechs|[2-9])|(doppelt|zweimal|das\\s+doppelte|verdoppeln)|(dreimal|dreifach)|(viermal|vierfach))(?:\\s+(?:bitte|rechnen|nehmen|gewesen))*"))
+w($,"ew9","dqy",()=>A.aN("(?:(?:teil|teile|rechne?|mach|mal|den|die|der|betrag|preis|summe|wir|haben|hatten|hab|habe|ich|das|wird|werden|bitte|uns|es|also|aber|und|war|waren)\\s+)*(?:(?:geteilt|teilen)\\s+)?(?:zu\\s+(zweit|dritt|viert|f\xfcnft|sechst)|durch\\s+(zwei|drei|vier|f\xfcnf|sechs|[2-9]))(?:\\s+(?:geteilt|teilen|gezahlt|bezahlt|bitte|haben|wir))*"))
+w($,"etx","don",()=>A.aN("(?:(?:und|aber|davon|also)\\s+)*(?:halbe[\\s-]+halbe|fifty[\\s-]+fifty|(?:die\\s+h\xe4lfte|die\\s+andere\\s+h\xe4lfte)\\s+(?:davon\\s+)?(?:zahlt|zahlte|bezahlt|\xfcbernimmt|\xfcbernahm|gibt|gab|hat|kommt\\s+von|krieg\\w*\\s+ich\\s+von|bekomm\\w*\\s+ich\\s+von|geht\\s+auf)\\s+(?!mich)(?:mir\\s+)?(?:mein\\w*\\s+)?[a-z\xe4\xf6\xfc\xdf-]+(?:\\s+(?:gezahlt|bezahlt|\xfcbernommen|zur\xfcck|wieder|gegeben|mir))*)"))
 w($,"et8","do5",()=>B.b("^\\s*(?:(?:oh|ach|ah|uff|ups|hoppla|sorry|entschuldigung|tschuldigung|verzeihung|mist|quatsch|bl\xf6dsinn|unsinn|stopp?|halt|moment|warte|mal|nein|nee|ne|okay|ok|genau|stimmt|vertauscht|verwechselt|falsch|mein\\s+fehler|(?:da\\s+)?(?:hab|habe)\\s+ich\\s+(?:mich|was)\\s+(?:vertan|versprochen|verwechselt|vertauscht|geirrt)|(?:ich\\s+)?(?:hab|habe)\\s+mich\\s+(?:vertan|versprochen|geirrt)|so\\s+stimmt\\s+das\\s+nicht|das\\s+stimmt\\s+(?:so\\s+)?nicht|das\\s+(?:war|ist)\\s+falsch)[\\s,.!:]+)+(?=\\S)",!1,!1))
 w($,"erN","dn3",()=>B.b("^\\s*(?:(?:heute|gestern|alles|also|ich\\s+(?:hab|habe))\\s+)*(?:(?:in\\s+)?bar|(?:mit|per|\xfcber|via|aus|vom|von)\\s+(?:dem\\s+|der\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)(?:\\s+(?:be|ge)zahlt)?(?:\\s+(?:heute|gestern))?\\s*(?::|,|(?:hab|habe|haben)\\s+(?:ich|wir)(?![a-z\xe4\xf6\xfc\xdf]))",!1,!1))
 w($,"erO","dn4",()=>B.b("(?:[,.;]\\s*(?:und\\s+)?|\\s(?=(?:und\\s+)?(?:das\\s+)?(?:(?:hab|habe|war|ging)\\s+)?(?:ich\\s+)?(?:alles|beides)\\s))(?:(?:und|das|die|hab|habe|haben|war|ging|ich|wir|alles|beides|zusammen|jeweils|auch)\\s+)*(?:(?:in\\s+)?bar|(?:mit|per|\xfcber|via|aus|vom|von)\\s+(?:dem\\s+|der\\s+)?[a-z\xe4\xf6\xfc\xdf-]+)(?:\\s+(?:be|ge)zahlt)?\\s*[.!]?\\s*$",!1,!1))
@@ -31331,72 +31331,72 @@ w($,"f66","dVR",()=>A.cE("(\\d{1,5}(?:[.,]\\d{2}|(?<=(?<!\\d)\\d{1,3})\\s\\d{2}(
 w($,"f4l","dUa",()=>A.cE("^(\\D*)(\\d{1,5}(?:[.,]\\d{2}|(?<=(?<!\\d)\\d{1,3})\\s\\d{2}(?![\\d.,]*\\d))?)(?:\\s*\u20ac|\\s+euro)?((?:\\s+(?!euro)[a-z\xe4\xf6\xfc\xdf&-]+){0,3}?)[\\s,]+(?:(?:(?:und|aber|davon)\\s+)+(?:die\\s+|der\\s+)?(?:kasse|krankenkasse|versicherung|firma|chef|arbeitgeber)\\s+(?:\xfcbernimmt|zahlt|erstattet)\\s+(?:(?:mir|davon|ja)\\s+)*(\\d{1,5}(?:[.,]\\d{2}|(?<=(?<!\\d)\\d{1,3})\\s\\d{2}(?![\\d.,]*\\d))?)(?:\\s*\u20ac|\\s+euro)?|davon\\s+(?:hat|haben|zahlt|zahlen)\\s+(?:mein[er]?\\s+)?[a-z\xe4\xf6\xfc\xdf]+\\s+(\\d{1,5}(?:[.,]\\d{2}|(?<=(?<!\\d)\\d{1,3})\\s\\d{2}(?![\\d.,]*\\d))?)(?:\\s*\u20ac|\\s+euro)?(?:\\s+(?:\xfcbernommen|bezahlt|gezahlt|gegeben|dazugegeben))?|(?:(?:und|aber|ich|da|davon)\\s+)*(?:krieg|kriege|bekomm|bekomme)\\s+(?:(?:ich|aber|noch|ja|davon|da|von|den|anderen|allen)\\s+)*(\\d{1,5}(?:[.,]\\d{2}|(?<=(?<!\\d)\\d{1,3})\\s\\d{2}(?![\\d.,]*\\d))?)(?:\\s*\u20ac|\\s+euro)?(?:\\s+(?:von|den|anderen|allen)){0,3}\\s+(?:wieder|zur\xfcck)|(?:und\\s+)?(\\d{1,5}(?:[.,]\\d{2}|(?<=(?<!\\d)\\d{1,3})\\s\\d{2}(?![\\d.,]*\\d))?)(?:\\s*\u20ac|\\s+euro)?\\s+(?:kommen|krieg\\s+ich|bekomm\\s+ich|bekomme\\s+ich|kriege\\s+ich)\\s+(?:(?:noch|ja|da|davon|von|den|anderen)\\s+)*(?:zur\xfcck|wieder))\\W*$"))
 w($,"eZM","dPx",()=>B.b("j\xe4hr|jede|monatlich|einmal|immer|endet|k\xfcndig|l\xe4uft|abo(?![a-z])|(?<![a-z\xe4\xf6\xfc\xdf])(?:bis|ab|seit|am|vom|zum|n\xe4chste[nrs]?|kommende[nrs]?|wird|werde|muss|will)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1))
 w($,"f16","dRt",()=>B.b("^und\\s+dann\\s*$",!1,!1))
-w($,"f15","dRs",()=>A.d4("^\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?$"))
-w($,"f7b","dWM",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+)?(?:das\\s+)?(?:(?:haben|teilen)\\s+wir|wir\\s+(?:haben|teilen|waren))(?:\\s+(?:das|es|uns|alles|die\\s+rechnung|die\\s+kosten))*[\\s,]+(?:zu|durch|unter|auf)\\s+(zwei(?:t)?|drei|dritt|vier(?:t)?|f\xfcnf(?:t)?|sechs(?:t)?|sieben|siebt|acht|[2-9])(?:\\s+leuten?)?(?:[\\s,]+(?:auf)?(?:geteilt|aufteilen|teilen))?(?:[\\s,]+(?:und\\s+)?jeder\\s+(?:zahlt|hat|gibt)\\s+(?:(?:gleich\\s+viel|das\\s+gleiche|dasselbe|seinen\\s+(?:teil|anteil)|gezahlt)\\s*)+)?\\W*$"))
-w($,"f7c","dWN",()=>A.d4("teil|jeder"))
-w($,"f08","dQE",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:(?:meine?|der|die)\\s+)?[a-z\xe4\xf6\xfc\xdf]+\\s+(?:gibt|zahlt|gab|\xfcberweist|schickt|\xfcbernimmt)\\s+(?:mir\\s+)?(?:davon\\s+)?(?:noch\\s+)?die\\s+h\xe4lfte(?:\\s+(?:davon|wieder|zur\xfcck))*([\\s,.]+(?:(?:das\\s+)?(?:war|waren|ist)\\s+)?(?:f\xfcrs?|beim?|im)\\s+[^\\d]+)?\\W*$"))
-w($,"eZl","dPa",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:die\\s+)?(?:anderen?\\s+)?(zwei(?:t)?|drei|dritt|vier(?:t)?|f\xfcnf(?:t)?|sechs(?:t)?|sieben|siebt|acht|[2-9])\\s+(?:(?:andere|anderen|leute|freunde|freundinnen|kollegen|personen|davon)\\s+)*(?:geben|zahlen|gaben|haben|\xfcberweisen|schicken)\\s+(?:mir\\s+)?(?:(?:noch|davon|dann)\\s+)*(?:je|jeweils|jeder)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?:\\s+(?:zur\xfcck|wieder|dazu|gegeben|zur\xfcckgegeben|gezahlt))*\\W*$"))
-w($,"f2D","dSD",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:davon\\s+)?(?:ich\\s+(?:hab|habe|zahl|zahle|\xfcbernehme?)|(?:hab|habe|zahle?)\\s+ich)\\s+(?:aber\\s+|nur\\s+)*(?:davon\\s+)?(?:nur\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?:\\s+davon)?(?:\\s+(?:gezahlt|bezahlt|\xfcbernommen|beigesteuert|dazugegeben))?\\W*$"))
-w($,"f4a","dU0",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?:gewonnen|normal\\w*|sonst|abgehoben|zur\xfcckbekommen|wiederbekommen|bekommen|dabei|eigentlich|fris\xf6r|friseur|gestern|heute|vorgestern)(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"eYZ","dOP",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+)?(?:(?:abz\xfcglich|minus|mit|weniger|abzgl\\.?)\\s+(?:dem\\s+|einem\\s+)?(?:pfand|pfandbon|leergut|leergutbon|flaschenpfand)\\s+(?:von\\s+|\xfcber\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)|(?:pfand|pfandbon|leergut|leergutbon)\\s+(?:von\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:abgezogen|abgegangen|eingel\xf6st|runter|weniger|ab|verrechnet))\\W*$"))
-w($,"f4w","dUj",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bestellt|gekauft|ausgegeben)[\\s,]+(?:und\\s+|aber\\s+)?(?:davon\\s+)?(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:davon\\s+)?(?:wieder\\s+)?(?:zur\xfcckgeschickt|zur\xfcckgegeben|retourniert|zur\xfcck)\\W*$"))
-w($,"f6Y","dWy",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,.]+(?:(?:und|aber|davon|dann|ich|hab|habe|sind|gehen|gingen|ging|schick|schicke|f\xfcr|wieder)\\s+)+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:(?:davon|wieder|aber|dann)\\s+)*(?:zur\xfcckgeschickt|zur\xfcckgegeben|zur\xfcckgesendet|zur\xfcckgebracht|zur\xfcckgegangen|retourniert)\\W*$"))
-w($,"f6S","dWs",()=>A.d4("^(\\D*?)(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,.]+(?!\\D*\\s(?:bei|beim|vom|von|und)\\s)(?:[^\\d]*(?<![a-z\xe4\xf6\xfc\xdf])(?:davon|mit|minus|abz\xfcglich|waren|ab)\\s+(?:(?:pfand|leergut|noch)\\s+)?(?:\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+)?[^\\d]*(?<![a-z\xe4\xf6\xfc\xdf])(?:pfand\\w*|leergut|gutschein|rabatt|zur\xfcck\\w*|abgezogen|weniger)[^\\d]*(?<![a-z\xe4\xf6\xfc\xdf])(?:also|macht|bleiben|sind|waren)\\s+(?:(?:dann|noch|es|das|eigentlich|nur|insgesamt|unterm|strich|quasi|sozusagen)\\s+)*(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"f9D","dYY",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+)?(?:das\\s+)?(?:(?:hab|habe|teile?)\\s+ich|ich\\s+(?:hab|habe|teile?)|(?:haben|teilen)\\s+wir)(?:\\s+(?:mir|das|die|uns|es))*\\s+mit\\s+((?:(?!und\\s)[a-z\xe4\xf6\xfc\xdf]+\\s+){1,3}?)(und\\s+(?:[a-z\xe4\xf6\xfc\xdf]+\\s+){1,2})?geteilt\\W*$"))
-w($,"f38","dT3",()=>A.d4("leuten|freunden|kollegen|allen|anderen|zwei|drei|vier|\\d"))
-w($,"f2C","dSC",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+|davon\\s+)*(?:ich\\s+(?:hab|habe|zahl|zahle)|(?:hab|habe|zahl|zahle)\\s+ich|hab|habe)\\s+(?:(?:aber|nur|davon|da)\\s+)*(?:meine|die)\\s+h\xe4lfte(?:\\s+(?:davon|bezahlt|gezahlt|\xfcbernommen))*\\W*$"))
-w($,"f1Q","dS2",()=>A.d4("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:minus|abz\xfcglich|weniger)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:pfand|leergut|flaschenpfand|pfandbon|leergutbon)\\W*$"))
-w($,"f8p","dXT",()=>A.d4("^(.*\\d.*?\\s(?:eingenommen|verdient|bekommen))[\\s,]+und\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:f\xfcr\\s+(?:die\\s+|den\\s+|das\\s+)?)?(?!ausgegeben|bezahlt|gezahlt)([a-z\xe4\xf6\xfc\xdf-]{4,})(?:\\s+(?:bezahlt|gezahlt|ausgegeben))?\\W*$"))
-w($,"f6Q","dWq",()=>A.d4("^(.*\\d.*?)[\\s,.]+(?:hat|haben|musste?|ging|war)\\s+(?:\\D*\\s)?(?:also|deswegen|deshalb|dann)\\s+(?:doch\\s+)?(?:nix|nichts|null)(?:\\s+(?:f\xfcr\\s+mich|bei\\s+mir|eintragen|buchen|aufschreiben))?\\W*$"))
-w($,"f7W","dXr",()=>A.d4("^(.*\\d.*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:das|die|der|den)\\s+([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?:(?:geht|ging|gehen|gingen|ist|sind|hab|habe|schick|schicke|bring|bringe|geb|gebe|ich|aber|wieder|dann|leider|schon)\\s+)+(?:zur\xfcck(?:geschickt|gegeben|gebracht|gegangen)?|retourniert|retour)\\W*$"))
-w($,"f_z","dQ7",()=>A.d4("^\\W*ab\\s+(?:n\xe4chste[nm]|dem\\s+n\xe4chsten|kommende[nm]|januar|februar|m\xe4rz|april|mai|juni|juli|august|september|oktober|november|dezember)(?:\\s+monat)?\\s+[^\\n]*\\d"))
-w($,"f3z","dTs",()=>A.d4("monatlich|jeden|jede|j\xe4hrlich|w\xf6chentlich|quartal|im\\s+(?:monat|jahr)|pro\\s+(?:monat|jahr|woche)|alle\\s|fixposten|einmal"))
-w($,"f0G","dR7",()=>A.d4("^\\W*((?:der|dem|meiner|meinem|mein|meine)\\s+[a-z\xe4\xf6\xfc\xdf]{3,}|mama|papa|mami|papi|mutti|vati|oma|opa|omi|opi|schwester|bruder|tante|onkel|chef|nachbarin?|anna|lena|lisa|laura|julia|sarah?|jana|jan|tim|tom|tobias|tobi|lukas|leon|max|moritz|felix|paul|jonas|finn|ben|noah|elias|marie|sophie|emma|mia|hannah?|lea|leonie|nina|katharina|kathi|sabine|petra|claudia|andrea|monika|susanne|stefan|stephan|michael|micha|thomas|andreas|markus|marco|martin|peter|klaus|j\xfcrgen|christian|chris|daniel|dennis|patrick|kevin|sven|jens|alex|simon|david|philipp|fabian|florian|flo|sebastian|basti|matthias|nico|niklas|jakob|johannes|ali|mehmet|ayse|fatima)\\s+((?:die|den|das|meine)\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:zur\xfcckgegeben|zur\xfcckgezahlt|wiedergegeben|zur\xfcck\xfcberwiesen)\\W*$"))
-w($,"f04","dQA",()=>A.d4("^\\W*((?:meine?\\s+|die\\s+|der\\s+)?(?:oma|opa|omi|opi|mama|papa|mutter|vater|tante|onkel|schwiegermutter|schwiegervater|schwiegereltern|gro\xdfeltern|eltern|patentante|patenonkel))\\s+(hat|haben)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(geschenkt|gegeben|zugesteckt|spendiert|\xfcberwiesen|geschickt)\\W*$"))
-w($,"f23","dSe",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?:zum\\s+)?(?:mittags?|mittagessen|abends|abendessen)\\s+(?:(?:gab\\s+es|einen?|ne|nen)\\s+)?(salat|suppe|nudeln|fisch|bowl|wrap|sandwich|steak|schnitzel)(?=\\s+(?:f\xfcr\\s+)?(\\d+))"))
-w($,"f4Q","dUD",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?:essen|futter|fressen)\\s+f\xfcr\\s+(?:(?:die|den|unsere|unseren|meine|meinen)\\s+)?(hund|hunde|katze|katzen|kater)(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"f6n","dW4",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:sechser|zw\xf6lfer|zwanziger)[\\s-]+(?:kasten|tr\xe4ger))(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"eX4","dN7",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])((?!parke|geparkt|park|ticket|fahr|bus|bahn|zug|taxi)[a-z\xe4\xf6\xfc\xdf-]{4,})\\s+(?:am|im)\\s+(?:haupt)?(?:bahnhof|flughafen)\\s+(?=(?:f\xfcr\\s+)?\\d)"))
-w($,"eWD","d69",()=>A.d4("^\\W*also[\\s,]+"))
-w($,"f55","d6Y",()=>A.d4("[\\s,.]*(?:\\sbitte)?[\\s.]*$"))
-w($,"eZr","dPg",()=>A.d4("^(\\D*?)(?:\\s+je(?:weils)?\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)|\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:pro\\s+(?:person|kopf|st\xfcck|nase)|je(?:weils)?)(?![a-z\xe4\xf6\xfc\xdf]))(\\D*?)\\s(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"f15","dRs",()=>A.d5("^\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?$"))
+w($,"f7b","dWM",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+)?(?:das\\s+)?(?:(?:haben|teilen)\\s+wir|wir\\s+(?:haben|teilen|waren))(?:\\s+(?:das|es|uns|alles|die\\s+rechnung|die\\s+kosten))*[\\s,]+(?:zu|durch|unter|auf)\\s+(zwei(?:t)?|drei|dritt|vier(?:t)?|f\xfcnf(?:t)?|sechs(?:t)?|sieben|siebt|acht|[2-9])(?:\\s+leuten?)?(?:[\\s,]+(?:auf)?(?:geteilt|aufteilen|teilen))?(?:[\\s,]+(?:und\\s+)?jeder\\s+(?:zahlt|hat|gibt)\\s+(?:(?:gleich\\s+viel|das\\s+gleiche|dasselbe|seinen\\s+(?:teil|anteil)|gezahlt)\\s*)+)?\\W*$"))
+w($,"f7c","dWN",()=>A.d5("teil|jeder"))
+w($,"f08","dQE",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:(?:meine?|der|die)\\s+)?[a-z\xe4\xf6\xfc\xdf]+\\s+(?:gibt|zahlt|gab|\xfcberweist|schickt|\xfcbernimmt)\\s+(?:mir\\s+)?(?:davon\\s+)?(?:noch\\s+)?die\\s+h\xe4lfte(?:\\s+(?:davon|wieder|zur\xfcck))*([\\s,.]+(?:(?:das\\s+)?(?:war|waren|ist)\\s+)?(?:f\xfcrs?|beim?|im)\\s+[^\\d]+)?\\W*$"))
+w($,"eZl","dPa",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:die\\s+)?(?:anderen?\\s+)?(zwei(?:t)?|drei|dritt|vier(?:t)?|f\xfcnf(?:t)?|sechs(?:t)?|sieben|siebt|acht|[2-9])\\s+(?:(?:andere|anderen|leute|freunde|freundinnen|kollegen|personen|davon)\\s+)*(?:geben|zahlen|gaben|haben|\xfcberweisen|schicken)\\s+(?:mir\\s+)?(?:(?:noch|davon|dann)\\s+)*(?:je|jeweils|jeder)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?:\\s+(?:zur\xfcck|wieder|dazu|gegeben|zur\xfcckgegeben|gezahlt))*\\W*$"))
+w($,"f2D","dSD",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:davon\\s+)?(?:ich\\s+(?:hab|habe|zahl|zahle|\xfcbernehme?)|(?:hab|habe|zahle?)\\s+ich)\\s+(?:aber\\s+|nur\\s+)*(?:davon\\s+)?(?:nur\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?:\\s+davon)?(?:\\s+(?:gezahlt|bezahlt|\xfcbernommen|beigesteuert|dazugegeben))?\\W*$"))
+w($,"f4a","dU0",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?:gewonnen|normal\\w*|sonst|abgehoben|zur\xfcckbekommen|wiederbekommen|bekommen|dabei|eigentlich|fris\xf6r|friseur|gestern|heute|vorgestern)(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"eYZ","dOP",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+)?(?:(?:abz\xfcglich|minus|mit|weniger|abzgl\\.?)\\s+(?:dem\\s+|einem\\s+)?(?:pfand|pfandbon|leergut|leergutbon|flaschenpfand)\\s+(?:von\\s+|\xfcber\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)|(?:pfand|pfandbon|leergut|leergutbon)\\s+(?:von\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:abgezogen|abgegangen|eingel\xf6st|runter|weniger|ab|verrechnet))\\W*$"))
+w($,"f4w","dUj",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bestellt|gekauft|ausgegeben)[\\s,]+(?:und\\s+|aber\\s+)?(?:davon\\s+)?(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:davon\\s+)?(?:wieder\\s+)?(?:zur\xfcckgeschickt|zur\xfcckgegeben|retourniert|zur\xfcck)\\W*$"))
+w($,"f6Y","dWy",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,.]+(?:(?:und|aber|davon|dann|ich|hab|habe|sind|gehen|gingen|ging|schick|schicke|f\xfcr|wieder)\\s+)+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:(?:davon|wieder|aber|dann)\\s+)*(?:zur\xfcckgeschickt|zur\xfcckgegeben|zur\xfcckgesendet|zur\xfcckgebracht|zur\xfcckgegangen|retourniert)\\W*$"))
+w($,"f6S","dWs",()=>A.d5("^(\\D*?)(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,.]+(?!\\D*\\s(?:bei|beim|vom|von|und)\\s)(?:[^\\d]*(?<![a-z\xe4\xf6\xfc\xdf])(?:davon|mit|minus|abz\xfcglich|waren|ab)\\s+(?:(?:pfand|leergut|noch)\\s+)?(?:\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+)?[^\\d]*(?<![a-z\xe4\xf6\xfc\xdf])(?:pfand\\w*|leergut|gutschein|rabatt|zur\xfcck\\w*|abgezogen|weniger)[^\\d]*(?<![a-z\xe4\xf6\xfc\xdf])(?:also|macht|bleiben|sind|waren)\\s+(?:(?:dann|noch|es|das|eigentlich|nur|insgesamt|unterm|strich|quasi|sozusagen)\\s+)*(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"f9D","dYY",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+)?(?:das\\s+)?(?:(?:hab|habe|teile?)\\s+ich|ich\\s+(?:hab|habe|teile?)|(?:haben|teilen)\\s+wir)(?:\\s+(?:mir|das|die|uns|es))*\\s+mit\\s+((?:(?!und\\s)[a-z\xe4\xf6\xfc\xdf]+\\s+){1,3}?)(und\\s+(?:[a-z\xe4\xf6\xfc\xdf]+\\s+){1,2})?geteilt\\W*$"))
+w($,"f38","dT3",()=>A.d5("leuten|freunden|kollegen|allen|anderen|zwei|drei|vier|\\d"))
+w($,"f2C","dSC",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:und\\s+|aber\\s+|davon\\s+)*(?:ich\\s+(?:hab|habe|zahl|zahle)|(?:hab|habe|zahl|zahle)\\s+ich|hab|habe)\\s+(?:(?:aber|nur|davon|da)\\s+)*(?:meine|die)\\s+h\xe4lfte(?:\\s+(?:davon|bezahlt|gezahlt|\xfcbernommen))*\\W*$"))
+w($,"f1Q","dS2",()=>A.d5("^(\\D*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\D*?)[\\s,.]+(?:minus|abz\xfcglich|weniger)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:pfand|leergut|flaschenpfand|pfandbon|leergutbon)\\W*$"))
+w($,"f8p","dXT",()=>A.d5("^(.*\\d.*?\\s(?:eingenommen|verdient|bekommen))[\\s,]+und\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:f\xfcr\\s+(?:die\\s+|den\\s+|das\\s+)?)?(?!ausgegeben|bezahlt|gezahlt)([a-z\xe4\xf6\xfc\xdf-]{4,})(?:\\s+(?:bezahlt|gezahlt|ausgegeben))?\\W*$"))
+w($,"f6Q","dWq",()=>A.d5("^(.*\\d.*?)[\\s,.]+(?:hat|haben|musste?|ging|war)\\s+(?:\\D*\\s)?(?:also|deswegen|deshalb|dann)\\s+(?:doch\\s+)?(?:nix|nichts|null)(?:\\s+(?:f\xfcr\\s+mich|bei\\s+mir|eintragen|buchen|aufschreiben))?\\W*$"))
+w($,"f7W","dXr",()=>A.d5("^(.*\\d.*?)[\\s,.]+(?:und\\s+|aber\\s+)?(?:das|die|der|den)\\s+([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?:(?:geht|ging|gehen|gingen|ist|sind|hab|habe|schick|schicke|bring|bringe|geb|gebe|ich|aber|wieder|dann|leider|schon)\\s+)+(?:zur\xfcck(?:geschickt|gegeben|gebracht|gegangen)?|retourniert|retour)\\W*$"))
+w($,"f_z","dQ7",()=>A.d5("^\\W*ab\\s+(?:n\xe4chste[nm]|dem\\s+n\xe4chsten|kommende[nm]|januar|februar|m\xe4rz|april|mai|juni|juli|august|september|oktober|november|dezember)(?:\\s+monat)?\\s+[^\\n]*\\d"))
+w($,"f3z","dTs",()=>A.d5("monatlich|jeden|jede|j\xe4hrlich|w\xf6chentlich|quartal|im\\s+(?:monat|jahr)|pro\\s+(?:monat|jahr|woche)|alle\\s|fixposten|einmal"))
+w($,"f0G","dR7",()=>A.d5("^\\W*((?:der|dem|meiner|meinem|mein|meine)\\s+[a-z\xe4\xf6\xfc\xdf]{3,}|mama|papa|mami|papi|mutti|vati|oma|opa|omi|opi|schwester|bruder|tante|onkel|chef|nachbarin?|anna|lena|lisa|laura|julia|sarah?|jana|jan|tim|tom|tobias|tobi|lukas|leon|max|moritz|felix|paul|jonas|finn|ben|noah|elias|marie|sophie|emma|mia|hannah?|lea|leonie|nina|katharina|kathi|sabine|petra|claudia|andrea|monika|susanne|stefan|stephan|michael|micha|thomas|andreas|markus|marco|martin|peter|klaus|j\xfcrgen|christian|chris|daniel|dennis|patrick|kevin|sven|jens|alex|simon|david|philipp|fabian|florian|flo|sebastian|basti|matthias|nico|niklas|jakob|johannes|ali|mehmet|ayse|fatima)\\s+((?:die|den|das|meine)\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:zur\xfcckgegeben|zur\xfcckgezahlt|wiedergegeben|zur\xfcck\xfcberwiesen)\\W*$"))
+w($,"f04","dQA",()=>A.d5("^\\W*((?:meine?\\s+|die\\s+|der\\s+)?(?:oma|opa|omi|opi|mama|papa|mutter|vater|tante|onkel|schwiegermutter|schwiegervater|schwiegereltern|gro\xdfeltern|eltern|patentante|patenonkel))\\s+(hat|haben)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(geschenkt|gegeben|zugesteckt|spendiert|\xfcberwiesen|geschickt)\\W*$"))
+w($,"f23","dSe",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?:zum\\s+)?(?:mittags?|mittagessen|abends|abendessen)\\s+(?:(?:gab\\s+es|einen?|ne|nen)\\s+)?(salat|suppe|nudeln|fisch|bowl|wrap|sandwich|steak|schnitzel)(?=\\s+(?:f\xfcr\\s+)?(\\d+))"))
+w($,"f4Q","dUD",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?:essen|futter|fressen)\\s+f\xfcr\\s+(?:(?:die|den|unsere|unseren|meine|meinen)\\s+)?(hund|hunde|katze|katzen|kater)(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"f6n","dW4",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:sechser|zw\xf6lfer|zwanziger)[\\s-]+(?:kasten|tr\xe4ger))(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"eX4","dN7",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])((?!parke|geparkt|park|ticket|fahr|bus|bahn|zug|taxi)[a-z\xe4\xf6\xfc\xdf-]{4,})\\s+(?:am|im)\\s+(?:haupt)?(?:bahnhof|flughafen)\\s+(?=(?:f\xfcr\\s+)?\\d)"))
+w($,"eWD","d69",()=>A.d5("^\\W*also[\\s,]+"))
+w($,"f55","d6Y",()=>A.d5("[\\s,.]*(?:\\sbitte)?[\\s.]*$"))
+w($,"eZr","dPg",()=>A.d5("^(\\D*?)(?:\\s+je(?:weils)?\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)|\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:pro\\s+(?:person|kopf|st\xfcck|nase)|je(?:weils)?)(?![a-z\xe4\xf6\xfc\xdf]))(\\D*?)\\s(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
 w($,"eZ2","dOT",()=>B.b("\\d",!0,!1))
-w($,"f76","dWH",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:ich\\s+)?(?:hab|habe)\\s+)?(bei(?:m)?\\s+(?:[a-z\xe4\xf6\xfc\xdf&-]+\\s+){1,2}?)f\xfcr\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:eingekauft|ausgegeben)(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"eZU","dPB",()=>A.d4("(zwei(?:t)?|drei|dritt|vier(?:t)?|f\xfcnf(?:t)?|sechs(?:t)?|sieben|siebt|acht|[2-9])\\s+erwachsene\\s+(?:je|jeweils|\xe0|zu\\s+je)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:und\\s+)?(ein|1)\\s+kind\\s+(?:(?:je|jeweils|\xe0|zu\\s+je|f\xfcr)\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)"))
-w($,"eXx","dNA",()=>A.d4("(monatlich\\s+am\\s+\\d{1,2}\\.?\\s+(?:und\\s+)?[a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf &-]*\\s\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(am\\s+\\d{1,2}\\.)(?=\\W*$)"))
-w($,"f4D","dUq",()=>A.d4("((?:gehalt|lohn|rente|bonus|kindergeld|weihnachtsgeld)\\s+(?:von\\s+)?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bekommen|gekriegt|gekommen|erhalten)[\\s,]+(?:und\\s+)?(?:(?:gleich|direkt|davon|sofort)\\s+)*(?=\\d[\\d.,]*(?:\\s*(?:\u20ac|euro))?\\s+(?:aufs?|in)\\s)"))
-w($,"eXi","dNl",()=>A.d4("^\\W*(?:in\\s+)?bar[\\s,]+(?:\xe4h\\w*[\\s,]+)?(?:nein|nee|ne|quatsch)[\\s,]+(?=mit\\s+(?:der\\s+)?karte)"))
-w($,"eWN","dMT",()=>A.d4("(?<=\\s)\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+(?:und\\s+)?(?:nochwas|noch\\s*was|irgendwas|ein\\s+paar\\s+zerquetschte)[\\s,]+(?:(?:genau|also|glaub|ich|sagen\\s+wir)\\s+)*(?=\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?(?:\\s+(?:glaub|glaube|ich|oder|so|genau|also))*\\W*$)"))
-w($,"faa","dZp",()=>A.d4("^\\W*[a-z\xe4\xf6\xfc\xdf-]+\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?[\\s,]+(?:(?:\xe4h|ach|nein|nee|ne)[\\s,]+)*(?:quatsch|falsch|nein|nee|ne)[\\s,]+([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?:war|waren)\\s+(?:das|es)[\\s,]+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"eXP","dNS",()=>A.d4("((?:karten?|tickets?))\\s+f\xfcr\\s+(?:n\xe4chsten\\s+|kommenden\\s+|den\\s+)?(?:montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|morgen)(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"f4t","dUg",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])((?:parken|parkhaus|parkplatz|parkticket|maut|toilette|klo)\\s+[1-9])\\s+(?!euro|cent|stunden?|tage?|std|mal)(?=[a-z\xe4\xf6\xfc\xdf]{3,}\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)"))
-w($,"f3T","dTK",()=>A.d4("^(\\D*(?:\\d\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+\\D*)?)\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?[\\s,.]+(?:(?:aber|und|also)\\s+)*ich\\s+(?:zahl|zahle|bezahle|\xfcbernehme)\\s+(?:aber\\s+)?nur\\s+(?:meine|meins|meinen)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"f68","dVT",()=>A.d4("^\\D*(?:bei|an|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\\D*\\s)?(?:zur\xfcckgeschickt|zur\xfcckgegeben|zur\xfcckgebracht)[\\s,.]+(?:(?:und|da|dann|ich|es|kommen|kriege?|bekomme?|gibt)\\s+)+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:zur\xfcck|wieder)\\W*$"))
-w($,"f1D","dRS",()=>A.d4("^\\W*(oma|opa|mama|papa|tante|onkel)\\s+hat\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+f\xfcr\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+(?:da)?gegeben\\W*$"))
-w($,"f_l","dPY",()=>A.d4("^\\W*f\xfcr\\s+(?:den|die|das|meinen|unseren|meine|unsere)\\s+[a-z\xe4\xf6\xfc\xdf-]+\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+(?:aufs|auf\\s+(?:das|mein))\\s+(?:sparkonto|tagesgeld(?:konto)?|depot))"))
-w($,"eWl","dMs",()=>A.d4("^\\W*(?:(?:ein\\s+bisschen|etwas|bisschen|gut|knapp|leicht|so)\\s+)*(?:\xfcber|unter|um\\s+die|knapp|gut)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bei|beim|im|in)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:(?:also|genau|und\\s+zwar)\\s+)*(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"f9a","dYx",()=>A.d4("^\\W*(?:einen?\\s+)?gutschein\\s+(?:\xfcber\\s+|von\\s+)?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+eingel\xf6st\\s+(?:bei|beim|im|in)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:und\\s+)?(?:den\\s+)?rest\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?:\\s+(?:be|ge)zahlt)?\\W*$"))
-w($,"f3u","dTo",()=>A.d4("^\\W*(?:vom|von\\s+dem|beim)\\s+([a-z\xe4\xf6\xfc\xdf-]+\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:waren|sind)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+f\xfcr(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"f3I","dTB",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?:eins|einer|eines|(?:das|der|die)\\s+(?:eine|andere))\\s+f\xfcr\\s+(?=\\d)"))
-w($,"eXz","dNC",()=>A.d4("^\\W*(?![a-z\xe4\xf6\xfc\xdf]+mal\\s|zwei\\s|drei\\s|vier\\s|f\xfcnf\\s)([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:und\\s+)?(?!hin|zur\xfcck|r\xfcck|retour)([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:beides?|jeweils|jedes\\s+mal|beide\\s+male)\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"f5U","dVE",()=>A.d4("^\\W*(ebay|kleinanzeigen|vinted|flohmarkt)\\s+verkauf\\s+([a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf -]*?)\\s+(?:plus\\s+|f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"eXG","dNJ",()=>A.d4("^\\W*(?:(?:der|die|das|mein|meine)\\s+)?([a-z\xe4\xf6\xfc\xdf-]{4,}(?:\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)\\s+(?:hat|haben)\\s+(?:mir\\s+|uns\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:ein)?gebracht\\W*$"))
-w($,"f8b","dXG",()=>A.d4("^(\\D*\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:und\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+trinkgeld\\s+(?:beim|im|in\\s+der)\\s+([a-z\xe4\xf6\xfc\xdf-]{4,})\\W*$"))
-w($,"f5L","dVv",()=>A.d4("(?<=(?:geschenk|geburtstag|blumen).*\\d.*)\\s+zum\\s+[1-9]\\d\\W*$"))
-w($,"f0d","dQJ",()=>A.d4("(?<=geteilt(?:\\s+mit\\s+[a-z\xe4\xf6\xfc\xdf]+)?)[\\s,]+also\\s+(?:nur\\s+)?die\\s+h\xe4lfte(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"f5X","dVH",()=>A.d4("^\\W*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:und\\s+)?(?:bei|beim)\\s+\\1\\s+(?:(?:war|waren|gabs|noch)\\s+)*pfand\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+zur\xfcck\\W*$"))
-w($,"eZt","dPi",()=>A.d4("f\xfcr\\s+jeden[\\s,]+(?:und\\s+)?wir\\s+(?:waren|sind)\\s+(zwei|drei|vier|f\xfcnf|sechs|sieben|acht|\\d)(?=\\W*$)"))
-w($,"f3_","dSW",()=>A.d4("^\\W*(?:nein|nee|ne)[\\s,]+(?=geteilt)"))
-w($,"f2b","dSm",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])minus\\s+(?:die|den|das)\\s+(?=\\d)"))
-w($,"f7l","dWW",()=>A.d4("(?<=(?:bei|beim)\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+)fehl(?:en|t)\\s+(?:noch|da\\s+noch)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"f2S","dSP",()=>A.d4("^(\\D*[a-z\xe4\xf6\xfc\xdf]\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+[a-z\xe4\xf6\xfc\xdf]+)\\s+((?:vorgestern|gestern|heute|morgen)\\s+(?:(?:fr\xfch|mittag|abend|morgen)\\s+)?(?!fr\xfch|mittag|abend|morgen|noch|dann|war)[a-z\xe4\xf6\xfc\xdf]+\\s+\\d)"))
-w($,"eXh","dNk",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?<!(?:der|die|ner|einer)\\s)bar(\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+(?:mit|per)\\s+(?:der\\s+)?karte)"))
-w($,"f22","dSd",()=>A.d4("^\\W*([a-z\xe4\xf6\xfc\xdf]+)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+f\xfcr\\s+mich\\s+(?:und\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(\\s+f\xfcr\\s+(?:de[nr]\\s+|die\\s+)?[a-z\xe4\xf6\xfc\xdf]+)\\W*$"))
-w($,"f_I","dQg",()=>A.d4("(?<![a-z\xe4\xf6\xfc\xdf])(?<!(?:was|noch|wieder)\\s)(?:zur\xfcckgegeben|zur\xfcckgebracht)\\s+(?=(?:f\xfcr\\s+)?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\W*$)"))
-w($,"f4i","dU8",()=>A.d4("^(.*?)(?:\\s+zu\\s+(?:zweit|dritt|viert|f\xfcnft|sechst))?(.*?)\\s\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?[\\s,]+(?:und\\s+)?jeder\\s+(?:zahlt\\s+|bezahlt\\s+)?(?:seins|seinen\\s+(?:teil|anteil)|f\xfcr\\s+sich)[\\s,]+(?:also\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
-w($,"eXE","dNH",()=>A.d4("^(.*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,.]+(?:(?:das|der|die)\\s+)?pfand\\s+(?:(?:war|waren|ist|sind|von|f\xfcr)\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:(?:das|die|der)\\s+)?(?:geht|gehen|kommt|kommen|muss)\\s+(?:(?:da|davon|noch|wieder)\\s+)*(?:ab|weg|runter)\\W*$"))
-w($,"eWF","dML",()=>A.d4("(?<![\\d,.])(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:aufgeteilt\\s+|geteilt\\s+)?zwischen\\s+((?:[a-z\xe4\xf6\xfc\xdf]+[\\s,]+){1,4}?)und\\s+[a-z\xe4\xf6\xfc\xdf]+(?![a-z\xe4\xf6\xfc\xdf])"))
-w($,"eYd","dOb",()=>A.d4("\\s+(?:war|kostet|kostete|sollte|hat|h\xe4tte|stand)\\s+(?:(?:eigentlich|normal|sonst|mit|bei)\\s+)*\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?(?:\\s+(?:kosten|gekostet|drin|dran))?[\\s,]+(?:und\\s+|aber\\s+)?(?:ich\\s+)?(?:hab|habe)\\s+(?:ich\\s+)?(?:ihn|sie|es|die|den|das)\\s+(?:(?:aber|dann|nur|noch)\\s+)*(?:f\xfcr|um)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bekommen|gekriegt|gekauft|geholt|ergattert)(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"f76","dWH",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:ich\\s+)?(?:hab|habe)\\s+)?(bei(?:m)?\\s+(?:[a-z\xe4\xf6\xfc\xdf&-]+\\s+){1,2}?)f\xfcr\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:eingekauft|ausgegeben)(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"eZU","dPB",()=>A.d5("(zwei(?:t)?|drei|dritt|vier(?:t)?|f\xfcnf(?:t)?|sechs(?:t)?|sieben|siebt|acht|[2-9])\\s+erwachsene\\s+(?:je|jeweils|\xe0|zu\\s+je)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:und\\s+)?(ein|1)\\s+kind\\s+(?:(?:je|jeweils|\xe0|zu\\s+je|f\xfcr)\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)"))
+w($,"eXx","dNA",()=>A.d5("(monatlich\\s+am\\s+\\d{1,2}\\.?\\s+(?:und\\s+)?[a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf &-]*\\s\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(am\\s+\\d{1,2}\\.)(?=\\W*$)"))
+w($,"f4D","dUq",()=>A.d5("((?:gehalt|lohn|rente|bonus|kindergeld|weihnachtsgeld)\\s+(?:von\\s+)?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bekommen|gekriegt|gekommen|erhalten)[\\s,]+(?:und\\s+)?(?:(?:gleich|direkt|davon|sofort)\\s+)*(?=\\d[\\d.,]*(?:\\s*(?:\u20ac|euro))?\\s+(?:aufs?|in)\\s)"))
+w($,"eXi","dNl",()=>A.d5("^\\W*(?:in\\s+)?bar[\\s,]+(?:\xe4h\\w*[\\s,]+)?(?:nein|nee|ne|quatsch)[\\s,]+(?=mit\\s+(?:der\\s+)?karte)"))
+w($,"eWN","dMT",()=>A.d5("(?<=\\s)\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+(?:und\\s+)?(?:nochwas|noch\\s*was|irgendwas|ein\\s+paar\\s+zerquetschte)[\\s,]+(?:(?:genau|also|glaub|ich|sagen\\s+wir)\\s+)*(?=\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?(?:\\s+(?:glaub|glaube|ich|oder|so|genau|also))*\\W*$)"))
+w($,"faa","dZp",()=>A.d5("^\\W*[a-z\xe4\xf6\xfc\xdf-]+\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?[\\s,]+(?:(?:\xe4h|ach|nein|nee|ne)[\\s,]+)*(?:quatsch|falsch|nein|nee|ne)[\\s,]+([a-z\xe4\xf6\xfc\xdf-]{3,})\\s+(?:war|waren)\\s+(?:das|es)[\\s,]+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"eXP","dNS",()=>A.d5("((?:karten?|tickets?))\\s+f\xfcr\\s+(?:n\xe4chsten\\s+|kommenden\\s+|den\\s+)?(?:montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|morgen)(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"f4t","dUg",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])((?:parken|parkhaus|parkplatz|parkticket|maut|toilette|klo)\\s+[1-9])\\s+(?!euro|cent|stunden?|tage?|std|mal)(?=[a-z\xe4\xf6\xfc\xdf]{3,}\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)"))
+w($,"f3T","dTK",()=>A.d5("^(\\D*(?:\\d\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+\\D*)?)\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?[\\s,.]+(?:(?:aber|und|also)\\s+)*ich\\s+(?:zahl|zahle|bezahle|\xfcbernehme)\\s+(?:aber\\s+)?nur\\s+(?:meine|meins|meinen)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"f68","dVT",()=>A.d5("^\\D*(?:bei|an|zu)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:\\D*\\s)?(?:zur\xfcckgeschickt|zur\xfcckgegeben|zur\xfcckgebracht)[\\s,.]+(?:(?:und|da|dann|ich|es|kommen|kriege?|bekomme?|gibt)\\s+)+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:zur\xfcck|wieder)\\W*$"))
+w($,"f1D","dRS",()=>A.d5("^\\W*(oma|opa|mama|papa|tante|onkel)\\s+hat\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+f\xfcr\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+(?:da)?gegeben\\W*$"))
+w($,"f_l","dPY",()=>A.d5("^\\W*f\xfcr\\s+(?:den|die|das|meinen|unseren|meine|unsere)\\s+[a-z\xe4\xf6\xfc\xdf-]+\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+(?:aufs|auf\\s+(?:das|mein))\\s+(?:sparkonto|tagesgeld(?:konto)?|depot))"))
+w($,"eWl","dMs",()=>A.d5("^\\W*(?:(?:ein\\s+bisschen|etwas|bisschen|gut|knapp|leicht|so)\\s+)*(?:\xfcber|unter|um\\s+die|knapp|gut)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bei|beim|im|in)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:(?:also|genau|und\\s+zwar)\\s+)*(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"f9a","dYx",()=>A.d5("^\\W*(?:einen?\\s+)?gutschein\\s+(?:\xfcber\\s+|von\\s+)?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+eingel\xf6st\\s+(?:bei|beim|im|in)\\s+([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:und\\s+)?(?:den\\s+)?rest\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(?:\\s+(?:be|ge)zahlt)?\\W*$"))
+w($,"f3u","dTo",()=>A.d5("^\\W*(?:vom|von\\s+dem|beim)\\s+([a-z\xe4\xf6\xfc\xdf-]+\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:waren|sind)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+f\xfcr(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"f3I","dTB",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?:eins|einer|eines|(?:das|der|die)\\s+(?:eine|andere))\\s+f\xfcr\\s+(?=\\d)"))
+w($,"eXz","dNC",()=>A.d5("^\\W*(?![a-z\xe4\xf6\xfc\xdf]+mal\\s|zwei\\s|drei\\s|vier\\s|f\xfcnf\\s)([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:und\\s+)?(?!hin|zur\xfcck|r\xfcck|retour)([a-z\xe4\xf6\xfc\xdf&-]+)[\\s,.]+(?:beides?|jeweils|jedes\\s+mal|beide\\s+male)\\s+(?:f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"f5U","dVE",()=>A.d5("^\\W*(ebay|kleinanzeigen|vinted|flohmarkt)\\s+verkauf\\s+([a-z\xe4\xf6\xfc\xdf][a-z\xe4\xf6\xfc\xdf -]*?)\\s+(?:plus\\s+|f\xfcr\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"eXG","dNJ",()=>A.d5("^\\W*(?:(?:der|die|das|mein|meine)\\s+)?([a-z\xe4\xf6\xfc\xdf-]{4,}(?:\\s+[a-z\xe4\xf6\xfc\xdf-]+)?)\\s+(?:hat|haben)\\s+(?:mir\\s+|uns\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:ein)?gebracht\\W*$"))
+w($,"f8b","dXG",()=>A.d5("^(\\D*\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:und\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+trinkgeld\\s+(?:beim|im|in\\s+der)\\s+([a-z\xe4\xf6\xfc\xdf-]{4,})\\W*$"))
+w($,"f5L","dVv",()=>A.d5("(?<=(?:geschenk|geburtstag|blumen).*\\d.*)\\s+zum\\s+[1-9]\\d\\W*$"))
+w($,"f0d","dQJ",()=>A.d5("(?<=geteilt(?:\\s+mit\\s+[a-z\xe4\xf6\xfc\xdf]+)?)[\\s,]+also\\s+(?:nur\\s+)?die\\s+h\xe4lfte(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"f5X","dVH",()=>A.d5("^\\W*([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:und\\s+)?(?:bei|beim)\\s+\\1\\s+(?:(?:war|waren|gabs|noch)\\s+)*pfand\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+zur\xfcck\\W*$"))
+w($,"eZt","dPi",()=>A.d5("f\xfcr\\s+jeden[\\s,]+(?:und\\s+)?wir\\s+(?:waren|sind)\\s+(zwei|drei|vier|f\xfcnf|sechs|sieben|acht|\\d)(?=\\W*$)"))
+w($,"f3_","dSW",()=>A.d5("^\\W*(?:nein|nee|ne)[\\s,]+(?=geteilt)"))
+w($,"f2b","dSm",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])minus\\s+(?:die|den|das)\\s+(?=\\d)"))
+w($,"f7l","dWW",()=>A.d5("(?<=(?:bei|beim)\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+)fehl(?:en|t)\\s+(?:noch|da\\s+noch)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"f2S","dSP",()=>A.d5("^(\\D*[a-z\xe4\xf6\xfc\xdf]\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+[a-z\xe4\xf6\xfc\xdf]+)\\s+((?:vorgestern|gestern|heute|morgen)\\s+(?:(?:fr\xfch|mittag|abend|morgen)\\s+)?(?!fr\xfch|mittag|abend|morgen|noch|dann|war)[a-z\xe4\xf6\xfc\xdf]+\\s+\\d)"))
+w($,"eXh","dNk",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?<!(?:der|die|ner|einer)\\s)bar(\\s+\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\s+(?:mit|per)\\s+(?:der\\s+)?karte)"))
+w($,"f22","dSd",()=>A.d5("^\\W*([a-z\xe4\xf6\xfc\xdf]+)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+f\xfcr\\s+mich\\s+(?:und\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)(\\s+f\xfcr\\s+(?:de[nr]\\s+|die\\s+)?[a-z\xe4\xf6\xfc\xdf]+)\\W*$"))
+w($,"f_I","dQg",()=>A.d5("(?<![a-z\xe4\xf6\xfc\xdf])(?<!(?:was|noch|wieder)\\s)(?:zur\xfcckgegeben|zur\xfcckgebracht)\\s+(?=(?:f\xfcr\\s+)?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?\\W*$)"))
+w($,"f4i","dU8",()=>A.d5("^(.*?)(?:\\s+zu\\s+(?:zweit|dritt|viert|f\xfcnft|sechst))?(.*?)\\s\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?[\\s,]+(?:und\\s+)?jeder\\s+(?:zahlt\\s+|bezahlt\\s+)?(?:seins|seinen\\s+(?:teil|anteil)|f\xfcr\\s+sich)[\\s,]+(?:also\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\W*$"))
+w($,"eXE","dNH",()=>A.d5("^(.*?\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,.]+(?:(?:das|der|die)\\s+)?pfand\\s+(?:(?:war|waren|ist|sind|von|f\xfcr)\\s+)?(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)[\\s,]+(?:(?:das|die|der)\\s+)?(?:geht|gehen|kommt|kommen|muss)\\s+(?:(?:da|davon|noch|wieder)\\s+)*(?:ab|weg|runter)\\W*$"))
+w($,"eWF","dML",()=>A.d5("(?<![\\d,.])(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:aufgeteilt\\s+|geteilt\\s+)?zwischen\\s+((?:[a-z\xe4\xf6\xfc\xdf]+[\\s,]+){1,4}?)und\\s+[a-z\xe4\xf6\xfc\xdf]+(?![a-z\xe4\xf6\xfc\xdf])"))
+w($,"eYd","dOb",()=>A.d5("\\s+(?:war|kostet|kostete|sollte|hat|h\xe4tte|stand)\\s+(?:(?:eigentlich|normal|sonst|mit|bei)\\s+)*\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?(?:\\s+(?:kosten|gekostet|drin|dran))?[\\s,]+(?:und\\s+|aber\\s+)?(?:ich\\s+)?(?:hab|habe)\\s+(?:ich\\s+)?(?:ihn|sie|es|die|den|das)\\s+(?:(?:aber|dann|nur|noch)\\s+)*(?:f\xfcr|um)\\s+(\\d+(?:[.,]\\d\\d|\\s\\d\\d(?!\\d))?(?:\\s*(?:\u20ac|euro)(?:\\s\\d\\d(?!\\d))?)?)\\s+(?:bekommen|gekriegt|gekauft|geholt|ergattert)(?![a-z\xe4\xf6\xfc\xdf])"))
 w($,"f83","dXy",()=>A.bB("(?<![a-z\xe4\xf6\xfc\xdf\\d-])(?:((?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)und)?(?:zwanzig|drei(?:\xdf|ss)ig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn|ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)\\s?)?tausend\\s?(?:und\\s?)?((?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn)\\s?)?hundert(?:\\s?(?:und\\s?)?(?:(?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)und)?(?:zwanzig|drei(?:\xdf|ss)ig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn|ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun))?|(?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)und)?(?:zwanzig|drei(?:\xdf|ss)ig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn)(?:\\s((?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)und)?(?:zwanzig|drei(?:\xdf|ss)ig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn))?(?![a-z\xe4\xf6\xfc\xdf-])"))
 w($,"f0E","dR5",()=>A.bB("(?<![a-z\xe4\xf6\xfc\xdf\\d-])(ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn)?(\\s?)hundert(?:(\\s(?:und\\s)?)((?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)und)?(?:zwanzig|drei(?:\xdf|ss)ig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn|ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun))?(?=(\\s*(?:\u20ac|euro))?(?![a-z\xe4\xf6\xfc\xdf-]))"))
 w($,"eY4","dO2",()=>A.bB("^\\s*(?:\u20ac|euro)\\s+(?:(?:(?:ein|eins|zwei|zwo|drei|vier|f\xfcnf|sechs|sieben|acht|neun)und)?(?:zwanzig|drei(?:\xdf|ss)ig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)|zehn|elf|zw\xf6lf|dreizehn|vierzehn|f\xfcnfzehn|sechzehn|siebzehn|achtzehn|neunzehn|\\d\\d)(?![a-z\xe4\xf6\xfc\xdf-])"))
@@ -31671,4 +31671,4 @@ w($,"fc6","j8",()=>{var v,u,t="directions_car_rounded",s="sports_esports_rounded
 for(v=0;v<44;++v){u=D.cW9[v]
 p.push(A.hI(u.b,u.a,C.p,C.p,"",!0,3))}p.push(A.hI("netflix spotify disney disneyplus dazn sky wow audible kino-abo joyn streaming youtube-premium crunchyroll deezer playstation-plus xbox-gamepass twitch",B.c(["streaming"],q),B.c([],q),B.c(["freizeit","unterhaltung","spa\xdf","hobby"],q),"",!1,1))
 return p})})()};
-(a=>{a["I2CLJm4pakWnGuvD+ITHHcPVmik="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["dt0IIqIQaAgiVlsHGZgptc8iCgU="]=a.current})($__dart_deferred_initializers__);

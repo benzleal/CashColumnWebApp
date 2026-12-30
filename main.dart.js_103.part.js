@@ -891,7 +891,7 @@ var z=a.updateTypes(["A<ax>(cG,A<ax>)","A<ax>?(cG,A<ax>)","r(ax)","~(i,A<ax>?(cG
 A.cNI.prototype={
 $1(d){var x=this.a
 return E.e.a7(B.fm(B.M(x),B.V(x),B.ac(x),0,0,0,0,0).dn(B.fm(B.M(d),B.V(d),B.ac(d),0,0,0,0,0)).a,864e8)},
-$S:90}
+$S:91}
 A.cO7.prototype={
 $2(d,e){return B.c([G.eN(F.ci,G.fU(e),0,d,!1,"",!1,!1,!1,null,null,null,!1)],y.t)},
 $S:z+4}
@@ -1110,7 +1110,7 @@ $S:z+1}
 A.cxF.prototype={
 $1(d){var x=this.a
 return x.fi(B.cB(E.e.S(A.cAa(d)-B.dC(x),7),0,0,0,0,0).a)},
-$S:155}
+$S:157}
 A.cx4.prototype={
 $2(d,e){var x=d.b,w=x[1]
 if(w==null)w=x[2]
@@ -1136,7 +1136,7 @@ break A}return t},
 $S:z+0}
 A.cx6.prototype={
 $2(d,e){return this.a.$2("(?:"+d+")",new A.cvE(this.b,e))},
-$S:156}
+$S:150}
 A.cvE.prototype={
 $2(d,e){var x=this.b
 return this.a.$3(x.a,x.b,e)},
@@ -1186,7 +1186,7 @@ return w},
 $S:z+1}
 A.cx9.prototype={
 $2(d,e){var x=d.b[1].split(" ").length,w=B.x(E.b.dH(e,x),y.D)
-E.b.C(w,B.bb(e,0,B.d5(x,"count",y.S),B.z(e).c))
+E.b.C(w,B.bb(e,0,B.d2(x,"count",y.S),B.z(e).c))
 return w},
 $S:z+0}
 A.cxh.prototype={
@@ -1792,7 +1792,7 @@ $S:0}
 A.cOP.prototype={
 $2(d,e){var x=this.a
 return x.a=B.ap(x.a,d,e,null)},
-$S:1327}
+$S:1326}
 A.cAA.prototype={
 $1(d){return d>=0&&d<this.a.length?this.a[d].c:""},
 $S:40}
@@ -1811,7 +1811,7 @@ t=E.c.R(t,0,s)
 x=B.x(r,y.N)
 for(w=r.length,v=0;v<r.length;r.length===w||(0,B.p)(r),++v){u=r[v]
 if(B.eq(u,"-",0))x.push(B.C(u,"-"," "))}return t+E.b.aa(x,",")},
-$S:53};(function installTearOffs(){var x=a._static_1
+$S:55};(function installTearOffs(){var x=a._static_1
 x(A,"emJ","dkh",12)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(B.iS,[A.cNI,A.cNJ,A.cNT,A.cxv,A.cxm,A.cxL,A.cxF,A.cvC,A.cvD,A.bde,A.bdf,A.bdg,A.bdr,A.bdC,A.bdN,A.bdY,A.be1,A.be2,A.be3,A.be4,A.bdh,A.bdi,A.bdj,A.bdk,A.bdl,A.bdm,A.bdn,A.bdo,A.bdp,A.bdq,A.bds,A.bdt,A.bdu,A.bdv,A.bdw,A.bdx,A.bdy,A.bdz,A.bdA,A.bdB,A.bdD,A.bdE,A.bdF,A.bdG,A.bdH,A.bdI,A.bdJ,A.bdK,A.bdL,A.bdM,A.bdO,A.bdP,A.bdQ,A.bdR,A.bdS,A.bdT,A.bdU,A.bdV,A.bdW,A.bdX,A.bdZ,A.be_,A.be0,A.cO8,A.cO9,A.cOa,A.cOl,A.cOw,A.cOH,A.cOJ,A.cOK,A.cOL,A.cOM,A.cON,A.cOb,A.cOc,A.cOd,A.cOe,A.cOf,A.cOg,A.cOh,A.cOi,A.cOj,A.cOk,A.cOm,A.cOn,A.cOo,A.cOp,A.cOq,A.cOr,A.cOs,A.cOt,A.cOu,A.cOv,A.cOx,A.cOy,A.cOz,A.cOA,A.cOB,A.cOC,A.cOD,A.cOE,A.cOF,A.cOG,A.cOI,A.cA2,A.crA,A.crB,A.crC,A.crD,A.crE,A.crF,A.crG,A.crH,A.crJ,A.crK,A.crL,A.crM,A.crN,A.crO,A.crP,A.crQ,A.crR,A.crS,A.crU,A.crV,A.crW,A.crX,A.crY,A.crZ,A.cs_,A.cs0,A.cs1,A.cs2,A.cs4,A.cs5,A.cs6,A.cs7,A.cs8,A.cs9,A.csa,A.cnC,A.cnD,A.cOO,A.cAA,A.cAJ])
 x(B.lk,[A.cO7,A.cO6,A.cNK,A.cNL,A.cNM,A.cNX,A.cO_,A.cO0,A.cO1,A.cO2,A.cO3,A.cO4,A.cO5,A.cNN,A.cNO,A.cNP,A.cNQ,A.cNR,A.cNS,A.cNU,A.cNV,A.cNW,A.cNY,A.cNZ,A.cxq,A.cwU,A.cwV,A.cwW,A.cwX,A.cwY,A.cwZ,A.cx_,A.cx0,A.cx1,A.cx3,A.cx4,A.cx5,A.cx6,A.cvE,A.cx7,A.cx8,A.cxz,A.cx9,A.cxh,A.cxa,A.cxb,A.cOP,A.cAE])
@@ -1981,4 +1981,4 @@ x($,"f_4","dPH",()=>D.dJ("assim volta eu tu voce voces ele ela nos_ eles elas me
 x($,"fbV","d7F",()=>D.dJ("dar dei demos deram dou dado dada enviar enviei enviou enviaram enviado envia mandar mandei mandou mandaram mandado manda mando transferir transferi transferiu transferiram transferido transfere transferencia transferencias emprestar emprestei emprestou emprestaram emprestado empresto devolver devolvi devolveu devolveram devolvido devolvem devo deve devia deviam oferecer ofereci ofereceu ofereceram receber recebi recebeu recebemos recebido recebo ganhar ganhei ganhou ganhamos ganho ganha vender vendi vendeu vendemos vendido encontrar encontrei encontrado achei achado entrou entraram entrada_ caiu cairam depositar depositei depositou depositaram depositado deposito deposita doar doei doado perder perdi perdido alugar aluguei alugado arranjar_ arranjei consertar consertei reparei reservar reservei reservado convidar convidei visitar visitei visto_ renovar renovei renovado contratei contratado assinei subscrevi creditaram creditado\nlevantar levantei levantou levantamos levantado levantamento levanta sacar saquei sacou sacamos sacado saque saca multibanco multicaixa atm carregar carreguei carregado carregamos recarregar recarreguei recarregado retirar retirei retirado retira tirar tirei tiramos tirado mover movi movido move passar passei passado_ passa passo mudar mudei muda guardar guardei guardado guarda poupar poupei poupado poupa economizar economizei economizado separar separei separado separa juntei juntar investir investi investido aplicar apliquei aplicado meter metido encher enchi enchemos dividir dividi dividido divide dividimos rachar rachei rachamos rachado desconto promocao oferta_ gorjeta gorjetas reserva total pago fixo fixa mensal pix mbway mb way ted doc transferindo celebrar comemorar vinha vindo\n"))
 x($,"fbN","e_c",()=>B.b("(?<![a-z])(?:salario|ordenado|vencimento|recebi|recebemos|recebido|recebo|(?:me|nos_?) (?:deu|deram|da|dao|pagou|pagaram|paga|pagam|devolveu|devolveram|devolve|devolvem|devolvera|enviou|enviaram|mandou|mandaram|transferiu|transferiram|emprestou|emprestaram|ofereceu|ofereceram|depositou|depositaram|reembolsou|reembolsaram|creditaram|devia|deviam|passou|passaram|fez um pix|fizeram um pix)|(?:deu|deram|pagou|pagaram|paga|devolveu|devolveram|devolve|enviou|enviaram|mandou|mandaram|transferiu|transferiram|emprestou|emprestaram|ofereceu|ofereceram|depositou|depositaram|reembolsou|reembolsaram|creditaram|devia|deviam|passou|passaram) (?:me|nos_|pra mim|para mim|a mim)|(?:caiu|entrou|cairam|entraram|pingou|pingaram)|devolucao|devolucoes|reembolso|reembolsos|estorno|restituicao|cashback|devolvi|vendi|vendemos|vendido|venda d[aeo]s?|ganhei|ganhamos|premio|encontrei|achei \\$?\\d+|herdei|heranca|entrada_? de dinheiro|bolsa de estudos?|subsidio|abono|dividendos?|rendimentos?|receita de \\$?\\d+|a receber|ganho com)(?![a-z])",!0,!1))
 x($,"fbT","e_h",()=>B.b("(?<![a-z])(?:lhes? (?:dei|demos|devolvi|paguei|emprestei|mandei|enviei|transferi|devia|ofereci|deixei)|(?:dei|demos|devolvi|devolvemos|paguei|emprestei|mandei|enviei|transferi|ofereci|deixei) (?:lhes?|\\$?\\d+ (?:ao?|a_|para|pra|pro) (?!mim|conta)[a-z]+|(?:ao?|a_|para|pra|pro) (?!mim|conta)[a-z]+ (?:[a-z]+ )?\\$?\\d)|emprestei|gastei|gasto|(?:me|nos_?) (?:cobrou|cobraram|custou|custaram)|(?:cobrou|cobraram|custou|custaram) me)(?![a-z])",!0,!1))})()};
-(a=>{a["B968/rckQIIEi0GZwP05W+Wd+SQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RJ7cK3n4tYYmacEG6rKyAmmYYGQ="]=a.current})($__dart_deferred_initializers__);
