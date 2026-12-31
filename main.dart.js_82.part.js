@@ -1,9 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dlp(d,e){var x=null
-return A.fj(x,x,!0,x,x,new B.cSI(e),x,d,!0,!1,x,!0,!1,28,x,A.i("Steuerbelege exportieren",C.d),!0,y.v)},
-cSI:function cSI(d){this.a=d},
-EQ:function EQ(d,e){this.c=d
+dlt(d,e){var x=null
+return A.fj(x,x,!0,x,x,new B.cSM(e),x,d,!0,!1,x,!0,!1,28,x,A.i("Steuerbelege exportieren",C.d),!0,y.v)},
+cSM:function cSM(d){this.a=d},
+ER:function ER(d,e){this.c=d
 this.a=e},
 a0e:function a0e(){var _=this
 _.d=null
@@ -31,7 +31,7 @@ C=c[2]
 B=a.updateHolder(c[4],B)
 D=c[49]
 E=c[22]
-B.EQ.prototype={
+B.ER.prototype={
 ah(){return new B.a0e()}}
 B.a0e.prototype={
 dm(){var x,w,v,u=this
@@ -56,7 +56,7 @@ if(t.length===0){x=1
 break}q=A.i("Steuer-{0}",[u.d])
 p=new E.AI(A.c([],y.F),A.D(y.w,y.e))
 o=C.bA.cD("\ufeff"+r)
-p.D(0,E.e1_(A.i("{0}/Steuerliste-{1}.csv",[q,u.d]),o))
+p.D(0,E.e13(A.i("{0}/Steuerliste-{1}.csv",[q,u.d]),o))
 g=t.length,n=0
 case 3:if(!(n<t.length)){x=5
 break}m=t[n].a
@@ -72,7 +72,7 @@ m.ay=k.length
 p.D(0,m)}case 4:t.length===g||(0,A.o)(t),++n
 x=3
 break
-case 5:j=new Uint8Array(A.e6(E.d0a().BH(p)))
+case 5:j=new Uint8Array(A.e6(E.d0e().BH(p)))
 if(u.c!=null&&h===u.r)u.N(new B.ceV(u,j))
 case 1:return A.R(v,w)}})
 return A.S($async$Ft,w)},
@@ -81,10 +81,10 @@ if(v==null)return
 A.eM()
 A.aI(2)
 x=A.i("CashColumn-Steuer-{0}.zip",[w.d])
-A.dau(v,A.i("Steuerbelege sichern",C.d),x,"application/zip").dg(new B.ceW(w),y.c).jc(new B.ceX(w))},
+A.day(v,A.i("Steuerbelege sichern",C.d),x,"application/zip").dg(new B.ceW(w),y.c).jc(new B.ceX(w))},
 aH5(){A.b9()
 A.aI(0)
-A.Gh(new A.xs(this.e))
+A.Gi(new A.xu(this.e))
 var x=this.c
 x.toString
 A.fk(x,A.i("Liste kopiert. F\xfcg sie in dein Steuerprogramm, Excel oder eine KI ein.",C.d),100,null)},
@@ -107,7 +107,7 @@ l=new A.cO(n===i.d?p:q.Z(0.4),1,C.ak,-1)
 k=n===i.d
 j=k?p:q
 k=k?C.C:C.L
-d.push(new A.ag(D.alZ,new A.dU(A.c6(h,A.J(""+n,h,h,h,h,h,new A.a5(!0,j,h,h,h,h,16,k,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h),C.A,h,h,new A.cw(h,h,new A.hA(l,l,l,l),new A.eK(m,m,m,m),h,h,C.aj),h,h,h,h,D.amI,h,h,h),new B.cf2(i,n),h,26,1.03,h),h))}d=A.jo(A.aG(d,C.l,h,C.k,C.m),C.t,h,h,h,!1,C.bF)
+d.push(new A.ag(D.alZ,new A.dU(A.c5(h,A.J(""+n,h,h,h,h,h,new A.a5(!0,j,h,h,h,h,16,k,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h),C.A,h,h,new A.cv(h,h,new A.hA(l,l,l,l),new A.eK(m,m,m,m),h,h,C.aj),h,h,h,h,D.amI,h,h,h),new B.cf2(i,n),h,26,1.03,h),h))}d=A.jo(A.aG(d,C.l,h,C.k,C.m),C.t,h,h,h,!1,C.bF)
 if(t)r=A.i("In {0} gibt es noch keine steuerrelevanten Buchungen. Beim Buchen tippst du auf den Notizzettel und dann auf \u201e\xa7 Steuer\u201c.",[i.d])
 else{r=w.length
 m=A.oD(r,A.i("Buchung",C.d),A.i("Buchungen",C.d))
@@ -122,12 +122,12 @@ p.push(A.J(A.i("Das Foto dient dir als Nachweis. Es ersetzt keine Pflicht, Origi
 r=A.au(p,C.ae,h,C.k,C.E)
 if(t)q=A.i("Als ZIP sichern",C.d)
 else q=i.f==null?A.i("Wird vorbereitet \u2026",C.d):A.i("Als ZIP sichern (Liste + Fotos)",C.d)
-q=s.$3(D.bi5,q,!d||i.f==null?h:i.gb5g())
+q=s.$3(D.bi6,q,!d||i.f==null?h:i.gb5g())
 p=A.i("Liste kopieren",C.d)
 return A.au(A.c([new A.hp(r,28,D.amO,h),C.bx,new A.hp(A.au(A.c([q,C.mQ,s.$3(C.Hz,p,t?h:i.gaH4())],e),C.l,h,C.k,C.E),28,C.a_,h)],e),C.bZ,h,C.k,C.E)}}
-var z=a.updateTypes(["~()","EQ(N)"])
-B.cSI.prototype={
-$1(d){return new B.EQ(this.a,null)},
+var z=a.updateTypes(["~()","ER(N)"])
+B.cSM.prototype={
+$1(d){return new B.ER(this.a,null)},
 $S:z+1}
 B.ceU.prototype={
 $0(){var x=this.a
@@ -158,8 +158,8 @@ $2(d,e){return d+e.b},
 $S:112}
 B.ceZ.prototype={
 $3(d,e,f){var x=null,w=A.e2(this.a),v=f==null,u=this.b,t=A.aA(d,v?u.r:u.f,x,x,x,x)
-return new A.dU(new A.a7(x,w,A.aG(A.c([C.le,t,C.dG,A.b4(A.J(e,x,x,x,x,x,A.L(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,C.C,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),C.l,x,C.k,C.m),x),f,x,26,1.03,x)},
-$S:1199}
+return new A.dU(new A.a7(x,w,A.aG(A.c([C.le,t,C.dH,A.b4(A.J(e,x,x,x,x,x,A.L(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,C.C,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),C.l,x,C.k,C.m),x),f,x,26,1.03,x)},
+$S:1201}
 B.cf2.prototype={
 $0(){var x=this.b,w=this.a
 if(x===w.d)return
@@ -174,14 +174,14 @@ $S:1};(function installTearOffs(){var x=a._instance_0u
 var w
 x(w=B.a0e.prototype,"gb5g","b5h",0)
 x(w,"gaH4","aH5",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.iU,[B.cSI,B.ceW,B.ceX,B.cf0,B.ceZ])
-w(B.EQ,A.ak)
+x(A.iU,[B.cSM,B.ceW,B.ceX,B.cf0,B.ceZ])
+w(B.ER,A.ak)
 w(B.a0e,A.ao)
 x(A.mT,[B.ceU,B.ceV,B.cf2,B.ceY])
 x(A.ll,[B.cf_,B.cf1])})()
-A.uo(b.typeUniverse,JSON.parse('{"EQ":{"ak":[],"k":[]},"a0e":{"ao":["EQ"]}}'))
-var y={s:A.a4("oL"),F:A.a4("F<kK>"),u:A.a4("F<k>"),c:A.a4("cB"),D:A.a4("wb"),w:A.a4("j"),e:A.a4("l"),v:A.a4("~")};(function constants(){D.alZ=new A.ae(0,0,8,0)
+A.up(b.typeUniverse,JSON.parse('{"ER":{"ak":[],"k":[]},"a0e":{"ao":["ER"]}}'))
+var y={s:A.a4("oL"),F:A.a4("F<kK>"),u:A.a4("F<k>"),c:A.a4("cB"),D:A.a4("wc"),w:A.a4("j"),e:A.a4("l"),v:A.a4("~")};(function constants(){D.alZ=new A.ae(0,0,8,0)
 D.amI=new A.ae(16,8,16,8)
 D.amO=new A.ae(18,20,18,16)
-D.bi5=new A.a(983841,"MaterialIcons",!1)})()};
-(a=>{a["GzCWQho/DxHIbH97QQsnVdbhWgs="]=a.current})($__dart_deferred_initializers__);
+D.bi6=new A.a(983841,"MaterialIcons",!1)})()};
+(a=>{a["l5A0m6XGc6VHFFCWQsG7MM1x0MM="]=a.current})($__dart_deferred_initializers__);
