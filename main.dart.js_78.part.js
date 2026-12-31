@@ -2,5 +2,5 @@
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[25]
 B=c[45]
-var z=a.updateTypes([]);(function constants(){B.or=new A.fZ(6,"friends")})()};
-(a=>{a["5xB+D6HHg1Fu3VywraNvORpEOFU="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){B.ot=new A.h_(6,"friends")})()};
+(a=>{a["pmmKeXJlKQLZmb++fw07MzNWOao="]=a.current})($__dart_deferred_initializers__);
