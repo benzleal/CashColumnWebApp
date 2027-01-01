@@ -161,8 +161,8 @@ A.cU2=x(["Tu mascota est\xe1 en el anillo."],y.d)
 A.cR8=x(["Los peques est\xe1n en el anillo."],y.d)
 A.cHr=x(["Reci\xe9n anotado."],y.d)
 A.cxm=x(["Lo dem\xe1s tambi\xe9n tiene su sitio."],y.d)
-A.dKR=new B.X(C.jt,[A.cVk,A.dFp,A.cO3,A.dcJ,A.d5v,A.cwt,A.cJ8,A.dvK,A.dBX,A.cya,A.cJN,A.dGm,A.ddS,A.cNm,A.cTk,A.cHa,A.cZ3,A.dod,A.cxA,A.cGu,A.cHx,A.cFi,A.cIK,A.cyB,A.cMa,A.dBj,A.cJI,A.cZf,A.dDC,A.do0,A.cFF,A.cU2,A.cR8,A.cHr,A.cxm],B.a4("X<j,z<j>>"))
-A.eTq=new B.tW(A.d0l,A.cJB,A.cIa,A.cLF,A.dNg,"{0} movimientos anotados.","Ya m\xe1s de {0} movimientos.","Ya {0} movimientos en total.","M\xe1s de {0} movimientos en total.","Nuevo: {0}",A.dKR)
+A.dKR=new B.X(C.jt,[A.cVk,A.dFp,A.cO3,A.dcJ,A.d5v,A.cwt,A.cJ8,A.dvK,A.dBX,A.cya,A.cJN,A.dGm,A.ddS,A.cNm,A.cTk,A.cHa,A.cZ3,A.dod,A.cxA,A.cGu,A.cHx,A.cFi,A.cIK,A.cyB,A.cMa,A.dBj,A.cJI,A.cZf,A.dDC,A.do0,A.cFF,A.cU2,A.cR8,A.cHr,A.cxm],B.a4("X<j,A<j>>"))
+A.eTq=new B.tX(A.d0l,A.cJB,A.cIa,A.cLF,A.dNg,"{0} movimientos anotados.","Ya m\xe1s de {0} movimientos.","Ya {0} movimientos en total.","M\xe1s de {0} movimientos en total.","Nuevo: {0}",A.dKR)
 A.epF=new B.d("sensitive","salud,medic*,dentist*,dental,farmac*,hospital*,clinic*,terap*,psico*,fisio*,gafas,optic*,cuidado*,segur*,deuda*,credito*,prestamo*,hipotec*,impuesto*,hacienda,tasa*,multa*,pension*,abogad*,juzgado*,funera*,entierro*,divorcio*,emergencia*,urgencia*,alcohol*,cerveza*,vino*,copas,bar,bares,tabaco*,cigar*,vape*,vapeo,cannabis,loteria*,casino*,apuesta*,poker,iglesia*,mezquita*,bebe,bebes,embarazo*,dulces,chuches,chucheria*,chocolate*,snack*,dieta*,proteina*,suplemento*,anticoncept*,sex*,citas,ahorro*,inversi*,etf*,bolsa,cripto*,jubilacion*,alquiler*,vivienda*,piso,electric*,luz,energia*,agua,calefaccion*,gas,factura*,suministro*,internet*,movil*,telefon*,comision*,banco*,donacion*,donativo*,ong,boda*,pareja*,marido,mujer,novio,novia")
 A.ez5=new B.d("gifts","regalo*,navidad*,reyes,cumple*")
 A.eDJ=new B.d("dog","perro*,perra*,cachorro*")
@@ -200,4 +200,4 @@ A.e8I=new B.d("misc","vario*,otro*,sin categoria,extras,cosas")
 A.cwa=x([A.epF,A.ez5,A.eDJ,E.a19,A.eAW,A.eef,A.erh,A.eyO,A.eAd,A.euc,A.ekV,A.eki,A.eFz,A.ebV,A.etx,A.e5j,F.a1s,A.eAA,A.eiK,A.euR,A.e7b,A.e5V,A.evW,A.eo3,A.eat,A.enR,A.eGg,A.evw,A.evv,A.eu4,A.eD5,A.ewo,A.ebO,A.ejG,A.ew2,A.e8I],B.a4("F<+(j,j)>"))
 A.dZK=new B.qR(A.dKi,A.cBu,A.cMm,A.d5W,A.cxJ,A.cO9,A.diV,"segur*,alquiler*,vivienda*,piso,electric*,luz,energia*,agua,calefaccion*,gas,factura*,suministro*,internet*,movil*,telefon*,banco*,ahorro*",A.eTq,A.cwa)
 A.a8p=A.dZK})()};
-(a=>{a["uhEafAJRPA1ZPz2RsF80EL44kVk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["w5buWJyvwOPepAa8eH0TKtG1X7o="]=a.current})($__dart_deferred_initializers__);

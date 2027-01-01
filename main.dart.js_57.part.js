@@ -160,8 +160,8 @@ A.dd_=x(["Je huisdier zit in de ring."],y.d)
 A.cPR=x(["De kleintjes doen mee."],y.d)
 A.cCK=x(["Vers geboekt."],y.d)
 A.dhN=x(["De rest heeft ook een plek."],y.d)
-A.dKS=new B.X(C.jt,[A.cGp,A.dbz,A.dCc,A.dfV,A.cOl,A.cBh,A.cH5,A.dAV,A.cTw,A.cSN,A.d13,A.cTa,A.dq8,A.cIF,A.dmw,A.cRL,A.cIp,A.czB,A.cFI,A.d8M,A.cWV,A.cMC,A.cHO,A.dtq,A.dzc,A.cMu,A.dCe,A.cP8,A.cGa,A.dGY,A.d2O,A.dd_,A.cPR,A.cCK,A.dhN],B.a4("X<j,z<j>>"))
-A.eTo=new B.tW(A.cX3,A.d3k,A.cTh,A.cTK,A.dNc,"{0} boekingen staan erin.","Al meer dan {0} boekingen.","In totaal al {0} boekingen.","In totaal al ruim {0} boekingen.","Nieuw erbij: {0}",A.dKS)
+A.dKS=new B.X(C.jt,[A.cGp,A.dbz,A.dCc,A.dfV,A.cOl,A.cBh,A.cH5,A.dAV,A.cTw,A.cSN,A.d13,A.cTa,A.dq8,A.cIF,A.dmw,A.cRL,A.cIp,A.czB,A.cFI,A.d8M,A.cWV,A.cMC,A.cHO,A.dtq,A.dzc,A.cMu,A.dCe,A.cP8,A.cGa,A.dGY,A.d2O,A.dd_,A.cPR,A.cCK,A.dhN],B.a4("X<j,A<j>>"))
+A.eTo=new B.tX(A.cX3,A.d3k,A.cTh,A.cTK,A.dNc,"{0} boekingen staan erin.","Al meer dan {0} boekingen.","In totaal al {0} boekingen.","In totaal al ruim {0} boekingen.","Nieuw erbij: {0}",A.dKS)
 A.eac=new B.d("sensitive","gezondheid*,zorg*,dokter*,huisarts*,arts,tandarts*,medic*,apothe*,ziekenhuis*,therap*,psycho*,fysio*,bril,brillen,opticien*,verzeker*,schuld*,lening*,krediet*,hypothe*,belasting*,boete*,alimentatie,advocaat*,rechtbank*,begrafenis*,uitvaart*,scheiding*,nood*,alcohol*,bier*,wijn*,borrel*,kroeg*,cafe,bar,tabak*,sigaret*,roken,vape*,vapen,wiet,cannabis,loterij*,casino*,gok*,wedden*,poker,kerk*,moskee*,baby*,zwanger*,snoep*,chocola*,snack*,dieet*,proteine*,eiwit*,supplement*,anticoncept*,sex*,seks*,daten,sparen,spaar*,beleg*,etf*,aandelen,crypto*,pensioen*,huur*,wonen*,woning*,appartement*,stroom*,elektricit*,energie*,water,verwarming*,gas,rekening*,vaste lasten,internet*,mobiel*,telefoon*,kosten,bank,donatie*,goede doelen,bruiloft*,trouw*,partner,man,vrouw,vriend,vriendin")
 A.e7w=new B.d("gifts","cadeau*,sinterklaas,kerst*,verjaardag*")
 A.eBi=new B.d("dog","hond*,puppy*")
@@ -200,4 +200,4 @@ A.erN=new B.d("misc","overig*,divers*,geen categorie,extra*,anders")
 A.cUz=x([A.eac,A.e7w,A.eBi,A.e2Y,A.eCT,A.eqX,A.eyh,A.eAS,A.evE,A.efY,A.e5G,A.eCL,A.e9O,A.eEs,A.eAK,A.ezS,A.exZ,A.e8H,A.e2W,A.enH,A.eAQ,A.etS,A.egI,A.e7f,A.e9d,A.ezw,A.eja,A.eey,A.ess,A.ejw,D.a1g,A.e3J,A.epC,A.ety,A.e6E,A.erN],B.a4("F<+(j,j)>"))
 A.dZI=new B.qR(A.dKg,A.dHm,A.cYk,A.dBI,A.cwe,A.cAB,A.cUL,"verzeker*,huur*,wonen*,woning*,appartement*,stroom*,elektricit*,energie*,water,verwarming*,gas,rekening*,vaste lasten,internet*,mobiel*,telefoon*,bank,sparen,spaar*",A.eTo,A.cUz)
 A.a8v=A.dZI})()};
-(a=>{a["2+Syxzv1c7vAbF6QFmRrp29i/jM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2ANr+lhfNMMRPowYMoZy6zDSG4Q="]=a.current})($__dart_deferred_initializers__);
