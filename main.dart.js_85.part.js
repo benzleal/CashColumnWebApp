@@ -36,7 +36,7 @@ ag(){return new B.a0x()}}
 B.a0x.prototype={
 dk(){var x,w,v,u=this
 u.f1()
-if(u.d==null){x=u.c.aW(y.D).f.ga40()
+if(u.d==null){x=u.c.aW(y.D).f.ga41()
 w=A.L(new A.Z(Date.now(),0,!1))
 v=u.a.c
 if(v==null)v=x.length===0||C.b.j(x,w)?w:C.b.gE(x)
@@ -48,7 +48,7 @@ for(;;)switch(x){case 0:i=u.c.aW(y.D).f
 h=++u.r
 g=u.d
 g.toString
-t=i.a4_(g)
+t=i.a40(g)
 s=i.atm(t)
 r=i.bmB(t,s)
 u.N(new B.cgv(u,r))
@@ -88,13 +88,13 @@ A.Gt(new A.xC(this.e))
 var x=this.c
 x.toString
 A.fl(x,A.i("Liste kopiert. F\xfcg sie in dein Steuerprogramm, Excel oder eine KI ein.",C.d),100,null)},
-L(a0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=a0.K(y.s).f,f=a0.K(y.D).f,e=y.e,d=A.br(f.ga40(),e)
+L(a0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=a0.K(y.s).f,f=a0.K(y.D).f,e=y.e,d=A.br(f.ga41(),e)
 d.D(0,A.L(new A.Z(Date.now(),0,!1)))
 x=A.x(d,A.G(d).c)
 C.b.cd(x,new B.cgB())
 d=i.d
 d.toString
-w=f.a4_(d)
+w=f.a40(d)
 v=new A.n(w,new B.cgC(),A.z(w).i("n<1>")).gt(0)
 u=C.b.cb(w,0,new B.cgD(),e)
 t=w.length===0
@@ -142,7 +142,7 @@ $1(d){var x
 if(d!=null&&this.a.c!=null){x=this.a.c
 x.toString
 A.fl(x,A.i("Steuerbelege gesichert.",C.d),100,null)}},
-$S:438}
+$S:437}
 B.cgy.prototype={
 $1(d){var x=this.a.c
 if(x!=null)A.fl(x,A.i("Speichern hat nicht geklappt.",C.d),100,null)},
@@ -155,7 +155,7 @@ $1(d){return d.z},
 $S:16}
 B.cgD.prototype={
 $2(d,e){return d+e.b},
-$S:110}
+$S:118}
 B.cgA.prototype={
 $3(d,e,f){var x=null,w=A.e3(this.a),v=f==null,u=this.b,t=A.az(d,v?u.r:u.f,x,x,x,x)
 return new A.dR(new A.a7(x,w,A.aG(A.c([C.lg,t,C.da,A.b3(A.K(e,x,x,x,x,x,A.M(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,C.C,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),C.l,x,C.k,C.m,x),x),f,x,26,1.03,x)},
@@ -184,4 +184,4 @@ var y={s:A.a4("oQ"),F:A.a4("F<kN>"),u:A.a4("F<l>"),c:A.a4("cE"),D:A.a4("wj"),w:A
 D.amM=new A.ae(16,8,16,8)
 D.amS=new A.ae(18,20,18,16)
 D.bic=new A.a(983841,"MaterialIcons",!1)})()};
-(a=>{a["vYisEdXnC9RVA8bnFka8FP4l4IU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2zEQNmveFhC/sz+QeSN8mYazItQ="]=a.current})($__dart_deferred_initializers__);

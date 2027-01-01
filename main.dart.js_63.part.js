@@ -7,7 +7,7 @@ cXW:function cXW(){},
 cXX:function cXX(){},
 cXY:function cXY(){},
 elY(d){var w,v,u,t,s=d.toLowerCase()
-for(w=D.dJ0.gdt(),w=w.gI(w);w.k();){v=w.gu()
+for(w=D.dJ1.gdt(),w=w.gI(w);w.k();){v=w.gu()
 u=v.a
 t=v.b
 if(C.c.aa(s,u))return t}return null},
@@ -49,7 +49,7 @@ if($.d9c().j(0,d.toLowerCase()))return 5
 w=$.hT().h(0,d.toLowerCase())
 v=w==null?null:B.a3(w)
 if(v==null)w=null
-else{w=D.dIs.h(0,v)
+else{w=D.dIt.h(0,v)
 if(w==null)w=12}return w},
 ejo(d){var w=A.rq(d)
 return w==null?A.Ad(d):w},
@@ -117,7 +117,7 @@ w=B.b("(?<![A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf\\d])\\d[\\d.,:]*",!0,!1,!1).b3(0,
 t=B.x(w,B.G(w).i("w.E"))
 w=B.z(t).i("n<1>")
 s=B.a3(new B.n(t,new A.cXx(f4),w))
-r=$.N6()
+r=$.N5()
 q=f4.a
 p=!r.b3(0,C.c.R(q,0,(s==null?C.b.gE(t):s).b.index).toLowerCase()).B(0,new A.cX6())
 o=new B.dA("")
@@ -135,7 +135,7 @@ a4=B.aq(B.C(a3,".",""),f3)
 a3=f4.a
 a5=C.c.R(a3,0,a2)
 a6=C.c.a8(a3,f)
-a3=$.N6()
+a3=$.N5()
 a7=a3.b3(0,a5)
 a7=B.aD(new B.n(a7,new A.cX7(),B.G(a7).i("n<w.E>")))
 a8=a7==null?f3:a7.b[0]
@@ -259,7 +259,7 @@ if(b4.gaC(e3))b7=b4.e4(e3,C.jV)
 else if(C.b.fB(d2,e2).B(0,new A.cXi())){b4=b7==null?60:b7
 b7=Math.min(b4,60)}}for(b4=C.b.gI(d2);b4.k();){b5=b4.gu()
 e4=b5.toLowerCase()
-for(d3=D.dIe.gdt(),d3=d3.gI(d3),b5=e4!==b5;d3.k();){d5=d3.gu()
+for(d3=D.dIf.gdt(),d3=d3.gI(d3),b5=e4!==b5;d3.k();){d5=d3.gu()
 e5=d5.a
 e6=d5.b
 if(e4!==e5)d5=b5&&C.c.bE(e4,e5)
@@ -292,7 +292,7 @@ C.b.C(d,c5)
 a3=d.length
 d0=0
 for(;d0<d.length;d.length===a3||(0,B.o)(d),++d0){e8=d[d0]
-if(b7==null)b7=D.dIy.h(0,e8.toLowerCase())}}d=!1
+if(b7==null)b7=D.dIz.h(0,e8.toLowerCase())}}d=!1
 if(m)if(g0>0)if(n.length===0)if(a4/100<=g0*1.2){d=$.dYL()
 a3=f4.a
 d=d.b.test(a3)}if(d){if(b7==null)b7=g0
@@ -427,7 +427,7 @@ if(s==null)s=0
 if(t+s!==Math.abs(o.a))return p
 v=v[2]
 v.toString
-t=$.N8()
+t=$.N7()
 s=B.b("\\s+",!0,!1,!1)
 v=t.h(0,B.C(v.toLowerCase(),s," "))
 v.toString
@@ -475,7 +475,7 @@ if(w)return null
 w=s.b
 v=w[2]
 v.toString
-u=$.N8()
+u=$.N7()
 t=B.b("\\s+",!0,!1,!1)
 v=u.h(0,B.C(v.toLowerCase(),t," "))
 v.toString
@@ -484,7 +484,7 @@ u=u.b.test(d)}else u=!1
 if(u)return null
 w=w[1]
 w.toString
-return new B.Zu(C.c.j(w,B.b("alle|beide",!0,!1,!1)),v)},
+return new B.Zt(C.c.j(w,B.b("alle|beide",!0,!1,!1)),v)},
 dbI(d,e){var w,v,u,t=null,s=$.do7()
 if(!s.b.test(d)){if(e){s=$.do6()
 s=s.b.test(d)}else s=!1
@@ -761,7 +761,7 @@ cNA:function cNA(d){this.a=d},
 cNw:function cNw(d){this.a=d},
 cWK:function cWK(d){this.a=d},
 cWJ:function cWJ(d){this.a=d},
-Mv(d,e,f){return B.b(f+"(?<![a-z\xe4\xf6\xfc\xdf&])(?:"+d+")(?![a-z\xe4\xf6\xfc\xdf&])"+e,!1,!1,!1)},
+Mu(d,e,f){return B.b(f+"(?<![a-z\xe4\xf6\xfc\xdf&])(?:"+d+")(?![a-z\xe4\xf6\xfc\xdf&])"+e,!1,!1,!1)},
 eoo(d,e){var w=null
 return B.ap(B.ap(B.ap(B.ap(B.ap(d,$.dTT(),new A.cL8(),w),$.dTU(),new A.cL9(),w),$.dSi(),new A.cLa(),w),$.dZA(),new A.cLb(),w),$.e01(),new A.cLc(e),w)},
 eng(d){var w,v,u,t,s,r=d===d.toLowerCase()
@@ -853,16 +853,16 @@ cN8:function cN8(){},
 cN9:function cN9(){},
 cNa:function cNa(){},
 cNb:function cNb(){},
-xb(d){var w,v,u=D.dIE.h(0,d)
+xb(d){var w,v,u=D.dIF.h(0,d)
 if(u==null)return new B.zZ(d,!0)
 w=A.dbJ()
 v=B.a3(new B.n(w,C.b.gb6(u),B.z(w).i("n<1>")))
 A:{if(v!=null){w=new B.zZ(v,!0)
-break A}if("dollar"===d){w=D.epp
-break A}if("peso"===d){w=D.epo
-break A}w=D.epq
+break A}if("dollar"===d){w=D.epq
+break A}if("peso"===d){w=D.epp
+break A}w=D.epr
 break A}return w},
-Fp(d){var w=D.dKM.h(0,d.toLowerCase())
+Fp(d){var w=D.dKN.h(0,d.toLowerCase())
 return w==null||C.b.j(A.dbJ(),w)},
 dD(d,e,f,g){var w,v,u,t,s,r,q,p,o,n=x.N
 n=B.D(n,n)
@@ -984,7 +984,7 @@ cXR:function cXR(){},
 cXS:function cXS(){},
 cXT:function cXT(){},
 cXU:function cXU(){},
-hi(d){var w,v,u,t,s,r,q,p=d.toLowerCase(),o=D.zF.h(0,p),n=o==null?D.dLu.h(0,p):o
+hi(d){var w,v,u,t,s,r,q,p=d.toLowerCase(),o=D.zF.h(0,p),n=o==null?D.dLv.h(0,p):o
 if(n==null)n=D.zE.h(0,p)
 if(n!=null)return n
 w=C.c.bo(p,"hundert")
@@ -1020,9 +1020,9 @@ crh:function crh(d){this.a=d},
 cri:function cri(){},
 e2(d){if(d==="ein"||d==="eine"||d==="einen")return null
 return A.Ai(d)},
-axP(d){var w,v,u,t,s,r,q=D.dHT.h(0,d)
+axP(d){var w,v,u,t,s,r,q=D.dHU.h(0,d)
 if(q!=null)return q
-for(w=d.length,v=w>=5,u=0;u<2;++u){t=D.d8T[u]
+for(w=d.length,v=w>=5,u=0;u<2;++u){t=D.d8U[u]
 if(!v||!C.c.bE(d,t))continue
 s=C.c.R(d,0,w-t.length)
 if(s==="ein")return null
@@ -1039,9 +1039,9 @@ d4S(d){var w,v,u,t,s,r,q=B.b("^(.+?)(?:e|en|er|es)$",!0,!1,!1).q(d)
 if(q==null)return null
 w=q.b[1]
 w.toString
-v=D.dHQ.h(0,w)
+v=D.dHR.h(0,w)
 if(v!=null)return v
-for(u=w.length,t=0;t<2;++t){s=D.dwr[t]
+for(u=w.length,t=0;t<2;++t){s=D.dws[t]
 if(!C.c.bE(w,s))continue
 r=A.Ai(C.c.R(w,0,u-s.length))
 if(r!=null&&r>=1&&r<=31)return r}return null},
@@ -1051,7 +1051,7 @@ w=C.c.A(d,$.e_2(),new A.cuz())
 v=D.WV.h(0,w)
 if(v==null)v=D.Xc.h(0,w)
 if(v!=null)return v
-for(u=0;u<2;++u){t=D.dd_[u]
+for(u=0;u<2;++u){t=D.dd0[u]
 d=t.a
 s=t.b
 r=C.c.bo(w,d)
@@ -1062,7 +1062,7 @@ if(C.c.aa(p,"und")&&p.length>3)p=C.c.a8(p,3)
 o=p.length===0?0:A.Ai(p)
 if(q==null||o==null||o>=s)return m
 return q*s+o}if(w.length<8)return m
-for(u=0;u<4;++u){n=D.dzZ[u]
+for(u=0;u<4;++u){n=D.dA_[u]
 r=C.c.fP(w,n,2)
 if(r<=0)continue
 q=D.WV.h(0,C.c.R(w,0,r))
@@ -1071,7 +1071,7 @@ if(q!=null&&o!=null&&q<10)return q+o}return m},
 cuz:function cuz(){},
 bcB(d,e){var w=null,v=d.length===0
 return new A.aO(0,w,"",e,d,w,w,v?w:d,v,!0,w)},
-VK(){var w=x.R
+VJ(){var w=x.R
 return new A.pC(B.c([],x.s),B.c([],w),B.c([],w),C.j,D.pZ,C.j,C.p,C.p)},
 ebU(d,e){var w
 if(!(d.x!=null&&d.w!=null))w=e.x!=null&&e.w!=null
@@ -1125,7 +1125,7 @@ u=B.aq(s,null)
 s=v.b[1]
 s.toString
 t=B.aq(s,null)
-return Math.abs(u-t)*4<=u&&!D.eM5.j(0,t)},
+return Math.abs(u-t)*4<=u&&!D.eM6.j(0,t)},
 ec1(d,e,f){var w,v
 if(C.c.j(e,$.kJ())){w=$.cYR()
 w=w.b.test(e)}else w=!0
@@ -1512,16 +1512,16 @@ else s=r
 if(s)C.b.dQ(d,0)
 for(w=0;w<d.length;++w){s=d[w]
 v=s.c
-if(D.eIO.j(0,v===$?s.c=s.b.toLowerCase():v))s=!C.b.B(C.b.b_(d,w<3?0:w-3,w),new A.aZs())
+if(D.eIP.j(0,v===$?s.c=s.b.toLowerCase():v))s=!C.b.B(C.b.b_(d,w<3?0:w-3,w),new A.aZs())
 else s=!1
 if(s)d[w].c="brieftasche"}for(w=1;w<d.length;++w){s=d[w]
 v=s.c
 if((v===$?s.c=s.b.toLowerCase():v)==="bar"){s=d[w-1]
 v=s.c
-s=D.eJc.j(0,v===$?s.c=s.b.toLowerCase():v)}else s=!1
+s=D.eJd.j(0,v===$?s.c=s.b.toLowerCase():v)}else s=!1
 if(s)d[w].c="kneipe"}for(w=1;w<d.length;++w){s=d[w]
 v=s.c
-if(!D.eJd.j(0,v===$?s.c=s.b.toLowerCase():v))continue
+if(!D.eJe.j(0,v===$?s.c=s.b.toLowerCase():v))continue
 u=w-1
 s=d[u]
 v=s.c
@@ -1541,7 +1541,7 @@ else s=r
 else s=r
 if(s)d[w].c="ec-karte"}},
 e7m(d,e){var w,v,u,t=d[e].gaS()
-if(D.eL1.j(0,t))return!0
+if(D.eL2.j(0,t))return!0
 w=B.b("^(?:schreib|erg\xe4nz|f\xfcg)",!0,!1,!1)
 if(w.b.test(t)){w=e+1
 return w<d.length&&d[w].gaS()==="dazu"}w=B.b("^(?:notier|vermerk)",!0,!1,!1)
@@ -1549,7 +1549,7 @@ if(!w.b.test(t))return!1
 v=e+1
 for(;;){if(v<d.length){w=d[v]
 u=w.c
-w=D.eKf.j(0,u===$?w.c=w.b.toLowerCase():u)}else w=!1
+w=D.eKg.j(0,u===$?w.c=w.b.toLowerCase():u)}else w=!1
 if(!w)break;++v}if(v<d.length&&d[v].gaS()==="dazu")return!0
 w=B.z(d).c
 return B.bd(d,0,B.d4(e,"count",x.S),w).B(0,new A.aYS())&&!B.bd(d,e,null,w).B(0,new A.aYT())},
@@ -1558,7 +1558,7 @@ for(w=0;w<d.length;++w){if(d[w].a!==D.S||!A.e7m(d,w))continue
 v=w+1
 for(;;){if(v<d.length){u=d[v]
 if(u.a!==D.X){t=u.c
-u=D.eLB.j(0,t===$?u.c=u.b.toLowerCase():t)}else u=!0}else u=!1
+u=D.eLC.j(0,t===$?u.c=u.b.toLowerCase():t)}else u=!0}else u=!1
 if(!u)break;++v}for(u=B.z(d),s=u.c,u=u.i("ck<1>"),r=v;r<d.length;){q=d[r]
 p=!1
 if(q.a===D.X)if(q.r>=2||q.w){q=new B.ck(d,r,null,u)
@@ -1566,18 +1566,18 @@ q.eh(d,r,null,s)
 q=q.B(0,new A.b_6())}else q=p
 else q=p
 if(q)break;++r}u=B.c([],x.s)
-for(s=C.b.b_(d,v,r),q=s.length,o=0;o<s.length;s.length===q||(0,B.o)(s),++o)u.push(s[o].ga6o())
+for(s=C.b.b_(d,v,r),q=s.length,o=0;o<s.length;s.length===q||(0,B.o)(s),++o)u.push(s[o].ga6p())
 n=C.b.a9(u," ")
 m=w
 for(;;){if(m>0){u=d[m-1]
 t=u.c
-u=D.eKx.j(0,t===$?u.c=u.b.toLowerCase():t)}else u=!1
+u=D.eKy.j(0,t===$?u.c=u.b.toLowerCase():t)}else u=!1
 if(!u)break;--m}u=B.c([],x.X)
 if(n.length!==0){s=B.C(n," ,",",")
 u.push(new A.cV(D.hX,B.C(s," .","."),0,!1,0,0,!1))}C.b.dh(d,m,r,u)
 return}},
 lx(d){var w,v=!1
-if(d.a===D.S)if(d.gaS().length>1)if(!D.eLZ.j(0,d.gaS())){v=$.AB()
+if(d.a===D.S)if(d.gaS().length>1)if(!D.eM_.j(0,d.gaS())){v=$.AB()
 w=d.gaS()
 v=!v.b.test(w)&&!$.duk().j(0,d.gaS())&&!$.dx().j(0,d.gaS())}return v},
 e7k(d,e){var w,v,u,t,s
@@ -1596,7 +1596,7 @@ if(!u.b.test(t)){v=$.a3o()
 u=w.gaS()
 v=v.b.test(u)}}return v},
 d0r(d,e){var w=e+1
-return w<d.length&&D.AO.j(0,d[e].gaS())&&D.eIU.j(0,d[w].gaS())},
+return w<d.length&&D.AO.j(0,d[e].gaS())&&D.eIV.j(0,d[w].gaS())},
 d0q(d,e){return e.length!==0&&A.yk(B.c([B.oR(!1,!1,!1,"","x",e,!0,null)],x.E),C.i4).k0(d).a!=null},
 e7g(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=new A.aSp(d)
 for(w=B.z(d),v=w.c,w=w.i("ck<1>"),u=1;u<d.length;++u){t=d[u]
@@ -1615,7 +1615,7 @@ t.c=p}o=p}else o=""
 t=$.dqG()
 if(t.b.test(s)){f.$1(u)
 u=q
-continue}if((s==="das"||s==="es")&&D.eKn.j(0,o)){f.$1(u)
+continue}if((s==="das"||s==="es")&&D.eKo.j(0,o)){f.$1(u)
 u=q
 continue}t=$.ayn()
 if(t.b.test(s))t=d[q<d.length?q:u].a===D.b8
@@ -1681,12 +1681,12 @@ f.$1(k)
 u+=d.length-j
 break}--i}}},
 d0t(d,e){var w,v,u,t,s,r,q,p,o,n=null,m=new A.b3R(d),l=m.$1(e)
-if(l==="ich"&&D.eLW.j(0,m.$1(e+1)))return D.l2
+if(l==="ich"&&D.eLX.j(0,m.$1(e+1)))return D.l2
 if(l==="stimmt")for(w=1;w<=3;++w)if(J.q(m.$1(e+w),"nicht"))return new B.d(w+1,!0)
 if(l==="nicht"&&J.q(m.$1(e+1),"richtig"))return D.l2
-if(l==="ach"&&D.eKH.j(0,m.$1(e+1)))return D.l2
+if(l==="ach"&&D.eKI.j(0,m.$1(e+1)))return D.l2
 v=e+1
-if(J.q(m.$1(v),"gesagt")&&D.eJu.j(0,l))return D.l2
+if(J.q(m.$1(v),"gesagt")&&D.eJv.j(0,l))return D.l2
 if(l==="genau"&&J.q(m.$1(v),"genommen"))return D.l2
 if(l==="mein"&&J.q(m.$1(v),"fehler"))return D.l2
 if(l==="sagen"&&J.q(m.$1(v),"wir"))return D.a0F
@@ -1699,7 +1699,7 @@ v=u==null
 s=!v
 if(s&&u.a===D.W&&e>0)return D.Ag
 if(t!=null){r=t.a
-q=r===D.X||r===D.W||D.eJk.j(0,t.gaS())}else q=!0
+q=r===D.X||r===D.W||D.eJl.j(0,t.gaS())}else q=!0
 if(s){s=u.a
 p=s===D.X||s===D.W||D.n7.j(0,u.gaS())}else p=!0
 if(q&&p){v=v?n:u.a===D.X
@@ -1709,44 +1709,44 @@ for(;;){if(!(w>=0&&d[w].a===D.S))break
 s=d[w]
 o=s.c
 if(D.le.j(0,o===$?s.c=s.b.toLowerCase():o))return n;--w}return v<d.length&&d[v].a===D.W?D.Ag:n}if(D.n7.j(0,l))return D.a0E
-if(D.eLl.j(0,l))return D.Ag
+if(D.eLm.j(0,l))return D.Ag
 return n},
 ddN(d,e){var w=!1
-if(d[e].ghT())if(!D.eKM.j(0,d[e].gaS())){if(d[e].gaS()==="doch"){w=e+1
+if(d[e].ghT())if(!D.eKN.j(0,d[e].gaS())){if(d[e].gaS()==="doch"){w=e+1
 w=w<d.length&&d[w].gaS()==="nicht"}else w=!1
 w=!w}return w},
-e7n(d){var w,v,u,t,s,r="hat",q="zur\xfcck",p="gebracht",o=new A.b_x(d),n=o.$1(D.eKp),m=o.$1(D.eK6),l=o.$1(D.eLN),k=o.$1(D.eKL),j=C.b.a9(d," "),i=$.ds4()
+e7n(d){var w,v,u,t,s,r="hat",q="zur\xfcck",p="gebracht",o=new A.b_x(d),n=o.$1(D.eKq),m=o.$1(D.eK7),l=o.$1(D.eLO),k=o.$1(D.eKM),j=C.b.a9(d," "),i=$.ds4()
 if(i.b.test(j))return!1
-if(o.$1(D.eLx))return!1
+if(o.$1(D.eLy))return!1
 i=$.drD()
 if(i.b.test(j))return!0
 if(k&&!n&&C.b.j(d,r)&&C.b.j(d,"gegeben"))return!0
 if(m&&C.b.j(d,r)&&C.b.j(d,"abgekauft"))return!0
 i=!1
-if(o.$1(D.eLT))if(!m)if(!C.b.j(d,r))if(d.length!==0){i=$.d6f()
+if(o.$1(D.eLU))if(!m)if(!C.b.j(d,r))if(d.length!==0){i=$.d6f()
 w=C.b.gE(d)
 i=i.b.test(w)}if(i)return!1
-if(o.$1(D.eL6)&&o.$1(D.rj))return!0
+if(o.$1(D.eL7)&&o.$1(D.rj))return!0
 i=!n
-if(i&&C.b.j(d,r)&&l&&o.$1(D.eIy)&&o.$1(D.eJ8))return!0
-if(o.$1(D.eII))w=!n||!C.b.j(d,"zur\xfcck\xfcberwiesen")
+if(i&&C.b.j(d,r)&&l&&o.$1(D.eIz)&&o.$1(D.eJ9))return!0
+if(o.$1(D.eIJ))w=!n||!C.b.j(d,"zur\xfcck\xfcberwiesen")
 else w=!1
 if(w)return!0
-if(o.$1(D.eJg))return!0
-if((o.$1(D.eIR)&&o.$1(D.eL0)||C.b.B(d,$.dr_().ghC()))&&!o.$1(D.eKe))return!1
-if(B.bd(d,0,B.d4(2,"count",x.S),B.z(d).c).B(0,$.drr().ghC())&&i&&!o.$1(D.eL4)&&o.$1(D.eJj))return!0
-if(C.b.j(d,"zur\xfcckgezahlt")&&!m&&!o.$1(D.eJa))return!1
-if(o.$1(D.eKb))return!0
-if(C.b.j(d,"kleinanzeigen")&&o.$1(D.eLa))return!0
-if(C.b.j(d,"trinkgeld")&&o.$1(D.eKg))return!0
+if(o.$1(D.eJh))return!0
+if((o.$1(D.eIS)&&o.$1(D.eL1)||C.b.B(d,$.dr_().ghC()))&&!o.$1(D.eKf))return!1
+if(B.bd(d,0,B.d4(2,"count",x.S),B.z(d).c).B(0,$.drr().ghC())&&i&&!o.$1(D.eL5)&&o.$1(D.eJk))return!0
+if(C.b.j(d,"zur\xfcckgezahlt")&&!m&&!o.$1(D.eJb))return!1
+if(o.$1(D.eKc))return!0
+if(C.b.j(d,"kleinanzeigen")&&o.$1(D.eLb))return!0
+if(C.b.j(d,"trinkgeld")&&o.$1(D.eKh))return!0
 v=C.b.j(d,"wieder")&&C.b.j(d,"weggeschickt")||C.b.B(d,new A.b_y(d))
 u=!0
-if(!(C.b.j(d,q)&&C.b.B(d,new A.b_z())))if(!o.$1(D.eJL)){w=C.b.j(d,q)&&o.$1(D.eIu)&&C.b.B(d,$.hT().glo())
+if(!(C.b.j(d,q)&&C.b.B(d,new A.b_z())))if(!o.$1(D.eJM)){w=C.b.j(d,q)&&o.$1(D.eIv)&&C.b.B(d,$.hT().glo())
 u=w}w=!v
-if(w&&o.$1(D.eIS)&&!C.b.B(d,$.dqn().ghC()))return!1
+if(w&&o.$1(D.eIT)&&!C.b.B(d,$.dqn().ghC()))return!1
 t=C.b.dm(d,$.ayr().ghC())
 if(v&&t>0&&d[t-1]==="nicht")return!1
-if((!w||u)&&!m){if(!C.b.B(d,$.drY().ghC()))o=o.$1(D.eKS)||!o.$1(D.eJz)
+if((!w||u)&&!m){if(!C.b.B(d,$.drY().ghC()))o=o.$1(D.eKT)||!o.$1(D.eJA)
 else o=!1
 return o}s=C.b.dm(d,D.a1S.gb6(D.a1S))
 if(s>=0){w=s+1
@@ -1754,29 +1754,29 @@ w=w<d.length&&$.ko().j(0,d[w])}else w=!1
 if(w){if(C.b.j(d,"wieder")&&C.b.j(d,p))return!0
 w=s+2
 if(w<d.length&&d[w]==="zur\xfcck")return!0}if(C.b.j(d,"geld")&&C.c.j(C.b.a9(d," "),"wieder da"))return!0
-if(C.b.B(d,$.dsv().ghC())&&!o.$1(D.eKq))return!0
-if(C.b.j(d,q)&&!l&&i&&!m&&o.$1(D.eJp)&&!o.$1(D.eIJ))return!0
-if(o.$1(D.eJe)&&o.$1(D.AP)&&!k&&!o.$1(D.eKw))return!1
-if(o.$1(D.eJA)&&o.$1(D.eM1)&&!m&&!C.b.j(d,r))return!1
+if(C.b.B(d,$.dsv().ghC())&&!o.$1(D.eKr))return!0
+if(C.b.j(d,q)&&!l&&i&&!m&&o.$1(D.eJq)&&!o.$1(D.eIK))return!0
+if(o.$1(D.eJf)&&o.$1(D.AP)&&!k&&!o.$1(D.eKx))return!1
+if(o.$1(D.eJB)&&o.$1(D.eM2)&&!m&&!C.b.j(d,r))return!1
 if(C.b.B(d,new A.b_A()))return!0
 if(C.b.j(d,"pfand")&&C.b.j(d,p))return!0
 if(l&&C.b.j(d,"kunden")&&o.$1(D.rp))return!0
-if(C.b.j(d,q)&&d.length<5&&o.$1(D.eJ6))return!1
+if(C.b.j(d,q)&&d.length<5&&o.$1(D.eJ7))return!1
 if(C.b.j(d,"zinsen")&&l&&!m)return!1
 if(C.b.B(d,new A.b_B())&&!C.b.j(d,"f\xfcr"))return!0
-if(o.$1(D.eJ7))w=k||o.$1(D.eK0)
+if(o.$1(D.eJ8))w=k||o.$1(D.eK1)
 else w=!1
 if(w)return!0
-if(o.$1(D.eLU)||C.c.j(C.b.a9(d," "),"in zahlung gegeben"))return!0
+if(o.$1(D.eLV)||C.c.j(C.b.a9(d," "),"in zahlung gegeben"))return!0
 if(C.b.j(d,"reklamation")&&!l)return!0
-if(C.b.j(d,"leergut")&&o.$1(D.eK1))return!0
+if(C.b.j(d,"leergut")&&o.$1(D.eK2))return!0
 if(J.q(B.aD(d),q)&&C.b.j(d,"nicht"))return!0
 if(i&&C.c.j(C.b.a9(d," "),"an mich"))return!0
-if(d.length===3&&D.eJ3.j(0,C.b.gE(d))&&d[1]==="von"&&!$.ko().j(0,d[2])&&!$.hT().ac(d[2]))return!0
+if(d.length===3&&D.eJ4.j(0,C.b.gE(d))&&d[1]==="von"&&!$.ko().j(0,d[2])&&!$.hT().ac(d[2]))return!0
 if(C.b.j(d,"nachhilfe")&&C.b.j(d,"gegeben"))return!0
 if(C.b.j(d,"versicherung")&&C.b.j(d,r)&&l&&i&&!C.b.j(d,"abgebucht"))return!0
 if(C.b.j(d,"geldgeschenk")&&o.$1(D.rj))return!0
-if(o.$1(D.eKQ)&&J.q(B.a3(d),"von")&&!C.b.B(d,$.hT().glo()))return!0
+if(o.$1(D.eKR)&&J.q(B.a3(d),"von")&&!C.b.B(d,$.hT().glo()))return!0
 return null},
 e7s(d){var w,v,u,t,s,r,q,p="von",o="ich",n="verkauft",m="hat",l="mir",k="zur\xfcck",j="bekommen",i="taschengeld",h=A.e7n(d)
 if(h!=null)return h
@@ -1825,7 +1825,7 @@ if(C.b.j(d,"bekam")&&!C.b.B(d,D.a2n.gb6(D.a2n))&&C.b.bo(d,"bekam")>0)return!1
 w=$.e1k()
 if(C.b.B(d,w.gb6(w)))return!1
 if(C.b.B(d,D.a1U.gb6(D.a1U)))return!1
-if(D.eK8.j(0,B.a3(d))&&C.b.B(d,D.a2s.gb6(D.a2s)))return!1
+if(D.eK9.j(0,B.a3(d))&&C.b.B(d,D.a2s.gb6(D.a2s)))return!1
 if(C.b.B(d,$.drc().ghC())&&C.b.B(d,new A.b5R()))return!0
 if(C.b.B(d,new A.b5S())&&C.b.B(d,new A.b5T()))return!0
 if(C.b.j(d,l)&&C.b.j(d,p)&&C.b.B(d,D.a2q.gb6(D.a2q))&&!C.b.B(d,$.hT().glo()))return!0
@@ -1835,7 +1835,7 @@ if(C.b.j(d,i)&&C.b.j(d,m)&&!C.b.B(d,D.a1Y.gb6(D.a1Y)))return!1
 if(!C.b.j(d,"f\xfcr")&&C.b.B(d,D.a1X.gb6(D.a1X))&&C.b.B(d,new A.b5V()))return!1
 if(C.b.j(d,p)&&C.b.bo(d,l)===C.b.bo(d,p)+1&&C.b.B(d,D.a2g.gb6(D.a2g)))return!1
 if(C.b.j(d,m)&&C.b.j(d,j)&&C.b.nA(d,"f\xfcr")>C.b.bo(d,j)&&!C.b.B(d,D.a2D.gb6(D.a2D)))return!1
-if(d.length===2&&C.b.gE(d)==="von"&&D.eKE.j(0,C.b.gG(d)))return!0
+if(d.length===2&&C.b.gE(d)==="von"&&D.eKF.j(0,C.b.gG(d)))return!0
 w=$.cZx()
 if(C.b.B(d,w.gb6(w)))return!0
 if(C.b.j(d,"geld")&&C.b.j(d,"gefunden"))return!0
@@ -1846,7 +1846,7 @@ s=C.b.j(d,o)||C.b.j(d,"hab")||C.b.j(d,"habe")
 if(u&&t){r=B.bd(d,0,B.d4(C.b.dm(d,w),"count",x.S),B.z(d).c)
 if((r.j(0,l)||r.j(0,"uns"))&&!r.B(0,D.a2K.gb6(D.a2K)))return!0}q=C.b.dm(d,new A.b5W())
 w=!s
-if(w&&q>0&&!C.b.B(d,D.a2k.gb6(D.a2k))&&D.eKk.j(0,d[q-1]))return!0
+if(w&&q>0&&!C.b.B(d,D.a2k.gb6(D.a2k))&&D.eKl.j(0,d[q-1]))return!0
 if(!C.b.j(d,"da")&&!C.b.j(d,"f\xfcr")&&!C.b.j(d,"kategorie")&&C.b.B(d,D.a2w.gb6(D.a2w))&&C.b.B(d,D.a2c.gb6(D.a2c))||C.b.B(d,D.a1Q.gb6(D.a1Q)))return!0
 if(w&&C.b.B(d,new A.b5X()))return!0
 if(w&&J.q(B.aD(d),k)&&D.rp.j(0,B.a3(d)))return!0
@@ -1874,9 +1874,9 @@ r=m==null?null:m.e
 s=s>(r==null?0:r)}else s=!1
 if(s)m=l}w=(m==null?w.gE(n):m).b
 v=J.aX(w)
-s=D.dJe.h(0,v.gE(w))
+s=D.dJf.h(0,v.gE(w))
 return s==null?J.cl(v.gE(w),0).toUpperCase()+J.cZJ(v.gE(w),1):s}}return""},
-R7(d){var w=A.ej(d.b),v=new B.n(w,new A.b13(),B.z(w).i("n<1>")),u=!v.gI(0).k()?w:v
+R6(d){var w=A.ej(d.b),v=new B.n(w,new A.b13(),B.z(w).i("n<1>")),u=!v.gI(0).k()?w:v
 return J.oM(u,new A.b14(),x.N).a9(0," ")},
 b_C(d,e){return d===e||C.b.B(A.ej(d),new A.b_D(e))},
 ddI(d){var w
@@ -1886,7 +1886,7 @@ return w},
 ddH(d){return A.emX(A.eng(A.eoo(A.eni(d),new A.aYE())))},
 d0s(d){var w,v=C.c.nA(d,B.b("[\xe4\xf6\xfc]",!0,!1,!1))
 if(v<0)return d
-w=D.dIv.h(0,d[v])
+w=D.dIw.h(0,d[v])
 w.toString
 return C.c.dh(d,v,v+1,w)},
 HD(d,e){var w,v,u,t,s,r,q,p,o,n
@@ -1904,7 +1904,7 @@ if(s!==d&&s!==v&&s.length>=4&&$.xe().ac(s))return new B.d(s,1)}if(e)return D.Am
 if(C.c.j(d,"-"))for(u=x.H,t=new B.d6(B.c(d.split("-"),x.s),u),t=new B.b2(t,t.gt(0),u.i("b2<aM.E>")),u=u.i("aM.E");t.k();){s=t.d
 if(s==null)s=u.a(s)
 if(s.length>=2&&$.xe().ac(s))return new B.d(s,0.9)}if(w>=7){u=B.c([],x.s)
-for(r=0;r<4;++r){q=D.dmu[r]
+for(r=0;r<4;++r){q=D.dmv[r]
 if(C.c.bE(d,q))u.push(C.c.R(d,0,w-q.length))}p=new B.n(u,new A.aYV(),x.C)
 for(u=$.d6c(),t=u.length,r=0;r<u.length;u.length===t||(0,B.o)(u),++r){o=u[r]
 if(w>=o.length+3)s=C.c.bE(d,o)||C.c.bE(v,o)||p.B(0,new A.aYW(o))
@@ -1954,7 +1954,7 @@ if(A.qD(d)===A.qD(e))return!0
 if(w>=5&&e.length>=5)return C.c.j(d,e)||C.c.j(e,d)||A.cNH(d,e)
 return!1},
 qD(d){var w,v,u,t
-for(w=d.length,v=0;v<8;++v){u=D.dDH[v]
+for(w=d.length,v=0;v<8;++v){u=D.dDI[v]
 t=w-u.length
 if(t>=4&&C.c.bE(d,u))return C.c.R(d,0,t)}return d},
 d0u(d){var w
@@ -2023,7 +2023,7 @@ b0.push(new B.Lu(s.d,!1))}else if(p===D.X)w.$0()
 else if(p!==D.S)return a8
 else{p=$.dOU()
 if(p.b.test(q)){w.$0()
-b0.push(D.epf)}else{r=s.c
+b0.push(D.epg)}else{r=s.c
 if(r===$){r=s.c=s.b.toLowerCase()
 q=r}else q=r
 if(r==="h\xe4lfte"){w.$0()
@@ -2450,7 +2450,7 @@ r=s.b
 if(s.a!==f&&r.e&&r.c.length>1)o.push(r.c.toLowerCase())}if(C.b.B(o,C.c.gb6(g.toLowerCase())))return null
 o=J.am(e)
 q=o.h(e,f).aT()
-v=A.VK()
+v=A.VJ()
 u=B.c([o.h(e,f)],x.R)
 p=v.dJ(d,u,C.c.bE(g," davon bezahlt")?g:"das letzte "+g,h)
 v=p.a
@@ -4325,7 +4325,7 @@ if(C.c.fV(l,r,u)){w.$1(q)
 p=u+r.length
 u=p
 continue A}}o=l[u]
-n=D.dLz.h(0,o)
+n=D.dLA.h(0,o)
 if(n!=null)w.$1(n)
 else{s=B.b("[a-z]",!0,!1,!1)
 if(s.b.test(o))w.$1(o)}++u}v=k.a
@@ -4369,14 +4369,14 @@ q=B.b(e,!0,!1,!1)
 p=B.C(t.toLowerCase(),q,"")
 d.push(new B.d(p,r))
 t=B.c([],a0)
-if(r.a===C.b.gE(a2).a)C.b.C(t,D.eJN)
+if(r.a===C.b.gE(a2).a)C.b.C(t,D.eJO)
 if(r.c==="mdi_cash"||D.AM.j(0,r.b.toLowerCase()))C.b.C(t,D.AM)
 q=t.length
 o=0
 for(;o<t.length;t.length===q||(0,B.o)(t),++o)s.$2(t[o],r)
 t=p.length
 if(t>8&&C.c.bE(p,"konto"))s.$2(C.c.R(p,0,t-5),r)
-for(t=t>=4,o=0;o<5;++o){n=D.dip[o]
+for(t=t>=4,o=0;o<5;++o){n=D.diq[o]
 if(t)s.$2(p+n,r)}m=C.b.gE(C.c.bY(r.b.toLowerCase(),B.b(e,!0,!1,!1)))
 if(m!==p&&m.length>=4&&new B.n(a2,new A.cry(m),w).gt(0)===1)s.$2(m,r)}l=B.x(new B.n(a2,new A.crz(),w),w.i("w.E"))
 if(l.length===1)for(v=0;v<8;++v)s.$2(D.cUa[v],C.b.gW(l))
@@ -4654,7 +4654,7 @@ A:{if("paypal"===e){p="mit PayPal"
 break A}if("bar"===e||"bargeld"===e){p="war bar"
 break A}p="vom Konto"
 break A}g=p}else if(a3.j(0,e)){if(h!=null)return d
-h="in "+f}else if(D.eMb.j(0,e)||D.a1Z.j(0,e)||D.AL.j(0,e))continue
+h="in "+f}else if(D.eMc.j(0,e)||D.a1Z.j(0,e)||D.AL.j(0,e))continue
 else if(f!==e&&s&&a4.$1(f)){if(i!=null)return d
 i="das war "+f}else if(!D.n5.j(0,e))return d}w=h==null
 if((w?i:h)!=null&&n.length!==0&&!C.b.B(a1,D.a2a.gb6(D.a2a)))return d
@@ -4722,7 +4722,7 @@ elv(d){return C.c.A(d,B.b("^\\W*alles\\s+(?:in|unter)\\s+(?:eine\\s+|der\\s+|die
 d3L(d){var w,v,u,t,s=d.toLowerCase()
 if(C.c.bE(s,"h\xe4lfte"))return 0.5
 w=C.b.gE(C.c.bY(s,B.b("[\\s%]",!0,!1,!1)))
-v=D.dLB.h(0,w)
+v=D.dLC.h(0,w)
 if(v==null)v=B.aq(w,null)
 if(C.c.bE(s,"drittel"))u=3
 else if(C.c.bE(s,"viertel"))u=4
@@ -5041,7 +5041,7 @@ cNY:function cNY(){},
 cNZ:function cNZ(){},
 cO_:function cO_(){},
 jT(d){return B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:"+d+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1)},
-Mm(d){var w
+Ml(d){var w
 if(d==null)w=null
 else{w=B.b_(B.C(d,".",""),null)
 if(w==null)w=D.WN.h(0,d.toLowerCase())
@@ -5062,7 +5062,7 @@ if(v.b3(0,w).gt(0)<2)return d
 return B.ap(w,v,new A.cro(),null)},
 djF(d){var w="(?<![a-z\xe4\xf6\xfc\xdf])(?:",v=B.ap(A.eh2(d),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:(?:in|von|zu)\\s+)?jede[mnrs]?\\s+(monats?|jahr(?:es)?|woche))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.crq(),null),u="((?:am|zum)\\s+"+$.AE()
 return B.ap(B.ap(v,B.b(w+(u+")\\s+((?:geht|gehen|kommt|kommen|zahle?|bezahle?|wird|werden|l\xe4uft|kriege?|bekomme?|\xfcberweise?)\\s+(?:(?:ich|mein|meine|da|die|der|das|mir)\\s+)*)immer")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.crr(),null),B.b(w+(u+")\\s+(?:eines\\s+monats|jeweils(?=\\W*(?:$|bitte|und\\s)))")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.crs(),null)},
-egg(d){var w,v="(?<![a-z\xe4\xf6\xfc\xdf])(?:",u=C.c.A(C.c.A(C.c.A(C.c.F(C.c.F(A.djF(d),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:nicht\\s+\\S+(?:\\s+\\S+)?\\s+sondern)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),""),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?<=jede[mns]\\s)mona?(?=\\W*(?:bitte\\W*)?$))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"Monat"),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(am|zum)\\s+(\\d{1,2})\\.\\s?\\d{1,2}\\.?\\s+jede[ns]\\s+monats?)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpJ()),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:(?<=^\\s*|,\\d\\d\\s|\\d{3,4}\\s|\u20ac\\s|euro\\s)([12]?\\d|3[01])\\.?|(?<!(?:am|zum|jeden|dem)\\s)(?<![\\d.,])(\\d{1,2})\\.)\\s+(jede[ns]|eines)(?=\\s+(?:jeden\\s+)?monat))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpK()),B.b(v+("jeden\\s+(?:zweiten|2\\.)\\s+"+$.N2())+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpL()),t=$.AE()
+egg(d){var w,v="(?<![a-z\xe4\xf6\xfc\xdf])(?:",u=C.c.A(C.c.A(C.c.A(C.c.F(C.c.F(A.djF(d),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:nicht\\s+\\S+(?:\\s+\\S+)?\\s+sondern)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),""),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?<=jede[mns]\\s)mona?(?=\\W*(?:bitte\\W*)?$))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"Monat"),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(am|zum)\\s+(\\d{1,2})\\.\\s?\\d{1,2}\\.?\\s+jede[ns]\\s+monats?)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpJ()),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:(?<=^\\s*|,\\d\\d\\s|\\d{3,4}\\s|\u20ac\\s|euro\\s)([12]?\\d|3[01])\\.?|(?<!(?:am|zum|jeden|dem)\\s)(?<![\\d.,])(\\d{1,2})\\.)\\s+(jede[ns]|eines)(?=\\s+(?:jeden\\s+)?monat))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpK()),B.b(v+("jeden\\s+(?:zweiten|2\\.)\\s+"+$.N1())+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpL()),t=$.AE()
 u=C.c.A(u,B.b(v+("(am|zum)\\s+(letzten|"+t+")\\s+(?:eines\\s+)?jede[ns]\\s+monats")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpM())
 w=$.ayR()
 return C.c.A(C.c.A(C.c.F(C.c.F(C.c.F(C.c.F(C.c.F(C.c.A(C.c.F(C.c.F(C.c.A(u,B.b(v+("(?:in\\s+)?"+w+"\\s+(?:monats)?raten\\s+(?:zu\\s+je|zu|\xe0|a|je|von)")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpN()),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:endet|l\xe4uft\\s+aus)\\s+(?:im|am))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"bis"),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:das\\s+|der\\s+|die\\s+)?(?:l\xe4uft|geht|gilt|zahl(?:e)?\\s+ich)\\s+(?:(?:aber|nur|noch|erstmal|eh|jetzt|auch)\\s+)*bis)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"bis"),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?<!am\\s)(?<!zum\\s)(?<!jeden\\s)(?<![\\d.,])(\\d{1,2})\\.?\\s*des\\s+monats)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpO()),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:erstmals|erstmalig|(?:das|zum)\\s+erste[ns]?\\s*mal|los\\s+gehts|startet|beginnt)\\s+(?:am|zum))(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"ab dem"),B.b(v+("(?<=\\d\\.?|en),?\\s+(?:und\\s+)?nicht\\s+(?:am|zum)\\s+"+t)+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),""),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:zwei|2)\\s?mal\\s+(?:im|pro)\\s+jahr)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"halbj\xe4hrlich"),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:vier|4)\\s?mal\\s+(?:im|pro)\\s+jahr)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"viertelj\xe4hrlich"),B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:(?:zwei|2)\\s?mal\\s+(?:im|pro)\\s+monat)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"alle 2 Wochen"),B.b(v+(w+"\\s+monate(?!\\s+lang)")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpP(d)),B.b(v+(w+"\\s+monate\\s+lang")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),new A.cpQ(d))},
@@ -5114,7 +5114,7 @@ u=w.$1($.d98())
 b3=u!=null
 if(b3){t=u.b
 s=t[1]
-r=A.Mm(s==null?t[2]:s)
+r=A.Ml(s==null?t[2]:s)
 q=C.az}else{r=b1
 q=r}p=w.$1($.d99())
 if(p!=null){t=p.b
@@ -5151,12 +5151,12 @@ if(!b3){t=l.b
 if(t[1]!=null)e=v
 else if(t[2]!=null)e=v.fi(864e8)
 else{s=t[3]
-if(s!=null){s=A.Mm(s)
+if(s!=null){s=A.Ml(s)
 s.toString
 d=t[6]
 if(d!=null){d=d
 d.toString
-k=A.axp(d)}else k=A.Mm(t[4])
+k=A.axp(d)}else k=A.Ml(t[4])
 if(k==null)e=B.cuv(v,s)
 else{d=t[5]
 a0=B.b_(d==null?"":d,b1)
@@ -5186,7 +5186,7 @@ k=A.axp(d)
 d=s[3]
 a0=B.b_(d==null?"":d,b1)
 if(a0==null)a0=k<=B.U(v)?B.L(v)+1:B.L(v)
-s=A.Mm(s[1])
+s=A.Ml(s[1])
 a1=B.Ah(a0,k,s==null?31:s)}else{d=s[4]
 d=B.b_(d==null?"":d,b1)
 if(d==null){s=s[5]!=null?1:0
@@ -5196,7 +5196,7 @@ a2=t?w.$1($.dUR()):b1
 a3=w.$1($.d92())
 a4=b1
 if(a3!=null){t=a3.b
-r=A.Mm(t[1])
+r=A.Ml(t[1])
 t=t[2]
 if(t!=null){t=t
 t.toString
@@ -5227,7 +5227,7 @@ else b3=s
 if(b3)a9=B.cuv(e,B.ab(b6.c))
 else a9=t?b6.c:e
 a8=b6.e}else a9=a7}if(a2!=null){b3=a2.b
-t=A.Mm(b3[1])
+t=A.Ml(b3[1])
 t.toString
 b0=b3[2].toLowerCase()
 A:{if("wochen"===b0){b3=a9.fi(B.cs(7*t-1,0,0,0,0,0).a)
@@ -5238,7 +5238,7 @@ else b3=a1
 return new A.a9h(new B.fb(q,m,a9,b3,a8),A.d43(b2.a),b2.b,f,!1)},
 d43(d){var w=C.c.F(C.c.A(d,B.b("^\\s*(Bekomme?|Kriege?|Zahle?|Bezahle?)\\s",!0,!1,!1),new A.cC3()),B.b("\\b(?:im\\s+)?Abo\\s+(?=[A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc]{2})",!0,!1,!1),""),v=B.b("\\s+",!0,!1,!1)
 return C.c.V(C.c.F(C.c.F(B.ap(B.C(w,v," "),B.b("\\s+([,.])",!0,!1,!1),new A.cC4(),null),B.b("^\\W*(?:(?:bitte|mal|mir|und\\s+zwar)\\s+)*(?:(?:leg|lege|mach|mache|erstell|erstelle|trag|trage|richte?)\\s+(?:(?:mir|bitte|mal)\\s+)*)?(?=\\S)",!1,!1,!1),""),B.b("\\s+(?:(?:immer|und\\s+zwar|und\\s+das|geht\\s+ab|wird\\s+abgebucht|werden\\s+abgebucht|abgebucht|ab|an|ein|anlegen|einrichten)\\s*)+$",!1,!1,!1),""))},
-er3(d){var w,v=$.N2(),u=B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:"+("(?:jeden|immer)\\s+(?:am\\s+)?"+v+"s?\\s+und\\s+(?:jeden\\s+)?"+v+"s?")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1).q(d)
+er3(d){var w,v=$.N1(),u=B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:"+("(?:jeden|immer)\\s+(?:am\\s+)?"+v+"s?\\s+und\\s+(?:jeden\\s+)?"+v+"s?")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1).q(d)
 if(u==null)return null
 v=new A.cWH()
 w=u.b
@@ -5288,7 +5288,7 @@ w=w<3?"N"+w:"N3"}else if(d==="\u20ac"||d==="euro")w="E"
 else w=e.$1(d)?"T":"w"
 return w},
 eq8(a1,a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=new A.cRW(),e=f.$1(a1),d=f.$1(a2),a0=J.am(e)
-if(a0.gt(e)===0||J.aE(d)===0)return D.dj7
+if(a0.gt(e)===0||J.aE(d)===0)return D.dj8
 w=x.s
 v=B.c([],w)
 for(u=e.length,t=0;t<e.length;e.length===u||(0,B.o)(e),++t)v.push(A.dk4(e[t],a3))
@@ -5320,7 +5320,7 @@ l=l.gt(d)
 l=l>6?"7":""+l
 return B.c(["l="+m,"r="+k,"l2="+j+" "+m,"r2="+k+" "+i,"lk="+o+" "+r,"rk="+q+" "+n,"k="+r+"|"+q,"kk="+o+" "+r+"|"+q+" "+n,"s="+v+u,"sk="+v+u+r+"|"+q,"ls="+m+"|"+v+u,"rs="+k+"|"+v+u,"ll="+s,"rl="+p,"lr="+a0+l+v+u,"lb="+m+"|"+q,"ra="+r+"|"+k],w)},
 dnh(d,e,f){var w,v,u,t,s
-for(w=A.eq8(d,e,f),v=w.length,u=0.041,t=0;t<w.length;w.length===v||(0,B.o)(w),++t){s=D.dIM.h(0,w[t])
+for(w=A.eq8(d,e,f),v=w.length,u=0.041,t=0;t<w.length;w.length===v||(0,B.o)(w),++t){s=D.dIN.h(0,w[t])
 u+=(s==null?0:s)/100}return u},
 cRW:function cRW(){},
 cRX:function cRX(){},
@@ -5373,7 +5373,7 @@ q=j.b.test(r)?B.aq(r,n):A.kj(r)
 j=m[2]
 w=m[3]
 w.toString
-p=A.dj1(B.e(j)+" "+C.c.F(w,B.b("^auch\\s+",!1,!1,!1),""),new B.Ly(-q,n,""),q,D.d8J,new A.crg())
+p=A.dj1(B.e(j)+" "+C.c.F(w,B.b("^auch\\s+",!1,!1,!1),""),new B.Ly(-q,n,""),q,D.d8K,new A.crg())
 if(p!=null){j=C.c.R(l,0,m.index)
 m=m[1]
 m.toString
@@ -6233,7 +6233,7 @@ cHz:function cHz(d){this.a=d},
 cHs:function cHs(d){this.a=d},
 cHA:function cHA(){},
 d3n(d){var w=B.b_(d,null)
-if(w==null){w=D.dIL.h(0,d.toLowerCase())
+if(w==null){w=D.dIM.h(0,d.toLowerCase())
 w.toString}return w},
 ux(d){var w,v,u=B.b("\\d+",!0,!1,!1).b3(0,d)
 u=B.iq(u,new A.cpx(),B.G(u).i("w.E"),x.N)
@@ -6482,7 +6482,7 @@ cwL:function cwL(){},
 cwN:function cwN(){},
 cwO:function cwO(){},
 bD(d){return B.b(d,!1,!1,!1)},
-Mn(d){var w,v,u=B.b("\\s+",!0,!1,!1),t=B.C(d.toLowerCase(),u,""),s=C.c.bo(t,"hundert")
+Mm(d){var w,v,u=B.b("\\s+",!0,!1,!1),t=B.C(d.toLowerCase(),u,""),s=C.c.bo(t,"hundert")
 if(s<=0){u=A.hi(t)
 return u==null?0:u}w=C.c.F(C.c.a8(t,s+7),B.b("^und",!0,!1,!1),"")
 u=A.hi(C.c.R(t,0,s))
@@ -6881,7 +6881,7 @@ else q=o}else q=!1
 if(!q)break
 if(!s){r=d[t]
 n=r.c
-s=D.eLn.j(0,n===$?r.c=r.b.toLowerCase():n)}else s=!0;--t}q=!1
+s=D.eLo.j(0,n===$?r.c=r.b.toLowerCase():n)}else s=!0;--t}q=!1
 if(s)if(r){r=d[t]
 r=r.a===D.W&&r.d===d[w].d}else r=q
 else r=q
@@ -6900,7 +6900,7 @@ s=t.c
 r=A.d3O(s===$?t.c=t.b.toLowerCase():s)
 if(r.length===0)continue
 t=$.dXv().h(0,C.b.gE(r))
-t=J.a0(t==null?D.d8I:t)
+t=J.a0(t==null?D.d8J:t)
 q=u+1
 while(t.k()){p=t.gu()
 o=p.a
@@ -6964,7 +6964,7 @@ n=B.c([],x.s)
 for(w=$.dYa().b3(0,m),w=new B.dC(w.a,w.b,w.c),u=x.F;w.k();){s=w.d
 t=(s==null?u.a(s):s).b[0]
 t.toString
-n.push(t)}r=A.eij(A.eh_(new A.c3p(n,e,B.c([],x.X)).a3E()))
+n.push(t)}r=A.eij(A.eh_(new A.c3p(n,e,B.c([],x.X)).a3F()))
 q=new A.cWB()
 n=B.b("[a-z\xe4\xf6\xfc\xdf]+",!1,!1,!1).b3(0,d)
 n=B.iq(n,new A.cWr(),B.G(n).i("w.E"),x.N)
@@ -7246,7 +7246,7 @@ a0.toString
 b3=l+b1+v+C.c.a8(b6,Math.max(a0,b2))}return new B.d(b3,b3.length-(b5-b2)<0?0:u)},
 elm(d){return B.ap(B.ap(d,$.dRA(),new A.cD4(),null),$.dTk(),new A.cD5(),null)},
 d3E(d){var w,v,u,t,s
-for(w=d.length,v=0;v<6;++v){u=D.d9g[v]
+for(w=d.length,v=0;v<6;++v){u=D.d9h[v]
 if(C.c.bE(d,u)&&$.hT().ac(C.c.R(d,0,w-u.length)))return!0}t=$.jc()
 if(C.b.B(t,new A.csa(d)))return!0
 s=B.b("en$",!0,!1,!1)
@@ -7410,15 +7410,15 @@ cpl:function cpl(){},
 cpm:function cpm(d){this.a=d},
 x4(d){var w=C.c.bY(d,B.b("\\s+",!0,!1,!1)),v=B.z(w).i("n<1>")
 return B.br(new B.n(w,new A.cCp(),v),v.i("w.E"))},
-hJ(d,e,f,g,h,i,j){var w,v,u,t,s,r,q,p,o,n,m=x.N,l=B.br(A.x4(d),m),k=D.dLs.h(0,J.lm(e))
+hJ(d,e,f,g,h,i,j){var w,v,u,t,s,r,q,p,o,n,m=x.N,l=B.br(A.x4(d),m),k=D.dLt.h(0,J.lm(e))
 l.C(0,A.x4(k==null?"":k))
 k=B.H(m)
 for(w=h.split(" "),v=w.length,u=x.s,t=0;t<w.length;w.length===v||(0,B.o)(w),++t){s=w[t]
 r=B.c([],u)
-q=D.dLa.h(0,s)
+q=D.dLb.h(0,s)
 q=q==null?null:B.c(q.toLowerCase().split("|"),u)
 if(q!=null)C.b.C(r,q)
-q=D.dJb.h(0,s)
+q=D.dJc.h(0,s)
 q=q==null?null:B.c(q.split("|"),u)
 if(q!=null)C.b.C(r,q)
 q=r.length
@@ -7569,7 +7569,7 @@ n.toString
 n=p.b.test(n)?"weniger":"mehr"
 return m+B.e(u)+s+" "+n}if(m.length===0)return f
 return C.c.A(f,$.dzR(),new A.bpN(n))},
-eT(){var w=A.VK()
+eT(){var w=A.VJ()
 w.na(this)
 return w},
 na(d){var w=this
@@ -7730,7 +7730,7 @@ else w=!1
 w=!w}else w=!1}}if(w)return d
 u.y=u.a=u.bb=u.f=""
 return t+" "+d},
-dJ(d,e,f,g){var w,v,u,t=this,s=!($.VM||t.rx||t.CW||t.al||t.be||t.ch)
+dJ(d,e,f,g){var w,v,u,t=this,s=!($.VL||t.rx||t.CW||t.al||t.be||t.ch)
 if(s){f=A.dbH(f,J.dk(e))
 w=A.e4g(e,f)
 if(w!=null)return new B.I(e,C.j,B.aL([w],x.a))}v=t.aVl(d,e,!s||J.ds(e)?f:t.b9y(f),g)
@@ -7742,7 +7742,7 @@ return v},
 HU(d,e,f){return this.dJ(d,e,f,null)},
 aVl(c3,c4,c5,c6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1=this,c2=null
 c5=c5
-if($.VM||c1.rx||c1.CW||c1.al||c1.be||c1.ch)return c1.ql(c3,c4,c5,c6)
+if($.VL||c1.rx||c1.CW||c1.al||c1.be||c1.ch)return c1.ql(c3,c4,c5,c6)
 a1=J.am(c4)
 if(a1.ga2(c4)){if(!c1.k4){a2=$.d7i()
 a3=c5
@@ -7822,7 +7822,7 @@ if(a2){a2=b2.b
 a3=a2[1]
 a3.toString
 b3=B.b_(a3,c2)
-if(b3==null)b3=C.b.bo(D.dF5,a2[1].toLowerCase())+2
+if(b3==null)b3=C.b.bo(D.dF6,a2[1].toLowerCase())+2
 a2=a2[2]
 a2.toString
 a3=B.b("[,\\s]",!0,!1,!1)
@@ -7930,13 +7930,13 @@ c1.ok=!0
 u=q.a
 p=B.c([],p)
 for(k=J.a0(u);k.k();){j=k.gu()
-if(!a1.j(c4,j))p.push(j)}return new B.I(u,p,B.H(x.a))}}$.VM=!0
+if(!a1.j(c4,j))p.push(j)}return new B.I(u,p,B.H(x.a))}}$.VL=!0
 try{l=a1.gt(c4)===c1.go.length&&B.bj(c4,0,x.a).aM(0,new A.br_(c1))
 k=B.c([],x.o)
 if(l){u=c1.fy
 p=u.length
 p=p>11?p-11:0
-J.Na(k,B.bd(u,p,c2,B.z(u).c))}u=c1.eT()
+J.N9(k,B.bd(u,p,c2,B.z(u).c))}u=c1.eT()
 u.fy=D.pZ
 p=x.R
 j=B.c([],p)
@@ -7962,7 +7962,7 @@ d=B.c([],p)
 for(u=J.a0(g.a);u.k();){a0=u.gu()
 J.dE(d,a0.aT())}c1.go=d
 u=g
-return u}finally{$.VM=!1}},
+return u}finally{$.VL=!1}},
 aGe(b2,b3,b4,b5,b6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0=this,b1=null
 if(b0.fr&&A.ec_(b4)){w=b4.length-2
 for(;;){if(w>0){v=w-1
@@ -8160,11 +8160,11 @@ if(!n.b.test(v)){b0=$.d7l()
 b0=!b0.b.test(v)&&B.bj(w,0,x.a).B(0,new A.bs5(b4))}}}else b0=!0
 if(b0)return a7
 u=a3.a.eT()
-$.VM=!1
+$.VL=!1
 t=null
 try{s=B.c([],x.R)
 for(b0=J.a0(w);b0.k();){r=b0.gu()
-J.dE(s,r.aT())}t=u.dJ(b2,s,v,b6)}finally{$.VM=!0}s=!1
+J.dE(s,r.aT())}t=u.dJ(b2,s,v,b6)}finally{$.VL=!0}s=!1
 if(o){b0=$.a3H()
 if(!b0.b.test(v)){s=$.dvM()
 s=!s.b.test(v)&&J.bM(t.a,new A.bs6()).gt(0)<J.bM(q,new A.bs7()).gt(0)}}if(s)return a7
@@ -8325,7 +8325,7 @@ h=C.h.a3(B.cH(B.C(l,k,"."))*100)
 if(o.gt(t)===J.aE(d.a))t=Math.abs(o.gG(t).a)===h||B.bj(t,0,x.a).B(0,new A.bsp(d))
 else t=!1
 if(t)return e
-return this.ahe(a0,v,d.a,h,a4)}t=a3.a
+return this.ahf(a0,v,d.a,h,a4)}t=a3.a
 o=J.am(t)
 if(o.gt(t)!==J.aE(d.a)+1)return e
 g=o.gG(t)
@@ -8334,8 +8334,8 @@ t=!0
 if(j.e)if(g.b==null||g.f)if(g.y==null)if(g.as==null)if(f.length!==0){t=$.d7Z()
 t=!t.b.test(" "+f.toLowerCase()+" ")}else t=!1
 if(t)return e
-return this.ahe(a0,v,d.a,Math.abs(g.a),a4)},
-ahe(d,e,f,g,h){var w,v,u,t,s=J.aX(f),r=Math.abs(s.gG(f).a)
+return this.ahf(a0,v,d.a,Math.abs(g.a),a4)},
+ahf(d,e,f,g,h){var w,v,u,t,s=J.aX(f),r=Math.abs(s.gG(f).a)
 if(g*4<r||g>r*4)return null
 w=e.eT()
 v=B.c([],x.R)
@@ -10206,7 +10206,7 @@ b5=j.z
 o=!1
 if(j.e)if(j.a!==0)o=b5!=null||a6.b[1]!=null
 if(o){o=a6.b
-b6=D.dJd.h(0,o[2].toLowerCase())
+b6=D.dJe.h(0,o[2].toLowerCase())
 if(b6==null){m=o[2]
 m.toString
 b6=B.aq(m,l1)}k=C.c.aa(o[3].toLowerCase(),"j")?b6*12:b6
@@ -11244,7 +11244,7 @@ if(!a3){r=$.dCx()
 if(!r.b.test(t+"\n"+f)){s=$.dzA()
 s=!s.b.test(t)}}s=s||J.aE(u)!==J.aE(e)||!B.bj(e,0,x.a).aM(0,new A.bwj(h))}else s=!0
 if(s)return null
-q=A.VK()
+q=A.VJ()
 q.CW=!1
 s=x.R
 r=B.c([],s)
@@ -11527,7 +11527,7 @@ else if(j==="versprochen"){v=$.d7k()
 if(v.b.test(h))f4.a="das waren "+h
 else if(!i&&f5.eZ(h))f4.a="das war "+h}else if(j==="laden"&&!i)f4.a="das war "+h}}if(w.gaC(f6)){v=$.dHC()
 u=f4.a
-if(v.b.test(u)){f0.w=D.e0Z
+if(v.b.test(u)){f0.w=D.e1_
 return new B.I(f6,C.j,B.H(x.a))}g=w.gG(f6)
 v=!1
 if(!(g.x!=null&&g.w!=null)){u=g.c
@@ -11560,7 +11560,7 @@ v=A.dgC(f6)&&f5.eZ(a1)&&!C.b.B(f5.a,new A.bt1(a2))}else v=!1
 if(v)f4.a="das war "+a2.a
 v=$.dAX()
 u=f4.a
-if(v.b.test(u)){f0.w=D.e9O
+if(v.b.test(u)){f0.w=D.e9P
 return new B.I(f6,C.j,B.H(x.a))}v=$.dBJ()
 u=f4.a
 if(v.b.test(u))f4.a=f2
@@ -11573,7 +11573,7 @@ u=f4.a
 if(v.b.test(u)){f0.f=f4.a
 return new B.I(f6,C.j,B.H(x.a))}v=$.dyo()
 u=f4.a
-if(v.b.test(u)){f0.w=D.eA6
+if(v.b.test(u)){f0.w=D.eA7
 return new B.I(f6,C.j,B.H(x.a))}a4=$.dwW().q(f4.a)
 if(a4!=null){f0.w=new B.d("stelle","das "+a4.b[1].toLowerCase())
 return new B.I(f6,C.j,B.H(x.a))}a5=$.dDT().q(f4.a)
@@ -11785,7 +11785,7 @@ if(n)e0=d5&&!d6&&!e2&&A.ec7(f0.y,f4.a)||e4
 else e0=!0
 if(e0){e0=B.c([],v)
 for(e1=f0.z,e5=e1.length,e6=0;e6<e1.length;e1.length===e5||(0,B.o)(e1),++e6)e0.push(e1[e6].aT())
-if(e4&&n){e1=A.VK()
+if(e4&&n){e1=A.VJ()
 e1.CW=!0
 b0=e1.dJ(f5,e0,f0.y+" "+f4.a,f8)}else b0=f5.aV(e0,n?f0.y+" "+f4.a:e3,f8)
 d4=A.dgD(u,a9.a,f4.a,f0.y,f5)
@@ -11846,7 +11846,7 @@ w=B.c([],v)
 for(v=J.a0(e9.a);v.k();)w.push(v.gu().aT())
 f0.Q=w
 return e9},
-b1Y(d,e,f,g,h,i){var w=new A.bvd(),v=new A.bve(),u=f.a,t=$.cYJ(),s=C.c.aa(u,t)?C.c.F(h,t,""):h,r=this.eT().xi(d,w.$1(e),s,i),q=A.VK().dJ(d,w.$1(f.b),u+" "+g,i)
+b1Y(d,e,f,g,h,i){var w=new A.bvd(),v=new A.bve(),u=f.a,t=$.cYJ(),s=C.c.aa(u,t)?C.c.F(h,t,""):h,r=this.eT().xi(d,w.$1(e),s,i),q=A.VJ().dJ(d,w.$1(f.b),u+" "+g,i)
 return J.q(v.$1(r.a),v.$1(q.a))},
 Ys(a5,a6,a7,a8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=this,a2=null,a3=B.aD(a6),a4=!1
 if(a3!=null){if(a3.e)if(!(a3.x!=null&&a3.w!=null))if(a3.z==null){a4=$.a3p()
@@ -12046,7 +12046,7 @@ if(u)return a1.aV(a2,w,a4)}return h}}
 A.qC.prototype={
 bkK(d,e){return this.aV(C.j,d,e).a},
 bkJ(d){return this.bkK(d,null)},
-gafo(){var w,v,u,t=this,s=t.c
+gafp(){var w,v,u,t=this,s=t.c
 if(s===$){w=B.c([],x.s)
 for(v=D.zI.gce(),v=v.gI(v);v.k();){u=v.gu()
 if(t.d_(u)==null)w.push(u)}t.c!==$&&B.aB()
@@ -12058,7 +12058,7 @@ for(w=J.a0(e);w.k();){v=w.gu().y
 v=v==null?null:v.toLowerCase()
 if(v!=null)l.D(0,v)}w=x.s
 v=B.c([],w)
-for(u=n.gafo(),t=u.length,s=0;s<u.length;u.length===t||(0,B.o)(u),++s){r=u[s]
+for(u=n.gafp(),t=u.length,s=0;s<u.length;u.length===t||(0,B.o)(u),++s){r=u[s]
 if(!l.j(0,r.toLowerCase()))if(!k||!A.k5(m).B(0,new A.b5B(r)))v.push(r)}l=n.d
 u=C.b.he(v)
 t=l.h(0,u)
@@ -12074,7 +12074,7 @@ return l},
 aV(d,e,f){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i={}
 i.a=e
 e=i.a=A.axU(A.ddH(e))
-if(j.gafo().length===0||C.b.B(j.a,new A.b5G()))return j.JF(d,e,f)
+if(j.gafp().length===0||C.b.B(j.a,new A.b5G()))return j.JF(d,e,f)
 w=j.b9D(e,d)
 v=new A.b5K(w)
 u=x.a
@@ -12161,7 +12161,7 @@ for(w=B.c3(g,g.r,B.G(g).c),v=w.$ti.c;w.k();){s=w.d;(s==null?v.a(s):s).as=null}re
 if(!c8.e&&c8.b.length!==0)d0.a=C.c.F(C.c.F(d0.a,B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:auf\\s+die\\s+hohe\\s+kante|beiseite|auf\\s+(?:die\\s+)?seite)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1),"zur Seite"),B.b("(?<=\\d\\s*(?:\u20ac|euro)?\\s)weggelegt",!1,!1,!1),"zur Seite gelegt")
 if(!c8.e&&!$.aak)d0.a=A.ert(d0.a)
 v=!1
-if(!c8.e)if(c8.aET(d1,d0.a))v=$.aak||c8.ak7(d1,d0.a).length<2
+if(!c8.e)if(c8.aET(d1,d0.a))v=$.aak||c8.ak8(d1,d0.a).length<2
 if(v)return new B.I(d1,C.j,D.aO)
 if(w.ga2(d1))d0.a=C.c.F(d0.a,$.dpU(),"alles")
 v=!1
@@ -12243,7 +12243,7 @@ if(m!=null)return m
 d2=C.c.A(d0.a,B.b("^(\\D*)(\\d{1,3})\\s(\\d\\d)(\\D*)$",!0,!1,!1),new A.aV8())
 d0.a=d2
 v=c8.b62(d1,d2)
-b5=v==null?c8.afi(d1,d0.a,d3):v
+b5=v==null?c8.afj(d1,d0.a,d3):v
 if(b5==null)b5=c8.b6D(d1,d0.a,d3)
 if(b5!=null)return A.aYc(b5)
 b6=c8.b1X(d1,d0.a)
@@ -12265,10 +12265,10 @@ v=$.d6j()
 s=!0
 if(!v.b.test(d2)){v=$.d6s()
 l=d0.a
-if(!v.b.test(l)){v=$.MV()
+if(!v.b.test(l)){v=$.MU()
 s=d0.a
 v=v.b.test(s)}else v=s}else v=s
-if(v&&c8.ag9(d1,d0.a))return new B.I(d1,C.j,D.aO)
+if(v&&c8.aga(d1,d0.a))return new B.I(d1,C.j,D.aO)
 d0.a=c8.aNo(d1,d0.a)
 v=x.a
 s=B.D(v,v)
@@ -12294,7 +12294,7 @@ a2.db=v.j(0,a2)?s.h(0,a2):c9
 a2.dx=a4}}w=a0.b
 v=J.am(w)
 if(v.gaC(w))for(s=J.a0(a0.a);s.k();)s.gu().dy=!1
-else if(c6)c8.ag9(d1,d0.a)
+else if(c6)c8.aga(d1,d0.a)
 else A.aYc(a0)
 if(v.gaC(w)||a3.gt(a3)!==1)return a0
 p=a3.gW(0)
@@ -12329,7 +12329,7 @@ r=s.db
 r.toString
 A.yn(s,r)
 s.db=null}return new B.I(d,C.j,v)},
-afi(b9,c0,c1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5=this,b6=null,b7=B.a3(b9),b8=b7==null?b6:b7.dx
+afj(b9,c0,c1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5=this,b6=null,b7=B.a3(b9),b8=b7==null?b6:b7.dx
 if(b8==null||J.aE(b9)<2)return b6
 b7=J.aX(b9)
 w=b7.aX(b9,new A.b_c())
@@ -12438,7 +12438,7 @@ for(b7=b7.gI(b9);b7.k();)b7.gu().dx=a8
 b7=B.br(a6,r)
 if(n)b7.C(0,v)
 return new B.I(b9,C.j,b7)},
-ak7(d,e){var w,v,u,t=this.aV5(d),s=B.c([],x.s)
+ak8(d,e){var w,v,u,t=this.aV5(d),s=B.c([],x.s)
 for(w=this.b,v=w.length,u=0;u<w.length;w.length===v||(0,B.o)(w),++u)s.push(w[u].b)
 return A.eqJ(e,t,s)},
 aV5(d){var w,v,u,t,s=B.H(x.N)
@@ -12447,7 +12447,7 @@ if(u.e){t=B.c([this.cj(u).toLowerCase()],v)
 if(u.x!=null&&u.w!=null)C.b.C(t,B.c(["\xfcbertrag","umbuchung","\xfcberweisung"],v))
 if(u.z!=null)C.b.C(t,B.c(["fixposten","abo","dauerauftrag"],v))
 s.C(0,t)}}return s},
-b4Y(d,e,f){var w,v,u,t,s,r,q,p,o=this.ak7(d,e)
+b4Y(d,e,f){var w,v,u,t,s,r,q,p,o=this.ak8(d,e)
 if(o.length<2)return null
 w=new A.b4q(this,o,f,d)
 $.aak=!0
@@ -12472,7 +12472,7 @@ w=t==null?null:t.toLowerCase()}t=w==null
 if(t&&!A.dmG(e))return!1
 if(!t){t=J.am(d)
 v=!0
-if(!t.ga2(d)){u=$.MX()
+if(!t.ga2(d)){u=$.MW()
 if(!u.b.test(w)){u=$.ayo()
 if(!u.b.test(w))if(!t.B(d,new A.aW_(this,w))){t=$.d6r()
 t=t.b.test(w)}else t=v
@@ -12579,7 +12579,7 @@ m=m.aX(d,new A.aWc())
 u=B.x(m,m.$ti.i("w.E"))
 m=!0
 if(v!=null)if(!C.b.B(u,new A.aWd())){w=B.b("\\d",!0,!1,!1)
-if(!w.b.test(e)){m=$.MV()
+if(!w.b.test(e)){m=$.MU()
 m=!m.b.test(e)}}else m=!1
 if(m)return n
 t=v.b[1].toLowerCase()
@@ -12589,7 +12589,7 @@ break A}if("dritte"===t&&u.length>2){m=u[2]
 break A}if("vorletzte"===t&&u.length>1){m=u[u.length-2]
 break A}if("letzte"===t){m=C.b.gG(u)
 break A}m=n
-break A}return m==null?n:o.ag4(d,m,e,v,f)}w=v.b
+break A}return m==null?n:o.ag5(d,m,e,v,f)}w=v.b
 s=w[2]
 if(s==null)s=w[3]
 r=s.toLowerCase()
@@ -12605,7 +12605,7 @@ B:{if("erste"===p){m=C.b.gE(q)
 break B}if("zweite"===p&&m>1){m=q[1]
 break B}if("vorletzte"===p&&m>1){m=q[m-2]
 break B}m=C.b.gG(q)
-break B}return o.ag4(d,m,e,v,f)},
+break B}return o.ag5(d,m,e,v,f)},
 b5L(d,a0,a1){var w,v,u,t,s,r,q,p,o,n,m,l,k=null,j="(\\d{1,4}[.,]\\d{2}|\\d{2,5})(?:\\s*\u20ac|\\s+euro)?",i="(?:erst\\s+|immer\\s+)?am\\s+(\\d{1,2})\\.?",h=J.aX(d),g=h.aX(d,new A.b4B()),f=B.x(g,g.$ti.i("w.E")),e=A.pa(new B.n(f,new A.b4C(),B.z(f).i("n<1>")))
 if(e==null)e=B.aD(f)
 if(e==null||e.z==null)return k
@@ -12631,13 +12631,13 @@ s=g===e
 g.db=s?q:k
 g.dx=a0
 g.dy=s}return new B.I(d,C.j,B.aL([e],x.a))},
-ag4(d,e,f,g,h){var w,v,u,t,s,r,q=g.b.index,p=C.c.V(C.c.dh(f,q,g.gbl(),"")),o=e.aT(),n=new A.b0j(d,f,e,o),m=B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:weg|raus|l\xf6sch\\w*|streich\\w*|vergiss|entfern\\w*|doch\\s+nicht)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1)
+ag5(d,e,f,g,h){var w,v,u,t,s,r,q=g.b.index,p=C.c.V(C.c.dh(f,q,g.gbl(),"")),o=e.aT(),n=new A.b0j(d,f,e,o),m=B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:weg|raus|l\xf6sch\\w*|streich\\w*|vergiss|entfern\\w*|doch\\s+nicht)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1)
 if(m.b.test(p)){q=B.b("\\d",!0,!1,!1)
 if(q.b.test(p))return null
 e.e=!1
 n.$0()
 return new B.I(d,C.j,B.aL([e],x.a))}m=B.b("\\d",!0,!1,!1)
-if(!m.b.test(p)){m=$.MV()
+if(!m.b.test(p)){m=$.MU()
 if(!m.b.test(p)){m=B.b("^\\W*(?:(?:das|ach|moment|warte|und|bei|nochmal|mit)\\W*)*$",!1,!1,!1)
 m=m.b.test(p)}else m=!0}else m=!1
 if(m){for(q=J.a0(d);q.k();){m=q.gu()
@@ -12686,7 +12686,7 @@ if(p!=null){m=o==null?n:o.b.toLowerCase()
 m=m!==p.b[2].toLowerCase()}else m=!0
 if(m)return n
 return l.$1("das waren "+B.e(p.b[1]))},
-ag9(d,e){var w,v,u,t,s,r,q,p="^beide[ns]?$|^alles?$",o=$.cYj(),n=o.b3(0,e),m=B.x(n,B.G(n).i("w.E"))
+aga(d,e){var w,v,u,t,s,r,q,p="^beide[ns]?$|^alles?$",o=$.cYj(),n=o.b3(0,e),m=B.x(n,B.G(n).i("w.E"))
 if(m.length>1)return!1
 n=$.dpP()
 if(n.b.test(e))return!1
@@ -12705,7 +12705,7 @@ o=J.aX(d)
 n=o.aX(d,new A.b0p())
 u=B.br(n,n.$ti.i("w.E"))
 for(n=v.length,t=0;t<v.length;v.length===n||(0,B.o)(v),++t){s=v[t]
-r=$.MX()
+r=$.MW()
 if(!r.b.test(s)){r=$.ayo()
 r=r.b.test(s)}else r=!0
 if(r)continue
@@ -12715,12 +12715,12 @@ q=B.aD(o.aX(d,new A.b0q(this,s)))
 if(q==null)q=A.d0p(d,u,s)
 if(q==null||w!=null)return!1
 w=q}n=w==null
-if(n){r=$.MV()
+if(n){r=$.MU()
 r=r.b.test(e)&&C.b.B(v,B.b(p,!0,!1,!1).ghC())}else r=!1
 if(r){for(o=o.gI(d);o.k();){n=o.gu()
 n.dy=n.e
 n.dx=n.db=null}return!0}r=!1
-if(n)if(u.a===0){n=$.MV()
+if(n)if(u.a===0){n=$.MU()
 n=n.b.test(e)}else n=r
 else n=r
 if(n)w=B.aD(o.aX(d,new A.b0r()))
@@ -12902,13 +12902,13 @@ r=r.ga2(r)||J.aE(n.a)!==k.gt(d)}else r=!0
 if(r)m=l
 else{v=v[1]
 v.toString
-m=this.afi(n.a,v,f)}if(m!=null)return m
+m=this.afj(n.a,v,f)}if(m!=null)return m
 s.aK(0,A.dmR())
 t.aK(0,new A.b4X())
 for(k=k.gI(d);k.k();){v=k.gu()
 v.dx=p
 v.dy=o.j(0,v)}return l},
-agF(d,e,f,g){var w=J.daz(d,new A.b1v(this,e,f))
+agG(d,e,f,g){var w=J.daz(d,new A.b1v(this,e,f))
 w.a=w.a<0?-g:g
 return new B.I(d,C.j,B.aL([w],x.a))},
 n5(b4,b5,b6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=this,b2=null,b3="^statt ([\\d,]+) bitte ([\\d,]+)$"
@@ -12939,7 +12939,7 @@ v.toString
 k.a=u.$1(v)
 return new B.I(b4,C.j,B.aL([k],x.a))}}}j=A.en4(t,b5)
 if(j!=null){v=j.a
-return b1.agF(b4,v.a,v.c,j.b)}b5=A.eoA(t,b5,b1.gHJ())
+return b1.agG(b4,v.a,v.c,j.b)}b5=A.eoA(t,b5,b1.gHJ())
 i=B.b(b3,!0,!1,!1).q(b5)
 if(i!=null){u=i.b
 s=u[1]
@@ -12948,7 +12948,7 @@ n=B.aD(new B.n(t,new A.aVy(B.aq(B.C(s,",",""),b2)),x.b))
 if(n!=null){v=u[2]
 v.toString
 h=B.aq(B.C(v,",",""),b2)
-return b1.agF(b4,n.a,n.c,h)}}if(b5.length===0)return new B.I(b4,C.j,D.aO)
+return b1.agG(b4,n.a,n.c,h)}}if(b5.length===0)return new B.I(b4,C.j,D.aO)
 g=b1.aCU(b4,b5)
 if(g!=null)return g}f=A.eor(A.yl(b5),v.ga2(b4))
 b5=f==null?b5:f
@@ -13000,7 +13000,7 @@ t=A.yl(b5)
 if(u.b.test(t)){u=new A.aVE(b1)
 t=B.b("\\d[\\d.,]*",!0,!1,!1).q(b5).b[0]
 t.toString
-b5="und "+t+" Euro von "+B.e(u.$1(a7.w))+" auf "+B.e(u.$1(a7.x))}}g=b1.amM(b4,b5,b6==null?new B.Z(Date.now(),0,!1):b6,b6)
+b5="und "+t+" Euro von "+B.e(u.$1(a7.w))+" auf "+B.e(u.$1(a7.x))}}g=b1.amN(b4,b5,b6==null?new B.Z(Date.now(),0,!1):b6,b6)
 u=$.e1j()
 if(u.b.test(b5)&&J.dk(g.b)){n=J.hU(g.b)
 u=g.a
@@ -13021,7 +13021,7 @@ if(b0!=null)t=u.x!=null&&u.w!=null||u.y!=null
 else t=!0
 if(t)continue
 if(u.b!=null||u.c.length===0)break
-u.y=b0}}b1.afa(g,b5)
+u.y=b0}}b1.afb(g,b5)
 b1.aVQ(g,A.yl(b5))
 return g},
 aCU(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=J.aX(d),f=g.aX(d,new A.aSe()),e=B.x(f,f.$ti.i("w.E"))
@@ -13148,8 +13148,8 @@ w=B.z(q).i("n<1>")
 o=B.x(new B.n(q,new A.b0y(p),w),w.i("w.E"))
 if(o.length!==1||n.cj(C.b.gW(o)).length===0)return m.a
 return C.c.dh(m.a,0,k.gbl(),B.e(t[1])+n.cj(C.b.gW(o)))},
-amM(b5,b6,b7,b8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0=this,b1=null,b2=J.aX(b5),b3=B.aD(b2.aX(b5,new A.b5q())),b4=A.er3(b6)
-if(b4!=null){w=$.N2()
+amN(b5,b6,b7,b8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0=this,b1=null,b2=J.aX(b5),b3=B.aD(b2.aX(b5,new A.b5q())),b4=A.er3(b6)
+if(b4!=null){w=$.N1()
 v=b0.DE(b5,A.d43(C.c.F(b6,B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:"+("(?:jeden|immer)\\s+(?:am\\s+)?"+w+"s?\\s+und\\s+(?:jeden\\s+)?"+w+"s?")+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1)," ")),b8)
 w=v.b
 u=J.am(w)
@@ -13165,7 +13165,7 @@ b2=B.x(v.a,x.a)
 b2.push(s)
 return new B.I(b2,B.c([t,s],x.R),v.c)}}r=A.epR(b6)
 if(r.length!==0){q=B.c([],x.R)
-for(w=r.length,p=b5,o=0;o<r.length;r.length===w||(0,B.o)(r),++o){v=b0.amM(p,r[o],b7,b8)
+for(w=r.length,p=b5,o=0;o<r.length;r.length===w||(0,B.o)(r),++o){v=b0.amN(p,r[o],b7,b8)
 p=v.a
 C.b.C(q,v.b)}if(q.length!==0)return new B.I(p,q,D.aO)}w=A.k5(b6)
 n=B.br(w,B.G(w).i("w.E"))
@@ -13325,7 +13325,7 @@ for(;s<v;++s){r=p[s]
 if(r.x!=null&&r.w!=null||r.y!=null||r.Q)continue
 if(r.c.toLowerCase()===w)continue
 r.as=n}},
-afa(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=A.k5(a0),e=B.br(f,B.G(f).i("w.E"))
+afb(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=A.k5(a0),e=B.br(f,B.G(f).i("w.E"))
 for(f=d.c,f=f.gI(f),w=new B.co(f,new A.b__()),v=g.a,u=B.z(v).i("n<1>");w.k();){t=f.gu()
 s=B.a3(new B.n(v,new A.b_0(t),u))
 r=!0
@@ -13360,7 +13360,7 @@ if(u==null)return null
 if(J.e2u(u,new A.aYb(d))<2)return null
 w=B.b("freizeit|hobb|spa\xdf|vergn\xfcg",!1,!1,!1)
 v=d.b
-return w.b.test(v)&&D.eLD.j(0,f)?null:f},
+return w.b.test(v)&&D.eLE.j(0,f)?null:f},
 DE(b2,b3,b4){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=this
 b3=b3
 a5=b1.a
@@ -13379,7 +13379,7 @@ a7=a6.ga2(b2)?A.eqO(A.elx(A.epJ(A.eoq(C.c.F(A.d5t(A.eop(b3)),$.dYN()," geteilt m
 b3=b1.b3J(b1.aGh(A.eoI(a7,a6.ga2(b2))))
 a7=$.dtX()
 a8=b3
-if(a7.b.test(a8)){u=b1.ajo(b2,b3,C.j,b4)
+if(a7.b.test(a8)){u=b1.ajp(b2,b3,C.j,b4)
 if(u!=null)return u}t=b1.b19(b2,b3)
 s=null
 if(t!=null){s=t
@@ -13443,10 +13443,10 @@ a2=null
 if(a1!=null){a2=a1
 a5=a2
 return a5}}a5=a0.c
-if(a5.gaC(a5)){if(a6.gt(b2)===1)b1.alg(a0,r)
-return a0}s=b1.ajo(b2,b3,a0.b,b4)
+if(a5.gaC(a5)){if(a6.gt(b2)===1)b1.alh(a0,r)
+return a0}s=b1.ajp(b2,b3,a0.b,b4)
 a3=s==null?b1.aZ1(b2,b3,a0):s
-if(a3!=null){if(a6.gt(b2)===1)b1.alg(a3,r)
+if(a3!=null){if(a6.gt(b2)===1)b1.alh(a3,r)
 return a3}b1.b6P(a0)
 b1.b21(a0,b3)
 b1.b96(a0)
@@ -13609,7 +13609,7 @@ u=J.am(v)
 v=u.gt(v)===1&&u.gW(v).a===s}if(v)return p
 v=r.a
 return new B.I(v,v,D.aO)},
-alg(d,e){var w,v,u,t=d.b,s=J.am(t)
+alh(d,e){var w,v,u,t=d.b,s=J.am(t)
 if(s.gt(t)!==1)return
 w=B.b("\\d(?:\\s*(?:\u20ac|euro))?\\s+(?:bitte\\s+|kannst\\s+du\\s+|davon\\s+)*(?:(?:geh\xf6rt|geh\xf6ren|kommt|kommen|geht|gehen)\\s+(?:bitte\\s+)?(?:zu|zum|zur|in|unter|als)|als|in|unter|zu|waren|war|ist|sind)\\s+([a-z\xe4\xf6\xfc\xdf-]{3,}(?:\\s+gehen)?)(?:\\s+(?:buchen|packen|eintragen))?\\W*$",!1,!1,!1).q(e)
 w=w==null?null:w.b[1]
@@ -13707,7 +13707,7 @@ if(f!=null&&f!==p.b){p.fD(f)
 p.c=i}}w=B.c([p],x.R)
 C.b.C(w,g)
 return new B.I(w,w,D.aO)},
-ajo(b8,b9,c0,c1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3=this,b4=null,b5="mit PayPal",b6=A.k5(b9),b7=B.br(b6,B.G(b6).i("w.E"))
+ajp(b8,b9,c0,c1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3=this,b4=null,b5="mit PayPal",b6=A.k5(b9),b7=B.br(b6,B.G(b6).i("w.E"))
 b6=J.aX(b8)
 w=B.aD(b6.aX(b8,new A.b1x(b3,b7)))
 if(w==null)w=B.aD(b6.aX(b8,new A.b1y()))
@@ -13874,7 +13874,7 @@ return new B.I(u,C.j,B.br(n,w))}j=Math.abs(C.b.cb(n,0,new A.aVO(),x.S))
 m=$.e2b().q(b7)
 i=m==null?b4:m.b[1]
 m=i==null
-if(!m&&D.eKP.B(0,new A.aVP(i,j))){w=B.x(b6,x.a)
+if(!m&&D.eKQ.B(0,new A.aVP(i,j))){w=B.x(b6,x.a)
 return new B.I(w,C.j,D.aO)}m=m?"":i
 l=B.b("[,\\s]+",!0,!1,!1)
 h=B.dl(B.C(m,l,"."))
@@ -13886,7 +13886,7 @@ for(w=x.a,u=B.bd(n,1,b4,w),m=u.$ti,u=new B.b2(u,u.gt(0),m.i("b2<aM.E>")),m=m.i("
 return new B.I(u,C.j,B.br(n,w))}}f=$.e2d().q(b7)
 if(f!=null){m=x.i
 e=B.x(new B.n(n,new A.aVR(b3,f),m),m.i("w.E"))
-d=D.dJ2.h(0,f.b[1].toLowerCase())
+d=D.dJ3.h(0,f.b[1].toLowerCase())
 if(e.length===1&&d!=null){C.b.gW(e).a*=d
 w=x.a
 u=B.x(b6,w)
@@ -14657,7 +14657,7 @@ return new B.I(v,C.j,B.aL([h],w))}}c9=C.c.A(c7.a,$.dt8(),new A.aUk(c5,c8))
 c7.a=c9
 g=c5.b3I(c9,c8)
 if(g!=null)return g
-f=c5.a7V(c7.a,c8,d0)
+f=c5.a7W(c7.a,c8,d0)
 if(f!=null)return f
 e=c5.aYF(c7.a,c8)
 if(e!=null)return e
@@ -14675,7 +14675,7 @@ a4=c5.aYH(c7.a,c8)
 if(a4!=null)return a4
 a5=c5.aK5(c7.a,c8)
 if(a5!=null)return a5
-a6=c5.ajJ(c7.a,c8)
+a6=c5.ajK(c7.a,c8)
 if(a6!=null)return a6
 a7=c5.aKm(c7.a,c8)
 if(a7!=null)return a7
@@ -14713,7 +14713,7 @@ b8=v.b.test(u)
 if(b8)c7.a=C.c.F(c7.a,v,"")
 w=w.aX(c8,new A.aSO())
 w=B.x(w,w.$ti.i("w.E"))
-b9=c5.a8a(w,c7.a,d0)
+b9=c5.a8b(w,c7.a,d0)
 w=b9.c
 if(w.ga2(w))c5.b20(c7.a,b9.b)
 if(b8&&J.aE(b9.b)===2){c0=b9.b
@@ -14797,7 +14797,7 @@ e=x.s
 u=B.c([],e)
 t=B.c([],e)
 for(e=v.length,w=g.a,s=g.b,r=J.aX(a0),q=0;q<v.length;v.length===e||(0,B.o)(v),++q){p=v[q]
-if(g.ajK(p,a0,!0)!=null){u.push(p)
+if(g.ajL(p,a0,!0)!=null){u.push(p)
 continue}o=$.d6w()
 if(o.b.test(p))return f
 o=A.yk(w,s)
@@ -14812,7 +14812,7 @@ if(e===0||t.length===0)return f
 r=x.a
 k=B.H(r)
 for(q=0;q<u.length;u.length===e||(0,B.o)(u),++q){j=u[q]
-i=g.ajJ(j,a0)
+i=g.ajK(j,a0)
 if(i==null){n=g.as
 i=g.aV(a0,j,n===$?g.as=new B.Z(Date.now(),0,!1):n)}k.C(0,i.c)}h=A.yk(w,s).aV(C.j,C.b.a9(t,", "),g.gjd()).a
 e=B.x(a0,r)
@@ -14876,7 +14876,7 @@ if(k===$){k=new B.Z(Date.now(),0,!1)
 j.as=k}o.d=q===0?k:B.al(B.L(k),B.U(k),B.ab(k)-q,12,0,0,0)}v=x.a
 u=B.x(e,v)
 return new B.I(u,C.j,B.ei(w,v))},
-a7V(a1,a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=$.dpS()
+a7W(a1,a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=$.dpS()
 if(a0.b.test(a1)){a0=$.dqH()
 a0=a0.b.test(a1)}else a0=!0
 if(a0)return d
@@ -14894,7 +14894,7 @@ o=C.c.a8(q,p.gbl())
 for(t=B.b("[a-z\xe4\xf6\xfc\xdf&-]+",!1,!1,!1).b3(0,o),t=new B.dC(t.a,t.b,t.c),s=x.F,n=0;t.k();){m=t.d
 l=(m==null?s.a(m):m).b
 k=l[0].toLowerCase()
-if(D.eJt.j(0,k))continue
+if(D.eJu.j(0,k))continue
 j=e.h4(k,w,!0)
 if(j.length!==1||A.ej(C.b.gE(j).c).length===0)break
 r.C(0,j)
@@ -14904,7 +14904,7 @@ w=B.b("^[\\s,]+(?:der|die|das)\\s+((?:war|waren|ist|sind|kommt|geht|zahl).*)$",!
 t=C.c.a8(o,n)
 i=w.q(t)
 if(i!=null){if(r.a!==1)return d
-h=e.a7V("alles "+C.c.R(q,0,p.gbl())+C.c.R(o,0,n),a2,a3)
+h=e.a7W("alles "+C.c.R(q,0,p.gbl())+C.c.R(o,0,n),a2,a3)
 g=e.aV(a2,r.gW(0).c+" "+B.e(i.b[1]),a3)
 if(h==null||J.dk(g.b))return d
 a0=B.x(a2,u)
@@ -14945,7 +14945,7 @@ if(o==null)o=u[4]
 q=A.dP(o.toLowerCase(),v)
 v=u[2]
 if(v==null)v=u[3]
-v=D.dLg.h(0,v.toLowerCase())
+v=D.dLh.h(0,v.toLowerCase())
 v.toString
 if(q!=null){b3=B.c([],b3)
 for(n=1;n<v;++n)b3.push(q.aT())
@@ -15016,7 +15016,7 @@ o=Math.abs(q.a)
 if(a5?o>a4:o<a4)v.push(q)}u=w[1]
 if(u==null)u=""
 a6=C.c.V(u+" "+B.e(w[4]))
-w=$.MW()
+w=$.MV()
 if(!w.b.test(a6.toLowerCase())){w=$.dtL()
 w=w.b.test(a6.toLowerCase())}else w=!0
 if(w){for(b3=v.length,r=0;r<b3;++r)v[r].e=!1
@@ -15085,7 +15085,7 @@ if(q==null)return o
 r=q.b
 p=this.h4(r[1].toLowerCase(),u,!0)
 if(p.length!==1)return o
-if(D.eLI.j(0,r[2].toLowerCase()))t.C(0,p)
+if(D.eLJ.j(0,r[2].toLowerCase()))t.C(0,p)
 else ++s}if(s===0||t.a===0)return o
 for(n=B.c3(t,t.r,t.$ti.c),w=n.$ti.c;n.k();){r=n.d;(r==null?w.a(r):r).e=!1}n=B.x(e,v)
 return new B.I(n,C.j,t)},
@@ -15184,7 +15184,7 @@ for(q=o.gI(b3);q.k();){r=q.gu()
 J.dE(s,r.aT())}if(t.$1(s)==null)return b0
 s=t.$1(b3)
 return s}finally{a9.x=!1}},
-amK(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=B.D(x.S,x.N)
+amL(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=B.D(x.S,x.N)
 for(w=this.a,v=w.length,u=x.f7,t=0;t<w.length;w.length===v||(0,B.o)(w),++t){s=w[t]
 r=s.b.toLowerCase().split(" ")
 q=!0
@@ -15210,7 +15210,7 @@ t=x.N
 s=B.D(u,t)
 for(r=0;r<w.length;w.length===v||(0,B.o)(w),++r){q=w[r]
 s.n(0,q,c0.cj(q).toLowerCase())}p=A.kn(c4,c0.gjd())
-o=c0.amK(p,c4.toLowerCase())
+o=c0.amL(p,c4.toLowerCase())
 n=B.c([],x.cq)
 v=x.s
 m=B.c([],v)
@@ -15286,7 +15286,7 @@ a6=a2.c
 if(!a0.j(0,a6===$?a2.c=a2.b.toLowerCase():a6)){a6=a2.c
 a0=(a6===$?a2.c=a2.b.toLowerCase():a6).length<2}else a0=!0}else a0=!1
 a0=!a0}}if(a0)return c1}c2.a.D(0,q)
-continue}a0=$.MW()
+continue}a0=$.MV()
 if(a0.b.test(a6)){if(g&&f>0&&c2.a.a===0)continue
 if(c2.a.a===0||c2.b.a!==0)return c1
 c2.b.n(0,"weg","")
@@ -15296,7 +15296,7 @@ c2.b.n(0,"topf",b4)
 continue}if(b3){if(b0.length!==0)c2.b.n(0,"kat",b0)
 continue}if(o.h(0,d)==="")continue
 a0=$.d67()
-if(a0.b.test(a6)){if(D.eIG.j(0,a6))e=!0
+if(a0.b.test(a6)){if(D.eIH.j(0,a6))e=!0
 continue}a0=$.dx()
 b1=a1.c
 if(!a0.j(0,b1===$?a1.c=a1.b.toLowerCase():b1)){b1=a1.c
@@ -15324,7 +15324,7 @@ a4=(a6===$?a4.c=a4.b.toLowerCase():a6).length<2}else a4=!0
 if(!a4){a4=p[a8]
 a6=a4.c
 a4=k.$1(a6===$?a4.c=a4.b.toLowerCase():a6)!=null}else a4=!0
-if(a4){a2=$.MW()
+if(a4){a2=$.MV()
 a4=p[a8]
 a6=a4.c
 if(a6===$)a6=a4.c=a4.b.toLowerCase()
@@ -15354,7 +15354,7 @@ b9=v.b
 for(v=b8.gI(b8);v.k();)b9.aK(0,new A.aWt(c0,v.gu()))}c3=B.x(c5,u)
 C.b.C(c3,b5)
 return new B.I(c3,b5,B.ei(w,u))},
-agE(d,e,f){switch(e){case"weg":d.e=!1
+agF(d,e,f){switch(e){case"weg":d.e=!1
 break
 case"karte":d.ax=null
 break
@@ -15365,7 +15365,7 @@ break
 case"betrag":d.bt(B.aq(f,null))
 break
 default:d.fD(f)}},
-ajK(c1,c2,c3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=this,b8=null,b9={},c0=$.d6u()
+ajL(c1,c2,c3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=this,b8=null,b9={},c0=$.d6u()
 if(c0.b.test(c1))return b8
 c0=B.c([],x.R)
 for(w=J.a0(c2);w.k();){v=w.gu()
@@ -15391,7 +15391,7 @@ else j=c1
 l=l.b.test(j)||C.b.B(r,new A.b3W(c0,k,t))}else l=!1
 if(l)return b8
 i=new A.b46(u)
-h=b7.amK(t,o)
+h=b7.amL(t,o)
 g=B.c([],x.d7)
 b9.a=B.H(w)
 b9.b=!1
@@ -15418,7 +15418,7 @@ if(a3===$)a3=a0.c=a0.b.toLowerCase()
 l=$.a3n()
 if(l.b.test(a3)){if(b9.c.a!==0&&!b9.f&&!f.$0())return b8
 b9.d=!0
-continue}l=$.MW()
+continue}l=$.MV()
 if(l.b.test(a3)){if(!e.$2("weg",""))return b8
 continue}l=$.dt4()
 if(l.b.test(a3)){if(b9.c.a!==0&&!b9.f&&!f.$0())return b8
@@ -15473,7 +15473,7 @@ if(l){if(b9.c.a!==0&&!b9.f&&!f.$0())return b8
 b9.a.D(0,p)
 continue}a9=b7.le(a3)
 if(a9.length===1){if(!e.$2("topf",a9[0].b))return b8
-continue}if(D.eJG.j(0,a3)){l=!1
+continue}if(D.eJH.j(0,a3)){l=!1
 if(a3==="ec"){j=m+1
 if(j<t.length){l=t[j]
 a3=l.c
@@ -15513,7 +15513,7 @@ for(;b6<j.length;j.length===l||(0,B.o)(j),++b6){p=j[b6]
 a8.aK(0,new A.b40(b7,p))
 b4.D(0,p)}}c0=B.x(c2,w)
 return new B.I(c0,C.j,b4)},
-ajJ(d,e){return this.ajK(d,e,!1)},
+ajK(d,e){return this.ajL(d,e,!1)},
 aTL(b1,b2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8=this,a9=null,b0=b2.c
 if(b0.gaC(b0)||J.aE(b2.b)>1)return a9
 b0=x.R
@@ -15551,7 +15551,7 @@ if(b0){g.e=!1
 return d.$0()}b0=B.c([],x.s)
 if(n.$1("bar")||n.$1("bargeld"))b0.push("bar")
 for(w=a8.b,u=w.length,h=0;h<w.length;w.length===u||(0,B.o)(w),++h){a0=w[h]
-if(n.$1(a0.b)&&a0.b.toLowerCase()!=="bargeld")b0.push(a0.b)}if(b0.length===1){a1=a8.a8a(v,g.c+" "+b0[0],a8.gjd())
+if(n.$1(a0.b)&&a0.b.toLowerCase()!=="bargeld")b0.push(a0.b)}if(b0.length===1){a1=a8.a8b(v,g.c+" "+b0[0],a8.gjd())
 if(J.ds(a1.b)){b0=a1.c
 b0=b0.gt(b0)===1}else b0=!1
 if(b0)return a1}b0=B.c([],x.E)
@@ -15812,7 +15812,7 @@ t=e}else{t=d
 a0=!1}if(a0){a0=t.b
 w=a0[1]
 w.toString
-return new B.d(w,"l\xf6sch "+B.e(a0[2]))}return D.efp},
+return new B.d(w,"l\xf6sch "+B.e(a0[2]))}return D.efq},
 aKn(a4,a5,a6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0={},a1=A.kn(a6,e.gjd()),a2=B.z(a4).i("n<1>"),a3=B.x(new B.n(a4,new A.aXG(),a2),a2.i("w.E"))
 if(a3.length===0)return d
 a2=J.am(a5)
@@ -15822,12 +15822,12 @@ v=B.b("^\\W*(?:(?:\xe4hm?|also|ach|ja|genau)\\W+)*([a-z\xe4\xf6\xfc\xdf-]{3,})(?
 if(v==null)u=""
 else{a2=v.b[1]
 a2.toString
-u=e.ajS(A.kn(a2,e.gjd()))}a2=!0
+u=e.ajT(A.kn(a2,e.gjd()))}a2=!0
 if(w!=null)if(u.length!==0){a2=B.b("^\\d",!0,!1,!1)
 t=v.b[2]
 t.toString
 a2=a2.b.test(t)}if(a2)return d
-e.agD(w,u)
+e.agE(w,u)
 a2=v.b[2]
 a2.toString
 s=e.aV(a5,a2,e.gjd())
@@ -15844,7 +15844,7 @@ if(o.a===D.S){l=$.a3m()
 n=o.c
 if(n===$)n=o.c=o.b.toLowerCase()
 l=!l.b.test(n)}else l=!0
-if(l)t.push(o)}u=e.ajS(t)
+if(l)t.push(o)}u=e.ajT(t)
 t=B.z(a3).i("n<1>")
 k=B.a3(new B.n(a3,new A.aXK(m),t))
 a0.a=k
@@ -15863,7 +15863,7 @@ if(j!=null){i=B.aD(a2.aX(a5,new A.aXM()))
 if(i!=null&&e.hw(u)==null&&A.d0q(i.r,u)){e.v7(i,new A.cV(D.dG,u,0,!1,0,0,!0))
 t=B.c([],x.R)
 for(a2=a2.gI(a5);a2.k();){q=a2.gu()
-if(q!==j)t.push(q)}return new B.I(t,C.j,B.aL([i],x.a))}e.agD(j,u)
+if(q!==j)t.push(q)}return new B.I(t,C.j,B.aL([i],x.a))}e.agE(j,u)
 return r.$1(j)}if(a0.a!=null){t=x.R
 q=B.c([],t)
 for(l=a2.gI(a5);l.k();){h=l.gu()
@@ -15882,10 +15882,10 @@ for(a2=a2.gI(a5);a2.k();){q=a2.gu()
 if(q!==a0.a)t.push(q)}return new B.I(t,C.j,B.aL([f],x.a))}return d}if(a2.gG(a5).at&&C.b.B(a1,new A.aXO())){a2=C.b.gG(a3)
 a2.y=u
 return r.$1(a2)}return d},
-agD(d,e){d.y=e
+agE(d,e){d.y=e
 d.f=d.Q=!1
 if(this.hw(e)!=null)d.e=!1},
-ajS(d){var w,v,u,t,s,r=C.b.dm(d,A.a38())
+ajT(d){var w,v,u,t,s,r=C.b.dm(d,A.a38())
 if(r<0)return""
 w=d[r].b
 v=r+2
@@ -15904,9 +15904,9 @@ u=!u}else u=s
 else u=s
 if(u)break
 w=w+" "+d[t].b;++t}}return A.lw(w)},
-a8a(a6,a7,a8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3=this,a4=$.dq1(),a5=a4.b.test(a7)
+a8b(a6,a7,a8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3=this,a4=$.dq1(),a5=a4.b.test(a7)
 a4=J.aX(a6)
-if(a4.B(a6,new A.aUr())){w=a5?null:a3.amJ(a7,a6)
+if(a4.B(a6,new A.aUr())){w=a5?null:a3.amK(a7,a6)
 if(w!=null)return w
 v=$.dqv().q(C.c.V(a7))
 if(v!=null){u=B.c([],x.R)
@@ -15916,7 +15916,7 @@ u=a3.h4(t[1].toLowerCase(),u,!0).length===1?t[1]:"das"
 a7=B.e(u)+" war "+B.e(t[2])}for(u=$.dth(),r=a7,q=0;q<128;++q){t=u[q]
 if(a5)break
 r=B.Ay(r,t.a,t.b,0)}r=C.c.A(C.c.A(r,$.dsV(),new A.aUs(a3)),$.drs(),new A.aUt(a3))
-if(r!==a7){w=a3.amJ(r,a6)
+if(r!==a7){w=a3.amK(r,a6)
 if(w!=null)return w}p=$.dq5().q(r)
 u=!1
 if(p!=null){t=p.b[2]
@@ -15949,7 +15949,7 @@ if(e)if(!a3.aVg(n,j,i,d)){h=$.d6C()
 h=h.b.test(d)}if(h){a0=a3.W0(C.b.b_(n,j,i),a8)
 h=B.x(t,u)
 C.b.C(h,a0)
-a1=a3.a9P(d,h)
+a1=a3.a9Q(d,h)
 if(a1!=null){a1.$1(m)
 C.b.am(t)
 C.b.C(t,h)
@@ -15974,7 +15974,7 @@ if(C.b.B(w,new A.b_P()))return!1
 if(C.b.B(w,new A.b_Q())&&C.b.B(w,new A.b_R(this)))return!0
 v=C.b.dm(w,new A.b_S())
 return v>=0&&B.bd(w,v,null,B.z(w).c).B(0,new A.b_T(this))},
-amJ(c5,c6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1=this,c2=null,c3=x.R,c4=B.c([],c3)
+amK(c5,c6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1=this,c2=null,c3=x.R,c4=B.c([],c3)
 for(w=J.a0(c6);w.k();){v=w.gu()
 if(v.e)c4.push(v)}u=C.c.A(C.c.A(C.c.A(C.c.A(C.c.V(c5),$.dqY(),new A.b5d()),$.drR(),new A.b5e()),$.dqq(),new A.b5f()),$.drM(),new A.b5g())
 w=C.b.gG(c4)
@@ -16109,7 +16109,7 @@ m=w[2]
 m.toString
 m=A.kn(m,c1.gjd())
 k=B.a3(new B.n(m,new A.b5h(),B.z(m).i("n<1>")))
-if(o.length===1&&k!=null){b5=D.eIC.j(0,w[3].toLowerCase())
+if(o.length===1&&k!=null){b5=D.eID.j(0,w[3].toLowerCase())
 w=C.b.gW(o).a
 m=k.d
 m=b5?m:-m
@@ -16264,7 +16264,7 @@ w=J.am(f)
 v=A.kn(w.gaC(f)?C.c.A(d,B.b("^\\s*(?:also\\s+)?(?:(?:das|es)\\s+(?:sind|waren|war)\\s+)?(\\S+(?:\\s*(?:\u20ac|euro))?),?\\s+(?:mein|meine|meint|meinte)\\s+ich\\W*$",!1,!1,!1),new A.b1a()):d,e)
 for(;;){if(v.length>1){u=C.b.gG(v)
 t=u.c
-u=D.eJ5.j(0,t===$?u.c=u.b.toLowerCase():t)}else u=!1
+u=D.eJ6.j(0,t===$?u.c=u.b.toLowerCase():t)}else u=!1
 if(!u)break
 v.pop()
 for(;;){if(!(v.length>1&&C.b.gG(v).a===D.X))break
@@ -16453,7 +16453,7 @@ n=o.c
 o=D.a2f.j(0,n===$?o.c=o.b.toLowerCase():n)}else o=!0}if(!o)break
 o=c8[a6]
 n=o.c
-if(D.eJm.j(0,n===$?o.c=o.b.toLowerCase():n))break
+if(D.eJn.j(0,n===$?o.c=o.b.toLowerCase():n))break
 C.b.dQ(c8,a6)}}},
 b4v(d,e,f,a0,a1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i="count",h=d.length,g=a0
 for(;;){if(g<h){w=d[g]
@@ -16513,7 +16513,7 @@ s=new A.b_Z()
 u=B.a3(new B.n(v,new A.b_X(),B.z(v).i("n<1>")))
 w=e>0
 t=!1
-if(w)if(D.eKJ.j(0,d[e-1].gaS()))t=!(u!=null&&C.b.gE(v)===u&&A.ddI(u.gaS()))
+if(w)if(D.eKK.j(0,d[e-1].gaS()))t=!(u!=null&&C.b.gE(v)===u&&A.ddI(u.gaS()))
 if(t)return!0
 return w&&d[e-1].a===D.S&&!C.b.B(v,new A.b_Y(s))&&!B.bd(d,r+1,null,B.z(d).c).B(0,s)},
 aK2(b2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=null,b0=new A.aXn(b2),b1=new A.aXm(b2)
@@ -16574,7 +16574,7 @@ m=j>0
 i=!1
 if(m)if(p)if(w>1)if(b2[w-1].a===D.S){i=b2[w-2]
 n=i.c
-i=D.eKm.j(0,n===$?i.c=i.b.toLowerCase():n)&&b2[C.b.hV(b2,new A.aXf())].e}h=!1
+i=D.eKn.j(0,n===$?i.c=i.b.toLowerCase():n)&&b2[C.b.hV(b2,new A.aXf())].e}h=!1
 if(i){g=C.b.dL(b2,q)
 if(new B.n(b2,new A.aXg(),u).gt(0)===1){if(!C.b.B(g,new A.aXh()))i=g.length===3&&g[1].a===D.X&&g[2].a===D.W
 else i=!0
@@ -16684,7 +16684,7 @@ else w=m}else w=!1
 if(!w)break
 w=b7[r.c-1]
 if(w.a===D.S){l=w.c
-w=!D.eIV.j(0,l===$?w.c=w.b.toLowerCase():l)}else w=!1
+w=!D.eIW.j(0,l===$?w.c=w.b.toLowerCase():l)}else w=!1
 if(w)break
 w=--r.c}p=r.a
 k=new A.aZZ(b1,b7)
@@ -16702,7 +16702,7 @@ if(p>=w||!i||o){h.$0()
 continue}g=b7[p]
 v=g.a
 if(v===D.W){if(j<0){f=!1
-if(r.c===0)if(D.eKc.B(0,new A.aZL(t,r,b7))){w=p+1
+if(r.c===0)if(D.eKd.B(0,new A.aZL(t,r,b7))){w=p+1
 v=new B.ck(b7,w,b2,b5)
 v.eh(b7,w,b2,b6)
 v=!v.B(0,new A.aZM())
@@ -16830,7 +16830,7 @@ t&1&&B.E(d,18)
 B.fG(s,r,d.length,e,e)
 d.splice(s,r-s);--s
 continue}C.b.dh(d,s,n+1,B.c([new A.cV(D.S,"nein",0,!1,0,0,!1)],w))}},
-a9P(a9,b0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4=this,a5=null,a6={},a7=x.R,a8=B.c([],a7)
+a9Q(a9,b0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4=this,a5=null,a6={},a7=x.R,a8=B.c([],a7)
 for(w=b0.length,v=0;v<b0.length;b0.length===w||(0,B.o)(b0),++v){u=b0[v]
 if(u.e)a8.push(u)}if(a8.length===0)return a5
 t=new A.aWL()
@@ -16914,11 +16914,11 @@ a1=B.aq(a7,a5)
 a7=$.ayn()
 if(a7.b.test(a9))i=a8
 else{a7=a6.a.b[1]
-i=a4.akP(a7==null?"das":a7,a8)}if(i.length!==0)return t.$2(i,new A.aWJ(a4,a1))}r=a6.a=$.drI().q(a9)
+i=a4.akQ(a7==null?"das":a7,a8)}if(i.length!==0)return t.$2(i,new A.aWJ(a4,a1))}r=a6.a=$.drI().q(a9)
 if(r!=null){a7=r.b[1]
 a7.toString
 a2=a4.hw(C.c.V(C.c.F(a7,"=","")))
-i=a4.akP("das",a8)
+i=a4.akQ("das",a8)
 if(a2!=null&&i.length!==0)return t.$2(i,new A.aWK(a2))}r=a6.a=$.dtP().q(a9)
 if(r!=null){a7=r.b[2]
 a7.toString
@@ -16977,7 +16977,7 @@ for(w=[new A.b4K(p,q),new A.b4L(p,q),new A.b4M(p,new A.b4G(this))],u=w.length,t=
 if(n!=null)return B.c([n],x.R)}for(w=C.b.gI(r),u=new B.co(w,new A.b4N());u.k();){m=this.rC(new A.cV(D.S,w.gu(),0,!1,0,0,!1))
 n=B.aD(new B.n(e,new A.b4O(m==null?null:m.a),t))
 if(n!=null)return B.c([n],x.R)}return B.c([],x.R)},
-akP(d,e){return this.h4(d,e,!1)},
+akQ(d,e){return this.h4(d,e,!1)},
 aMd(c2,c3,c4,c5,c6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0=this,c1="count"
 c0.as=c6
 w=B.z(c3).i("n<1>")
@@ -17072,7 +17072,7 @@ a2=B.a3(c0.h4(t,w,!0))
 if(a2==null)a2=u
 c0.Fg(a2,a5.b)
 c4.D(0,a2)
-return c2.length}if(r.length!==0||C.b.B(c2,new A.aYj())){a6=c0.a9P(a0,c3)
+return c2.length}if(r.length!==0||C.b.B(c2,new A.aYj())){a6=c0.a9Q(a0,c3)
 if(a6!=null){a6.$1(c4)
 return g}}q=$.ayn()
 n=A.a3b(c2)
@@ -17203,7 +17203,7 @@ p=c5[c4[v]]
 o=c5[c4[r]]
 if(q.length===1){n=C.b.gW(q)
 m=n.c
-n=D.eIB.j(0,m===$?n.c=n.b.toLowerCase():m)}else n=!1
+n=D.eIC.j(0,m===$?n.c=n.b.toLowerCase():m)}else n=!1
 if(!n){n=q.length
 l=!1
 k=!1
@@ -17322,7 +17322,7 @@ s=u.c
 u=(s===$?u.c=u.b.toLowerCase():s)==="bar"}else u=!1
 if(u)continue
 s=t.c
-if(D.eKR.j(0,s===$?t.c=t.b.toLowerCase():s))return!0}return!1},
+if(D.eKS.j(0,s===$?t.c=t.b.toLowerCase():s))return!0}return!1},
 aIn(d,e,f,g,h,i){var w,v,u,t,s,r,q,p
 for(w=f+1,v=w,u=0,t=0;v<h;++v){s=e[v]
 if(!s.b&&!s.c)continue
@@ -17343,7 +17343,7 @@ return!i&&u>0?r+0.5:r},
 aYE(b3,b4,b5,b6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=this,b0=null,b1=x.s,b2=B.c([],b1)
 for(w=b3.length,v=0;v<b3.length;b3.length===w||(0,B.o)(b3),++v){u=b3[v]
 t=u.a
-if(t!==D.X&&t!==D.dl)b2.push(u.ga6o())}s=C.c.V(C.b.a9(b2," "))
+if(t!==D.X&&t!==D.dl)b2.push(u.ga6p())}s=C.c.V(C.b.a9(b2," "))
 b2=x.X
 w=B.c([],b2)
 for(t=b3.length,v=0;v<b3.length;b3.length===t||(0,B.o)(b3),++v){u=b3[v]
@@ -17420,7 +17420,7 @@ h.f=!0}if(a5&&h.b==null&&!h.Q){b2=a9.a
 b2=B.a3(new B.n(b2,new A.aY6(),B.z(b2).i("n<1>")))
 h.b=b2==null?b0:b2.a}b2=!1
 if(b1)if(b6!=null)if(b6.y!=null){b1=B.aD(f)
-b1=D.eIZ.j(0,b1==null?b0:b1.gaS())}else b1=b2
+b1=D.eJ_.j(0,b1==null?b0:b1.gaS())}else b1=b2
 else b1=b2
 else b1=b2
 if(b1){h.b=null
@@ -17522,12 +17522,12 @@ a6=e==null
 a0=a6?null:$.rx().h(0,e)
 if(a0!=null)this.b_H(a0,d,a8)
 if(!a6){a6=$.xe().h(0,e)
-a6=J.a0(a6==null?D.d8H:a6)
+a6=J.a0(a6==null?D.d8I:a6)
 while(a6.k()){a9=a6.gu()
 if(a0!=null&&!a9.f)continue
 for(t=u.length,s=a9.r,p=a9.b,o=J.aX(p),n=a9.c,a9=a9.e,r=0;r<u.length;u.length===t||(0,B.o)(u),++r){q=u[r]
 if(q.r)continue
-a1=A.R7(q)
+a1=A.R6(q)
 a2=o.dm(p,new A.b_8(a1))
 a3=a2>=0
 a4=C.b.j(n,q.c)
@@ -17551,11 +17551,11 @@ t=!0}if(t)return
 v=x.s
 o=B.c([],v)
 if(J.q(u.gE(d),"essen"))C.b.C(o,B.c(["essen","food","nahrung","verpflegung"],v))
-if(D.eJf.j(0,u.gE(d)))C.b.C(o,B.c(["einrichtung","wohnen","wohnung","haus","zuhause"],v))
-if(D.eM3.j(0,u.gE(d)))o.push("supermarkt")
-C.b.C(o,D.dnx)
+if(D.eJg.j(0,u.gE(d)))C.b.C(o,B.c(["einrichtung","wohnen","wohnung","haus","zuhause"],v))
+if(D.eM4.j(0,u.gE(d)))o.push("supermarkt")
+C.b.C(o,D.dny)
 for(u=w.length,s=0;s<w.length;w.length===u||(0,B.o)(w),++s){r=w[s]
-n=B.c(A.R7(r).split(" "),v)
+n=B.c(A.R6(r).split(" "),v)
 q=C.b.dm(o,C.b.gb6(n))
 m=q>=0
 if(m&&o[q]==="essen"&&C.b.B(n,D.a2A.gb6(D.a2A)))continue
@@ -17631,7 +17631,7 @@ t=w.h(d,v)
 s=u.b
 if(s==null||t.y!=null||t.a>=0)continue
 r=t.c.toLowerCase()
-if(!(D.a1W.j(0,u.c.toLowerCase())&&D.eLb.j(0,r)&&s===this.d_("Restaurant")))q=r==="karte"&&t.a>-1000&&s===this.d_("Geschenk")
+if(!(D.a1W.j(0,u.c.toLowerCase())&&D.eLc.j(0,r)&&s===this.d_("Restaurant")))q=r==="karte"&&t.a>-1000&&s===this.d_("Geschenk")
 else q=!0
 if(q){t.b=s
 t.y=null
@@ -17819,7 +17819,7 @@ a_(){return"Kind."+this.b}}
 A.cV.prototype={
 gaS(){var w=this.c
 return w===$?this.c=this.b.toLowerCase():w},
-ga6o(){var w=this,v=w.a
+ga6p(){var w=this,v=w.a
 if(v===D.W||v===D.b8||v===D.S)v=w.b
 else if(v===D.hX)v="Notiz "+w.b
 else if(v===D.X)v=","
@@ -17854,7 +17854,7 @@ s.d=w
 r=w}return r},
 cQ(d){return d>=0&&d<this.gaS().length?this.gaS()[d]:""},
 mn(d){var w=this,v=!0
-if(!C.b.j(B.aFr(),w.cQ(d)))if(!D.eKr.j(0,w.cQ(d)))if(w.cQ(d)==="m\xe4use"){v=w.o3(d-1)
+if(!C.b.j(B.aFr(),w.cQ(d)))if(!D.eKs.j(0,w.cQ(d)))if(w.cQ(d)==="m\xe4use"){v=w.o3(d-1)
 v=(v==null?0:v)>4}else v=!1
 return v},
 JU(d){return this.cQ(d)==="cent"||this.cQ(d)==="cents"||this.cQ(d)==="ct"},
@@ -17863,22 +17863,22 @@ if(v.b.test(w))return B.b_(w,null)
 return A.e2(w)},
 A6(d){var w=this.b
 return C.e.a4(B.eo(B.L(w),B.U(w),B.ab(w),0,0,0,0,0).dn(B.eo(B.L(d),B.U(d),B.ab(d),0,0,0,0,0)).a,864e8)},
-a3E(){var w,v,u,t,s,r,q,p,o=this
+a3F(){var w,v,u,t,s,r,q,p,o=this
 for(w=o.a,v=o.c,u=0;u<w.length;){t=o.b72(u)
 s=t==null
 if(!s)C.b.gG(v).b=C.b.a9(C.b.b_(w,u,u+t)," ")
 r=s?o.b73(u):t
-if(r==null)r=o.ali(u)
+if(r==null)r=o.alj(u)
 if(r!=null){u+=r
 continue}q=o.gaS()[u]
 s=B.b("^[.,;:!?\\n]$",!0,!1,!1)
 if(s.b.test(q)){s=q===","||q===":"?2:3
-o.aj8(s,q===":"?q:",")}else{s=B.b("^[\u20ac$\xa3%+\\-\u2212\u2013]$",!0,!1,!1)
-if(!s.b.test(q)){p=D.dHS.h(0,q)
-if(p!=null)o.aj8(p,q)
+o.aj9(s,q===":"?q:",")}else{s=B.b("^[\u20ac$\xa3%+\\-\u2212\u2013]$",!0,!1,!1)
+if(!s.b.test(q)){p=D.dHT.h(0,q)
+if(p!=null)o.aj9(p,q)
 else v.push(new A.cV(D.S,w[u],0,!1,0,0,!1))}}++u}for(;;){if(!(v.length!==0&&C.b.gG(v).a===D.X))break
 v.pop()}return v},
-aj8(d,e){var w,v,u=this.c
+aj9(d,e){var w,v,u=this.c
 if(u.length===0)return
 if(C.b.gG(u).a===D.X){if(d>C.b.gG(u).r)C.b.gG(u).r=d
 if(e!==","&&e!==":")C.b.gG(u).w=!0
@@ -17894,7 +17894,7 @@ return b3.$1(1)}if("vorvorgestern"===b2){a8.c.push(new A.cV(D.b8,"",3,!1,0,0,!1)
 return 1}if("\xfcbermorgen"===b2){a8.c.push(new A.cV(D.b8,"",-2,!1,0,0,!1))
 return b3.$1(1)}w=!1
 if("morgen"===b2){v=b4+1
-if(D.eLd.j(0,a8.cQ(v)))if(!(b4===0&&a8.cQ(v)==="")){v=b4-1
+if(D.eLe.j(0,a8.cQ(v)))if(!(b4===0&&a8.cQ(v)==="")){v=b4-1
 if(a8.cQ(v)!=="erst")if(!a8.mn(v)){if(b4>0){w=a8.cQ(v)
 v=$.cZ2()
 w=v.b.test(w)}}else w=!0
@@ -17906,14 +17906,14 @@ if(b2==="letzte"||b2==="vergangene"||b2==="vorige")if(a8.cQ(b4+1)==="woche"){w=$
 v=a8.cQ(b4+2)
 w=!w.b.test(v)}if(w){a8.c.push(new A.cV(D.b8,"",7,!1,0,0,!1))
 return 2}if(b2==="vor"){u=b4+1
-if(D.eIK.j(0,a8.cQ(u)))++u
-t=D.eK5.j(0,a8.cQ(u))?1:a8.o3(u)
+if(D.eIL.j(0,a8.cQ(u)))++u
+t=D.eK6.j(0,a8.cQ(u))?1:a8.o3(u)
 s=a8.cQ(u+1)
 if(t!=null){if(C.c.aa(s,"tag")){a8.c.push(new A.cV(D.b8,"",t,!1,0,0,!1))
 return u+2-b4}if(C.c.aa(s,"woche")){a8.c.push(new A.cV(D.b8,"",t*7,!1,0,0,!1))
 return u+2-b4}if(C.c.aa(s,"monat")){w=a8.b
 a8.c.push(new A.cV(D.b8,"",a8.A6(B.al(B.L(w),B.U(w)-t,B.ab(w),0,0,0,0)),!1,0,0,!1))
-return u+2-b4}}}if(b2==="wochenende"&&D.eKd.j(0,a8.cQ(b4-1))){w=a8.cQ(b4-1)==="am"
+return u+2-b4}}}if(b2==="wochenende"&&D.eKe.j(0,a8.cQ(b4-1))){w=a8.cQ(b4-1)==="am"
 r=!w
 v=a8.b
 w=B.dG(v)>5&&w?0:C.e.S(B.dG(v)-6,7)
@@ -17983,7 +17983,7 @@ v=w[2]
 v.toString
 e=B.aq(v,a9)
 d=w[3]!=null||a8.cQ(b4+1)==="."
-a0=D.eKt.j(0,a8.cQ(b4-1))
+a0=D.eKu.j(0,a8.cQ(b4-1))
 w=!1
 if(f>=1)if(f<=31)if(e>=1)if(e<=12)w=(d||a0)&&!a8.mn(b4+1)
 if(w){a8.c.push(new A.cV(D.b8,"",a8.A6(a8.NC(f,e)),!1,0,0,!1))
@@ -17992,14 +17992,14 @@ a1=w.b.test(b2)?B.aq(b2,a9):A.d4S(b2)
 if(a1!=null&&a1>=1&&a1<=31){w=b4+1
 a2=a8.cQ(w)==="."?1:0
 v=w+a2
-a3=D.dHR.h(0,a8.cQ(v))
+a3=D.dHS.h(0,a8.cQ(v))
 if(a3!=null){a8.c.push(new A.cV(D.b8,"",a8.A6(a8.NC(a1,a3)),!1,0,0,!1))
 t=2+a2
 w=B.b("^20\\d\\d$",!0,!1,!1)
 v=b4+t
 q=a8.cQ(v)
 return w.b.test(q)&&!a8.mn(v+1)?t+1:t}q=b4-1
-a0=D.eJZ.j(0,a8.cQ(q))
+a0=D.eK_.j(0,a8.cQ(q))
 if(a8.cQ(q)==="am"){q=a8.gaS()
 a4=B.bd(q,w,a9,B.z(q).c).B(0,new A.c3q())}else a4=!1
 q=!1
@@ -18021,13 +18021,13 @@ b73(d){var w,v,u,t=this,s=t.cQ(d),r=B.b("^\\d{1,2}(?:[:.]\\d{2})?$",!0,!1,!1)
 if((r.b.test(s)||t.o3(d)!=null)&&t.cQ(d+1)==="uhr"){w=t.o3(d+2)
 r=!1
 if(w!=null)if(w<60){r=d+3
-r=!t.mn(r)&&!t.JU(r)&&t.cQ(r)!==","}return r?3:2}if(D.eKl.j(0,s)){v=t.cQ(d+1)
-if(D.eJU.j(0,v)){u=d+2
+r=!t.mn(r)&&!t.JU(r)&&t.cQ(r)!==","}return r?3:2}if(D.eKm.j(0,s)){v=t.cQ(d+1)
+if(D.eJV.j(0,v)){u=d+2
 if(t.cQ(u)==="nach"||t.cQ(u)==="vor")++u
 if(t.o3(u)!=null&&!t.mn(u+1))return u+1-d}if(s==="um"){r=B.b("^\\d{1,2}:\\d{2}$",!0,!1,!1)
 r=r.b.test(v)&&!t.mn(d+2)}else r=!1
 if(r)return t.cQ(d+2)==="uhr"?3:2}return null},
-ali(a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,a0=d.cQ(a3),a1=A.enJ(a0),a2=!1
+alj(a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,a0=d.cQ(a3),a1=A.enJ(a0),a2=!1
 if(a1!=null){w=a3+1
 v=a1
 u=!0}else{t=$.cZ2()
@@ -18075,7 +18075,7 @@ q.toString
 q=q*100===v}if(q){k=w+1
 if(d.mn(k))w=k}j=d.b43(a3)
 if(d.JU(w)){s=u?v:C.e.a4(v,100)
-return d.alj(a3,w+1,s,!0,j)}if(t&&d.cQ(w)==="komma"&&d.o3(w+1)!=null){k=w+1
+return d.alk(a3,w+1,s,!0,j)}if(t&&d.cQ(w)==="komma"&&d.o3(w+1)!=null){k=w+1
 t=d.o3(k)
 t.toString
 if(t<100){if(d.cQ(k).length===1||t<10)q=t*10
@@ -18112,13 +18112,13 @@ else t=u
 else t=u}else t=u
 u=t}}if(u){v+=f
 w=g+1
-if(d.mn(w))++w}}}return d.alj(a3,w,v,h||u||a2,j)},
+if(d.mn(w))++w}}}return d.alk(a3,w,v,h||u||a2,j)},
 a_f(d){return $.e2e().j(0,this.cQ(d))||this.cQ(d)==="%"},
 b43(d){var w,v=this.cQ(d-1)
 if(v==="minus"||v==="-"||v==="\u2212"||v==="\u2013")return-1
 if(v==="+"||v==="plus"){w=this.c
 return!new B.n(w,new A.c3t(),B.z(w).i("n<1>")).ga2(0)&&v==="plus"?0:1}return 0},
-alj(d,e,f,g,h){var w,v,u,t,s,r=this
+alk(d,e,f,g,h){var w,v,u,t,s,r=this
 if(g)w=C.e.S(f,100)!==0&&!r.aSv(d,e)
 else w=!0
 if(w){if(r.a_f(e))return e+1-d
@@ -18126,7 +18126,7 @@ if(r.cQ(e)==="mal"){v=C.e.a4(f,100)
 w=r.c
 u=w.length
 t=e+1
-s=r.ali(t)
+s=r.alj(t)
 if(s!=null&&w.length===u+1&&C.b.gG(w).a===D.W){if(C.b.gG(w).e||!$.cZv().j(0,r.cQ(t+s))){C.b.gG(w).d*=v
 C.b.gG(w).e=!0}return t+s-d}return t-d}}if(f<=0)return e-d
 r.c.push(new A.cV(D.W,C.b.a9(C.b.b_(r.a,d,e)," "),f,g,h,0,!1))
@@ -18175,7 +18175,7 @@ $S:0}
 A.crj.prototype={
 $1(d){var w=G.axQ(d)
 return w==null?A.e2(d.toLowerCase()):w},
-$S:442}
+$S:441}
 A.cX3.prototype={
 $1(d){return B.e(d.h(0,1))+" "},
 $S:0}
@@ -18197,7 +18197,7 @@ w.toString
 return w},
 $S:0}
 A.cXs.prototype={
-$1(d){var w,v,u,t,s,r=null,q=B.aD($.N6().b3(0,C.c.R(d.gQp(),0,d.giN())))
+$1(d){var w,v,u,t,s,r=null,q=B.aD($.N5().b3(0,C.c.R(d.gQp(),0,d.giN())))
 if(q==null)w=r
 else{q=q.b[0]
 w=q==null?r:q.toLowerCase()}v=w==null||w==="wasser"?r:D.ia.h(0,w)
@@ -18241,7 +18241,7 @@ if(d.h(0,1).length===1){w=d.h(0,2)
 w.toString
 if(!C.c.aa(w,"0")){n=B.b("(?:eintritt\\w*|kino\\w*|karten?|tickets?|essen|museum|zoo|bad|fr\xfchst\xfcck|mittag|restaurant|brunch|buffet|theater|konzert|sauna|therme|park)\\s+f\xfcr\\s+$",!1,!1,!1)
 n=n.b.test(m)}}if(n){n=B.c([],x.n)
-for(w=$.N6().b3(0,m),w=new B.dC(w.a,w.b,w.c),v=x.F;w.k();){u=w.d
+for(w=$.N5().b3(0,m),w=new B.dC(w.a,w.b,w.c),v=x.F;w.k();){u=w.d
 t=(u==null?v.a(u):u).b[0]
 t.toString
 s=A.rq(t)
@@ -18286,7 +18286,7 @@ n=!n.b.test(l)}else n=!1}else n=!1}else n=!1
 else n=w}else n=w}else n=w}else n=w
 if(n){n=d.h(0,0)
 n.toString
-return n}n=$.N6().b3(0,m)
+return n}n=$.N5().b3(0,m)
 n=B.aD(new B.n(n,new A.cX2(),B.G(n).i("n<w.E>")))
 p=n==null?o:n.b[0]
 if(p==null)r=o
@@ -18303,7 +18303,7 @@ return B.e(d.h(0,1))+","+B.e(d.h(0,2))+" \u20ac"},
 $S:0}
 A.cX2.prototype={
 $1(d){return!A.d3q(d.b[0].toLowerCase())},
-$S:60}
+$S:59}
 A.cXx.prototype={
 $1(d){var w,v
 if(d.b[0].length<=2){w=$.d97()
@@ -18313,15 +18313,15 @@ if(w){w=$.az_()
 v=C.c.a8(this.a.a,d.gbl())
 w=!w.b.test(v)}else w=!1
 return w},
-$S:60}
+$S:59}
 A.cX6.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return!A.d3q(w)},
-$S:60}
+$S:59}
 A.cX7.prototype={
 $1(d){return!A.d3q(d.b[0].toLowerCase())},
-$S:60}
+$S:59}
 A.cX8.prototype={
 $1(d){var w,v,u,t,s=this.b.b.index,r=!1
 if(d.gbl()<=s){w=B.b("^20[23]\\d$",!0,!1,!1)
@@ -18348,12 +18348,12 @@ if(t!=null){r=$.dVh()
 s=!r.b.test(t+"|"+s)&&A.rq(t)!=null}else s=r}else s=!0}else s=!0
 else s=r}else s=r}else s=r}else s=r
 return s},
-$S:60}
+$S:59}
 A.cX9.prototype={
 $1(d){return d.b.index>=this.a.gbl()},
-$S:60}
+$S:59}
 A.cXy.prototype={
-$1(d){var w,v,u,t,s=B.c([],x.s),r=$.N6(),q=B.b("\\bKategorie(?:\\s+(?:namens\\s+)?[A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf]+)?",!0,!1,!1)
+$1(d){var w,v,u,t,s=B.c([],x.s),r=$.N5(),q=B.b("\\bKategorie(?:\\s+(?:namens\\s+)?[A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf]+)?",!0,!1,!1)
 r=r.b3(0,B.C(d,q," "))
 r=new B.dC(r.a,r.b,r.c)
 q=x.F
@@ -18361,18 +18361,18 @@ w=this.a
 while(r.k()){v=r.d
 u=(v==null?q.a(v):v).b
 t=u[0].toLowerCase()
-if(!($.dx().j(0,t)||t.length<2||D.a2B.j(0,t))||D.eJh.j(0,u[0])){if(w&&!D.eJV.j(0,u[0])){u=u[0]
+if(!($.dx().j(0,t)||t.length<2||D.a2B.j(0,t))||D.eJi.j(0,u[0])){if(w&&!D.eJW.j(0,u[0])){u=u[0]
 t=u[0]
 u=u
 u.toString
 u=t.toUpperCase()+C.c.a8(u,1)}else{u=u[0]
 u.toString}s.push(u)}}return s},
-$S:206}
+$S:242}
 A.cXa.prototype={
 $1(d){var w=B.b("^[A-Z\xc4\xd6\xdc]",!0,!1,!1),v=d.b[0]
 v.toString
 return w.b.test(v)},
-$S:60}
+$S:59}
 A.cXb.prototype={
 $1(d){return d!=="f\xfcr"},
 $S:3}
@@ -18389,7 +18389,7 @@ A.cXf.prototype={
 $1(d){return D.mM.ac(d.toLowerCase())},
 $S:3}
 A.cXh.prototype={
-$1(d){return d!==d.toLowerCase()&&!D.eKa.j(0,d)},
+$1(d){return d!==d.toLowerCase()&&!D.eKb.j(0,d)},
 $S:3}
 A.cXi.prototype={
 $1(d){return d!==d.toLowerCase()},
@@ -18402,7 +18402,7 @@ A.cXk.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return this.a.j(0,B.b_(w,null))},
-$S:60}
+$S:59}
 A.cXl.prototype={
 $1(d){var w=A.rq(d)
 return(w==null?A.Ad(d):w)!=null},
@@ -18426,7 +18426,7 @@ if(v.index!==this.a.b.index)if(w>100){v=this.b
 v=v<w*3&&v>w/3}else v=u
 else v=u
 return v},
-$S:60}
+$S:59}
 A.cXq.prototype={
 $1(d){return d.toLowerCase()==="handy"},
 $S:3}
@@ -18471,7 +18471,7 @@ $1(d){var w
 if(C.b.B(this.a,new A.aFa(d)))w=null
 else{w=d.b
 if(w==null)w=d.y}return w},
-$S:445}
+$S:444}
 A.aFa.prototype={
 $1(d){return d.r&&d.a===this.a.b},
 $S:6}
@@ -18479,7 +18479,7 @@ A.aF8.prototype={
 $2(d,e){return d==null||e==null||d.length===0||e.length===0||d===e},
 $S:1217}
 A.aF4.prototype={
-$1(d){return $.N8().h(0,d)!=="EUR"},
+$1(d){return $.N7().h(0,d)!=="EUR"},
 $S:3}
 A.aFj.prototype={
 $1(d){var w=d.h(0,2)
@@ -18511,7 +18511,7 @@ if(!A.Fp(q)){q=d.h(0,0)
 q.toString
 return q}q=d.h(0,2)
 q.toString
-w=$.N8()
+w=$.N7()
 v=B.b("\\s+",!0,!1,!1)
 q=w.h(0,B.C(q.toLowerCase(),v," "))
 q.toString
@@ -18545,7 +18545,7 @@ $1(d){return Math.abs(d.a)===this.a},
 $S:2}
 A.aF3.prototype={
 $1(d){return d.a===this.a},
-$S:105}
+$S:115}
 A.cG3.prototype={
 $1(d){return B.e(d.b[1])+", "},
 $S:0}
@@ -18560,7 +18560,7 @@ v=v==null?null:v.$1(d)
 if(v==null)v=!1}}return v},
 $S:3}
 A.cJC.prototype={
-$1(d){return D.eL2.j(0,d.toLowerCase())},
+$1(d){return D.eL3.j(0,d.toLowerCase())},
 $S:3}
 A.cMP.prototype={
 $1(d){return d.length>1&&d!=="und"&&d!=="mein"&&d!=="meine"},
@@ -18672,7 +18672,7 @@ A.cpz.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return B.aq(w,null)},
-$S:94}
+$S:95}
 A.cN7.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" und davon "+B.e(w[2])+" zur\xfcckgeschickt"},
@@ -18697,7 +18697,7 @@ return w}return B.e(v[1])+" zur\xfcckbekommen "+B.e(v[2])},
 $S:0}
 A.cNc.prototype={
 $2(d,e){return e.length-d.length},
-$S:63}
+$S:62}
 A.cLg.prototype={
 $1(d){return B.e(d.b[1])+" und "},
 $S:0}
@@ -18833,10 +18833,10 @@ return w},
 $S:0}
 A.cNI.prototype={
 $1(d){return d.b.test(this.a)},
-$S:88}
+$S:83}
 A.cW_.prototype={
 $1(d){return d.b.test(this.a)},
-$S:88}
+$S:83}
 A.cXN.prototype={
 $1(d){var w=$.az0(),v=d.h(0,0)
 v.toString
@@ -18871,7 +18871,7 @@ return B.e(w)+v},
 $S:0}
 A.cXU.prototype={
 $1(d){var w
-if(D.eIN.j(0,d.h(0,1).toLowerCase())){w=d.h(0,0)
+if(D.eIO.j(0,d.h(0,1).toLowerCase())){w=d.h(0,0)
 w.toString}else w=""
 return w},
 $S:0}
@@ -19056,13 +19056,13 @@ A.bq5.prototype={
 $1(d){return A.i0(d,this.a)},
 $S:2}
 A.bse.prototype={
-$1(d){var w=$.VL.h(0,d)
+$1(d){var w=$.VK.h(0,d)
 if(w==null){w=d.length>2&&this.a.d_(d)!=null
-$.VL.n(0,d,w)}return w},
+$.VK.n(0,d,w)}return w},
 $S:3}
 A.bs4.prototype={
 $1(d){return d>0.5},
-$S:104}
+$S:101}
 A.bsc.prototype={
 $0(){var w,v,u=this,t=u.a,s=t.a,r=!1
 if(s>0)if(u.b[s-1]>u.c){w=$.dDo()
@@ -19099,7 +19099,7 @@ $S:2}
 A.bsf.prototype={
 $1(d){var w=this.a
 return J.aE(d)===J.aE(w)&&B.bj(d,0,x.a).aM(0,new A.bsg(w))},
-$S:237}
+$S:218}
 A.bsg.prototype={
 $1(d){var w=d.b,v=this.a,u=d.a,t=J.am(v)
 return A.i0(w,t.h(v,u))&&w.b==t.h(v,u).b},
@@ -19107,7 +19107,7 @@ $S:28}
 A.bsj.prototype={
 $1(d){var w=J.am(d)
 return w.gt(d)>1&&w.gG(d).c===w.h(d,w.gt(d)-2).c&&w.gG(d).b==w.h(d,w.gt(d)-2).b},
-$S:237}
+$S:218}
 A.bs8.prototype={
 $1(d){return d.e},
 $S:2}
@@ -19136,13 +19136,13 @@ A.bt7.prototype={
 $1(d){var w,v=B.c([],x.R)
 for(w=J.a0(d);w.k();)v.push(w.gu().aT())
 return v},
-$S:129}
+$S:124}
 A.bt6.prototype={
 $1(d){var w,v=!1
 if(this.a)if(d.length>2)if(d===d.toLowerCase()){w=$.d7N()
-if(!w.b.test(d)){v=$.VL.h(0,d)
+if(!w.b.test(d)){v=$.VK.h(0,d)
 if(v==null){v=this.b.d_(d)!=null
-$.VL.n(0,d,v)}v=!v}}return v},
+$.VK.n(0,d,v)}v=!v}}return v},
 $S:3}
 A.bso.prototype={
 $1(d){var w=$.cYL()
@@ -19151,9 +19151,9 @@ $S:1227}
 A.bsn.prototype={
 $1(d){var w,v=!1
 if(this.a)if(d.length>2)if(d===d.toLowerCase()){w=$.d7N()
-if(!w.b.test(d)){v=$.VL.h(0,d)
+if(!w.b.test(d)){v=$.VK.h(0,d)
 if(v==null){v=this.b.d_(d)!=null
-$.VL.n(0,d,v)}v=!v}}return v},
+$.VK.n(0,d,v)}v=!v}}return v},
 $S:3}
 A.bsp.prototype={
 $1(d){var w=d.a,v=this.a
@@ -19417,7 +19417,7 @@ w=d.a===v.gW(w).a&&d.c===v.gW(w).c}else w=!1
 return w},
 $S:2}
 A.bvx.prototype={
-$1(d){var w=d.b,v=D.dLX.h(0,w[1].toLowerCase())
+$1(d){var w=d.b,v=D.dLY.h(0,w[1].toLowerCase())
 return B.e(v==null?w[1]:v)+" Euro "+B.e(w[2])},
 $S:0}
 A.bvy.prototype={
@@ -19672,7 +19672,7 @@ A.buT.prototype={
 $1(d){var w=B.c((""+C.h.a3(d*100)).split(""),x.s)
 C.b.h2(w)
 return C.b.he(w)},
-$S:128}
+$S:123}
 A.bss.prototype={
 $1(d){return d.e&&this.b.cA(d,this.a.a.toLowerCase())},
 $S:2}
@@ -19962,7 +19962,7 @@ A.but.prototype={
 $1(d){var w=this.a.b
 w=B.a3(new B.n(w,new A.buu(d),B.z(w).i("n<1>")))
 return w==null?null:w.a},
-$S:81}
+$S:82}
 A.buu.prototype={
 $1(d){return C.c.aa(d.b.toLowerCase(),this.a.toLowerCase())},
 $S:12}
@@ -20274,7 +20274,7 @@ A.bs0.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.bs1.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -20288,7 +20288,7 @@ A.bqe.prototype={
 $1(d){var w,v=B.c([],x.R)
 for(w=J.a0(d);w.k();)v.push(w.gu().aT())
 return v},
-$S:129}
+$S:124}
 A.bq9.prototype={
 $1(d){return d.e&&this.b.cA(d,this.a.a.b[1].toLowerCase())},
 $S:2}
@@ -20311,7 +20311,7 @@ A.bqf.prototype={
 $1(d){var w=J.bM(d,new A.bqg())
 w=B.x(w,w.$ti.i("w.E"))
 return w},
-$S:129}
+$S:124}
 A.bqg.prototype={
 $1(d){return d.e},
 $S:2}
@@ -20459,12 +20459,12 @@ A.bvd.prototype={
 $1(d){var w,v=B.c([],x.R)
 for(w=J.a0(d);w.k();)v.push(w.gu().aT())
 return v},
-$S:129}
+$S:124}
 A.bve.prototype={
 $1(d){var w,v,u=B.c([],x.t)
 for(w=J.a0(d);w.k();){v=w.gu()
 if(v.e)u.push(v.a)}return C.b.a9(u," ")},
-$S:455}
+$S:454}
 A.bqM.prototype={
 $1(d){var w=B.b("^\\d",!0,!1,!1)
 return w.b.test(d)},
@@ -20559,7 +20559,7 @@ d.id=new B.d(w,r)
 if(!t.ac(d)&&!e){q=d.as
 d.as=null
 s=x.R
-o.b.afa(new B.I(B.c([d],s),B.c([d],s),B.H(x.a)),o.a.a)
+o.b.afb(new B.I(B.c([d],s),B.c([d],s),B.H(x.a)),o.a.a)
 s=d.b
 if(s==null)if(d.as==null)d.as=q
 d.id=new B.d(w,s)}s=!1
@@ -20702,7 +20702,7 @@ $S:0}
 A.aUV.prototype={
 $1(d){var w=d.b[1].toLowerCase()
 return $.ko().j(0,w)&&!$.hT().ac(w)},
-$S:60}
+$S:59}
 A.aUW.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" hat mir "+B.e(w[2])+" geliehen"},
@@ -20778,7 +20778,7 @@ $S:2}
 A.aV6.prototype={
 $2(d,e){var w=this.a
 return C.e.bh(Math.abs(Math.abs(d.a)-w),Math.abs(Math.abs(e.a)-w))},
-$S:147}
+$S:159}
 A.aV7.prototype={
 $1(d){var w=!1
 if(d.e)if(Math.abs(d.a)===this.a)w=d===J.hU(this.b)||d.db!=null||d.dy
@@ -20821,7 +20821,7 @@ $S:2}
 A.b_r.prototype={
 $1(d){var w=this.b,v=B.aD(J.bM(w,new A.b_s(this.a,d)))
 return v==null?A.d0p(w,this.c,d):v},
-$S:138}
+$S:147}
 A.b_s.prototype={
 $1(d){return this.a.cA(d,this.b)},
 $S:2}
@@ -20838,7 +20838,7 @@ A.b_k.prototype={
 $1(d){return this.a.$1(d)!=null},
 $S:3}
 A.b_l.prototype={
-$1(d){var w=$.MX()
+$1(d){var w=$.MW()
 return!w.b.test(d)},
 $S:3}
 A.b_m.prototype={
@@ -20895,7 +20895,7 @@ else o=l
 if(o){o=J.bM(j.a,new A.b4s())
 h=B.x(o,o.$ti.i("w.E"))
 o=!1
-if(!A.dmG(m))if(h.length!==0){if(C.b.aM(h,C.b.gb6(k))){l=$.MV()
+if(!A.dmG(m))if(h.length!==0){if(C.b.aM(h,C.b.gb6(k))){l=$.MU()
 if(!l.b.test(m)){o=$.d6j()
 o=!o.b.test(m)}}}else o=!0
 if(o)return null}p=j.a
@@ -20903,7 +20903,7 @@ C.b.C(a0,j.b)
 a2.C(0,j.c)}d=B.c([],d)
 for(w=a0.length,v=J.am(p),g=0;g<a0.length;a0.length===w||(0,B.o)(a0),++g){f=a0[g]
 if(v.j(p,f))d.push(f)}return new B.I(p,d,a2.dn(B.ei(a0,a1)))},
-$S:247}
+$S:223}
 A.b4r.prototype={
 $1(d){return d.dy},
 $S:2}
@@ -20918,7 +20918,7 @@ $1(d){return d.b!=null&&this.a.k0(this.b).a==d.b},
 $S:2}
 A.aW0.prototype={
 $1(d){var w
-if(d.length>1){w=$.MX()
+if(d.length>1){w=$.MW()
 w=!w.b.test(d)&&J.dj(this.b,new A.aVZ(this.a,d))}else w=!1
 return w},
 $S:3}
@@ -20947,7 +20947,7 @@ $1(d){return d.e},
 $S:2}
 A.aZ1.prototype={
 $0(){return J.hU(this.a)},
-$S:459}
+$S:458}
 A.aZ2.prototype={
 $1(d){var w=!1
 if(d.e)if(d!==this.b)w=!(d.x!=null&&d.w!=null)&&this.a.cA(d,this.c)
@@ -20963,7 +20963,7 @@ w=C.c.F(u,"$1",w==null?"":w)}else w=u
 return w},
 $S:0}
 A.aWT.prototype={
-$1(d){var w,v,u=d.b,t=D.dIO.h(0,u[2].toLowerCase())
+$1(d){var w,v,u=d.b,t=D.dIP.h(0,u[2].toLowerCase())
 if(t==null){w=u[2]
 w.toString
 t=B.aq(w,null)}w=u[1].toLowerCase()
@@ -21015,7 +21015,7 @@ u=B.br(u,x.a)
 o=r.c
 u.C(0,new B.n(o,new A.aYH(n),B.G(o).i("n<1>")))
 return new B.I(p,m,u)},
-$S:247}
+$S:223}
 A.aYH.prototype={
 $1(d){return!J.nT(this.a.b,d)},
 $S:2}
@@ -21101,14 +21101,14 @@ return null}for(w=t.e,v=J.a0(w);v.k();){u=v.gu()
 u.db=null
 u.dx=d}s.db=t.d
 return new B.I(w,C.j,B.aL([s],x.a))},
-$S:460}
+$S:459}
 A.aS9.prototype={
 $1(d){var w=B.b("bar|geldbeutel|portemonnaie|kasse",!1,!1,!1),v=this.a.b
 v=B.a3(new B.n(v,new A.aSa(d),B.z(v).i("n<1>")))
 v=v==null?null:v.b
 if(v==null)v=""
 return w.b.test(v)},
-$S:86}
+$S:85}
 A.aSa.prototype={
 $1(d){return d.a===this.a},
 $S:12}
@@ -21155,7 +21155,7 @@ $1(d){return d.e},
 $S:2}
 A.b4x.prototype={
 $1(d){var w,v,u=this,t=!1
-if(d.length>1){w=$.MX()
+if(d.length>1){w=$.MW()
 if(!w.b.test(d)){w=$.ayo()
 if(!w.b.test(d)){w=u.a
 if(!J.dj(u.b,new A.b4t(w,d))){v=u.c
@@ -21170,7 +21170,7 @@ $1(d){return d.b!=this.a.b},
 $S:2}
 A.b4y.prototype={
 $1(d){var w=!0
-if(d.length!==0)if(d!=="euro"){w=$.MX()
+if(d.length!==0)if(d!=="euro"){w=$.MW()
 if(!w.b.test(d)){w=$.ayo()
 w=w.b.test(d)}else w=!0
 if(w){w=B.b("^(?:und|noch|dann|dazu)$",!0,!1,!1)
@@ -21196,7 +21196,7 @@ A.b10.prototype={
 $1(d){return this.a.cj(d).toLowerCase()===this.b.toLowerCase()},
 $S:2}
 A.b0W.prototype={
-$1(d){var w,v,u,t=d.b,s=D.dKN.h(0,t[1].toLowerCase())
+$1(d){var w,v,u,t=d.b,s=D.dKO.h(0,t[1].toLowerCase())
 if(s==null){s=t[1]
 s.toString
 s=B.b_(s,null)
@@ -21226,7 +21226,7 @@ v=this.b.$2(w,v)}return v},
 $S:0}
 A.b0U.prototype={
 $2(d,e){return C.e.bh(Math.abs(d.a),Math.abs(e.a))},
-$S:147}
+$S:159}
 A.b0Y.prototype={
 $1(d){var w=this.b,v=d.b
 if(new B.n(w,new A.b0T(this.a,d),B.z(w).i("n<1>")).gt(0)===1){w=v[1]
@@ -21262,7 +21262,7 @@ $1(d){return d.e&&d.a!==0},
 $S:2}
 A.aWZ.prototype={
 $1(d){return B.b("^\\W*(?:(?:nee|nein|ne|ach|moment|quatsch|sorry|und|also|oh|warte)\\s+)*(?:"+d+")\\W*$",!1,!1,!1).q(this.a)},
-$S:254}
+$S:236}
 A.aX_.prototype={
 $2(d,e){var w,v=this.a,u=v.cj(d),t=!1
 if(u.length!==0)if(!(d.x!=null&&d.w!=null)){w=this.b
@@ -21276,7 +21276,7 @@ $S:2}
 A.aX1.prototype={
 $1(d){var w=this.a,v=B.z(w).i("n<1>"),u=B.x(new B.n(w,new A.aX2(d),v),v.i("w.E"))
 return u.length===1?C.b.gW(u):null},
-$S:256}
+$S:212}
 A.aX2.prototype={
 $1(d){return C.e.a4(Math.abs(d.a),100)===this.a},
 $S:2}
@@ -21284,7 +21284,7 @@ A.aWW.prototype={
 $1(d){return C.e.S(Math.abs(d.a),100)===this.a},
 $S:2}
 A.aWY.prototype={
-$1(d){var w=D.dI6.h(0,d.toLowerCase())
+$1(d){var w=D.dI7.h(0,d.toLowerCase())
 return w==null?d:w},
 $S:21}
 A.aWX.prototype={
@@ -21313,7 +21313,7 @@ return w},
 $S:2}
 A.aVw.prototype={
 $1(d){return B.aq(B.C(d,",",""),null)},
-$S:69}
+$S:71}
 A.aVx.prototype={
 $1(d){var w,v
 if(d.x!=null&&d.w!=null){w=d.a
@@ -21325,7 +21325,7 @@ return w},
 $S:2}
 A.aVy.prototype={
 $1(d){return Math.abs(d.a)===this.a},
-$S:62}
+$S:63}
 A.aVz.prototype={
 $1(d){return B.e(d.h(0,1))+", "},
 $S:0}
@@ -21334,7 +21334,7 @@ $1(d){return"Taschengeld f\xfcr "+B.e(d.b[1])},
 $S:0}
 A.aVG.prototype={
 $1(d){return B.aD(J.bM(this.b,new A.aVH(this.a,d)))},
-$S:138}
+$S:147}
 A.aVH.prototype={
 $1(d){return d.e&&this.a.cj(d).toLowerCase()===this.b.toLowerCase()},
 $S:2}
@@ -21349,7 +21349,7 @@ $1(d){return d.e},
 $S:2}
 A.aVE.prototype={
 $1(d){return C.b.iW(this.a.b,new A.aVF(d)).b},
-$S:224}
+$S:261}
 A.aVF.prototype={
 $1(d){return d.a===this.a},
 $S:12}
@@ -21387,7 +21387,7 @@ v=this.a.aV(u,d,this.c)
 if(J.ds(v.b)){w=v.c
 u=w.gaC(w)||J.aE(v.a)!==u.length}else u=!1
 return u?v:null},
-$S:460}
+$S:459}
 A.b0v.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" hat "+B.e(w[2])+" bezahlt"},
@@ -21460,7 +21460,7 @@ $1(d){return d.a!==0},
 $S:2}
 A.b5v.prototype={
 $1(d){return D.X7.h(0,d)},
-$S:261}
+$S:260}
 A.b5w.prototype={
 $1(d){return d.e&&this.b.j(0,this.a.cj(d).toLowerCase())},
 $S:2}
@@ -21469,7 +21469,7 @@ $1(d){return d.e&&d.a!==0},
 $S:2}
 A.b5y.prototype={
 $1(d){return d.gbl()<=this.a.c},
-$S:60}
+$S:59}
 A.b5p.prototype={
 $1(d){var w,v
 if(this.a.j(0,d.b)){w=$.a3p()
@@ -21523,7 +21523,7 @@ w=C.b.j(v.c,w.c)||C.b.B(v.b,new A.aYa(w))}else w=!1
 return w},
 $S:3}
 A.aYa.prototype={
-$1(d){return A.b_C(A.R7(this.a),d)},
+$1(d){return A.b_C(A.R6(this.a),d)},
 $S:3}
 A.aVn.prototype={
 $1(d){return d.r},
@@ -21534,7 +21534,7 @@ return B.e(w==null?d.h(0,1):w)},
 $S:0}
 A.aVu.prototype={
 $1(d){return d!=null&&C.b.B(this.a.a,new A.aVv(d))},
-$S:86}
+$S:85}
 A.aVv.prototype={
 $1(d){return d.b.toLowerCase()===this.a.toLowerCase()},
 $S:6}
@@ -21554,7 +21554,7 @@ A.aVt.prototype={
 $1(d){return!d.r&&d.b.toLowerCase()===this.a.a.b[1].toLowerCase()},
 $S:6}
 A.b5c.prototype={
-$1(d){return d.b!=null&&d.a<0&&D.eLQ.j(0,d.c)},
+$1(d){return d.b!=null&&d.a<0&&D.eLR.j(0,d.c)},
 $S:2}
 A.aWk.prototype={
 $1(d){return d[0].toUpperCase()+C.c.a8(d,1)},
@@ -21673,7 +21673,7 @@ u.bt(d)
 w=x.a
 v=B.x(this.b,w)
 return new B.I(v,C.j,B.aL([u],w))},
-$S:465}
+$S:464}
 A.b1G.prototype={
 $1(d){var w,v,u=this,t=d.a
 if(t>0)return u.b.$1(u.c-t)
@@ -21687,7 +21687,7 @@ w=x.a
 v=B.x(u.e,w)
 v.push(d)
 return new B.I(v,B.c([d],x.R),B.aL([t],w))},
-$S:466}
+$S:465}
 A.b1A.prototype={
 $1(d){return!d.r&&C.b.j(this.a,d.b.toLowerCase())},
 $S:6}
@@ -21699,7 +21699,7 @@ return w},
 $S:1256}
 A.b1E.prototype={
 $1(d){return B.a3(J.bM(this.a,new A.b1F(d)))},
-$S:256}
+$S:212}
 A.b1F.prototype={
 $1(d){return Math.abs(d.a)===this.a},
 $S:2}
@@ -21774,7 +21774,7 @@ A.b5D.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.b0O.prototype={
 $1(d){var w
 if(d.e)w=!(d.x!=null&&d.w!=null)&&!d.at&&d.a<0
@@ -21825,7 +21825,7 @@ $1(d){var w,v=d.b[0]
 v.toString
 w=B.b("[.,\\s]",!0,!1,!1)
 return B.C(v,w,"")},
-$S:87}
+$S:88}
 A.aZl.prototype={
 $1(d){var w=""+this.a
 return d===w||d+"00"===w},
@@ -21846,7 +21846,7 @@ for(w=this.b,v=w.length,u=this.a,t=this.c,s=0;s<w.length;w.length===v||(0,B.o)(w
 q=!0
 if(!J.dk(r.b)){p=r.c
 if(p.gt(p)<=1)q=p.gaC(p)&&!p.j(0,o)}if(q)return!1}return!0},
-$S:237}
+$S:218}
 A.aZq.prototype={
 $1(d){return d.e},
 $S:2}
@@ -21894,7 +21894,7 @@ A.aVm.prototype={
 $1(d){return d.at||d.b==null},
 $S:2}
 A.b_N.prototype={
-$1(d){return D.eK7.j(0,d)},
+$1(d){return D.eK8.j(0,d)},
 $S:3}
 A.b0c.prototype={
 $1(d){var w=B.C(d.toLowerCase(),"\xe4","a")
@@ -21905,7 +21905,7 @@ A.b09.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return this.a.$1(w)},
-$S:87}
+$S:88}
 A.b0a.prototype={
 $1(d){var w,v=this.a
 if(d!==v){w=!1
@@ -21918,13 +21918,13 @@ A.b08.prototype={
 $1(d){var w,v,u=B.c([],x.s)
 for(w=J.a0(d);w.k();){v=w.gu()
 u.push(""+v.a+" "+B.e(v.b)+" "+v.c+" "+B.e(v.x))}return C.b.a9(u,";")},
-$S:455}
+$S:454}
 A.b0b.prototype={
 $1(d){var w
 if(d.b==null)w=!(d.x!=null&&d.w!=null)
 else w=!1
 if(!w)if(C.b.B(this.a,new A.b07(d))){w=d.c
-w=w.length===0||D.eID.j(0,w.toLowerCase())}else w=!1
+w=w.length===0||D.eIE.j(0,w.toLowerCase())}else w=!1
 else w=!0
 return w},
 $S:2}
@@ -21938,7 +21938,7 @@ A.b5o.prototype={
 $0(){var w,v=B.c([],x.R)
 for(w=J.a0(this.a);w.k();)v.push(w.gu().aT())
 return v},
-$S:240}
+$S:239}
 A.b5n.prototype={
 $1(d){return d.at},
 $S:2}
@@ -21972,7 +21972,7 @@ else{w=this.a.a
 w=B.a3(new B.n(w,new A.aWN(v),B.z(w).i("n<1>")))
 w=w==null?null:w.b
 w=A.elY(w==null?"":w)}return w},
-$S:262}
+$S:256}
 A.aWN.prototype={
 $1(d){return d.a===this.a},
 $S:6}
@@ -21981,7 +21981,7 @@ $1(d){var w,v,u,t,s,r,q
 for(w=this.b,v=w.length,u=this.a,t=null,s=0;s<w.length;w.length===v||(0,B.o)(w),++s){r=w[s]
 if(C.b.j(C.c.bY(u.cj(r).toLowerCase(),B.b("[\\s-]+",!0,!1,!1)),d)){q=t==null?0:t
 t=Math.max(q,Math.abs(r.a)/100)}}return t},
-$S:262}
+$S:256}
 A.b00.prototype={
 $1(d){var w
 if(d.e){w=this.a
@@ -21993,7 +21993,7 @@ $1(d){return!this.a.j(0,d)},
 $S:2}
 A.b01.prototype={
 $1(d){var w,v,u=this,t=!1
-if(!C.b.j(A.ej(u.c),d))if(!D.eLh.j(0,d)){w=B.b("(?:mit|samt|inklusive|f\xfcr|und)\\s+(?:[a-z\xe4\xf6\xfc\xdf]+\\s+){0,2}"+d,!1,!1,!1)
+if(!C.b.j(A.ej(u.c),d))if(!D.eLi.j(0,d)){w=B.b("(?:mit|samt|inklusive|f\xfcr|und)\\s+(?:[a-z\xe4\xf6\xfc\xdf]+\\s+){0,2}"+d,!1,!1,!1)
 v=u.a.a
 if(!w.b.test(v))if($.rx().ac(d)||C.b.B($.jc(),new A.b0_(d))){t=u.b
 t=t.d_(d)!=u.d.b&&t.d_(d)!=u.e.b}}return t},
@@ -22059,7 +22059,7 @@ return w},
 $S:0}
 A.aTJ.prototype={
 $1(d){var w,v
-if(D.eKs.j(0,d.h(0,1))){w=B.b("(?:,|\\sund|\\s(?:nur|f\xfcr|in|auf))$",!0,!1,!1)
+if(D.eKt.j(0,d.h(0,1))){w=B.b("(?:,|\\sund|\\s(?:nur|f\xfcr|in|auf))$",!0,!1,!1)
 v=C.c.oX(C.c.R(this.a.a,0,d.gbl()))
 w=w.b.test(v)}else w=!1
 if(w){w=d.h(0,0)
@@ -22138,7 +22138,7 @@ A.aT4.prototype={
 $1(d){return"l\xf6sch "+B.e(d.b[1])},
 $S:0}
 A.aT5.prototype={
-$1(d){var w=D.dIR.h(0,d.b[1])
+$1(d){var w=D.dIS.h(0,d.b[1])
 w.toString
 return w},
 $S:0}
@@ -22201,7 +22201,7 @@ if(w==null){t=u[4]
 t.toString
 w=t}t=this.a
 v=!0
-if(A.dP(w.toLowerCase(),t)!=null)if(A.dP(u[5].toLowerCase(),t)==null){t=$.MW()
+if(A.dP(w.toLowerCase(),t)!=null)if(A.dP(u[5].toLowerCase(),t)==null){t=$.MV()
 v=u[5].toLowerCase()
 t=t.b.test(v)||$.dx().j(0,u[5].toLowerCase())}else t=v
 else t=v
@@ -22260,7 +22260,7 @@ return w},
 $S:0}
 A.aTo.prototype={
 $1(d){var w,v=d.b,u=this.b,t=A.dP(v[1].toLowerCase(),u),s=v[2].toLowerCase(),r=!0
-if(t!=null)if(!(t.x!=null&&t.w!=null)){w=$.MW()
+if(t!=null)if(!(t.x!=null&&t.w!=null)){w=$.MV()
 if(!w.b.test(s))if(A.dP(s,u)==null)if(!D.rn.j(0,s)){u=this.a
 u=u.aF_(s)!=t.b||C.b.B(u.a,new A.aSw(s))}else u=r
 else u=r
@@ -22376,7 +22376,7 @@ $1(d){return d.a<0},
 $S:2}
 A.aSD.prototype={
 $2(d,e){return C.e.bh(d.a,e.a)},
-$S:147}
+$S:159}
 A.aTB.prototype={
 $1(d){return"das waren "+B.e(d.b[1])+" \u20ac"},
 $S:0}
@@ -22419,7 +22419,7 @@ $1(d){return d.b.toLowerCase()===this.a.b[2].toLowerCase()},
 $S:6}
 A.aTG.prototype={
 $1(d){var w=d.b,v=w[2]
-if(D.eM_.j(0,v==null?null:v.toLowerCase()))w=B.e(w[3])+" \u20ac weniger"
+if(D.eM0.j(0,v==null?null:v.toLowerCase()))w=B.e(w[3])+" \u20ac weniger"
 else{v=w[1]
 w=B.e(v==null?w[3]:v)+" \u20ac mehr"}return w},
 $S:0}
@@ -22605,7 +22605,7 @@ $1(d){return d.e&&d.y!=null},
 $S:2}
 A.aSy.prototype={
 $0(){return J.daz(this.a,new A.aSr())},
-$S:459}
+$S:458}
 A.aSr.prototype={
 $1(d){return d.e},
 $S:2}
@@ -22744,7 +22744,7 @@ v=m.aV(h,g,f===$?m.as=new B.Z(Date.now(),0,!1):f)
 if(!J.dk(v.b)){h=v.c
 h=h.gt(h)!==1||v.c.gW(0)!==a5}else h=!0
 if(h)return a0
-J.Na(a3,v.c)
+J.N9(a3,v.c)
 a4=v.a
 continue}u=k.$1(w)
 h=w
@@ -22772,7 +22772,7 @@ if(h)return a0}else{h=p.c
 if(h.ga2(h)){h=$.dtU()
 g=w
 h=h.b.test(g)&&u.a===1&&J.aE(p.b)===1&&m.cj(J.uF(p.b)).toLowerCase()===j.h(0,J.uF(u))}else h=!1
-if(h){J.Na(a1,p.b)
+if(h){J.N9(a1,p.b)
 a4=p.a
 continue}h=p.c
 g=!1
@@ -22788,10 +22788,10 @@ g=J.rC(p.b,a5.a,new A.aXt(),l)
 g=h==null?g!=null:h!==g
 h=g}else h=!0
 else h=!1
-if(h)return a0}J.Na(a1,p.b)
-J.Na(a3,p.c)
+if(h)return a0}J.N9(a1,p.b)
+J.N9(a3,p.c)
 a4=p.a}return new B.I(a4,a1,a3)},
-$S:247}
+$S:223}
 A.aXs.prototype={
 $1(d){var w=d.b
 if(A.dP(w[1].toLowerCase(),this.a)==null){w=w[0]
@@ -22837,7 +22837,7 @@ A:{if(u.length===1){w=u[0].b
 v=w
 break A}v=null
 break A}return v},
-$S:81}
+$S:82}
 A.aWo.prototype={
 $1(d){var w,v,u,t=this.b.h(0,d)
 if(t!=null)return t
@@ -22846,7 +22846,7 @@ if(w==="kategorie"||w==="ohne")return null
 v=this.a
 u=v.hw(w)
 return C.b.B(v.a,new A.aWp(u))?u:null},
-$S:264}
+$S:248}
 A.aWp.prototype={
 $1(d){return d.a===this.a&&!d.r},
 $S:6}
@@ -22865,8 +22865,8 @@ A.aWs.prototype={
 $1(d){return C.b.j(A.ej(d.r),this.a)},
 $S:2}
 A.aWt.prototype={
-$2(d,e){return this.a.agE(this.b,d,e)},
-$S:232}
+$2(d,e){return this.a.agF(this.b,d,e)},
+$S:254}
 A.b3V.prototype={
 $1(d){var w=d.a
 return w===D.hX||w===D.dl},
@@ -22879,7 +22879,7 @@ w=w.toLowerCase()}else{w=this.a.a
 w=B.a3(new B.n(w,new A.b45(d),B.z(w).i("n<1>")))
 w=w==null?null:w.b.toLowerCase()
 if(w==null)w=""}return w},
-$S:292}
+$S:253}
 A.b45.prototype={
 $1(d){return d.a===this.a.b},
 $S:6}
@@ -22905,7 +22905,7 @@ w=this.b
 v=this.a
 u=new B.n(w,new A.b48(v,d),B.z(w).i("n<1>"))
 return u.gt(0)===1&&B.bd(v,0,B.d4(d,"count",x.S),B.z(v).c).aM(0,new A.b49())?u.gW(0):null},
-$S:256}
+$S:212}
 A.b48.prototype={
 $1(d){return Math.abs(d.a)===this.a[this.b].d},
 $S:2}
@@ -22922,7 +22922,7 @@ $1(d){return Math.abs(d.a)===this.a.d},
 $S:2}
 A.b46.prototype={
 $1(d){return A.dP(d,this.a)},
-$S:138}
+$S:147}
 A.b3U.prototype={
 $0(){var w=this,v=w.a,u=v.a,t=u.a===0
 if(t&&!v.b&&!v.d&&v.c.a===0)return!0
@@ -22947,23 +22947,23 @@ if(w){if(!v.f||u||!this.b.$0())return!1
 v.f=!0}else if(u)v.f=!0
 v.c.n(0,d,e)
 return!0},
-$S:181}
+$S:188}
 A.b42.prototype={
 $1(d){var w,v
 if(d==="kategorie"||d==="ohne")return null
 w=this.a
 v=w.hw(d)
 return C.b.B(w.a,new A.b43(v))?v:null},
-$S:81}
+$S:82}
 A.b43.prototype={
 $1(d){return d.a===this.a&&!d.r},
 $S:6}
 A.b3X.prototype={
 $1(d){return d.a},
-$S:469}
+$S:468}
 A.b3Y.prototype={
 $1(d){return d.a},
-$S:469}
+$S:468}
 A.b3Z.prototype={
 $2(d,e){var w=e.c
 return d+w.gt(w)},
@@ -22972,8 +22972,8 @@ A.b4_.prototype={
 $1(d){return!this.a.j(0,d)},
 $S:2}
 A.b40.prototype={
-$2(d,e){return this.a.agE(this.b,d,e)},
-$S:232}
+$2(d,e){return this.a.agF(this.b,d,e)},
+$S:254}
 A.aZ7.prototype={
 $1(d){var w
 if(d.length>1){w=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+B.f6(d.toLowerCase())+"(?![a-z\xe4\xf6\xfc\xdf])",!0,!1,!1)
@@ -22985,7 +22985,7 @@ $1(d){var w,v,u,t,s,r,q,p,o=d.c.toLowerCase()
 for(w=A.ej(this.a),v=w.length,u=o.length,t=this.b,s=B.z(t).i("n<1>"),r=0;r<w.length;w.length===v||(0,B.o)(w),++r){q=w[r]
 p=q.length
 if(p>=4&&u>=p+3&&C.c.aa(o,q)&&new B.n(t,new A.aZ9(q),s).gt(0)===1)return q}return""},
-$S:292}
+$S:253}
 A.aZ9.prototype={
 $1(d){return C.c.aa(d.c.toLowerCase(),this.a)},
 $S:2}
@@ -23057,7 +23057,7 @@ $1(d){var w=$.ays(),v=d.b[2]
 v.toString
 v=C.c.V(v)
 return w.b.test(v)},
-$S:60}
+$S:59}
 A.aXw.prototype={
 $1(d){return C.c.V(d).length!==0},
 $S:3}
@@ -23090,7 +23090,7 @@ $1(d){return A.vF(this.a,d)},
 $S:3}
 A.b1L.prototype={
 $1(d){return C.b.gE(d.c.split(" "))},
-$S:292}
+$S:253}
 A.b1I.prototype={
 $1(d){var w=d.b,v=this.a,u=w[1].toLowerCase()==="ersten"?B.bd(v,0,B.d4(2,"count",x.S),B.z(v).c).dD(0):C.b.dL(v,v.length-2)
 v=this.b
@@ -23112,7 +23112,7 @@ $1(d){return this.a.h4(d.toLowerCase(),this.b,!0).length===1},
 $S:3}
 A.b5a.prototype={
 $2(d,e){return C.b.B(this.a,new A.b5b(e,d))},
-$S:181}
+$S:188}
 A.b5b.prototype={
 $1(d){var w=d.c,v=!1
 if(w.length>1)if(w.toLowerCase()!==this.a.toLowerCase()){w=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+B.f6(w.toLowerCase())+"(?![a-z\xe4\xf6\xfc\xdf])",!0,!1,!1)
@@ -23136,7 +23136,7 @@ $S:2}
 A.aXP.prototype={
 $1(d){var w=x.a,v=B.x(this.a,w)
 return new B.I(v,C.j,B.aL([d],w))},
-$S:466}
+$S:465}
 A.aXK.prototype={
 $1(d){var w=d.y
 return w!=null&&C.c.j(" "+this.a+" "," "+w.toLowerCase()+" ")},
@@ -23227,7 +23227,7 @@ $S:0}
 A.b5g.prototype={
 $1(d){var w=d.b,v=w[1].toLowerCase(),u=B.b("^(?:erst|zweit|dritt|letzt)en$",!0,!1,!1),t=u.b.test(v),s=w[2].toLowerCase()
 w=t?"die "+C.c.R(v,0,v.length-1):v
-u=D.dJf.h(0,s)
+u=D.dJg.h(0,s)
 if(u==null)u=s
 return w+" "+u+" Euro mehr"},
 $S:0}
@@ -23674,13 +23674,13 @@ A.b1d.prototype={
 $1(d){return d.gaS()!=="also"&&d.gaS()!=="so"},
 $S:z+0}
 A.b1e.prototype={
-$1(d){return d.a===D.S&&D.eKo.j(0,d.gaS())},
+$1(d){return d.a===D.S&&D.eKp.j(0,d.gaS())},
 $S:z+0}
 A.aZr.prototype={
 $1(d){return d.a===D.S&&!d.ghT()},
 $S:z+0}
 A.aZs.prototype={
-$1(d){return D.eLe.j(0,d.gaS())},
+$1(d){return D.eLf.j(0,d.gaS())},
 $S:z+0}
 A.aYS.prototype={
 $1(d){return d.a===D.W},
@@ -23761,7 +23761,7 @@ w=w.b.test(v)}else w=!1
 return w},
 $S:z+0}
 A.b4i.prototype={
-$1(d){return D.eJB.j(0,d.gaS())},
+$1(d){return D.eJC.j(0,d.gaS())},
 $S:z+0}
 A.b4j.prototype={
 $1(d){return d.gaS()==="passt"},
@@ -23809,7 +23809,7 @@ return!w.b.test(v)},
 $S:z+0}
 A.b5m.prototype={
 $1(d){var w=$.AB(),v=d.gaS()
-return w.b.test(v)||D.eJ_.j(0,d.gaS())},
+return w.b.test(v)||D.eJ0.j(0,d.gaS())},
 $S:z+0}
 A.b_U.prototype={
 $1(d){return d.a===D.W},
@@ -23852,7 +23852,7 @@ A.aX4.prototype={
 $1(d){return d.a===D.W&&d.e},
 $S:z+0}
 A.aX5.prototype={
-$1(d){return D.eL_.j(0,d.gaS())},
+$1(d){return D.eL0.j(0,d.gaS())},
 $S:z+0}
 A.aXe.prototype={
 $1(d){return d.ghT()||d.a===D.X},
@@ -23867,7 +23867,7 @@ A.aXh.prototype={
 $1(d){return d.a===D.X&&d.w},
 $S:z+0}
 A.aXi.prototype={
-$1(d){return D.eLP.j(0,d.gaS())},
+$1(d){return D.eLQ.j(0,d.gaS())},
 $S:z+0}
 A.aXj.prototype={
 $1(d){return d.a===D.S},
@@ -23926,7 +23926,7 @@ return d<w.length&&w[d].a===D.S?w[d].gaS():""},
 $S:40}
 A.aZZ.prototype={
 $1(d){var w,v=this.b
-if(D.eJ9.j(0,v[d].gaS())){w=d+1
+if(D.eJa.j(0,v[d].gaS())){w=d+1
 v=w<v.length&&this.a.v1(v[w].gaS())}else v=!1
 return v},
 $S:18}
@@ -23934,7 +23934,7 @@ A.aZK.prototype={
 $1(d){return d.a===D.W},
 $S:z+0}
 A.aZY.prototype={
-$0(){var w,v,u=this,t=u.a,s=t.b||D.eL8.j(0,u.c[u.b.a].gaS()),r=u.c,q=u.b
+$0(){var w,v,u=this,t=u.a,s=t.b||D.eL9.j(0,u.c[u.b.a].gaS()),r=u.c,q=u.b
 C.b.m6(r,q.a,t.a)
 w=!1
 if(s){v=q.a
@@ -23972,7 +23972,7 @@ A.aZR.prototype={
 $1(d){return A.lx(d)&&this.a.rC(d)!=null},
 $S:z+0}
 A.aZS.prototype={
-$1(d){return D.eJi.j(0,d.gaS())},
+$1(d){return D.eJj.j(0,d.gaS())},
 $S:z+0}
 A.aZT.prototype={
 $1(d){return D.le.j(0,d.gaS())},
@@ -24023,7 +24023,7 @@ d.D(0,s)}},
 $S:1266}
 A.aWw.prototype={
 $1(d){return B.aq(C.c.a8(d,1),null)},
-$S:69}
+$S:71}
 A.aWx.prototype={
 $1(d){return d.e=!1},
 $S:9}
@@ -24086,13 +24086,13 @@ C.b.C(v,A.ej(d.c))
 w=d.y
 C.b.C(v,A.ej(w==null?"":w))
 return v},
-$S:470}
+$S:469}
 A.b4G.prototype={
 $1(d){var w=this.a.a
 w=B.a3(new B.n(w,new A.b4H(d),B.z(w).i("n<1>")))
 w=w==null?null:w.b
 return A.ej(w==null?"":w)},
-$S:470}
+$S:469}
 A.b4H.prototype={
 $1(d){return d.a===this.a.b},
 $S:6}
@@ -24110,7 +24110,7 @@ $1(d){return this.a.$2(this.b.$1(d),new A.b4F())},
 $S:2}
 A.b4F.prototype={
 $2(d,e){return d===e},
-$S:181}
+$S:188}
 A.b4L.prototype={
 $1(d){return this.a.$2(this.b.$1(d),A.dmS())},
 $S:2}
@@ -24201,7 +24201,7 @@ A.aYp.prototype={
 $1(d){return d.gaS()},
 $S:z+3}
 A.b0s.prototype={
-$1(d){return D.eM0.j(0,d.gaS())},
+$1(d){return D.eM1.j(0,d.gaS())},
 $S:z+0}
 A.b0u.prototype={
 $1(d){return d.a===D.S&&!d.ghT()&&!this.a.v1(d.gaS())},
@@ -24214,7 +24214,7 @@ $1(d){return d.gaS()==="zwischen"},
 $S:z+0}
 A.aXS.prototype={
 $1(d){return d.b},
-$S:269}
+$S:283}
 A.aXT.prototype={
 $1(d){return d.a===D.b8},
 $S:z+0}
@@ -24232,10 +24232,10 @@ $1(d){return d.a===D.X},
 $S:z+0}
 A.aVX.prototype={
 $1(d){return!d.b},
-$S:269}
+$S:283}
 A.aVY.prototype={
 $1(d){return d.b},
-$S:269}
+$S:283}
 A.aXX.prototype={
 $1(d){return d.a===D.dl},
 $S:z+0}
@@ -24287,7 +24287,7 @@ $S:z+14}
 A.aY6.prototype={
 $1(d){var w,v
 if(!d.r){w=$.drl()
-v=A.R7(d)
+v=A.R6(d)
 w=w.b.test(v)}else w=!1
 return w},
 $S:6}
@@ -24304,7 +24304,7 @@ A.b_w.prototype={
 $1(d){return $.hT().ac(d)||$.ko().j(0,d)||d==="was"||d==="etwas"},
 $S:3}
 A.b_z.prototype={
-$1(d){return C.c.aa(d,"schick")||D.eKG.j(0,d)},
+$1(d){return C.c.aa(d,"schick")||D.eKH.j(0,d)},
 $S:3}
 A.b_A.prototype={
 $1(d){return C.c.bE(d,"zulage")},
@@ -24337,7 +24337,7 @@ $1(d){return d==="bekommen"||d==="gekriegt"},
 $S:3}
 A.b5V.prototype={
 $1(d){var w=$.hT(),v=w.h(0,d)
-return!D.eKv.j(0,v==null?null:J.lm(v))&&w.ac(d)},
+return!D.eKw.j(0,v==null?null:J.lm(v))&&w.ac(d)},
 $S:3}
 A.b5W.prototype={
 $1(d){return d==="mir"||d==="uns"},
@@ -24346,7 +24346,7 @@ A.b5X.prototype={
 $1(d){return C.c.aa(d,"zur\xfcckge")},
 $S:3}
 A.b5Y.prototype={
-$1(d){return D.eJH.j(0,d)},
+$1(d){return D.eJI.j(0,d)},
 $S:3}
 A.aW1.prototype={
 $1(d){var w
@@ -24408,7 +24408,7 @@ return C.c.aa(d,"=")?w===C.c.a8(d,1):C.b.j(A.ej(w),d)},
 $S:3}
 A.b_a.prototype={
 $2(d,e){return this.a.$3(d,1-e*0.05,!1)},
-$S:241}
+$S:240}
 A.b1g.prototype={
 $1(d){var w,v=D.mK.h(0,d)
 if(v==null)return!1
@@ -24416,10 +24416,10 @@ w=this.a
 return C.b.j(v.c,w.c)||C.b.B(v.b,new A.b1f(w))},
 $S:3}
 A.b1f.prototype={
-$1(d){return A.b_C(A.R7(this.a),d)},
+$1(d){return A.b_C(A.R6(this.a),d)},
 $S:3}
 A.b1h.prototype={
-$1(d){return A.b_C(A.R7(this.a),d)},
+$1(d){return A.b_C(A.R6(this.a),d)},
 $S:3}
 A.b13.prototype={
 $1(d){return d!=="ausgaben"&&d!=="kosten"},
@@ -24430,8 +24430,8 @@ return w==null?d:w},
 $S:21}
 A.b_D.prototype={
 $1(d){var w=this.a,v=!1
-if(C.c.aa(d,w)||C.c.bE(d,w))if(w.length>2||d===w){w=D.dKX.h(0,w)
-w=w==null?null:C.b.B(w,C.c.ga6q(d))
+if(C.c.aa(d,w)||C.c.bE(d,w))if(w.length>2||d===w){w=D.dKY.h(0,w)
+w=w==null?null:C.b.B(w,C.c.ga6r(d))
 w=w!==!0}else w=v
 else w=v
 return w},
@@ -24442,7 +24442,7 @@ r.aK(0,new A.b5_(q))
 for(r=$.jc(),w=r.length,v=0;v<r.length;r.length===w||(0,B.o)(r),++v)for(u=r[v].a,t=B.G(u),s=new B.ii(u,u.r,t.i("ii<1>")),s.c=u.e,t=t.c;s.k();){u=s.d
 if(u==null)u=t.a(u)
 if(!$.hT().ac(u))q.U(0,u)}return q},
-$S:472}
+$S:471}
 A.b5_.prototype={
 $2(d,e){var w,v=A.qD(d)
 if(v.length>=4&&!D.a1P.j(0,v))this.a.cJ(v,new A.b4Y(e))
@@ -24451,10 +24451,10 @@ if(w!==v&&w.length>=6)this.a.cJ(w,new A.b4Z(e))},
 $S:1274}
 A.b4Y.prototype={
 $0(){return this.a},
-$S:202}
+$S:171}
 A.b4Z.prototype={
 $0(){return this.a},
-$S:202}
+$S:171}
 A.aYE.prototype={
 $1(d){return $.xe().ac(d)||$.hT().ac(d)},
 $S:3}
@@ -24491,7 +24491,7 @@ $1(d){return!d.a.j(0,this.a)},
 $S:z+2}
 A.aXQ.prototype={
 $2(d,e){return C.e.bh(e.length,d.length)},
-$S:63}
+$S:62}
 A.aYV.prototype={
 $1(d){return d.length>=7},
 $S:3}
@@ -24547,17 +24547,17 @@ $1(d){return d.a==="konto"},
 $S:12}
 A.aYY.prototype={
 $0(){return C.b.gE(this.a.b)},
-$S:474}
+$S:473}
 A.b16.prototype={
 $1(d){var w=B.b("[^a-z\xe4\xf6\xfc\xdf0-9]",!0,!1,!1)
 return B.C(d.toLowerCase(),w,"")},
 $S:21}
 A.b60.prototype={
 $1(d){return d.b!==this.a.a},
-$S:105}
+$S:115}
 A.b61.prototype={
 $1(d){return d.b!==this.a.b},
-$S:105}
+$S:115}
 A.b67.prototype={
 $1(d){var w,v,u,t,s
 for(w=d.b3(0,this.b),w=new B.dC(w.a,w.b,w.c),v=this.a,u=x.F;w.k();){t=w.d
@@ -24595,7 +24595,7 @@ A.b0l.prototype={
 $1(d){return C.c.aa(d,"automat")||d==="bankomat"},
 $S:3}
 A.b0m.prototype={
-$1(d){return C.c.aa(d,"automat")||D.eIP.j(0,d)},
+$1(d){return C.c.aa(d,"automat")||D.eIQ.j(0,d)},
 $S:3}
 A.cbJ.prototype={
 $0(){var w=this.a,v=w.a
@@ -24604,7 +24604,7 @@ w.a=B.c([],x.s)},
 $S:1}
 A.cbD.prototype={
 $1(d){return x._.b(d)&&d.b},
-$S:381}
+$S:380}
 A.cbE.prototype={
 $1(d){return d.a==null},
 $S:1278}
@@ -24622,11 +24622,11 @@ $S:6}
 A.cbI.prototype={
 $1(d){var w=d.a
 return w[1]==null&&!w[2]},
-$S:99}
+$S:98}
 A.cbP.prototype={
 $1(d){var w=C.h.ao(this.a*d/100,2)
 return B.C(w,".",",")+" \u20ac "},
-$S:128}
+$S:123}
 A.cbM.prototype={
 $1(d){return"davon die H\xe4lfte "+B.e(d.b[1])+" und die andere H\xe4lfte "},
 $S:0}
@@ -24647,7 +24647,7 @@ $2(d,e){return d+(e==null?0:e)},
 $S:1281}
 A.cbL.prototype={
 $1(d){return d.a[0]==this.a.b},
-$S:99}
+$S:98}
 A.cbQ.prototype={
 $1(d){var w=d.b
 return B.e(w[2])+" "+B.e(w[1])+", davon "},
@@ -24658,19 +24658,19 @@ $S:z+0}
 A.cbS.prototype={
 $2(d,e){var w=e.a[1]
 return d+(w==null?0:w)},
-$S:476}
+$S:475}
 A.cbT.prototype={
 $1(d){return d.a[1]==null},
-$S:99}
+$S:98}
 A.cbU.prototype={
 $1(d){return d.a[0]==null},
-$S:99}
+$S:98}
 A.cbV.prototype={
 $1(d){return d.a[0]==null},
-$S:99}
+$S:98}
 A.cbW.prototype={
 $1(d){return d.a[0]==this.a.b},
-$S:99}
+$S:98}
 A.cbX.prototype={
 $2(d,e){return d.a=e},
 $S:1283}
@@ -24705,7 +24705,7 @@ $1(d){return d.a===D.W},
 $S:z+0}
 A.cc1.prototype={
 $1(d){return d.a[0]!=null},
-$S:99}
+$S:98}
 A.cc2.prototype={
 $1(d){var w=d.a,v=!0
 if(w!==D.W)if(w!==D.X){w=$.d8M()
@@ -24716,11 +24716,11 @@ return w},
 $S:z+0}
 A.cc3.prototype={
 $1(d){return d.a[0]==null},
-$S:99}
+$S:98}
 A.cc4.prototype={
 $2(d,e){var w=e.a[1]
 return d+(w==null?0:w)},
-$S:476}
+$S:475}
 A.csR.prototype={
 $2(d,e){var w=this.a,v=J.am(w)
 return Math.abs(v.h(w,d).a)-Math.abs(v.h(w,e).a)},
@@ -24753,7 +24753,7 @@ A.cpC.prototype={
 $1(d){var w=J.bM(d,new A.cpD())
 w=B.x(w,w.$ti.i("w.E"))
 return w},
-$S:129}
+$S:124}
 A.cpD.prototype={
 $1(d){return d.e},
 $S:2}
@@ -24764,7 +24764,7 @@ A.cpB.prototype={
 $1(d){return A.i0(d.b,this.a[d.a])},
 $S:28}
 A.cA7.prototype={
-$1(d){var w=D.dIQ.h(0,d.h(0,1))
+$1(d){var w=D.dIR.h(0,d.h(0,1))
 return"geteilt durch "+B.e(w==null?d.h(0,1):w)},
 $S:0}
 A.cA8.prototype={
@@ -24826,7 +24826,7 @@ $1(d){return C.c.bE(this.a,"a")&&C.c.bE(d,"er")?C.c.R(d,0,d.length-2)+"a":d},
 $S:21}
 A.crx.prototype={
 $2(d,e){if(!this.a.j(0,d))this.b.push(new B.d(d,e))},
-$S:270}
+$S:234}
 A.cry.prototype={
 $1(d){return C.c.aa(d.b.toLowerCase(),this.a)},
 $S:12}
@@ -24837,7 +24837,7 @@ A.cxw.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.cxx.prototype={
 $1(d){var w=$.ayU()
 return w.b.test(d)||D.AS.j(0,d)||D.rm.j(0,d)||d==="lassen"},
@@ -24881,7 +24881,7 @@ $1(d){return!A.cJA(d)&&C.c.j(d.b.toLowerCase(),"konto")},
 $S:12}
 A.cSq.prototype={
 $1(d){return B.b(d,!1,!1,!1)},
-$S:175}
+$S:198}
 A.cSm.prototype={
 $1(d){var w=d.b,v=w[1],u=w[3]
 return B.e(v)+" "+B.e(u)+" und "+B.e(w[2])+" "+B.e(u)},
@@ -24898,7 +24898,7 @@ A.cSp.prototype={
 $1(d){return B.e(d.b[1])+" und "},
 $S:0}
 A.cuQ.prototype={
-$1(d){return D.n5.j(0,d)||D.eLy.j(0,d)||$.dx().j(0,d)},
+$1(d){return D.n5.j(0,d)||D.eLz.j(0,d)||$.dx().j(0,d)},
 $S:3}
 A.cv0.prototype={
 $2(d,e){return"vom Konto"},
@@ -25056,7 +25056,7 @@ return A.hf(w)+" Euro weniger"},
 $S:7}
 A.cvB.prototype={
 $2(d,e){var w=d.h(0,1)
-w=D.dLY.h(0,w==null?null:w.toLowerCase())
+w=D.dLZ.h(0,w==null?null:w.toLowerCase())
 return"durch "+(w==null?"zwei":w)},
 $S:7}
 A.cvC.prototype={
@@ -25214,7 +25214,7 @@ A.cw8.prototype={
 $2(d,e){return"war bar"},
 $S:7}
 A.cw9.prototype={
-$2(d,e){return D.eL3.j(0,d.h(0,1).toLowerCase())?"nein, "+B.e(d.h(0,2)):B.e(d.h(0,1))+" waren "+B.e(d.h(0,2))},
+$2(d,e){return D.eL4.j(0,d.h(0,1).toLowerCase())?"nein, "+B.e(d.h(0,2)):B.e(d.h(0,1))+" waren "+B.e(d.h(0,2))},
 $S:7}
 A.cwa.prototype={
 $2(d,e){return"mit Trinkgeld "+B.e(d.h(0,1))},
@@ -25236,7 +25236,7 @@ $S:7}
 A.cwm.prototype={
 $1(d){var w=B.b_(d,null)
 return w==null?A.e2(d.toLowerCase()):w},
-$S:442}
+$S:441}
 A.cwd.prototype={
 $2(d,e){return"das war eine Einnahme"},
 $S:7}
@@ -25382,7 +25382,7 @@ $S:0}
 A.cuP.prototype={
 $2(d,e){var w=this.a,v=w.a
 return w.a=B.C(v,d,e)},
-$S:177}
+$S:200}
 A.cJe.prototype={
 $1(d){var w=C.e.a4(this.a,2),v=d.b
 return"davon "+C.e.a4(w,100)+","+C.c.bT(""+C.e.S(w,100),2,"0")+" "+B.e(v[1])+", Rest mit "+B.e(v[2])},
@@ -25437,7 +25437,7 @@ $1(d){var w,v=B.C(d,",","."),u=B.dl(B.C(v," ","."))
 if(u==null)return null
 w=C.h.a3(u*100)
 return w>this.a*9&&!C.c.j(d,B.b("[., ]",!0,!1,!1))?C.e.a4(w,100):w},
-$S:261}
+$S:260}
 A.cDg.prototype={
 $1(d){return"war bar"},
 $S:0}
@@ -25803,12 +25803,12 @@ u.toString}return u},
 $S:0}
 A.cVZ.prototype={
 $1(d){return C.h.a3(B.cH(B.C(d,",","."))*100)},
-$S:69}
+$S:71}
 A.cVW.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return this.a.$1(w)},
-$S:94}
+$S:95}
 A.cVX.prototype={
 $2(d,e){return d+e},
 $S:19}
@@ -25875,15 +25875,15 @@ r.n(0,u.b+"zwanzigsten",20+u.a)}r.n(0,"drei\xdfigsten",30)
 r.n(0,"einunddrei\xdfigsten",31)
 r.n(0,"siebenten",7)
 return r},
-$S:481}
+$S:480}
 A.cuT.prototype={
 $2(d,e){return e.length-d.length},
-$S:63}
+$S:62}
 A.ctn.prototype={
 $1(d){return d.toLowerCase()===this.a.a},
 $S:3}
 A.cuH.prototype={
-$1(d){var w,v=A.Mm(d.h(0,1))
+$1(d){var w,v=A.Ml(d.h(0,1))
 if(v==null){switch(d.h(0,3).toLowerCase()[0]){case"z":w=2
 break
 case"d":w=3
@@ -25985,7 +25985,7 @@ $S:1290}
 A.cRD.prototype={
 $1(d){var w=this.a
 return w.gbl()<=d.a||w.b.index>=d.b},
-$S:483}
+$S:482}
 A.cRE.prototype={
 $2(d,e){return C.e.bh(d.a,e.a)},
 $S:1292}
@@ -26007,14 +26007,14 @@ return w},
 $S:0}
 A.cWH.prototype={
 $1(d){return C.b.bo(C.mq,d.toLowerCase())+1},
-$S:122}
+$S:132}
 A.cRW.prototype={
 $1(d){var w,v,u,t,s=B.c([],x.s)
 for(w=$.e1_().b3(0,d.toLowerCase()),w=new B.dC(w.a,w.b,w.c),v=x.F;w.k();){u=w.d
 t=(u==null?v.a(u):u).b[0]
 t.toString
 s.push(t)}return s},
-$S:206}
+$S:242}
 A.cRX.prototype={
 $1(d){return C.b.B(d,new A.cRY())},
 $S:1294}
@@ -26023,10 +26023,10 @@ $1(d){return d[0]==="N"},
 $S:3}
 A.cRZ.prototype={
 $2(d,e){return e[0]==="N"?e:d},
-$S:131}
+$S:134}
 A.cr7.prototype={
 $1(d){return B.b("^\\W*(?:"+d+")",!1,!1,!1)},
-$S:175}
+$S:198}
 A.cr8.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" auf "+B.e(w[2])+" aufgerundet"},
@@ -26145,7 +26145,7 @@ $S:0}
 A.cVR.prototype={
 $1(d){var w=B.b("[^\\d.,]",!0,!1,!1)
 return A.kj(B.C(d,w,""))},
-$S:69}
+$S:71}
 A.cVj.prototype={
 $1(d){var w=d.b
 return B.e(w[3])+" "+B.e(w[2])},
@@ -26290,12 +26290,12 @@ t.toString}return t},
 $S:0}
 A.cxI.prototype={
 $1(d){return d.gbl()>=C.c.oX(this.a).length-1},
-$S:60}
+$S:59}
 A.cLh.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return C.b.j(A.axu(w),this.a)},
-$S:60}
+$S:59}
 A.cLi.prototype={
 $1(d){var w=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+d+"(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1)
 return w.b.test(this.a)},
@@ -26306,13 +26306,13 @@ return!A.ejz(C.c.R(w,0,d),C.c.a8(w,d))},
 $S:18}
 A.coH.prototype={
 $1(d){return B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|quatsch|stopp|halt|falsch|sorry|moment|warte|und|aber|ja|oh|ups)[\\s,.]+)*(?:"+d+")\\W*$",!1,!1,!1).q(this.a)},
-$S:254}
+$S:236}
 A.coF.prototype={
 $1(d){return!C.b.B(this.a,new A.coG(d))&&!D.fJ.j(0,d.toLowerCase())&&this.b.$1(d)!=null},
 $S:3}
 A.coG.prototype={
 $1(d){return d.c.toLowerCase()===this.a.toLowerCase()},
-$S:62}
+$S:63}
 A.cOG.prototype={
 $2(d,e){var w,v,u=this.a
 if(u.a!=null)return
@@ -26329,35 +26329,35 @@ if(t<0)t=C.b.dm(u,new A.cOw(this.b.$1(v)))
 if(t<0)w=null
 else{u=t+(w[1].toLowerCase()==="vor"?-1:1)
 w=u}return w},
-$S:484}
+$S:483}
 A.cOv.prototype={
 $1(d){return C.b.j(B.c(d.c.toLowerCase().split(" "),x.s),this.a)},
-$S:62}
+$S:63}
 A.cOw.prototype={
 $1(d){var w=this.a
 return w!=null&&d.b===w},
-$S:62}
+$S:63}
 A.cOy.prototype={
 $1(d){return this.a-3},
-$S:94}
+$S:95}
 A.cOz.prototype={
 $1(d){return this.a-3},
-$S:94}
+$S:95}
 A.cOA.prototype={
 $1(d){return 0},
-$S:94}
+$S:95}
 A.cOB.prototype={
 $1(d){var w=this.a
 return(w&1)===1?w/2|0:null},
-$S:484}
+$S:483}
 A.cOC.prototype={
 $1(d){return this.a-1},
-$S:94}
+$S:95}
 A.cOD.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.cOE.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -26368,7 +26368,7 @@ A.cDe.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.cHp.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -26381,13 +26381,13 @@ return d!==w&&A.mH(w,d,4)},
 $S:18}
 A.coR.prototype={
 $1(d){return d!=null&&C.b.B(this.a,new A.coS(d))},
-$S:86}
+$S:85}
 A.coS.prototype={
 $1(d){return d.c.toLowerCase()===this.a.toLowerCase()},
-$S:62}
+$S:63}
 A.coQ.prototype={
 $1(d){return B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|quatsch|stopp|halt|falsch|sorry|moment|warte|und|aber|ja|oh|ups|achso|achja)[\\s,.]+)*(?:"+d+")\\W*$",!1,!1,!1).q(this.a)},
-$S:254}
+$S:236}
 A.coM.prototype={
 $1(d){var w,v,u,t,s,r=B.c([],x.s)
 for(w=this.a,v=w.length,u=0;u<w.length;w.length===v||(0,B.o)(w),++u){t=w[u]
@@ -26396,19 +26396,19 @@ r.push(t.c+" waren "+(""+C.e.a4(s,100)+","+C.c.bT(C.e.p(C.e.S(s,100)),2,"0")))}r
 $S:1297}
 A.coN.prototype={
 $1(d){return Math.abs(d.a)*2},
-$S:485}
+$S:484}
 A.coO.prototype={
 $2(d,e){return d+Math.abs(e.a)},
 $S:1299}
 A.coP.prototype={
 $2(d,e){return Math.abs(e.a)>Math.abs(d.a)?e:d},
-$S:281}
+$S:224}
 A.cwx.prototype={
 $1(d){return B.b("^\\W*(?:(?:oh|ach|ah|moment|warte|mal|halt|ups|nee|nein|und|so|hm|sorry|mist|also|aber|ja)[\\s,.]+)*(?:bitte\\s+)?(?:"+d+")\\W*$",!1,!1,!1)},
-$S:175}
+$S:198}
 A.cwt.prototype={
 $1(d){return d.c.toLowerCase()===this.a},
-$S:62}
+$S:63}
 A.cwu.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" durch "+B.e(w[2])},
@@ -26427,7 +26427,7 @@ $1(d){return"nee "+B.e(d.b[1])+" waren "},
 $S:0}
 A.cLU.prototype={
 $1(d){return d.c.length!==0},
-$S:62}
+$S:63}
 A.cM0.prototype={
 $1(d){var w=d.b
 switch(this.a.length){case 2:w=B.e(w[1])+"das erste"
@@ -26452,10 +26452,10 @@ w.toString}return w},
 $S:0}
 A.cLR.prototype={
 $1(d){return d.c.toLowerCase()===this.a.b[1].toLowerCase()},
-$S:62}
+$S:63}
 A.cM4.prototype={
 $1(d){return d.c.toLowerCase()===this.a.b[1].toLowerCase()},
-$S:62}
+$S:63}
 A.cM5.prototype={
 $1(d){return d.length!==0},
 $S:3}
@@ -26467,11 +26467,11 @@ $1(d){var w=Math.abs(d.a),v=this.a
 if(w!==A.kj(v))w=v.length>2&&!C.c.j(v,B.b("[.,]",!0,!1,!1))&&w===B.aq(v,null)
 else w=!0
 return w},
-$S:62}
+$S:63}
 A.cMa.prototype={
 $1(d){var w=this.a&&A.mH(Math.abs(d.a),B.aq(this.b,null),2),v=this.b
 return w?B.aq(v,null):A.kj(v)},
-$S:485}
+$S:484}
 A.cM8.prototype={
 $1(d){var w,v=Math.abs(d.a),u=this.a.$1(d)
 if(v===0||u===0)w=99
@@ -26481,28 +26481,28 @@ $S:1302}
 A.cM7.prototype={
 $2(d,e){var w=this.a
 return w.$1(e)<=w.$1(d)?e:d},
-$S:281}
+$S:224}
 A.cLV.prototype={
 $1(d){return d.c.toLowerCase()===this.a},
-$S:62}
+$S:63}
 A.cLW.prototype={
 $1(d){return d.c.toLowerCase()===this.a.toLowerCase()},
-$S:62}
+$S:63}
 A.cLX.prototype={
 $1(d){var w=d.b[1]
 return B.e(C.c.aa(w.toLowerCase(),"ein")?"das":w)+" vorletzte"},
 $S:0}
 A.cLY.prototype={
 $1(d){return C.c.j(d.c.toLowerCase(),this.a)},
-$S:62}
+$S:63}
 A.cLZ.prototype={
 $1(d){var w=this.b?1.6:1.2
 return A.mH(Math.abs(d.a),this.a,w)},
-$S:62}
+$S:63}
 A.cM_.prototype={
 $2(d,e){var w=this.a
 return Math.abs(Math.abs(d.a)-w)<=Math.abs(Math.abs(e.a)-w)?d:e},
-$S:281}
+$S:224}
 A.cMb.prototype={
 $1(d){return"ab "+B.e(d.b[1])},
 $S:0}
@@ -26663,7 +26663,7 @@ w.toString
 return w},
 $S:0}
 A.cRQ.prototype={
-$1(d){var w=C.c.V(d),v=D.dLA.h(0,w.toLowerCase())
+$1(d){var w=C.c.V(d),v=D.dLB.h(0,w.toLowerCase())
 return v==null?w:v},
 $S:21}
 A.cRO.prototype={
@@ -26990,7 +26990,7 @@ $S:0}
 A.cHv.prototype={
 $2(d,e){var w=B.al(d,12,24,0,0,0,0)
 return w.fi(0-B.cs(C.e.S(B.dG(w),7),0,0,0,0,0).a).fi(0-B.cs(7*(4-e),0,0,0,0,0).a)},
-$S:487}
+$S:486}
 A.cHB.prototype={
 $1(d){var w,v,u,t,s,r,q,p
 for(w=this.a,v=[B.L(w),B.L(w)-1],u=v.length,t=w.a,w=w.b,s=0;s<u;++s){r=d.$1(v[s])
@@ -27018,27 +27018,27 @@ case"ende":v=B.al(d,w+1,0,0,0,0,0)
 break
 default:v=B.al(d,w,1,0,0,0,0)
 break}return v},
-$S:127}
+$S:128}
 A.cHy.prototype={
 $1(d){var w=this.a.$1(new A.cHt(this.b,d))
 if(w==null){w=d.b[0]
 w.toString}return w},
 $S:0}
 A.cHt.prototype={
-$1(d){var w=D.dI8.h(0,this.b.b[1].toLowerCase())
+$1(d){var w=D.dI9.h(0,this.b.b[1].toLowerCase())
 w.toString
 return this.a.$2(d,w)},
-$S:127}
+$S:128}
 A.cHz.prototype={
 $1(d){var w,v,u,t={},s=d.b,r=s[1].toLowerCase()
 t.a=t.b=null
 w=r[0]
 A:{v="h"===w
-if(v&&C.c.aa(r,"hal")){u=D.e1h
-break A}if(v){u=D.e1k
-break A}if("w"===w){u=D.e1l
-break A}if("s"===w){u=D.e1m
-break A}if("n"===w&&C.c.aa(r,"ni")){u=D.e1n
+if(v&&C.c.aa(r,"hal")){u=D.e1i
+break A}if(v){u=D.e1l
+break A}if("w"===w){u=D.e1m
+break A}if("s"===w){u=D.e1n
+break A}if("n"===w&&C.c.aa(r,"ni")){u=D.e1o
 break A}u=C.a0C
 break A}t.b=u.a
 t.a=u.b
@@ -27053,7 +27053,7 @@ $S:0}
 A.cHs.prototype={
 $1(d){var w=this.a
 return B.al(d,w.b,w.a,0,0,0,0)},
-$S:127}
+$S:128}
 A.cHA.prototype={
 $1(d){var w,v=d.b[1].toLowerCase()
 A:{if("zwei"===v||"2"===v){w="vor 14 Tagen"
@@ -27065,7 +27065,7 @@ A.cpx.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.cxi.prototype={
 $1(d){var w=d.b
 return B.e(w[1])+" "+B.e(w[2])},
@@ -27197,12 +27197,12 @@ u.toString
 return u}if(d.h(0,1)==null)u=1
 else{u=d.h(0,1)
 u.toString
-u=A.Mn(u)}w=d.h(0,2)
+u=A.Mm(u)}w=d.h(0,2)
 w.toString
-v=u*1000+A.Mn(w)
+v=u*1000+A.Mm(w)
 if(d.h(0,3)!=null){u=d.h(0,3)
 u.toString
-return""+v+","+A.Mn(u)+" Euro"}u=$.dQS()
+return""+v+","+A.Mm(u)+" Euro"}u=$.dQS()
 w=C.c.a8(this.a,d.gbl())
 if(u.b.test(w))return""+v
 u=""+v
@@ -27217,7 +27217,7 @@ v=m[1]
 u=m[2]
 t=m[3]
 n=w==null
-s=!n&&A.Mn(w)>9
+s=!n&&A.Mm(w)>9
 m=t==null
 r=!1
 if(m)if(!s)r=v.length===0||d.h(0,5)==null
@@ -27225,13 +27225,13 @@ if(r){n=d.h(0,0)
 n.toString
 return n}q=u!=null&&C.c.V(u).length!==0
 r=!m
-p=r&&A.Mn(t)<10
+p=r&&A.Mm(t)<10
 if(r&&!q&&!s&&d.h(0,5)==null){n=d.h(0,0)
 n.toString
 return n}if(p&&d.h(0,5)==null){n=d.h(0,0)
 n.toString
-return n}n=n?1:A.Mn(w)
-m=m?0:A.Mn(t)
+return n}n=n?1:A.Mm(w)
+m=m?0:A.Mm(t)
 o=n*100+m
 n=d.h(0,5)==null&&o<1000
 m=""+o
@@ -27244,7 +27244,7 @@ A.cpy.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return B.aq(w,null)},
-$S:94}
+$S:95}
 A.cq_.prototype={
 $1(d){var w,v,u,t,s,r=d.b,q=r[2]
 q.toString
@@ -27753,7 +27753,7 @@ q=r[1]
 q.toString
 s=C.b.gG(C.c.V(q).split(" ")).toLowerCase()
 q=!1
-if(w>1)if(D.eJC.j(0,s)||this.a.$1(s)){q=$.e09()
+if(w>1)if(D.eJD.j(0,s)||this.a.$1(s)){q=$.e09()
 u=r[3]
 u.toString
 q=!q.b.test(u)&&v!=null&&v>=10&&t!=null&&t<w*v*40}if(q)r=B.e(r[1])+" "+w+" Euro "+B.e(r[3])+" "+B.e(r[4])
@@ -27810,7 +27810,7 @@ if(!t.b.j(0,w)){v=B.b("(?<![a-z\xe4\xf6\xfc\xdf])"+B.f6(w)+"(?![a-z\xe4\xf6\xfc\
 u=C.c.R(t.a,0,e)
 v=v.b.test(u)}else v=!0
 return v},
-$S:227}
+$S:226}
 A.cE3.prototype={
 $1(d){return B.e(d.h(0,1))+" es"},
 $S:0}
@@ -27894,7 +27894,7 @@ $1(d){var w,v=B.b("[^\\d.,]",!0,!1,!1),u=B.C(d,v,"")
 v=!1
 if(u===C.c.V(d)){w=B.b("^\\d{3,4}$",!0,!1,!1)
 if(w.b.test(u))v=u.length===4||C.e.S(B.aq(u,null),10)!==0}return v?B.aq(u,null):A.ro(u)},
-$S:69}
+$S:71}
 A.cr_.prototype={
 $1(d){var w,v,u,t=d.b,s=t[1]
 s.toString
@@ -27946,7 +27946,7 @@ w.toString
 return w},
 $S:0}
 A.cAE.prototype={
-$1(d){var w=d.b,v=D.dIK.h(0,w[3].toLowerCase()),u=w[1]
+$1(d){var w=d.b,v=D.dIL.h(0,w[3].toLowerCase()),u=w[1]
 w=w[2]
 if(w==null)w=""
 return B.e(u)+w+" durch "+B.e(v)},
@@ -28033,12 +28033,12 @@ A.cuW.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.cuX.prototype={
 $1(d){return C.c.j(d,",")},
 $S:3}
 A.cuY.prototype={
-$1(d){return d.length<3&&d.toLowerCase()!=="dm"||D.eJ4.j(0,d.toLowerCase())},
+$1(d){return d.length<3&&d.toLowerCase()!=="dm"||D.eJ5.j(0,d.toLowerCase())},
 $S:3}
 A.cCe.prototype={
 $2(d,e){return d+e},
@@ -28049,12 +28049,12 @@ for(w=C.c.V("technik b\xfcro gaming handy: maus m\xe4use computermaus funkmaus t
 r=C.c.bo(s,":")
 q=B.c(C.c.R(s,0,r).split(" "),u)
 for(p=C.c.V(C.c.a8(s,r+1)).split(" "),o=p.length,n=0;n<o;++n)m.cJ(p[n],new A.cW6(q))}return m},
-$S:472}
+$S:471}
 A.cW6.prototype={
 $0(){return this.a},
-$S:202}
+$S:171}
 A.cRw.prototype={
-$1(d){return!(d.a===D.S&&D.eJJ.j(0,d.gaS()))},
+$1(d){return!(d.a===D.S&&D.eJK.j(0,d.gaS()))},
 $S:z+0}
 A.cv_.prototype={
 $0(){var w,v,u,t,s,r,q,p,o,n,m=B.D(x.N,x.gv)
@@ -28074,7 +28074,7 @@ $2(d,e){return C.e.bh(J.aE(e.a),J.aE(d.a))},
 $S:1306}
 A.cuy.prototype={
 $1(d){return B.b("(?<![a-z\xe4\xf6\xfc\xdf0-9.,])(?:"+d+")",!1,!1,!1)},
-$S:175}
+$S:198}
 A.cD8.prototype={
 $1(d){return B.e(d.h(0,0))+", "},
 $S:0}
@@ -28088,7 +28088,7 @@ A.cDa.prototype={
 $1(d){var w=this.a.h(0,d)
 w.toString
 return B.cH(B.C(w,",","."))},
-$S:92}
+$S:90}
 A.cWc.prototype={
 $1(d){return B.e(d.h(0,1))+" mal "+B.e(d.h(0,2))+" Euro "},
 $S:0}
@@ -28183,16 +28183,16 @@ A.cWr.prototype={
 $1(d){var w=d.b[0]
 w.toString
 return w},
-$S:87}
+$S:88}
 A.cWs.prototype={
-$1(d){return this.a.$1(d)&&!D.eLJ.j(0,d.toLowerCase())},
+$1(d){return this.a.$1(d)&&!D.eLK.j(0,d.toLowerCase())},
 $S:3}
 A.cWt.prototype={
 $1(d){return d.a===D.S&&!d.ghT()&&this.a.$1(d.b)},
 $S:z+0}
 A.c3r.prototype={
 $1(d){var w=this.a,v=this.b+d
-return D.eM8.j(0,w.cQ(v))||w.cQ(v)==="abends"?d+1:d},
+return D.eM9.j(0,w.cQ(v))||w.cQ(v)==="abends"?d+1:d},
 $S:26}
 A.c3q.prototype={
 $1(d){var w=$.cZ2()
@@ -28212,7 +28212,7 @@ return w},
 $S:0}
 A.cXC.prototype={
 $1(d){var w
-if($.cZx().j(0,d.h(0,1).toLowerCase())||D.eJE.j(0,d.h(0,1).toLowerCase())){w=d.h(0,0)
+if($.cZx().j(0,d.h(0,1).toLowerCase())||D.eJF.j(0,d.h(0,1).toLowerCase())){w=d.h(0,0)
 w.toString}else{w=d.h(0,1)
 w.toString}return w},
 $S:0}
@@ -28387,7 +28387,7 @@ return B.e(v)+B.e(u)+B.e(w[3])+" pro "+B.e(u)},
 $S:0}
 A.cD6.prototype={
 $1(d){return C.h.a3(B.cH(B.C(d,",","."))*100)},
-$S:69}
+$S:71}
 A.cD7.prototype={
 $2(d,e){return d+e},
 $S:19}
@@ -28610,7 +28610,7 @@ A.cB3.prototype={
 $1(d){var w=this.a.h(0,d)
 w.toString
 return B.cH(B.C(w,",","."))},
-$S:92}
+$S:90}
 A.cs9.prototype={
 $1(d){return d.a.j(0,this.a)},
 $S:z+2}
@@ -28632,8 +28632,8 @@ v.toString
 v=C.c.V(v)
 u=s.b.test(v)
 s=!0
-if(!D.eK9.j(0,t))if(!C.b.B($.jc(),new A.cD3(t))){v=$.dQX()
-if(!v.b.test(t))if(w<=24)s=u&&w>6&&D.eIQ.j(0,t)}if(s){s=d.h(0,0)
+if(!D.eKa.j(0,t))if(!C.b.B($.jc(),new A.cD3(t))){v=$.dQX()
+if(!v.b.test(t))if(w<=24)s=u&&w>6&&D.eIR.j(0,t)}if(s){s=d.h(0,0)
 s.toString
 return s}if(A.d3E(t))s=B.e(d.h(0,1))+B.e(d.h(0,3))
 else{s=d.h(0,0)
@@ -28721,173 +28721,173 @@ D.cGZ=w(["a","b","c","d","e"],x.s)
 D.cJk=w(["n","s","en","e","er"],x.s)
 D.LU=w(["neue Kategorie"],x.s)
 D.cUa=w(["ersparten","erspartes","erspartem","ersparnisse","gespartes","gesparten","sparkonto","sparbuch"],x.s)
-D.dCK=w(["wellness","sauna","spa","therme"],x.s)
-D.egd=new B.d(D.dCK,"massage therme thermalbad thermalbadeintritt sauna saunaeintritt spa wellnesshotel wellnesstag solarium")
-D.dv5=w(["shopping"],x.s)
-D.eeB=new B.d(D.dv5,"amazon ebay temu shein etsy aliexpress onlinebestellung internetbestellung")
-D.dCL=w(["werbung","marketing"],x.s)
-D.ey1=new B.d(D.dCL,"google-ads werbung anzeige anzeigen visitenkarten flyer facebook-werbung instagram-werbung werbeanzeige plakate")
-D.dlU=w(["musik"],x.s)
-D.e6v=new B.d(D.dlU,"konzert konzertkarte konzertkarten konzertticket gitarre schallplatte vinyl cd spotify")
-D.dwh=w(["sport","fitness"],x.s)
-D.eCf=new B.d(D.dwh,"hallenbad freibad schwimmbad schwimmhalle schwimmen bouldern boulderhalle klettern kletterhalle tennis badminton squash skipass eislaufen")
-D.dk1=w(["kaffee","caf\xe9","cafe","coffee"],x.s)
-D.e5e=new B.d(D.dk1,"kaffee espresso cappuccino latte latte-macchiato macchiato flatwhite americano milchkaffee cafe caf\xe9 kaffeebohnen kaffeekapseln kaffeepads starbucks")
-D.djH=w(["alkohol","bier","wein","getr\xe4nke","drinks"],x.s)
-D.ehY=new B.d(D.djH,"bier biere wein weine sekt prosecco champagner cocktail cocktails schnaps shots whisky wodka gin rum aperol radler weizenbier rotwein wei\xdfwein lik\xf6r bierkasten bierkiste sixpack bierflasche weinflasche getr\xe4nkemarkt")
+D.dCL=w(["wellness","sauna","spa","therme"],x.s)
+D.ege=new B.d(D.dCL,"massage therme thermalbad thermalbadeintritt sauna saunaeintritt spa wellnesshotel wellnesstag solarium")
+D.dv6=w(["shopping"],x.s)
+D.eeC=new B.d(D.dv6,"amazon ebay temu shein etsy aliexpress onlinebestellung internetbestellung")
+D.dCM=w(["werbung","marketing"],x.s)
+D.ey2=new B.d(D.dCM,"google-ads werbung anzeige anzeigen visitenkarten flyer facebook-werbung instagram-werbung werbeanzeige plakate")
+D.dlV=w(["musik"],x.s)
+D.e6w=new B.d(D.dlV,"konzert konzertkarte konzertkarten konzertticket gitarre schallplatte vinyl cd spotify")
+D.dwi=w(["sport","fitness"],x.s)
+D.eCg=new B.d(D.dwi,"hallenbad freibad schwimmbad schwimmhalle schwimmen bouldern boulderhalle klettern kletterhalle tennis badminton squash skipass eislaufen")
+D.dk2=w(["kaffee","caf\xe9","cafe","coffee"],x.s)
+D.e5f=new B.d(D.dk2,"kaffee espresso cappuccino latte latte-macchiato macchiato flatwhite americano milchkaffee cafe caf\xe9 kaffeebohnen kaffeekapseln kaffeepads starbucks")
+D.djI=w(["alkohol","bier","wein","getr\xe4nke","drinks"],x.s)
+D.ehZ=new B.d(D.djI,"bier biere wein weine sekt prosecco champagner cocktail cocktails schnaps shots whisky wodka gin rum aperol radler weizenbier rotwein wei\xdfwein lik\xf6r bierkasten bierkiste sixpack bierflasche weinflasche getr\xe4nkemarkt")
 D.d1s=w(["getr\xe4nke"],x.s)
-D.enI=new B.d(D.d1s,"cola limo saft wasser mineralwasser sprudel energydrink eistee apfelschorle orangensaft")
+D.enJ=new B.d(D.d1s,"cola limo saft wasser mineralwasser sprudel energydrink eistee apfelschorle orangensaft")
 D.cw8=w(["mittagessen","mittag","lunch","kantine","mensa"],x.s)
-D.e2I=new B.d(D.cw8,"kantine mensa mittagessen mittagstisch lunch")
+D.e2J=new B.d(D.cw8,"kantine mensa mittagessen mittagstisch lunch")
 D.cDS=w(["fr\xfchst\xfcck","b\xe4cker","b\xe4ckerei"],x.s)
-D.egI=new B.d(D.cDS,"fr\xfchst\xfcck b\xe4cker b\xe4ckerei br\xf6tchen brezel semmeln croissant")
+D.egJ=new B.d(D.cDS,"fr\xfchst\xfcck b\xe4cker b\xe4ckerei br\xf6tchen brezel semmeln croissant")
 D.cYh=w(["s\xfc\xdfigkeiten","s\xfc\xdfes","snacks","naschen","naschzeug"],x.s)
-D.ebQ=new B.d(D.cYh,"schokolade kinder\xfcberraschung \xfcberraschungsei \xfcberraschungseier gummib\xe4rchen bonbons kekse chips s\xfc\xdfigkeiten eis pralinen lakritz kaugummi schokoriegel haribo snacks salzstangen")
+D.ebR=new B.d(D.cYh,"schokolade kinder\xfcberraschung \xfcberraschungsei \xfcberraschungseier gummib\xe4rchen bonbons kekse chips s\xfc\xdfigkeiten eis pralinen lakritz kaugummi schokoriegel haribo snacks salzstangen")
 D.cvF=w(["lieferdienst","lieferando","fastfood","fast"],x.s)
-D.ek4=new B.d(D.cvF,"lieferando wolt pizza burger d\xf6ner mcdonalds pommes dominos subway kfc")
-D.dap=w(["fleisch","metzger"],x.s)
-D.emS=new B.d(D.dap,"metzger metzgerei fleisch wurst hackfleisch steak")
-D.djO=w(["obst","gem\xfcse","wochenmarkt"],x.s)
-D.eqs=new B.d(D.djO,"obst gem\xfcse \xe4pfel bananen tomaten wochenmarkt salat gurken")
-D.djY=w(["parken","parkplatz","parkgeb\xfchren"],x.s)
-D.e8n=new B.d(D.djY,"parken geparkt parkhaus parkticket parkschein parkuhr parkgeb\xfchr parkgeb\xfchren parkplatz tiefgarage parkgarage")
-D.dxF=w(["taxi","uber"],x.s)
-D.e4r=new B.d(D.dxF,"taxi uber bolt freenow")
+D.ek5=new B.d(D.cvF,"lieferando wolt pizza burger d\xf6ner mcdonalds pommes dominos subway kfc")
+D.daq=w(["fleisch","metzger"],x.s)
+D.emT=new B.d(D.daq,"metzger metzgerei fleisch wurst hackfleisch steak")
+D.djP=w(["obst","gem\xfcse","wochenmarkt"],x.s)
+D.eqt=new B.d(D.djP,"obst gem\xfcse \xe4pfel bananen tomaten wochenmarkt salat gurken")
+D.djZ=w(["parken","parkplatz","parkgeb\xfchren"],x.s)
+D.e8o=new B.d(D.djZ,"parken geparkt parkhaus parkticket parkschein parkuhr parkgeb\xfchr parkgeb\xfchren parkplatz tiefgarage parkgarage")
+D.dxG=w(["taxi","uber"],x.s)
+D.e4s=new B.d(D.dxG,"taxi uber bolt freenow")
 D.cDC=w(["flug","fl\xfcge","fliegen"],x.s)
-D.eBh=new B.d(D.cDC,"flug fl\xfcge flugticket flugtickets ryanair eurowings lufthansa easyjet wizzair condor tuifly")
+D.eBi=new B.d(D.cDC,"flug fl\xfcge flugticket flugtickets ryanair eurowings lufthansa easyjet wizzair condor tuifly")
 D.cCN=w(["hotel","unterkunft","\xfcbernachtung"],x.s)
-D.ehq=new B.d(D.cCN,"hotel hostel airbnb ferienwohnung \xfcbernachtung pension booking")
+D.ehr=new B.d(D.cCN,"hotel hostel airbnb ferienwohnung \xfcbernachtung pension booking")
 D.d5q=w(["bus","bahn","zug","\xf6pnv"],x.s)
-D.eAY=new B.d(D.d5q,"busticket busfahrkarte fahrkarte zugfahrkarte bahnfahrkarte bahnkarte tram metro zug ice bahn zugticket bahnticket bus stra\xdfenbahn ubahn sbahn monatskarte deutschlandticket")
-D.dCM=w(["werkstatt","reparatur","reparaturen"],x.s)
-D.ev1=new B.d(D.dCM,"werkstatt autoreparatur inspektion \xf6lwechsel t\xfcv reifenwechsel reifenreparatur fahrradreparatur handyreparatur")
+D.eAZ=new B.d(D.d5q,"busticket busfahrkarte fahrkarte zugfahrkarte bahnfahrkarte bahnkarte tram metro zug ice bahn zugticket bahnticket bus stra\xdfenbahn ubahn sbahn monatskarte deutschlandticket")
+D.dCN=w(["werkstatt","reparatur","reparaturen"],x.s)
+D.ev2=new B.d(D.dCN,"werkstatt autoreparatur inspektion \xf6lwechsel t\xfcv reifenwechsel reifenreparatur fahrradreparatur handyreparatur")
 D.cuJ=w(["zahnarzt","z\xe4hne"],x.s)
-D.e2o=new B.d(D.cuJ,"zahnarzt zahn z\xe4hne weisheitszahn weisheitsz\xe4hne zahnreinigung kieferorthop\xe4de zahnf\xfcllung zahnkrone zahnersatz zahnspange")
-D.dkB=w(["medikamente","medizin","apotheke"],x.s)
-D.eaq=new B.d(D.dkB,"apotheke medikament medikamente ibuprofen paracetamol aspirin tabletten rezept nasenspray hustensaft")
-D.daQ=w(["friseur","haare"],x.s)
-D.eC_=new B.d(D.daQ,"friseur haarschnitt haareschneiden haare barbier barber")
-D.dhC=w(["kino","filme","film"],x.s)
-D.euF=new B.d(D.dhC,"kino kinofilm kinokarte kinokarten kinoticket cinemaxx film popcorn")
+D.e2p=new B.d(D.cuJ,"zahnarzt zahn z\xe4hne weisheitszahn weisheitsz\xe4hne zahnreinigung kieferorthop\xe4de zahnf\xfcllung zahnkrone zahnersatz zahnspange")
+D.dkC=w(["medikamente","medizin","apotheke"],x.s)
+D.ear=new B.d(D.dkC,"apotheke medikament medikamente ibuprofen paracetamol aspirin tabletten rezept nasenspray hustensaft")
+D.daR=w(["friseur","haare"],x.s)
+D.eC0=new B.d(D.daR,"friseur haarschnitt haareschneiden haare barbier barber")
+D.dhD=w(["kino","filme","film"],x.s)
+D.euG=new B.d(D.dhD,"kino kinofilm kinokarte kinokarten kinoticket cinemaxx film popcorn")
 D.cyK=w(["konzert","konzerte","festival","events","veranstaltungen"],x.s)
-D.epd=new B.d(D.cyK,"konzert konzertkarte konzertticket festival oper theater musical eventim")
-D.de6=w(["lotto","gl\xfccksspiel","wetten"],x.s)
-D.ecR=new B.d(D.de6,"rubbellos lotto lottoschein tippschein wetten rubbellos casino")
+D.epe=new B.d(D.cyK,"konzert konzertkarte konzertticket festival oper theater musical eventim")
+D.de7=w(["lotto","gl\xfccksspiel","wetten"],x.s)
+D.ecS=new B.d(D.de7,"rubbellos lotto lottoschein tippschein wetten rubbellos casino")
 D.d2C=w(["blumen"],x.s)
-D.eg1=new B.d(D.d2C,"blumen blumenstrau\xdf rosen tulpen")
+D.eg2=new B.d(D.d2C,"blumen blumenstrau\xdf rosen tulpen")
 D.d00=w(["verein","vereine","mitgliedschaft","mitgliedsbeitrag"],x.s)
-D.elY=new B.d(D.d00,"mitgliedsbeitrag vereinsbeitrag verein sportverein jahresbeitrag")
-D.dwA=w(["steuer","steuern","finanzamt"],x.s)
-D.exN=new B.d(D.dwA,"finanzamt steuer steuern steuerberater grundsteuer einkommensteuer kfz-steuer")
-D.dF4=w(["pferd","pferde","reiten","reitsport","stall"],x.s)
-D.ez7=new B.d(D.dF4,"hufschmied reitstunde reitstunden reitunterricht sattel heu stroh stallmiete pferdebox pferdefutter reithose reitstiefel reitbeteiligung reithelm trense halfter striegel voltigieren reiten reitturnier hufe")
+D.elZ=new B.d(D.d00,"mitgliedsbeitrag vereinsbeitrag verein sportverein jahresbeitrag")
+D.dwB=w(["steuer","steuern","finanzamt"],x.s)
+D.exO=new B.d(D.dwB,"finanzamt steuer steuern steuerberater grundsteuer einkommensteuer kfz-steuer")
+D.dF5=w(["pferd","pferde","reiten","reitsport","stall"],x.s)
+D.ez8=new B.d(D.dF5,"hufschmied reitstunde reitstunden reitunterricht sattel heu stroh stallmiete pferdebox pferdefutter reithose reitstiefel reitbeteiligung reithelm trense halfter striegel voltigieren reiten reitturnier hufe")
 D.cCc=w(["b\xfccher","buch","lesen","buchhandlung"],x.s)
-D.ehM=new B.d(D.cCc,"thalia hugendubel osiander buchhandlung b\xfccherei bibliothek kindle-unlimited")
+D.ehN=new B.d(D.cCc,"thalia hugendubel osiander buchhandlung b\xfccherei bibliothek kindle-unlimited")
 D.d1K=w(["baby","babysachen"],x.s)
-D.e3T=new B.d(D.d1K,"pampers windeln windel babybrei babynahrung pre-nahrung milchpulver schnuller feuchtt\xfccher hipp babymarkt baby-walz hebamme")
-D.db9=w(["kredit","kredite","schulden","raten","darlehen","finanzierung"],x.s)
-D.ebr=new B.d(D.db9,"rate raten kreditrate autorate hausrate tilgung kredit darlehen ratenzahlung klarna zinsen finanzierung baf\xf6g-r\xfcckzahlung")
-D.dA0=w(["uni","studium","hochschule"],x.s)
-D.e5y=new B.d(D.dA0,"druckkosten kopierkosten ausdrucke skript skripte semesterbeitrag semesterticket studiengeb\xfchren hausarbeit bachelorarbeit masterarbeit campus fachschaft klausur mensa")
-D.ddZ=w(["ausgehen","party","feiern","feier","nachtleben","clubs","kneipe","bar","bars"],x.s)
-D.epS=new B.d(D.ddZ,"club clubeintritt disco disko bar kneipe bier cocktail cocktails shots garderobe t\xfcrsteher vorgl\xfchen party")
-D.dgt=w(["zigaretten","rauchen","tabak","nikotin","vape"],x.s)
-D.eni=new B.d(D.dgt,"zigaretten kippen marlboro tabak drehtabak filter bl\xe4ttchen feuerzeug vape liquid shisha zigarillos iqos snus")
+D.e3U=new B.d(D.d1K,"pampers windeln windel babybrei babynahrung pre-nahrung milchpulver schnuller feuchtt\xfccher hipp babymarkt baby-walz hebamme")
+D.dba=w(["kredit","kredite","schulden","raten","darlehen","finanzierung"],x.s)
+D.ebs=new B.d(D.dba,"rate raten kreditrate autorate hausrate tilgung kredit darlehen ratenzahlung klarna zinsen finanzierung baf\xf6g-r\xfcckzahlung")
+D.dA1=w(["uni","studium","hochschule"],x.s)
+D.e5z=new B.d(D.dA1,"druckkosten kopierkosten ausdrucke skript skripte semesterbeitrag semesterticket studiengeb\xfchren hausarbeit bachelorarbeit masterarbeit campus fachschaft klausur mensa")
+D.de_=w(["ausgehen","party","feiern","feier","nachtleben","clubs","kneipe","bar","bars"],x.s)
+D.epT=new B.d(D.de_,"club clubeintritt disco disko bar kneipe bier cocktail cocktails shots garderobe t\xfcrsteher vorgl\xfchen party")
+D.dgu=w(["zigaretten","rauchen","tabak","nikotin","vape"],x.s)
+D.enj=new B.d(D.dgu,"zigaretten kippen marlboro tabak drehtabak filter bl\xe4ttchen feuerzeug vape liquid shisha zigarillos iqos snus")
 D.cye=w(["material","baumaterial","materialien","materialkosten"],x.s)
-D.eoD=new B.d(D.cye,"holz farbe schrauben n\xe4gel d\xfcbel kleber leim bretter latten zement beton gips fliesen kabel silikon folie lack stoff leder")
-D.d9I=w(["fahrtkosten","reisekosten","fahrten"],x.s)
-D.ez8=new B.d(D.d9I,"tanken getankt tankstelle benzin diesel sprit aral shell esso zugticket bahn bus taxi parken maut kilometergeld mietwagen")
+D.eoE=new B.d(D.cye,"holz farbe schrauben n\xe4gel d\xfcbel kleber leim bretter latten zement beton gips fliesen kabel silikon folie lack stoff leder")
+D.d9J=w(["fahrtkosten","reisekosten","fahrten"],x.s)
+D.ez9=new B.d(D.d9J,"tanken getankt tankstelle benzin diesel sprit aral shell esso zugticket bahn bus taxi parken maut kilometergeld mietwagen")
 D.cyt=w(["software","apps","programme","tools","lizenzen"],x.s)
-D.eaW=new B.d(D.cyt,"adobe photoshop microsoft office windows figma canva notion chatgpt app apps lizenz domain hosting webhosting antivirus github dropbox icloud")
+D.eaX=new B.d(D.cyt,"adobe photoshop microsoft office windows figma canva notion chatgpt app apps lizenz domain hosting webhosting antivirus github dropbox icloud")
 D.cWF=w(["bewirtung","gesch\xe4ftsessen","kundenessen"],x.s)
-D.erM=new B.d(D.cWF,"gesch\xe4ftsessen kundenessen arbeitsessen bewirtung restaurant")
+D.erN=new B.d(D.cWF,"gesch\xe4ftsessen kundenessen arbeitsessen bewirtung restaurant")
 D.cxD=w(["kirche","spenden","spende","wohlt\xe4tigkeit","charity"],x.s)
-D.e5P=new B.d(D.cxD,"kollekte klingelbeutel spende spenden gespendet kirchensteuer opferkerze kirche")
+D.e5Q=new B.d(D.cxD,"kollekte klingelbeutel spende spenden gespendet kirchensteuer opferkerze kirche")
 D.cM7=w(["n\xe4gel","nagelstudio","manik\xfcre"],x.s)
-D.ehW=new B.d(D.cM7,"nagelstudio n\xe4gel manik\xfcre pedik\xfcre geln\xe4gel shellac nagellack")
-D.dln=w(["motorrad","moped","bike","mofa"],x.s)
-D.eak=new B.d(D.dln,"motorrad motorradhelm motorradreifen motorradhandschuhe motorradjacke kettenspray kettenfett")
-D.dAo=w(["geb\xfchren","bank","finanzen"],x.s)
-D.eyu=new B.d(D.dAo,"kreditkartengeb\xfchr kreditkartengeb\xfchren kontogeb\xfchr kontogeb\xfchren bankgeb\xfchr bankgeb\xfchren kontof\xfchrung")
-D.cWj=w([D.egd,D.eeB,D.ey1,D.e6v,D.eCf,D.e5e,D.ehY,D.enI,D.e2I,D.egI,D.ebQ,D.ek4,D.emS,D.eqs,D.e8n,D.e4r,D.eBh,D.ehq,D.eAY,D.ev1,D.e2o,D.eaq,D.eC_,D.euF,D.epd,D.ecR,D.eg1,D.elY,D.exN,D.ez7,D.ehM,D.e3T,D.ebr,D.e5y,D.epS,D.eni,D.eoD,D.ez8,D.eaW,D.erM,D.e5P,D.ehW,D.eak,D.eyu],x.z)
+D.ehX=new B.d(D.cM7,"nagelstudio n\xe4gel manik\xfcre pedik\xfcre geln\xe4gel shellac nagellack")
+D.dlo=w(["motorrad","moped","bike","mofa"],x.s)
+D.eal=new B.d(D.dlo,"motorrad motorradhelm motorradreifen motorradhandschuhe motorradjacke kettenspray kettenfett")
+D.dAp=w(["geb\xfchren","bank","finanzen"],x.s)
+D.eyv=new B.d(D.dAp,"kreditkartengeb\xfchr kreditkartengeb\xfchren kontogeb\xfchr kontogeb\xfchren bankgeb\xfchr bankgeb\xfchren kontof\xfchrung")
+D.cWj=w([D.ege,D.eeC,D.ey2,D.e6w,D.eCg,D.e5f,D.ehZ,D.enJ,D.e2J,D.egJ,D.ebR,D.ek5,D.emT,D.eqt,D.e8o,D.e4s,D.eBi,D.ehr,D.eAZ,D.ev2,D.e2p,D.ear,D.eC0,D.euG,D.epe,D.ecS,D.eg2,D.elZ,D.exO,D.ez8,D.ehN,D.e3U,D.ebs,D.e5z,D.epT,D.enj,D.eoE,D.ez9,D.eaX,D.erN,D.e5Q,D.ehX,D.eal,D.eyv],x.z)
 D.cWJ=w(["urlaub","hotel","reise","zimmer","tochter","sohn","junge","kinder","freund","freundin","kollege","kollegin","souvenirs","schulranzen","kinderschuhe","hotdogs","scheibenwischer","punkt","\xfcbertrag","konto","bargeld","tanke","depot","party","camping","kategorie","unterkategorie","notiz","hause","firma","weihnachtsfeier","montag","dienstag","mittwoch","donnerstag","freitag","samstag","sonntag","braten","vasen"],x.s)
-D.ez5=new B.d("tsch","s")
-D.ey5=new B.d("sch","s")
-D.epk=new B.d("chs","ks")
-D.epi=new B.d("ch","s")
-D.ewJ=new B.d("ph","f")
-D.eyO=new B.d("th","t")
-D.epm=new B.d("ck","k")
-D.eq7=new B.d("dt","t")
-D.ezc=new B.d("tz","s")
-D.ez3=new B.d("ts","s")
-D.eq6=new B.d("ds","s")
-D.ex8=new B.d("qu","kf")
-D.eB7=new B.d("x","ks")
-D.esW=new B.d("ie","i")
-D.esG=new B.d("\xe4u","oi")
-D.eqK=new B.d("eu","oi")
-D.eqy=new B.d("ei","ai")
-D.eqN=new B.d("ey","ai")
-D.eos=new B.d("ay","ai")
-D.eo7=new B.d("aa","a")
-D.ewg=new B.d("oo","o")
-D.eqv=new B.d("ee","e")
-D.cXi=w([D.ez5,D.ey5,D.epk,D.epi,D.ewJ,D.eyO,D.epm,D.eq7,D.ezc,D.ez3,D.eq6,D.ex8,D.eB7,D.esW,D.esG,D.eqK,D.eqy,D.eqN,D.eos,D.eo7,D.ewg,D.eqv],x.J)
+D.ez6=new B.d("tsch","s")
+D.ey6=new B.d("sch","s")
+D.epl=new B.d("chs","ks")
+D.epj=new B.d("ch","s")
+D.ewK=new B.d("ph","f")
+D.eyP=new B.d("th","t")
+D.epn=new B.d("ck","k")
+D.eq8=new B.d("dt","t")
+D.ezd=new B.d("tz","s")
+D.ez4=new B.d("ts","s")
+D.eq7=new B.d("ds","s")
+D.ex9=new B.d("qu","kf")
+D.eB8=new B.d("x","ks")
+D.esX=new B.d("ie","i")
+D.esH=new B.d("\xe4u","oi")
+D.eqL=new B.d("eu","oi")
+D.eqz=new B.d("ei","ai")
+D.eqO=new B.d("ey","ai")
+D.eot=new B.d("ay","ai")
+D.eo8=new B.d("aa","a")
+D.ewh=new B.d("oo","o")
+D.eqw=new B.d("ee","e")
+D.cXi=w([D.ez6,D.ey6,D.epl,D.epj,D.ewK,D.eyP,D.epn,D.eq8,D.ezd,D.ez4,D.eq7,D.ex9,D.eB8,D.esX,D.esH,D.eqL,D.eqz,D.eqO,D.eot,D.eo8,D.ewh,D.eqw],x.J)
 D.d3t=w(["die erste","die zweite","die dritte","die vierte"],x.s)
 D.ei=w(["dollar","dollars"],x.s)
 D.bV=w(["e","en","er"],x.s)
-D.d8H=w([],x.B)
-D.d8I=w([],x.z)
+D.d8I=w([],x.B)
+D.d8J=w([],x.z)
 D.pZ=w([],x.o)
-D.d8J=w([],x.A)
-D.d8T=w(["ern","er"],x.s)
-D.d9g=w(["","n","en","s","e","er"],x.s)
+D.d8K=w([],x.A)
+D.d8U=w(["ern","er"],x.s)
+D.d9h=w(["","n","en","s","e","er"],x.s)
 D.q3=w(["januar","februar","m\xe4rz","april","mai","juni","juli","august","september","oktober","november","dezember"],x.s)
-D.eyI=new B.d("tausend",1000)
-D.esz=new B.d("hundert",100)
-D.dd_=w([D.eyI,D.esz],B.a4("F<+(j,k)>"))
-D.dip=w(["topf","stopf","konto","skonto","kasse"],x.s)
-D.dj7=w(["leer"],x.s)
-D.dmu=w(["n","en","s","e"],x.s)
-D.dnx=w(["shopping","einkaufen","eink\xe4ufe","einkauf","anschaffungen","konsum","online-shopping"],x.s)
-D.dwl=w(["CHF","USD","GBP","PLN","CZK","DKK","NOK","SEK","AUD","BRL","CNY","HKD","IDR","INR","ISK","JPY","KRW","MXN","MYR","NZD","SGD","THB","ZAR"],x.s)
-D.dwr=w(["st","t"],x.s)
-D.dzZ=w(["und","un","ne","a"],x.s)
-D.dDH=w(["ern","en","er","es","e","n","s","a"],x.s)
-D.dF5=w(["zwei","drei","vier","f\xfcnf","sechs"],x.s)
-D.dMN={essen:0,pflege:1,kleidung:2,schuhe:3,schmuck:4,technik:5,handy:6,foto:7,musik:8,gaming:9,"b\xfcro":10,schule:11,"b\xfccher":12,haushalt:13,"k\xfcche":14,"m\xf6bel":15,werkzeug:16,"beh\xf6rde":17,post:18,garten:19,modellbau:20,basteln:21,hobby:22,freizeit:23,sport:24,outdoor:25,angeln:26,rad:27,auto:28,mobil:29,reisen:30,kinder:31,spielzeug:32,tier:33,gesundheit:34,abos:35,geschenke:36,genuss:37,party:38,sammeln:39,sparen:40}
+D.eyJ=new B.d("tausend",1000)
+D.esA=new B.d("hundert",100)
+D.dd0=w([D.eyJ,D.esA],B.a4("F<+(j,k)>"))
+D.diq=w(["topf","stopf","konto","skonto","kasse"],x.s)
+D.dj8=w(["leer"],x.s)
+D.dmv=w(["n","en","s","e"],x.s)
+D.dny=w(["shopping","einkaufen","eink\xe4ufe","einkauf","anschaffungen","konsum","online-shopping"],x.s)
+D.dwm=w(["CHF","USD","GBP","PLN","CZK","DKK","NOK","SEK","AUD","BRL","CNY","HKD","IDR","INR","ISK","JPY","KRW","MXN","MYR","NZD","SGD","THB","ZAR"],x.s)
+D.dws=w(["st","t"],x.s)
+D.dA_=w(["und","un","ne","a"],x.s)
+D.dDI=w(["ern","en","er","es","e","n","s","a"],x.s)
+D.dF6=w(["zwei","drei","vier","f\xfcnf","sechs"],x.s)
+D.dMO={essen:0,pflege:1,kleidung:2,schuhe:3,schmuck:4,technik:5,handy:6,foto:7,musik:8,gaming:9,"b\xfcro":10,schule:11,"b\xfccher":12,haushalt:13,"k\xfcche":14,"m\xf6bel":15,werkzeug:16,"beh\xf6rde":17,post:18,garten:19,modellbau:20,basteln:21,hobby:22,freizeit:23,sport:24,outdoor:25,angeln:26,rad:27,auto:28,mobil:29,reisen:30,kinder:31,spielzeug:32,tier:33,gesundheit:34,abos:35,geschenke:36,genuss:37,party:38,sammeln:39,sparen:40}
 D.cBb=w(["lebensmittel","einkauf","eink\xe4ufe","supermarkt","ern\xe4hrung"],x.s)
 D.cIM=w(["shopping_cart_rounded","shopping_basket_rounded"],x.s)
 D.a5Q=new A.en("Lebensmittel",D.cBb,D.cIM)
 D.cCQ=w(["drogerie","hygiene","kosmetik","pflege","beauty","k\xf6rper","wellness"],x.s)
-D.dvL=w(["soap_rounded","sanitizer_rounded"],x.s)
-D.a5U=new A.en("Drogerie",D.cCQ,D.dvL)
+D.dvM=w(["soap_rounded","sanitizer_rounded"],x.s)
+D.a5U=new A.en("Drogerie",D.cCQ,D.dvM)
 D.cVt=w(["kleidung","klamotten","mode","kleider","outfit"],x.s)
 D.d4n=w(["checkroom_rounded"],x.s)
 D.a5F=new A.en("Kleidung",D.cVt,D.d4n)
-D.dul=w(["schuhe"],x.s)
-D.a5O=new A.en("Schuhe",D.dul,C.p)
-D.duh=w(["schmuck","accessoire","uhren"],x.s)
-D.a5Y=new A.en("Schmuck",D.duh,C.p)
-D.da_=w(["technik","elektronik","computer","hardware","pc","gadget","it","multimedia"],x.s)
-D.diQ=w(["laptop_rounded","devices_rounded"],x.s)
-D.a5W=new A.en("Technik",D.da_,D.diQ)
-D.ddm=w(["handy","smartphone","telefon"],x.s)
-D.a5J=new A.en("Handy",D.ddm,C.p)
-D.daK=w(["foto","kamera","fotografie"],x.s)
-D.a5Z=new A.en("Fotografie",D.daK,C.p)
-D.dlV=w(["musik","instrument","band"],x.s)
-D.dlT=w(["music_note_rounded"],x.s)
-D.a5q=new A.en("Musik",D.dlV,D.dlT)
-D.dbp=w(["gaming","games","spiele","zocken"],x.s)
-D.a5T=new A.en("Gaming",D.dbp,C.p)
-D.dDa=w(["b\xfcro","arbeit","homeoffice","schreibwaren"],x.s)
-D.dia=w(["work_rounded","business_center_rounded"],x.s)
-D.a5N=new A.en("B\xfcro",D.dDa,D.dia)
-D.dqa=w(["schule","uni","studium","bildung","ausbildung"],x.s)
-D.duj=w(["school_rounded","menu_book_rounded"],x.s)
-D.a5G=new A.en("Schule",D.dqa,D.duj)
+D.dum=w(["schuhe"],x.s)
+D.a5O=new A.en("Schuhe",D.dum,C.p)
+D.dui=w(["schmuck","accessoire","uhren"],x.s)
+D.a5Y=new A.en("Schmuck",D.dui,C.p)
+D.da0=w(["technik","elektronik","computer","hardware","pc","gadget","it","multimedia"],x.s)
+D.diR=w(["laptop_rounded","devices_rounded"],x.s)
+D.a5W=new A.en("Technik",D.da0,D.diR)
+D.ddn=w(["handy","smartphone","telefon"],x.s)
+D.a5J=new A.en("Handy",D.ddn,C.p)
+D.daL=w(["foto","kamera","fotografie"],x.s)
+D.a5Z=new A.en("Fotografie",D.daL,C.p)
+D.dlW=w(["musik","instrument","band"],x.s)
+D.dlU=w(["music_note_rounded"],x.s)
+D.a5q=new A.en("Musik",D.dlW,D.dlU)
+D.dbq=w(["gaming","games","spiele","zocken"],x.s)
+D.a5T=new A.en("Gaming",D.dbq,C.p)
+D.dDb=w(["b\xfcro","arbeit","homeoffice","schreibwaren"],x.s)
+D.dib=w(["work_rounded","business_center_rounded"],x.s)
+D.a5N=new A.en("B\xfcro",D.dDb,D.dib)
+D.dqb=w(["schule","uni","studium","bildung","ausbildung"],x.s)
+D.duk=w(["school_rounded","menu_book_rounded"],x.s)
+D.a5G=new A.en("Schule",D.dqb,D.duk)
 D.cIH=w(["b\xfccher","buch","lesen","literatur"],x.s)
 D.a5M=new A.en("B\xfccher",D.cIH,C.p)
 D.cKE=w(["haushalt","k\xfcche"],x.s)
@@ -28900,663 +28900,663 @@ D.d4m=w(["chair_rounded","bed_rounded"],x.s)
 D.a6_=new A.en("M\xf6bel",D.cBm,D.d4m)
 D.cFI=w(["werkzeug","werkstatt","baumarkt","heimwerken","renovierung","renovieren","handwerk","diy","bauen"],x.s)
 D.a5x=new A.en("Werkzeug",D.cFI,C.p)
-D.dG8=w(["beh\xf6rde","beh\xf6rden","amt","\xe4mter","dokumente","geb\xfchren"],x.s)
-D.a5I=new A.en("Beh\xf6rde",D.dG8,C.p)
-D.dpQ=w(["post","porto","versand","pakete"],x.s)
-D.a5z=new A.en("Post",D.dpQ,C.p)
-D.dbr=w(["garten","pflanzen","balkon"],x.s)
-D.a5C=new A.en("Garten",D.dbr,C.p)
-D.dl6=w(["modellbau","modelle","modellbahn"],x.s)
-D.a5B=new A.en("Modellbau",D.dl6,C.p)
+D.dG9=w(["beh\xf6rde","beh\xf6rden","amt","\xe4mter","dokumente","geb\xfchren"],x.s)
+D.a5I=new A.en("Beh\xf6rde",D.dG9,C.p)
+D.dpR=w(["post","porto","versand","pakete"],x.s)
+D.a5z=new A.en("Post",D.dpR,C.p)
+D.dbs=w(["garten","pflanzen","balkon"],x.s)
+D.a5C=new A.en("Garten",D.dbs,C.p)
+D.dl7=w(["modellbau","modelle","modellbahn"],x.s)
+D.a5B=new A.en("Modellbau",D.dl7,C.p)
 D.cCr=w(["basteln","bastel","kreativ","kunst","malen","n\xe4hen","handarbeit","stricken"],x.s)
 D.a5o=new A.en("Basteln",D.cCr,C.p)
-D.ddQ=w(["hobby","hobbys","hobbies"],x.s)
-D.doB=w(["palette_rounded"],x.s)
-D.a5p=new A.en("Hobby",D.ddQ,D.doB)
+D.ddR=w(["hobby","hobbys","hobbies"],x.s)
+D.doC=w(["palette_rounded"],x.s)
+D.a5p=new A.en("Hobby",D.ddR,D.doC)
 D.d6d=w(["freizeit","spa\xdf","unterhaltung"],x.s)
-D.dwi=w(["sports_esports_rounded"],x.s)
-D.a5r=new A.en("Freizeit",D.d6d,D.dwi)
+D.dwj=w(["sports_esports_rounded"],x.s)
+D.a5r=new A.en("Freizeit",D.d6d,D.dwj)
 D.cKl=w(["sport","fitness","training","fu\xdfball","gym"],x.s)
 D.cQp=w(["fitness_center_rounded","sports_soccer_rounded"],x.s)
 D.a5s=new A.en("Sport",D.cKl,D.cQp)
-D.dnQ=w(["outdoor","camping","wandern"],x.s)
-D.a5m=new A.en("Outdoor",D.dnQ,C.p)
+D.dnR=w(["outdoor","camping","wandern"],x.s)
+D.a5m=new A.en("Outdoor",D.dnR,C.p)
 D.d0m=w(["angeln","angel","fischen"],x.s)
 D.a5S=new A.en("Angeln",D.d0m,C.p)
 D.a5n=new A.en("Fahrrad",C.OV,C.p)
-D.dz5=w(["auto","kfz","pkw","motorrad","tanken"],x.s)
+D.dz6=w(["auto","kfz","pkw","motorrad","tanken"],x.s)
 D.cHN=w(["directions_car_rounded","local_gas_station_rounded"],x.s)
-D.a5L=new A.en("Auto",D.dz5,D.cHN)
-D.dDR=w(["mobilit\xe4t","verkehr"],x.s)
+D.a5L=new A.en("Auto",D.dz6,D.cHN)
+D.dDS=w(["mobilit\xe4t","verkehr"],x.s)
 D.d59=w(["commute_rounded"],x.s)
-D.a5w=new A.en("Mobilit\xe4t",D.dDR,D.d59)
-D.dsq=w(["reise","reisen","urlaub","ferien"],x.s)
-D.dar=w(["flight_rounded","luggage_rounded"],x.s)
-D.a5E=new A.en("Reisen",D.dsq,D.dar)
+D.a5w=new A.en("Mobilit\xe4t",D.dDS,D.d59)
+D.dsr=w(["reise","reisen","urlaub","ferien"],x.s)
+D.das=w(["flight_rounded","luggage_rounded"],x.s)
+D.a5E=new A.en("Reisen",D.dsr,D.das)
 D.cQf=w(["kind","kinder","baby","familie","sohn","tochter"],x.s)
-D.dFC=w(["child_care_rounded","stroller_rounded"],x.s)
-D.a5A=new A.en("Kinder",D.cQf,D.dFC)
-D.dwe=w(["spielzeug","spielsachen"],x.s)
-D.a5K=new A.en("Spielzeug",D.dwe,C.p)
-D.deB=w(["haustier","tier","hund","katze","pferd"],x.s)
-D.dp2=w(["pets_rounded"],x.s)
-D.a5R=new A.en("Haustier",D.deB,D.dp2)
-D.dbQ=w(["gesundheit","apotheke","arzt","medizin"],x.s)
-D.deu=w(["local_pharmacy_rounded","medical_services_rounded"],x.s)
-D.a5D=new A.en("Gesundheit",D.dbQ,D.deu)
+D.dFD=w(["child_care_rounded","stroller_rounded"],x.s)
+D.a5A=new A.en("Kinder",D.cQf,D.dFD)
+D.dwf=w(["spielzeug","spielsachen"],x.s)
+D.a5K=new A.en("Spielzeug",D.dwf,C.p)
+D.deC=w(["haustier","tier","hund","katze","pferd"],x.s)
+D.dp3=w(["pets_rounded"],x.s)
+D.a5R=new A.en("Haustier",D.deC,D.dp3)
+D.dbR=w(["gesundheit","apotheke","arzt","medizin"],x.s)
+D.dev=w(["local_pharmacy_rounded","medical_services_rounded"],x.s)
+D.a5D=new A.en("Gesundheit",D.dbR,D.dev)
 D.d_T=w(["abo","abos"],x.s)
-D.dwM=w(["subscriptions_rounded"],x.s)
-D.a5V=new A.en("Abos",D.d_T,D.dwM)
-D.dbP=w(["geschenk","geschenke"],x.s)
-D.dky=w(["mdi_gift"],x.s)
-D.a5y=new A.en("Geschenke",D.dbP,D.dky)
-D.drX=w(["rauchen","zigaretten","tabak","genuss"],x.s)
-D.a5H=new A.en("Rauchen",D.drX,C.p)
-D.doR=w(["party","feier","feiern","feste"],x.s)
-D.a5t=new A.en("Feiern",D.doR,C.p)
-D.du_=w(["sammeln","sammlung","sammelkarten"],x.s)
-D.a5u=new A.en("Sammeln",D.du_,C.p)
+D.dwN=w(["subscriptions_rounded"],x.s)
+D.a5V=new A.en("Abos",D.d_T,D.dwN)
+D.dbQ=w(["geschenk","geschenke"],x.s)
+D.dkz=w(["mdi_gift"],x.s)
+D.a5y=new A.en("Geschenke",D.dbQ,D.dkz)
+D.drY=w(["rauchen","zigaretten","tabak","genuss"],x.s)
+D.a5H=new A.en("Rauchen",D.drY,C.p)
+D.doS=w(["party","feier","feiern","feste"],x.s)
+D.a5t=new A.en("Feiern",D.doS,C.p)
+D.du0=w(["sammeln","sammlung","sammelkarten"],x.s)
+D.a5u=new A.en("Sammeln",D.du0,C.p)
 D.cwy=w(["sparen","erspartes","r\xfccklage","r\xfccklagen"],x.s)
-D.du2=w(["savings_rounded"],x.s)
-D.a5P=new A.en("Sparen",D.cwy,D.du2)
-D.mK=new B.X(D.dMN,[D.a5Q,D.a5U,D.a5F,D.a5O,D.a5Y,D.a5W,D.a5J,D.a5Z,D.a5q,D.a5T,D.a5N,D.a5G,D.a5M,D.a5X,D.a5v,D.a6_,D.a5x,D.a5I,D.a5z,D.a5C,D.a5B,D.a5o,D.a5p,D.a5r,D.a5s,D.a5m,D.a5S,D.a5n,D.a5L,D.a5w,D.a5E,D.a5A,D.a5K,D.a5R,D.a5D,D.a5V,D.a5y,D.a5H,D.a5t,D.a5u,D.a5P],B.a4("X<j,en>"))
-D.dNS={erst:0,dritt:1,siebt:2,acht:3}
-D.dHQ=new B.X(D.dNS,[1,3,7,8],x.I)
-D.dN2={januar:0,"j\xe4nner":1,februar:2,feber:3,"m\xe4rz":4,april:5,mai:6,juni:7,juno:8,juli:9,august:10,september:11,oktober:12,november:13,dezember:14}
-D.dHR=new B.X(D.dN2,[1,1,2,2,3,4,5,6,6,7,8,9,10,11,12],x.I)
-D.dSQ={t:0,p:1,k:2,v:3,c:4,z:5}
-D.WD=new B.X(D.dSQ,["d","b","g","f","g","s"],x.w)
-D.dTE={dann:0,danach:1,"anschlie\xdfend":2,anschliessend:3,"au\xdferdem":4,ausserdem:5,"zus\xe4tzlich":6,zudem:7,"sp\xe4ter":8,und:9,sowie:10,plus:11,noch:12}
-D.dHS=new B.X(D.dTE,[3,3,3,3,3,3,3,3,3,1,1,1,1],x.I)
-D.dQ8={kaffee:0,cappuccino:1,espresso:2,latte:3,tee:4,eis:5,weckla:6,bildzeitung:7,kafi:8,"br\xf6tchen":9,"b\xe4cker":10,"b\xe4ckerei":11,brot:12,brezel:13,croissant:14,milch:15,butter:16,wasser:17,cola:18,bier:19,"d\xf6ner":20,pommes:21,kuchen:22,snack:23,bus:24,ubahn:25,"stra\xdfenbahn":26,parken:27,parkhaus:28,parkticket:29,pfand:30,zigaretten:31,kippen:32,mensa:33,kantine:34,kaugummi:35,schokolade:36,zeitung:37,toilette:38,briefmarke:39,reifenreparatur:40,brief:41,briefe:42,briefmarken:43,porto:44,trinkgeld:45,lose:46,los:47,fahrtkosten:48,auslagen:49,spesen:50,karte:51,postkarte:52,"u-bahn":53,"s-bahn":54,tram:55,bahn:56,bim:57,vignette:58,eier:59,"k\xe4se":60,wurst:61,obst:62,"gem\xfcse":63,"m\xfcsli":64,"\xe4pfel":65,kartoffeln:66,nudeln:67,reis:68,joghurt:69,chips:70,saft:71,sprudel:72,riegel:73,proteinriegel:74,"s\xfc\xdfigkeiten":75,kebab:76,ticket:77,fahrkarte:78,zug:79,waschsalon:80,"w\xe4schesalon":81,"getr\xe4nkeautomat":82,snackautomat:83,automat:84,automaten:85,wein:86,sekt:87,geparkt:88,"parkgeb\xfchr":89,socken:90,ayran:91,hotdog:92,pinsel:93,spende:94,teelichter:95,kerzen:96,puzzleteppich:97,wachsmaler:98,"h\xf6rbuch":99,schuhreparatur:100,krepp:101,handschuhe:102,weihnachtskarten:103,geburtstagskarten:104,"gru\xdfkarten":105,postkarten:106,kerze:107,servietten:108,mehl:109,zucker:110,usb:111,fahrradreifen:112,karten:113,konzertkarten:114,tickets:115,bratwurst:116,mandeln:117,"gl\xfchwein":118,carsharing:119,garderobe:120,wecken:121,brezeln:122,samen:123,schwimmbad:124,paket:125,post:126,versand:127,parkuhr:128,kurtaxe:129,gefunden:130,flohmarkt:131,brause:132,sahne:133,streu:134,hamsterfutter:135,pflaster:136,futter:137,erde:138,oliven:139,"paketgeb\xfchr":140,eingepackt:141,mittagstisch:142,gesammelt:143,vase:144,cocktail:145,cocktails:146,kegeln:147,bowling:148,museum:149,zoo:150,eintritt:151,schnitzel:152,sandwich:153,bubble:154,suppe:155,salat:156,nachtisch:157,zahnpasta:158,shampoo:159,duschgel:160,deo:161,windeln:162,klopapier:163,"sp\xfclmittel":164,"m\xfcllbeutel":165,lippenstift:166,ibuprofen:167,tabletten:168,nasenspray:169,hustensaft:170,buch:171,heft:172,stift:173,stifte:174,busticket:175,bahnticket:176,parkschein:177,"e-scooter":178,leihrad:179,"mautgeb\xfchr":180,"mahngeb\xfchr":181,maut:182,"autow\xe4sche":183,geschenkpapier:184,kopierkarte:185,schrippen:186,"stra\xdfenmusiker":187,topf:188,speisewagen:189,babybrei:190,brei:191,gartenschere:192,bvg:193,mvg:194,hvv:195,vbb:196,kvb:197,vvs:198,rmv:199,mvv:200,vrr:201,vrs:202,laugenstange:203,laugenstangen:204,flaschen:205,kopien:206,geburtstagskarte:207,icloud:208,tedi:209,woolworth:210,lime:211,tier:212,google:213,microsoft:214,freibad:215,hallenbad:216,lotto:217,zeitschrift:218,"parkgeb\xfchren":219,rubbellos:220,trafik:221,wd:222,"t\xfcrke":223,"d\xf6nermann":224,"d\xf6nerladen":225,"d\xfcr\xfcm":226,tschick:227,tombola:228,hosting:229,weckle:230,"r\xfcckfahrt":231,pralinen:232,rosen:233,hinfahrt:234,fortnite:235,pizza:236,burger:237,shirt:238,"t-shirt":239,salami:240,aufschnitt:241,aufkleber:242,grillen:243,"feuchtt\xfccher":244,einkaufswagen:245,kleinkram:246,mate:247,semmeln:248,pulli:249,klebeband:250,panzerglas:251,schaum:252,klingen:253,gurke:254,gurken:255,tomaten:256,paprika:257,zwiebeln:258,bananen:259,mars:260,snickers:261,twix:262,scheibenwasser:263,messer:264,leckerli:265,"getr\xe4nk":266,"getr\xe4nke":267,strumpfhose:268,unterhose:269,schal:270,"m\xfctze":271,"g\xfcrtel":272,"men\xfc":273,band:274,"schn\xfcrsenkel":275,bilderrahmen:276,eiskratzer:277,frostschutz:278,"schw\xe4mme":279,schwamm:280,lappen:281,salz:282,schnuller:283,babyflasche:284,rassel:285,"l\xe4tzchen":286,wunderkerzen:287,schleifen:288,streusalz:289,parkplatz:290,"schlie\xdffach":291,preisausschreiben:292,kinokarten:293,kinokarte:294,kinoticket:295,kinotickets:296,trinkflasche:297,brotdose:298,thermosflasche:299,lunchbox:300,"d\xf6nner":301,"d\xf6\xf6ner":302,"\xf6ffi":303,"\xf6ffis":304,billet:305,billett:306,topfen:307,fritten:308,spritzer:309,frikandel:310,"br\xf6tle":311,natel:312,gin:313,whiskey:314,rum:315,wodka:316,champagner:317,kiste:318,karton:319,lieferung:320,lieferkosten:321,versandkosten:322,zustellung:323,nextbike:324,deutschlandticket:325,"stadtf\xfchrung":326,"f\xfchrung":327,skilift:328,lift:329,gamepass:330,"playstation-plus":331,"in-app-kauf":332,"e-book":333,ebook:334,app:335,mahnung:336,handykarte:337,duftbaum:338,farbrolle:339,badekappe:340,mauspad:341,"tennisb\xe4lle":342,einlegesohlen:343,radiergummi:344,"wattest\xe4bchen":345,gefrierbeutel:346,angelschein:347,"t\xfcrstopper":348,gaskartusche:349,"k\xfchlakkus":350,"k\xfchlakku":351,seifenblasen:352,springseil:353,adapter:354,"schl\xfcsselanh\xe4nger":355,kinderroller:356,netflix:357,spotify:358,disney:359,audible:360,dazn:361,prime:362,umtauschen:363,handyversicherung:364,displayversicherung:365,warnweste:366,lichterkette:367,"ketten\xf6l":368,"usb-stick":369,speicherkarte:370,tramticket:371,lyoner:372,"fleischk\xe4se":373,bierschinken:374,mortadella:375,streifenkarte:376,nachtbus:377,sbahnticket:378,kiosk:379,"sp\xe4ti":380,imbiss:381,popcorn:382}
-D.ia=new B.X(D.dQ8,[4,4,3,4,4,5,3,3,5,3,6,6,4,2,3,2,3,3,3,5,8,5,5,4,4,4,4,5,7,5,4,9,9,5,7,2,3,6,1,2,20,2,4,6,5,4,5,5,60,60,60,5,2,4,4,4,19,4,12,3,5,4,6,6,4,4,4,2,3,2,3,3,3,2,2,4,8,20,10,40,5,5,3,3,40,40,9,7,5,5,10,3,3,6,20,4,8,15,5,12,20,4,15,5,5,5,3,6,4,1,2,15,25,60,60,60,5,5,5,15,3,3,4,5,8,25,7,5,3,8,15,15,2,2,6,6,4,12,8,4,6,3,9,8,15,10,20,15,20,12,20,12,15,5,6,7,8,6,2,4,3,3,9,5,2,3,9,6,8,5,9,14,3,3,6,4,20,3,5,5,12,4,12,12,4,5,3,2,25,8,2,2,20,4,4,4,4,4,4,5,4,4,4,2,3,4,2,3,3,10,15,4,4,6,10,5,6,10,5,5,5,8,7,9,8,8,8,6,5,10,2,10,6,12,10,12,11,10,15,15,3,3,3,25,3,2,8,2,2,25,3,12,3,12,1,2,3,3,2,2,2,2,2,5,15,4,3,12,8,10,15,15,20,11,14,4,10,4,8,2,2,2,1,5,8,6,6,3,3,7,8,5,5,25,12,12,25,15,12,20,12,8,8,4,4,5,5,2,5,4,4,2,40,25,35,20,15,40,30,30,4,4,5,5,3,60,15,15,45,20,15,10,5,10,10,5,5,15,3,7,8,8,8,9,1,1,2,35,5,7,4,4,2,6,10,7,50,14,11,10,10,35,9,25,8,8,5,12,8,10,15,4,4,4,4,3,16,4,4,5,6,8,7],x.I)
-D.dOb={zwanni:0,zwannie:1,zwanny:2,zwanne:3,zwanner:4,fuffi:5,fuffie:6,fuffy:7,fuffziger:8,hunni:9,hunnie:10,hunny:11,hunne:12,heiermann:13}
-D.dHT=new B.X(D.dOb,[20,20,20,20,20,50,50,50,50,100,100,100,100,5],x.I)
-D.dUk={"apple-music":0,"ben-jerrys":1,"club-mate":2,"dolce-gusto":3,"dr-oetker":4,"ferrero-rocher":5,"formel-eins":6,"frozen-yogurt":7,"funny-frisch":8,"google-ads":9,"google-one":10,"head-and-shoulders":11,"hohes-c":12,"kinder-bueno":13,"lucky-strike":14,"meister-proper":15,"mezzo-mix":16,"microsoft-office":17,"monster-energy":18,"old-spice":19,"playstation-plus":20,"red-bull":21,"ritter-sport":22,"trade-republic":23,"wick-medinait":24,"yves-rocher":25,"pull&bear":26,appletv:27,"media-markt":28,dm:29,iphone:30,ipad:31,ipod:32,imac:33,icloud:34,itunes:35,ebay:36}
-D.WE=new B.X(D.dUk,["Apple Music","Ben & Jerry\u2019s","Club Mate","Dolce Gusto","Dr. Oetker","Ferrero Rocher","Formel 1","Frozen Yogurt","Funny Frisch","Google Ads","Google One","Head & Shoulders","Hohes C","Kinder Bueno","Lucky Strike","Meister Proper","Mezzo Mix","Microsoft Office","Monster Energy","Old Spice","PlayStation Plus","Red Bull","Ritter Sport","Trade Republic","Wick MediNait","Yves Rocher","Pull & Bear","Apple TV","MediaMarkt","dm","iPhone","iPad","iPod","iMac","iCloud","iTunes","eBay"],x.w)
-D.dS2={"rev[\xe9\xe8]e?|rewi|ree?[\\s-]we|rever|reebe|r[\\s-]ewe|rewer|rehwee?|reewe|reh\\s+weh?":0,"ede\\s+k[ae]i?|et+h?ik+a|ethica|etiker|idec+a|ideka|eder\\s+ka?|e\\s+deka|edekka|etheka|idika|edecca":1,"lied\\s+el|lied+le|lidde|lid+le|lied\\s+l|liedl|lit+el|lidl\\s+l|liddl":2,"al+tie|aldy|aldih|al\\s+dih?|ald\\s+i":3,"demm|deh\\s?em|de\\s+m":4,"rose\\s?man+|ros+e?\\s?man+|ro\xdfman|rosmahn":5,"p[\xe4e]n+i|p\xe4nn?ie|pennn?ie":6,"net+\\s+o|nettho":7,"kauf\\s?lan[dt]t?":8,"t\xf6+n+er|d\xf6+h+ner|d\xf6hna|d\xf6nah":9,"ik+[ei]y?ja?h?a|ikeyah?|eikea|hikea":10,"obie|oppi|obb[iy]e?|oby":11,"haus\\s+bach":12,"horn\\s+bach(?:er)?|hornbacher|hornback":13,"net[tz]?\\s?(?:flicks|flix|fix|flics)":14,"spot+[iy]?\\s?(?:f[aei]i|fy|vy|fay)|sportify|spot\\s+f[yi]":15,"[zs]ar\\s+lando|[zs]alando[wh]|zalanto|tsalando|salanto":16,"ha\\s+und\\s+em|h\\s+und\\s+em|ha\\s+und\\s+m|hundm|h\\s?u\\s?m":17,"ce\\s+und\\s+a|zeh?\\s+und\\s+ah?|c\\s+und\\s+ah":18,"de[ck]a\\s?t+h?lon|de\\s+[ck]ath?lon|decath?lo|de[ckz]ath?a?lon|de[ck]ath?on|dekat\\s+lon":19,"schell|chell":20,"ar+al|ahral|arahl":21,"essow|es\\s+so(?=\\s+\\d)":22,"sa[bp]w[ae][iy]|sub\\s?w[ae]y":23,"b[\xf6u]rger\\s?kings?":24,"ma[ck]kes|m[\xe4ae][ck]+[ie]?s\\s+donalds|ma(?:x|gg?|ck)\\s+donalds?|mek\\s+donalds?|mecki\\s?donalds?":25,"k\\s+f\\s+c|ka\\s?ef\\s?(?:ce|zeh?)":26,"star\\s?(?:bugs|backs|bux|bags)|starbacks":27,"tee\\s+k\\s?ma(?:x+|cks)|t+ee?h?\\s?ka(?:h|y)?\\s?ma[xk]s?|teka\\s+max+|t\\s+k\\s+ma(?:x+|cks)":28,"(?:ts?ch|sch|t)ie?bou?":29,"sat\\s+urn|saturne?n|saturnus":30,"al+\\s?natur(?:a|er)":31,"prima\\s?rk|pri\\s+mark|prai\\s?mar[kc]|primarc":32,"(?:deich|teich)\\s?man+":33,"fress?\\s?nap?[pf]+":34,"ernstings?\\s+famil(?:y|ie)|ernst\\s?ings":35,"liefer(?:\\s?ant\\s?o|\\s?anto|\\s?ando[wh])":36,"fli(?:cks|x|ks)\\s+bus+|flixbuss|fix\\s+bus+":37,"te+\\s?gu[td]|the\\s+gut":38,"[\xe4ae]k[st]?[sc]?chen(?=\\s+markt|\\s+\\d)|\xe4ktschen|ektschen|ackschen":39,"taliaa|thal[ij]ah?":40,"w[ou]+l+\\s?wor?t+h?|wulwor[ts]h?":41,"nord\\s+see(?=\\s+(?:f\xfcr\\s+)?\\d)":42,"ama\\s+zon|amazonen(?=\\s+(?:f\xfcr\\s+)?\\d)":43,"med(?:ier?|ien)\\s+mark?t?|media\\s+mark":44,"w[\\s-]?lan\\s+(?:repeater|ripiter|router)":45,"fris\xf6re|friseure|fris\xf6a":46,"e\\.\\s?on|e\\s+on(?=\\s+\\d)":47,"(rewe|edeka|lidl|aldi|rossmann|penny|netto|kaufland|ikea|obi|hornbach|deichmann|zalando|m\xfcller|kik|tedi)(?:'s|\u2019s|s)":48,"te+\\s+kai?\\s+maxx?|t\\s*k\\s*max":49,"see?\\s*phora":50,"fr\xfch\\s+st\xfcck":51,"kios(?:que|c)?|kjosk|ki\\s?osk":52,"dou?glas+|duglas|dagl[ae]s":53,"g[ae]l+e?ri[ae]\\s+kaufhof|gal+eria":54,"peipall?|p[ae]i?p[ae]ll?|pay\\s?ball?":55,"(bauhaus|hornbach|m\xfcller|action|penny|norma|obi|lidl|aldi|kik|tedi)\\s+markt":56}
-D.dHX=new B.X(D.dS2,["Rewe","Edeka","Lidl","Aldi","dm","Rossmann","Penny","Netto","Kaufland","D\xf6ner","IKEA","Obi","Hornbach","Hornbach","Netflix","Spotify","Zalando","H&M","C&A","Decathlon","Shell","Aral","Esso","Subway","Burger King","McDonald's","KFC","Starbucks","TK Maxx","Tchibo","Saturn","Alnatura","Primark","Deichmann","Fressnapf","Ernsting's Family","Lieferando","Flixbus","tegut","Action","Thalia","Woolworth","Nordsee","Amazon","MediaMarkt","Repeater","Friseur","Eon","$1","TK Maxx","Sephora","Fr\xfchst\xfcck","Kiosk","Douglas","Galeria","PayPal","$1"],x.w)
-D.dSy={eins:0,eine:1,zwei:2,drei:3,vier:4,"f\xfcnf":5,sechs:6,sieben:7,acht:8,neun:9,null:10}
-D.dI6=new B.X(D.dSy,["1","1","2","3","4","5","6","7","8","9","0"],x.w)
-D.dOX={erst:0,zweit:1,dritt:2,viert:3}
-D.dI8=new B.X(D.dOX,[1,2,3,4],x.I)
-D.dN1={zwei:0,drei:1,vier:2,"f\xfcnf":3,sechs:4,sieben:5,acht:6,neun:7,zehn:8,elf:9,"zw\xf6lf":10,"f\xfcnfzehn":11,zwanzig:12,"drei\xdfig":13,vierzig:14,"f\xfcnfzig":15}
-D.zC=new B.X(D.dN1,[2,3,4,5,6,7,8,9,10,11,12,15,20,30,40,50],x.I)
-D.dTM={reinigung:0,ersatzteil:1,ersatzteile:2,waschanlage:3,guthaben:4,"theoriepr\xfcfung":5,putzen:6,music:7,karussell:8,"\xf6ffi":9,"\xf6ffis":10,rate:11,"zubeh\xf6r":12,"h\xfclle":13,kabel:14,folie:15,schlauch:16}
-D.dIe=new B.X(D.dTM,[20,25,30,12,15,25,10,11,4,4,4,130,25,15,12,10,10],x.I)
-D.dQA={montag:0,dienstag:1,mittwoch:2,donnerstag:3,freitag:4,samstag:5,sonnabend:6,sonntag:7}
-D.mL=new B.X(D.dQA,[1,2,3,4,5,6,6,7],x.I)
-D.dQz={zweit:0,dritt:1,viert:2}
-D.WH=new B.X(D.dQz,["zwei","drei","vier"],x.w)
-D.dQe={technik:0,handy:1,"m\xf6bel":2,kleidung:3,schuhe:4,schmuck:5,auto:6,mobil:7,rad:8,reisen:9,gesundheit:10,kinder:11,garten:12,werkzeug:13,outdoor:14,musik:15,foto:16,gaming:17,sport:18,freizeit:19,hobby:20,spielzeug:21,haushalt:22,"k\xfcche":23,geschenke:24,tier:25,"b\xfccher":26,essen:27,genuss:28,pflege:29,"b\xfcro":30,schule:31,basteln:32,post:33,party:34}
-D.dIs=new B.X(D.dQe,[80,60,90,50,70,60,90,50,50,120,25,40,25,15,50,80,80,50,45,25,20,25,12,18,20,12,14,6,8,7,8,5,7,4,10],x.I)
-D.dRW={"\xe4":0,"\xf6":1,"\xfc":2}
-D.dIv=new B.X(D.dRW,["a","o","u"],x.w)
-D.dO5={chef:0,chefin:1,arbeitgeber:2}
-D.dIy=new B.X(D.dO5,[2000,2000,2000],B.a4("X<j,u>"))
-D.dNn={kr:0,dollar:1,peso:2}
+D.du3=w(["savings_rounded"],x.s)
+D.a5P=new A.en("Sparen",D.cwy,D.du3)
+D.mK=new B.X(D.dMO,[D.a5Q,D.a5U,D.a5F,D.a5O,D.a5Y,D.a5W,D.a5J,D.a5Z,D.a5q,D.a5T,D.a5N,D.a5G,D.a5M,D.a5X,D.a5v,D.a6_,D.a5x,D.a5I,D.a5z,D.a5C,D.a5B,D.a5o,D.a5p,D.a5r,D.a5s,D.a5m,D.a5S,D.a5n,D.a5L,D.a5w,D.a5E,D.a5A,D.a5K,D.a5R,D.a5D,D.a5V,D.a5y,D.a5H,D.a5t,D.a5u,D.a5P],B.a4("X<j,en>"))
+D.dNT={erst:0,dritt:1,siebt:2,acht:3}
+D.dHR=new B.X(D.dNT,[1,3,7,8],x.I)
+D.dN3={januar:0,"j\xe4nner":1,februar:2,feber:3,"m\xe4rz":4,april:5,mai:6,juni:7,juno:8,juli:9,august:10,september:11,oktober:12,november:13,dezember:14}
+D.dHS=new B.X(D.dN3,[1,1,2,2,3,4,5,6,6,7,8,9,10,11,12],x.I)
+D.dSR={t:0,p:1,k:2,v:3,c:4,z:5}
+D.WD=new B.X(D.dSR,["d","b","g","f","g","s"],x.w)
+D.dTF={dann:0,danach:1,"anschlie\xdfend":2,anschliessend:3,"au\xdferdem":4,ausserdem:5,"zus\xe4tzlich":6,zudem:7,"sp\xe4ter":8,und:9,sowie:10,plus:11,noch:12}
+D.dHT=new B.X(D.dTF,[3,3,3,3,3,3,3,3,3,1,1,1,1],x.I)
+D.dQ9={kaffee:0,cappuccino:1,espresso:2,latte:3,tee:4,eis:5,weckla:6,bildzeitung:7,kafi:8,"br\xf6tchen":9,"b\xe4cker":10,"b\xe4ckerei":11,brot:12,brezel:13,croissant:14,milch:15,butter:16,wasser:17,cola:18,bier:19,"d\xf6ner":20,pommes:21,kuchen:22,snack:23,bus:24,ubahn:25,"stra\xdfenbahn":26,parken:27,parkhaus:28,parkticket:29,pfand:30,zigaretten:31,kippen:32,mensa:33,kantine:34,kaugummi:35,schokolade:36,zeitung:37,toilette:38,briefmarke:39,reifenreparatur:40,brief:41,briefe:42,briefmarken:43,porto:44,trinkgeld:45,lose:46,los:47,fahrtkosten:48,auslagen:49,spesen:50,karte:51,postkarte:52,"u-bahn":53,"s-bahn":54,tram:55,bahn:56,bim:57,vignette:58,eier:59,"k\xe4se":60,wurst:61,obst:62,"gem\xfcse":63,"m\xfcsli":64,"\xe4pfel":65,kartoffeln:66,nudeln:67,reis:68,joghurt:69,chips:70,saft:71,sprudel:72,riegel:73,proteinriegel:74,"s\xfc\xdfigkeiten":75,kebab:76,ticket:77,fahrkarte:78,zug:79,waschsalon:80,"w\xe4schesalon":81,"getr\xe4nkeautomat":82,snackautomat:83,automat:84,automaten:85,wein:86,sekt:87,geparkt:88,"parkgeb\xfchr":89,socken:90,ayran:91,hotdog:92,pinsel:93,spende:94,teelichter:95,kerzen:96,puzzleteppich:97,wachsmaler:98,"h\xf6rbuch":99,schuhreparatur:100,krepp:101,handschuhe:102,weihnachtskarten:103,geburtstagskarten:104,"gru\xdfkarten":105,postkarten:106,kerze:107,servietten:108,mehl:109,zucker:110,usb:111,fahrradreifen:112,karten:113,konzertkarten:114,tickets:115,bratwurst:116,mandeln:117,"gl\xfchwein":118,carsharing:119,garderobe:120,wecken:121,brezeln:122,samen:123,schwimmbad:124,paket:125,post:126,versand:127,parkuhr:128,kurtaxe:129,gefunden:130,flohmarkt:131,brause:132,sahne:133,streu:134,hamsterfutter:135,pflaster:136,futter:137,erde:138,oliven:139,"paketgeb\xfchr":140,eingepackt:141,mittagstisch:142,gesammelt:143,vase:144,cocktail:145,cocktails:146,kegeln:147,bowling:148,museum:149,zoo:150,eintritt:151,schnitzel:152,sandwich:153,bubble:154,suppe:155,salat:156,nachtisch:157,zahnpasta:158,shampoo:159,duschgel:160,deo:161,windeln:162,klopapier:163,"sp\xfclmittel":164,"m\xfcllbeutel":165,lippenstift:166,ibuprofen:167,tabletten:168,nasenspray:169,hustensaft:170,buch:171,heft:172,stift:173,stifte:174,busticket:175,bahnticket:176,parkschein:177,"e-scooter":178,leihrad:179,"mautgeb\xfchr":180,"mahngeb\xfchr":181,maut:182,"autow\xe4sche":183,geschenkpapier:184,kopierkarte:185,schrippen:186,"stra\xdfenmusiker":187,topf:188,speisewagen:189,babybrei:190,brei:191,gartenschere:192,bvg:193,mvg:194,hvv:195,vbb:196,kvb:197,vvs:198,rmv:199,mvv:200,vrr:201,vrs:202,laugenstange:203,laugenstangen:204,flaschen:205,kopien:206,geburtstagskarte:207,icloud:208,tedi:209,woolworth:210,lime:211,tier:212,google:213,microsoft:214,freibad:215,hallenbad:216,lotto:217,zeitschrift:218,"parkgeb\xfchren":219,rubbellos:220,trafik:221,wd:222,"t\xfcrke":223,"d\xf6nermann":224,"d\xf6nerladen":225,"d\xfcr\xfcm":226,tschick:227,tombola:228,hosting:229,weckle:230,"r\xfcckfahrt":231,pralinen:232,rosen:233,hinfahrt:234,fortnite:235,pizza:236,burger:237,shirt:238,"t-shirt":239,salami:240,aufschnitt:241,aufkleber:242,grillen:243,"feuchtt\xfccher":244,einkaufswagen:245,kleinkram:246,mate:247,semmeln:248,pulli:249,klebeband:250,panzerglas:251,schaum:252,klingen:253,gurke:254,gurken:255,tomaten:256,paprika:257,zwiebeln:258,bananen:259,mars:260,snickers:261,twix:262,scheibenwasser:263,messer:264,leckerli:265,"getr\xe4nk":266,"getr\xe4nke":267,strumpfhose:268,unterhose:269,schal:270,"m\xfctze":271,"g\xfcrtel":272,"men\xfc":273,band:274,"schn\xfcrsenkel":275,bilderrahmen:276,eiskratzer:277,frostschutz:278,"schw\xe4mme":279,schwamm:280,lappen:281,salz:282,schnuller:283,babyflasche:284,rassel:285,"l\xe4tzchen":286,wunderkerzen:287,schleifen:288,streusalz:289,parkplatz:290,"schlie\xdffach":291,preisausschreiben:292,kinokarten:293,kinokarte:294,kinoticket:295,kinotickets:296,trinkflasche:297,brotdose:298,thermosflasche:299,lunchbox:300,"d\xf6nner":301,"d\xf6\xf6ner":302,"\xf6ffi":303,"\xf6ffis":304,billet:305,billett:306,topfen:307,fritten:308,spritzer:309,frikandel:310,"br\xf6tle":311,natel:312,gin:313,whiskey:314,rum:315,wodka:316,champagner:317,kiste:318,karton:319,lieferung:320,lieferkosten:321,versandkosten:322,zustellung:323,nextbike:324,deutschlandticket:325,"stadtf\xfchrung":326,"f\xfchrung":327,skilift:328,lift:329,gamepass:330,"playstation-plus":331,"in-app-kauf":332,"e-book":333,ebook:334,app:335,mahnung:336,handykarte:337,duftbaum:338,farbrolle:339,badekappe:340,mauspad:341,"tennisb\xe4lle":342,einlegesohlen:343,radiergummi:344,"wattest\xe4bchen":345,gefrierbeutel:346,angelschein:347,"t\xfcrstopper":348,gaskartusche:349,"k\xfchlakkus":350,"k\xfchlakku":351,seifenblasen:352,springseil:353,adapter:354,"schl\xfcsselanh\xe4nger":355,kinderroller:356,netflix:357,spotify:358,disney:359,audible:360,dazn:361,prime:362,umtauschen:363,handyversicherung:364,displayversicherung:365,warnweste:366,lichterkette:367,"ketten\xf6l":368,"usb-stick":369,speicherkarte:370,tramticket:371,lyoner:372,"fleischk\xe4se":373,bierschinken:374,mortadella:375,streifenkarte:376,nachtbus:377,sbahnticket:378,kiosk:379,"sp\xe4ti":380,imbiss:381,popcorn:382}
+D.ia=new B.X(D.dQ9,[4,4,3,4,4,5,3,3,5,3,6,6,4,2,3,2,3,3,3,5,8,5,5,4,4,4,4,5,7,5,4,9,9,5,7,2,3,6,1,2,20,2,4,6,5,4,5,5,60,60,60,5,2,4,4,4,19,4,12,3,5,4,6,6,4,4,4,2,3,2,3,3,3,2,2,4,8,20,10,40,5,5,3,3,40,40,9,7,5,5,10,3,3,6,20,4,8,15,5,12,20,4,15,5,5,5,3,6,4,1,2,15,25,60,60,60,5,5,5,15,3,3,4,5,8,25,7,5,3,8,15,15,2,2,6,6,4,12,8,4,6,3,9,8,15,10,20,15,20,12,20,12,15,5,6,7,8,6,2,4,3,3,9,5,2,3,9,6,8,5,9,14,3,3,6,4,20,3,5,5,12,4,12,12,4,5,3,2,25,8,2,2,20,4,4,4,4,4,4,5,4,4,4,2,3,4,2,3,3,10,15,4,4,6,10,5,6,10,5,5,5,8,7,9,8,8,8,6,5,10,2,10,6,12,10,12,11,10,15,15,3,3,3,25,3,2,8,2,2,25,3,12,3,12,1,2,3,3,2,2,2,2,2,5,15,4,3,12,8,10,15,15,20,11,14,4,10,4,8,2,2,2,1,5,8,6,6,3,3,7,8,5,5,25,12,12,25,15,12,20,12,8,8,4,4,5,5,2,5,4,4,2,40,25,35,20,15,40,30,30,4,4,5,5,3,60,15,15,45,20,15,10,5,10,10,5,5,15,3,7,8,8,8,9,1,1,2,35,5,7,4,4,2,6,10,7,50,14,11,10,10,35,9,25,8,8,5,12,8,10,15,4,4,4,4,3,16,4,4,5,6,8,7],x.I)
+D.dOc={zwanni:0,zwannie:1,zwanny:2,zwanne:3,zwanner:4,fuffi:5,fuffie:6,fuffy:7,fuffziger:8,hunni:9,hunnie:10,hunny:11,hunne:12,heiermann:13}
+D.dHU=new B.X(D.dOc,[20,20,20,20,20,50,50,50,50,100,100,100,100,5],x.I)
+D.dUl={"apple-music":0,"ben-jerrys":1,"club-mate":2,"dolce-gusto":3,"dr-oetker":4,"ferrero-rocher":5,"formel-eins":6,"frozen-yogurt":7,"funny-frisch":8,"google-ads":9,"google-one":10,"head-and-shoulders":11,"hohes-c":12,"kinder-bueno":13,"lucky-strike":14,"meister-proper":15,"mezzo-mix":16,"microsoft-office":17,"monster-energy":18,"old-spice":19,"playstation-plus":20,"red-bull":21,"ritter-sport":22,"trade-republic":23,"wick-medinait":24,"yves-rocher":25,"pull&bear":26,appletv:27,"media-markt":28,dm:29,iphone:30,ipad:31,ipod:32,imac:33,icloud:34,itunes:35,ebay:36}
+D.WE=new B.X(D.dUl,["Apple Music","Ben & Jerry\u2019s","Club Mate","Dolce Gusto","Dr. Oetker","Ferrero Rocher","Formel 1","Frozen Yogurt","Funny Frisch","Google Ads","Google One","Head & Shoulders","Hohes C","Kinder Bueno","Lucky Strike","Meister Proper","Mezzo Mix","Microsoft Office","Monster Energy","Old Spice","PlayStation Plus","Red Bull","Ritter Sport","Trade Republic","Wick MediNait","Yves Rocher","Pull & Bear","Apple TV","MediaMarkt","dm","iPhone","iPad","iPod","iMac","iCloud","iTunes","eBay"],x.w)
+D.dS3={"rev[\xe9\xe8]e?|rewi|ree?[\\s-]we|rever|reebe|r[\\s-]ewe|rewer|rehwee?|reewe|reh\\s+weh?":0,"ede\\s+k[ae]i?|et+h?ik+a|ethica|etiker|idec+a|ideka|eder\\s+ka?|e\\s+deka|edekka|etheka|idika|edecca":1,"lied\\s+el|lied+le|lidde|lid+le|lied\\s+l|liedl|lit+el|lidl\\s+l|liddl":2,"al+tie|aldy|aldih|al\\s+dih?|ald\\s+i":3,"demm|deh\\s?em|de\\s+m":4,"rose\\s?man+|ros+e?\\s?man+|ro\xdfman|rosmahn":5,"p[\xe4e]n+i|p\xe4nn?ie|pennn?ie":6,"net+\\s+o|nettho":7,"kauf\\s?lan[dt]t?":8,"t\xf6+n+er|d\xf6+h+ner|d\xf6hna|d\xf6nah":9,"ik+[ei]y?ja?h?a|ikeyah?|eikea|hikea":10,"obie|oppi|obb[iy]e?|oby":11,"haus\\s+bach":12,"horn\\s+bach(?:er)?|hornbacher|hornback":13,"net[tz]?\\s?(?:flicks|flix|fix|flics)":14,"spot+[iy]?\\s?(?:f[aei]i|fy|vy|fay)|sportify|spot\\s+f[yi]":15,"[zs]ar\\s+lando|[zs]alando[wh]|zalanto|tsalando|salanto":16,"ha\\s+und\\s+em|h\\s+und\\s+em|ha\\s+und\\s+m|hundm|h\\s?u\\s?m":17,"ce\\s+und\\s+a|zeh?\\s+und\\s+ah?|c\\s+und\\s+ah":18,"de[ck]a\\s?t+h?lon|de\\s+[ck]ath?lon|decath?lo|de[ckz]ath?a?lon|de[ck]ath?on|dekat\\s+lon":19,"schell|chell":20,"ar+al|ahral|arahl":21,"essow|es\\s+so(?=\\s+\\d)":22,"sa[bp]w[ae][iy]|sub\\s?w[ae]y":23,"b[\xf6u]rger\\s?kings?":24,"ma[ck]kes|m[\xe4ae][ck]+[ie]?s\\s+donalds|ma(?:x|gg?|ck)\\s+donalds?|mek\\s+donalds?|mecki\\s?donalds?":25,"k\\s+f\\s+c|ka\\s?ef\\s?(?:ce|zeh?)":26,"star\\s?(?:bugs|backs|bux|bags)|starbacks":27,"tee\\s+k\\s?ma(?:x+|cks)|t+ee?h?\\s?ka(?:h|y)?\\s?ma[xk]s?|teka\\s+max+|t\\s+k\\s+ma(?:x+|cks)":28,"(?:ts?ch|sch|t)ie?bou?":29,"sat\\s+urn|saturne?n|saturnus":30,"al+\\s?natur(?:a|er)":31,"prima\\s?rk|pri\\s+mark|prai\\s?mar[kc]|primarc":32,"(?:deich|teich)\\s?man+":33,"fress?\\s?nap?[pf]+":34,"ernstings?\\s+famil(?:y|ie)|ernst\\s?ings":35,"liefer(?:\\s?ant\\s?o|\\s?anto|\\s?ando[wh])":36,"fli(?:cks|x|ks)\\s+bus+|flixbuss|fix\\s+bus+":37,"te+\\s?gu[td]|the\\s+gut":38,"[\xe4ae]k[st]?[sc]?chen(?=\\s+markt|\\s+\\d)|\xe4ktschen|ektschen|ackschen":39,"taliaa|thal[ij]ah?":40,"w[ou]+l+\\s?wor?t+h?|wulwor[ts]h?":41,"nord\\s+see(?=\\s+(?:f\xfcr\\s+)?\\d)":42,"ama\\s+zon|amazonen(?=\\s+(?:f\xfcr\\s+)?\\d)":43,"med(?:ier?|ien)\\s+mark?t?|media\\s+mark":44,"w[\\s-]?lan\\s+(?:repeater|ripiter|router)":45,"fris\xf6re|friseure|fris\xf6a":46,"e\\.\\s?on|e\\s+on(?=\\s+\\d)":47,"(rewe|edeka|lidl|aldi|rossmann|penny|netto|kaufland|ikea|obi|hornbach|deichmann|zalando|m\xfcller|kik|tedi)(?:'s|\u2019s|s)":48,"te+\\s+kai?\\s+maxx?|t\\s*k\\s*max":49,"see?\\s*phora":50,"fr\xfch\\s+st\xfcck":51,"kios(?:que|c)?|kjosk|ki\\s?osk":52,"dou?glas+|duglas|dagl[ae]s":53,"g[ae]l+e?ri[ae]\\s+kaufhof|gal+eria":54,"peipall?|p[ae]i?p[ae]ll?|pay\\s?ball?":55,"(bauhaus|hornbach|m\xfcller|action|penny|norma|obi|lidl|aldi|kik|tedi)\\s+markt":56}
+D.dHY=new B.X(D.dS3,["Rewe","Edeka","Lidl","Aldi","dm","Rossmann","Penny","Netto","Kaufland","D\xf6ner","IKEA","Obi","Hornbach","Hornbach","Netflix","Spotify","Zalando","H&M","C&A","Decathlon","Shell","Aral","Esso","Subway","Burger King","McDonald's","KFC","Starbucks","TK Maxx","Tchibo","Saturn","Alnatura","Primark","Deichmann","Fressnapf","Ernsting's Family","Lieferando","Flixbus","tegut","Action","Thalia","Woolworth","Nordsee","Amazon","MediaMarkt","Repeater","Friseur","Eon","$1","TK Maxx","Sephora","Fr\xfchst\xfcck","Kiosk","Douglas","Galeria","PayPal","$1"],x.w)
+D.dSz={eins:0,eine:1,zwei:2,drei:3,vier:4,"f\xfcnf":5,sechs:6,sieben:7,acht:8,neun:9,null:10}
+D.dI7=new B.X(D.dSz,["1","1","2","3","4","5","6","7","8","9","0"],x.w)
+D.dOY={erst:0,zweit:1,dritt:2,viert:3}
+D.dI9=new B.X(D.dOY,[1,2,3,4],x.I)
+D.dN2={zwei:0,drei:1,vier:2,"f\xfcnf":3,sechs:4,sieben:5,acht:6,neun:7,zehn:8,elf:9,"zw\xf6lf":10,"f\xfcnfzehn":11,zwanzig:12,"drei\xdfig":13,vierzig:14,"f\xfcnfzig":15}
+D.zC=new B.X(D.dN2,[2,3,4,5,6,7,8,9,10,11,12,15,20,30,40,50],x.I)
+D.dTN={reinigung:0,ersatzteil:1,ersatzteile:2,waschanlage:3,guthaben:4,"theoriepr\xfcfung":5,putzen:6,music:7,karussell:8,"\xf6ffi":9,"\xf6ffis":10,rate:11,"zubeh\xf6r":12,"h\xfclle":13,kabel:14,folie:15,schlauch:16}
+D.dIf=new B.X(D.dTN,[20,25,30,12,15,25,10,11,4,4,4,130,25,15,12,10,10],x.I)
+D.dQB={montag:0,dienstag:1,mittwoch:2,donnerstag:3,freitag:4,samstag:5,sonnabend:6,sonntag:7}
+D.mL=new B.X(D.dQB,[1,2,3,4,5,6,6,7],x.I)
+D.dQA={zweit:0,dritt:1,viert:2}
+D.WH=new B.X(D.dQA,["zwei","drei","vier"],x.w)
+D.dQf={technik:0,handy:1,"m\xf6bel":2,kleidung:3,schuhe:4,schmuck:5,auto:6,mobil:7,rad:8,reisen:9,gesundheit:10,kinder:11,garten:12,werkzeug:13,outdoor:14,musik:15,foto:16,gaming:17,sport:18,freizeit:19,hobby:20,spielzeug:21,haushalt:22,"k\xfcche":23,geschenke:24,tier:25,"b\xfccher":26,essen:27,genuss:28,pflege:29,"b\xfcro":30,schule:31,basteln:32,post:33,party:34}
+D.dIt=new B.X(D.dQf,[80,60,90,50,70,60,90,50,50,120,25,40,25,15,50,80,80,50,45,25,20,25,12,18,20,12,14,6,8,7,8,5,7,4,10],x.I)
+D.dRX={"\xe4":0,"\xf6":1,"\xfc":2}
+D.dIw=new B.X(D.dRX,["a","o","u"],x.w)
+D.dO6={chef:0,chefin:1,arbeitgeber:2}
+D.dIz=new B.X(D.dO6,[2000,2000,2000],B.a4("X<j,u>"))
+D.dNo={kr:0,dollar:1,peso:2}
 D.d74=w(["CZK","DKK","NOK","SEK","ISK"],x.s)
 D.cY0=w(["USD","AUD","CAD","HKD","NZD","SGD"],x.s)
 D.cOX=w(["MXN","PHP"],x.s)
-D.dIE=new B.X(D.dNn,[D.d74,D.cY0,D.cOX],x.O)
-D.dNV={zwanzig:0,"drei\xdfig":1,dreissig:2,vierzig:3,"f\xfcnfzig":4,fuffzig:5,fufzig:6,fuffzich:7,"f\xfcnfzich":8,zwanzich:9,sechzig:10,siebzig:11,achtzig:12,neunzig:13}
-D.zE=new B.X(D.dNV,[20,30,30,40,50,50,50,50,50,20,60,70,80,90],x.I)
-D.dPf={drittel:0,viertel:1,"f\xfcnftel":2,sechstel:3}
-D.dIK=new B.X(D.dPf,["drei","vier","f\xfcnf","sechs"],x.w)
-D.dNj={"f\xfcnfer":0,zehner:1,zwanziger:2,zwanni:3,fuffi:4,fuffziger:5,"f\xfcnfziger":6,hunni:7,hunderter:8,heiermann:9,"f\xfcnfhunderter":10,zweihunderter:11}
-D.jm=new B.X(D.dNj,[5,10,20,20,50,50,50,100,100,5,500,200],x.I)
-D.dU8={ein:0,eins:1,zwei:2,zwo:3,drei:4,vier:5,"f\xfcnf":6,sechs:7,sieben:8,acht:9,neun:10}
-D.zF=new B.X(D.dU8,[1,1,2,2,3,4,5,6,7,8,9],x.I)
-D.dRn={zwei:0,zweit:1,drei:2,dritt:3,vier:4,viert:5,"f\xfcnf":6,"f\xfcnft":7,sechs:8,sechst:9,sieben:10,siebt:11,acht:12}
-D.dIL=new B.X(D.dRn,[2,2,3,3,4,4,5,5,6,6,7,7,8],x.I)
-D.dU4={"k=E|T":0,"k=N,|E":1,"k=N,|N,":2,"k=N,|N2":3,"k=N1|E":4,"k=N1|w":5,"k=N2|E":6,"k=N2|N3":7,"k=N2|T":8,"k=N2|w":9,"k=N3|E":10,"k=N3|N3":11,"k=T|N,":12,"k=T|N3":13,"k=T|T":14,"k=T|w":15,"k=w|E":16,"k=w|w":17,"kk=E N2|T $":18,"kk=E N2|w $":19,"kk=E N2|w w":20,"kk=E T|N1 $":21,"kk=E T|N2 $":22,"kk=E T|N2 E":23,"kk=E T|w T":24,"kk=E T|w w":25,"kk=E w|N1 E":26,"kk=E w|N2 $":27,"kk=E w|T $":28,"kk=E w|T N1":29,"kk=E w|w $":30,"kk=E w|w N1":31,"kk=E w|w N2":32,"kk=N, E|T N2":33,"kk=N, E|T w":34,"kk=N, E|w $":35,"kk=N, E|w T":36,"kk=N, T|N2 $":37,"kk=N, T|w $":38,"kk=N, w|N, $":39,"kk=N, w|N, T":40,"kk=N, w|N, w":41,"kk=N, w|N2 $":42,"kk=N, w|T N,":43,"kk=N, w|T w":44,"kk=N, w|w $":45,"kk=N, w|w T":46,"kk=N, w|w w":47,"kk=N1 E|N2 $":48,"kk=N1 E|N2 T":49,"kk=N1 E|T $":50,"kk=N1 E|T N,":51,"kk=N1 E|T N1":52,"kk=N1 E|T N2":53,"kk=N1 E|T T":54,"kk=N1 E|T w":55,"kk=N1 E|w $":56,"kk=N1 E|w N,":57,"kk=N1 E|w N1":58,"kk=N1 E|w w":59,"kk=N1 N2|T $":60,"kk=N1 N2|T N2":61,"kk=N1 N2|T w":62,"kk=N1 N2|w $":63,"kk=N1 N2|w N1":64,"kk=N1 N2|w N2":65,"kk=N1 T|N2 N2":66,"kk=N1 T|N3 $":67,"kk=N1 T|N3 w":68,"kk=N1 w|N1 E":69,"kk=N1 w|N3 $":70,"kk=N1 w|T $":71,"kk=N1 w|T N1":72,"kk=N1 w|T N2":73,"kk=N1 w|T N3":74,"kk=N1 w|T w":75,"kk=N1 w|w $":76,"kk=N1 w|w T":77,"kk=N1 w|w w":78,"kk=N2 E|N1 $":79,"kk=N2 E|N2 E":80,"kk=N2 E|N2 T":81,"kk=N2 E|T N,":82,"kk=N2 E|T N1":83,"kk=N2 E|T N2":84,"kk=N2 E|T T":85,"kk=N2 E|T w":86,"kk=N2 E|w $":87,"kk=N2 N2|N2 w":88,"kk=N2 N2|T N2":89,"kk=N2 N2|w $":90,"kk=N2 N2|w N1":91,"kk=N2 N2|w N2":92,"kk=N2 N2|w T":93,"kk=N2 T|N, $":94,"kk=N2 T|N1 N2":95,"kk=N2 T|N2 $":96,"kk=N2 T|N3 T":97,"kk=N2 T|w T":98,"kk=N2 w|N1 $":99,"kk=N2 w|N1 T":100,"kk=N2 w|N2 $":101,"kk=N2 w|N2 E":102,"kk=N2 w|T $":103,"kk=N2 w|T N,":104,"kk=N2 w|T w":105,"kk=N2 w|w N1":106,"kk=N2 w|w N3":107,"kk=N2 w|w w":108,"kk=N3 E|T $":109,"kk=N3 E|T w":110,"kk=N3 E|w $":111,"kk=N3 E|w N2":112,"kk=N3 E|w T":113,"kk=N3 E|w w":114,"kk=N3 N2|w $":115,"kk=N3 T|N2 T":116,"kk=N3 T|N3 $":117,"kk=N3 T|w w":118,"kk=N3 w|N1 $":119,"kk=N3 w|N2 E":120,"kk=N3 w|N3 $":121,"kk=N3 w|N3 T":122,"kk=N3 w|T $":123,"kk=N3 w|T N,":124,"kk=N3 w|T w":125,"kk=N3 w|w N2":126,"kk=N3 w|w T":127,"kk=N3 w|w w":128,"kk=T N,|E w":129,"kk=T N,|N2 w":130,"kk=T N,|T $":131,"kk=T N,|T N2":132,"kk=T N,|T w":133,"kk=T N,|w $":134,"kk=T N,|w N,":135,"kk=T N,|w N2":136,"kk=T N,|w N3":137,"kk=T N,|w T":138,"kk=T N1|E $":139,"kk=T N1|E N2":140,"kk=T N1|E T":141,"kk=T N1|N2 T":142,"kk=T N1|N2 w":143,"kk=T N1|T $":144,"kk=T N1|T N2":145,"kk=T N1|T N3":146,"kk=T N1|T w":147,"kk=T N1|w T":148,"kk=T N1|w w":149,"kk=T N2|E $":150,"kk=T N2|E N2":151,"kk=T N2|E T":152,"kk=T N2|E w":153,"kk=T N2|N2 $":154,"kk=T N2|T N,":155,"kk=T N2|T N1":156,"kk=T N2|T N2":157,"kk=T N2|T N3":158,"kk=T N2|T w":159,"kk=T N2|w N1":160,"kk=T N2|w N2":161,"kk=T N2|w T":162,"kk=T N2|w w":163,"kk=T N3|E $":164,"kk=T N3|E T":165,"kk=T N3|E w":166,"kk=T N3|N1 E":167,"kk=T N3|N2 T":168,"kk=T N3|N2 w":169,"kk=T N3|N3 $":170,"kk=T N3|N3 T":171,"kk=T N3|N3 w":172,"kk=T N3|T $":173,"kk=T N3|T w":174,"kk=T N3|w $":175,"kk=T N3|w N,":176,"kk=T N3|w N2":177,"kk=T N3|w N3":178,"kk=T N3|w w":179,"kk=T T|N1 E":180,"kk=T T|N1 N2":181,"kk=T T|N2 $":182,"kk=T T|N2 E":183,"kk=T T|N2 N2":184,"kk=T T|w N3":185,"kk=T T|w T":186,"kk=T T|w w":187,"kk=T w|N1 $":188,"kk=T w|N1 E":189,"kk=T w|N1 N2":190,"kk=T w|N2 $":191,"kk=T w|N2 E":192,"kk=T w|N2 N2":193,"kk=T w|N2 w":194,"kk=T w|N3 N2":195,"kk=T w|N3 T":196,"kk=T w|N3 w":197,"kk=T w|T $":198,"kk=T w|T N,":199,"kk=T w|T N1":200,"kk=T w|T N3":201,"kk=T w|w N,":202,"kk=T w|w N2":203,"kk=T w|w N3":204,"kk=^ E|N2 $":205,"kk=^ E|N2 w":206,"kk=^ E|T N2":207,"kk=^ E|w T":208,"kk=^ E|w w":209,"kk=^ N,|T $":210,"kk=^ N,|T N,":211,"kk=^ N,|T N2":212,"kk=^ N,|T w":213,"kk=^ N,|w N,":214,"kk=^ N,|w T":215,"kk=^ N,|w w":216,"kk=^ N1|E w":217,"kk=^ N1|N2 $":218,"kk=^ N1|N2 w":219,"kk=^ N1|T w":220,"kk=^ N1|w $":221,"kk=^ N1|w T":222,"kk=^ N1|w w":223,"kk=^ N2|E T":224,"kk=^ N2|E w":225,"kk=^ N2|N2 $":226,"kk=^ N2|N2 T":227,"kk=^ N2|T N2":228,"kk=^ N2|T N3":229,"kk=^ N2|T w":230,"kk=^ N2|w $":231,"kk=^ N2|w N1":232,"kk=^ N2|w T":233,"kk=^ N2|w w":234,"kk=^ N3|N3 $":235,"kk=^ N3|T $":236,"kk=^ N3|T N3":237,"kk=^ N3|T w":238,"kk=^ N3|w $":239,"kk=^ N3|w N3":240,"kk=^ N3|w T":241,"kk=^ T|N, w":242,"kk=^ T|N1 $":243,"kk=^ T|N1 E":244,"kk=^ T|N1 N2":245,"kk=^ T|N1 T":246,"kk=^ T|N1 w":247,"kk=^ T|N2 $":248,"kk=^ T|N2 N2":249,"kk=^ T|N2 T":250,"kk=^ T|N2 w":251,"kk=^ T|N3 $":252,"kk=^ T|N3 E":253,"kk=^ T|N3 N2":254,"kk=^ T|N3 T":255,"kk=^ T|N3 w":256,"kk=^ T|T N,":257,"kk=^ T|T N3":258,"kk=^ T|T T":259,"kk=^ T|T w":260,"kk=^ T|w E":261,"kk=^ T|w N,":262,"kk=^ T|w N1":263,"kk=^ T|w N2":264,"kk=^ T|w N3":265,"kk=^ T|w w":266,"kk=^ w|E $":267,"kk=^ w|E w":268,"kk=^ w|N, w":269,"kk=^ w|N1 $":270,"kk=^ w|N1 E":271,"kk=^ w|N1 N2":272,"kk=^ w|N1 w":273,"kk=^ w|N2 N2":274,"kk=^ w|N2 T":275,"kk=^ w|N2 w":276,"kk=^ w|N3 $":277,"kk=^ w|N3 E":278,"kk=^ w|N3 T":279,"kk=^ w|N3 w":280,"kk=^ w|T $":281,"kk=^ w|T N,":282,"kk=^ w|T N1":283,"kk=^ w|T N2":284,"kk=^ w|T N3":285,"kk=^ w|T w":286,"kk=^ w|w E":287,"kk=^ w|w N1":288,"kk=^ w|w N3":289,"kk=^ w|w w":290,"kk=w E|T $":291,"kk=w E|w $":292,"kk=w E|w T":293,"kk=w N,|T $":294,"kk=w N,|T N2":295,"kk=w N,|w $":296,"kk=w N,|w N,":297,"kk=w N,|w w":298,"kk=w N1|E N2":299,"kk=w N1|E T":300,"kk=w N1|N2 $":301,"kk=w N1|N2 T":302,"kk=w N1|T $":303,"kk=w N1|T N,":304,"kk=w N1|T N1":305,"kk=w N1|w $":306,"kk=w N1|w N1":307,"kk=w N1|w w":308,"kk=w N2|E $":309,"kk=w N2|E T":310,"kk=w N2|E w":311,"kk=w N2|N2 w":312,"kk=w N2|N3 $":313,"kk=w N2|T $":314,"kk=w N2|T N2":315,"kk=w N2|T w":316,"kk=w N2|w $":317,"kk=w N2|w N2":318,"kk=w N3|E $":319,"kk=w N3|E w":320,"kk=w N3|N2 $":321,"kk=w N3|T $":322,"kk=w N3|T N2":323,"kk=w N3|T N3":324,"kk=w N3|T w":325,"kk=w N3|w N2":326,"kk=w T|N, $":327,"kk=w T|N, E":328,"kk=w T|N, w":329,"kk=w T|N1 $":330,"kk=w T|N1 E":331,"kk=w T|N1 N2":332,"kk=w T|N2 E":333,"kk=w T|N3 $":334,"kk=w T|N3 E":335,"kk=w T|N3 T":336,"kk=w T|T $":337,"kk=w T|T N,":338,"kk=w T|T N1":339,"kk=w T|T N2":340,"kk=w T|T N3":341,"kk=w T|T T":342,"kk=w T|T w":343,"kk=w T|w $":344,"kk=w T|w N,":345,"kk=w T|w N1":346,"kk=w T|w N2":347,"kk=w T|w N3":348,"kk=w w|N, $":349,"kk=w w|N, E":350,"kk=w w|N1 E":351,"kk=w w|N1 N2":352,"kk=w w|N1 T":353,"kk=w w|N2 N2":354,"kk=w w|N2 T":355,"kk=w w|N2 w":356,"kk=w w|N3 $":357,"kk=w w|N3 E":358,"kk=w w|N3 w":359,"kk=w w|T $":360,"kk=w w|T N1":361,"kk=w w|T T":362,"kk=w w|T w":363,"kk=w w|w N,":364,"kk=w w|w N1":365,"kk=w w|w N3":366,"l2=N, N2":367,"l2=N, ach":368,"l2=N, am":369,"l2=N, bar":370,"l2=N, b\xe4cker":371,"l2=N, dm":372,"l2=N, euro":373,"l2=N, ich":374,"l2=N, jeden":375,"l2=N, kino":376,"l2=N, monatlich":377,"l2=N, nee":378,"l2=N, nein":379,"l2=N, plus":380,"l2=N, und":381,"l2=N, vorhin":382,"l2=N, \u20ac":383,"l2=N1 N2":384,"l2=N1 drogerie":385,"l2=N1 f\xfcr":386,"l2=N1 st\xfcck":387,"l2=N1 und":388,"l2=N2 N2":389,"l2=N2 abgehoben":390,"l2=N2 alles":391,"l2=N2 am":392,"l2=N2 auf":393,"l2=N2 bar":394,"l2=N2 bei":395,"l2=N2 bitte":396,"l2=N2 das":397,"l2=N2 dm":398,"l2=N2 drogerie":399,"l2=N2 euro":400,"l2=N2 f\xfcr":401,"l2=N2 gegeben":402,"l2=N2 ich":403,"l2=N2 im":404,"l2=N2 jeden":405,"l2=N2 lebensmittel":406,"l2=N2 mit":407,"l2=N2 monatlich":408,"l2=N2 nee":409,"l2=N2 nein":410,"l2=N2 nicht":411,"l2=N2 prozent":412,"l2=N2 tanken":413,"l2=N2 \xe4h":414,"l2=N3 N1":415,"l2=N3 N3":416,"l2=N3 am":417,"l2=N3 bar":418,"l2=N3 b\xe4cker":419,"l2=N3 danach":420,"l2=N3 dann":421,"l2=N3 das":422,"l2=N3 die":423,"l2=N3 dm":424,"l2=N3 einmal":425,"l2=N3 f\xfcr":426,"l2=N3 gekostet":427,"l2=N3 gestern":428,"l2=N3 hab":429,"l2=N3 ich":430,"l2=N3 in":431,"l2=N3 jeden":432,"l2=N3 kategorie":433,"l2=N3 kino":434,"l2=N3 monatlich":435,"l2=N3 plus":436,"l2=N3 rewe":437,"l2=N3 tanken":438,"l2=N3 und":439,"l2=N3 waren":440,"l2=N3 zwei":441,"l2=^ N,":442,"l2=^ N1":443,"l2=^ N2":444,"l2=^ N3":445,"l2=^ ab":446,"l2=^ abend":447,"l2=^ aber":448,"l2=^ abgebucht":449,"l2=^ abgehoben":450,"l2=^ abo":451,"l2=^ ach":452,"l2=^ alle":453,"l2=^ also":454,"l2=^ am":455,"l2=^ amazon":456,"l2=^ an":457,"l2=^ anlegen":458,"l2=^ arzt":459,"l2=^ auch":460,"l2=^ aufgeladen":461,"l2=^ aufs":462,"l2=^ ausgabe":463,"l2=^ ausgegeben":464,"l2=^ auto":465,"l2=^ automaten":466,"l2=^ baby":467,"l2=^ bahn":468,"l2=^ bar":469,"l2=^ bargeld":470,"l2=^ bauhaus":471,"l2=^ baumarkt":472,"l2=^ bei":473,"l2=^ beiden":474,"l2=^ beim":475,"l2=^ bekommen":476,"l2=^ benzin":477,"l2=^ bestellt":478,"l2=^ bezahlt":479,"l2=^ bier":480,"l2=^ bis":481,"l2=^ bitte":482,"l2=^ blumenerde":483,"l2=^ boah":484,"l2=^ bowling":485,"l2=^ bratwurst":486,"l2=^ brille":487,"l2=^ br\xf6tchen":488,"l2=^ bus":489,"l2=^ b\xe4cker":490,"l2=^ cent":491,"l2=^ chips":492,"l2=^ cola":493,"l2=^ da":494,"l2=^ dabei":495,"l2=^ danke":496,"l2=^ dann":497,"l2=^ das":498,"l2=^ datum":499,"l2=^ davon":500,"l2=^ davor":501,"l2=^ dazu":502,"l2=^ dem":503,"l2=^ den":504,"l2=^ der":505,"l2=^ dings":506,"l2=^ dm":507,"l2=^ doch":508,"l2=^ doppelt":509,"l2=^ dreiundzwanzig":510,"l2=^ drogerie":511,"l2=^ du":512,"l2=^ durch":513,"l2=^ d\xf6ner":514,"l2=^ edeka":515,"l2=^ egal":516,"l2=^ eier":517,"l2=^ ein":518,"l2=^ eine":519,"l2=^ einkauf":520,"l2=^ einkaufen":521,"l2=^ eintritt":522,"l2=^ eis":523,"l2=^ erde":524,"l2=^ erst":525,"l2=^ erste":526,"l2=^ ersten":527,"l2=^ erstens":528,"l2=^ es":529,"l2=^ euro":530,"l2=^ fahrrad":531,"l2=^ falsch":532,"l2=^ finanzamt":533,"l2=^ fitnessstudio":534,"l2=^ fixposten":535,"l2=^ flixbus":536,"l2=^ flohmarkt":537,"l2=^ flughafen":538,"l2=^ freizeit":539,"l2=^ f\xfcr":540,"l2=^ f\xfcrs":541,"l2=^ garten":542,"l2=^ gefahren":543,"l2=^ gegeben":544,"l2=^ gehalt":545,"l2=^ geholt":546,"l2=^ gekauft":547,"l2=^ geld":548,"l2=^ gem\xfcse":549,"l2=^ genau":550,"l2=^ gerade":551,"l2=^ gestern":552,"l2=^ gesundheit":553,"l2=^ getankt":554,"l2=^ geteilt":555,"l2=^ getr\xe4nke":556,"l2=^ glaub":557,"l2=^ gleich":558,"l2=^ gl\xfchwein":559,"l2=^ grad":560,"l2=^ habe":561,"l2=^ haben":562,"l2=^ halb":563,"l2=^ handyrechnung":564,"l2=^ hat":565,"l2=^ hatschi":566,"l2=^ hei\xdft":567,"l2=^ heute":568,"l2=^ hier":569,"l2=^ hin":570,"l2=^ hm":571,"l2=^ hochzeit":572,"l2=^ hose":573,"l2=^ hund":574,"l2=^ hundert":575,"l2=^ hundertzwanzig":576,"l2=^ h\xe4lfte":577,"l2=^ h\xfclle":578,"l2=^ ich":579,"l2=^ im":580,"l2=^ immer":581,"l2=^ in":582,"l2=^ internet":583,"l2=^ ist":584,"l2=^ ja":585,"l2=^ jacke":586,"l2=^ je":587,"l2=^ jeans":588,"l2=^ jeden":589,"l2=^ jeder":590,"l2=^ kaffee":591,"l2=^ kantine":592,"l2=^ karte":593,"l2=^ karten":594,"l2=^ kik":595,"l2=^ kinder":596,"l2=^ kinderschuhe":597,"l2=^ komma":598,"l2=^ kommt":599,"l2=^ konzert":600,"l2=^ kopfh\xf6rer":601,"l2=^ kuchen":602,"l2=^ ladekabel":603,"l2=^ lebensmittel":604,"l2=^ lena":605,"l2=^ letzte":606,"l2=^ letzten":607,"l2=^ l\xf6sch":608,"l2=^ l\xf6schen":609,"l2=^ mach":610,"l2=^ mal":611,"l2=^ markt":612,"l2=^ mehr":613,"l2=^ mein":614,"l2=^ meinem":615,"l2=^ mensa":616,"l2=^ metzger":617,"l2=^ mich":618,"l2=^ miete":619,"l2=^ mittag":620,"l2=^ mittagessen":621,"l2=^ mittags":622,"l2=^ moment":623,"l2=^ monat":624,"l2=^ monatlich":625,"l2=^ morgen":626,"l2=^ morgens":627,"l2=^ nach":628,"l2=^ nasenspray":629,"l2=^ ne":630,"l2=^ nee":631,"l2=^ nein":632,"l2=^ neue":633,"l2=^ neuer":634,"l2=^ neunzig":635,"l2=^ nicht":636,"l2=^ noch":637,"l2=^ nochmal":638,"l2=^ norma":639,"l2=^ notiz":640,"l2=^ nudeln":641,"l2=^ nur":642,"l2=^ n\xe4chste":643,"l2=^ n\xe4chte":644,"l2=^ oben":645,"l2=^ obi":646,"l2=^ okay":647,"l2=^ oma":648,"l2=^ opa":649,"l2=^ pack":650,"l2=^ paket":651,"l2=^ papa":652,"l2=^ parken":653,"l2=^ parkhaus":654,"l2=^ paypal":655,"l2=^ pfand":656,"l2=^ physiotherapie":657,"l2=^ pizza":658,"l2=^ playstation":659,"l2=^ plus":660,"l2=^ popcorn":661,"l2=^ post":662,"l2=^ pro":663,"l2=^ pullover":664,"l2=^ raus":665,"l2=^ rechnung":666,"l2=^ reifen":667,"l2=^ reparatur":668,"l2=^ rest":669,"l2=^ rossmann":670,"l2=^ samstag":671,"l2=^ schieb":672,"l2=^ schl\xfcsseldienst":673,"l2=^ schreib":674,"l2=^ schule":675,"l2=^ schwimmbad":676,"l2=^ sechs":677,"l2=^ shampoo":678,"l2=^ so":679,"l2=^ sondern":680,"l2=^ sorry":681,"l2=^ spielzeug":682,"l2=^ spotify":683,"l2=^ sprit":684,"l2=^ stimmt":685,"l2=^ stopp":686,"l2=^ strafzettel":687,"l2=^ st\xfcck":688,"l2=^ subway":689,"l2=^ supermarkt":690,"l2=^ tabletten":691,"l2=^ tagen":692,"l2=^ tagesgeld":693,"l2=^ tanken":694,"l2=^ tausch":695,"l2=^ taxi":696,"l2=^ tee":697,"l2=^ telefon":698,"l2=^ teuer":699,"l2=^ teurer":700,"l2=^ thalia":701,"l2=^ theater":702,"l2=^ tierarzt":703,"l2=^ trinkgeld":704,"l2=^ uber":705,"l2=^ uhr":706,"l2=^ um":707,"l2=^ umbuchung":708,"l2=^ und":709,"l2=^ ungef\xe4hr":710,"l2=^ vergessen":711,"l2=^ versicherung":712,"l2=^ voll":713,"l2=^ von":714,"l2=^ vor":715,"l2=^ vorletzte":716,"l2=^ war":717,"l2=^ waren":718,"l2=^ warte":719,"l2=^ was":720,"l2=^ waschen":721,"l2=^ weihnachtsbaum":722,"l2=^ weihnachtsgeschenk":723,"l2=^ weihnachtsgeschenke":724,"l2=^ weihnachtsmarkt":725,"l2=^ wein":726,"l2=^ wieder":727,"l2=^ windeln":728,"l2=^ winterreifen":729,"l2=^ wocheneinkauf":730,"l2=^ wollte":731,"l2=^ zahlendreher":732,"l2=^ zahlt":733,"l2=^ zahnarzt":734,"l2=^ zahnpasta":735,"l2=^ zalando":736,"l2=^ zeitung":737,"l2=^ zinsen":738,"l2=^ zoo":739,"l2=^ zu":740,"l2=^ zug":741,"l2=^ zuzahlung":742,"l2=^ zwanzig":743,"l2=^ zwei":744,"l2=^ zweimal":745,"l2=^ zw\xf6lf":746,"l2=^ \xe4h":747,"l2=^ \xe4hm":748,"l2=^ \xfcberweis":749,"l2=^ \u20ac":750,"l2=abends kino":751,"l2=aber eigentlich":752,"l2=abgehoben und":753,"l2=ach das":754,"l2=ach ja":755,"l2=ach quatsch":756,"l2=ach und":757,"l2=aldi N,":758,"l2=aldi N1":759,"l2=aldi N2":760,"l2=aldi N3":761,"l2=alles bar":762,"l2=am N1":763,"l2=am automaten":764,"l2=am ersten":765,"l2=am samstag":766,"l2=amazon N3":767,"l2=an der":768,"l2=an und":769,"l2=apotheke N1":770,"l2=apotheke N2":771,"l2=auch noch":772,"l2=auf N2":773,"l2=auf bar":774,"l2=auf bargeld":775,"l2=auf dem":776,"l2=auf der":777,"l2=auf die":778,"l2=auf paypal":779,"l2=aufs konto":780,"l2=aufs sparkonto":781,"l2=aufs tagesgeld":782,"l2=ausgegeben und":783,"l2=bahn N3":784,"l2=baumarkt N2":785,"l2=baumarkt N3":786,"l2=bei amazon":787,"l2=bei der":788,"l2=bei edeka":789,"l2=bei kleinanzeigen":790,"l2=bei lidl":791,"l2=bei zalando":792,"l2=bei zara":793,"l2=beim asiaten":794,"l2=beim b\xe4cker":795,"l2=beim dm":796,"l2=beim ersten":797,"l2=beim friseur":798,"l2=beim griechen":799,"l2=beim italiener":800,"l2=beim kino":801,"l2=beim rewe":802,"l2=beim tanken":803,"l2=beim zahnarzt":804,"l2=benzin N2":805,"l2=bier N3":806,"l2=bier und":807,"l2=bin ich":808,"l2=bitte N2":809,"l2=blumen N3":810,"l2=bowling N2":811,"l2=brille N3":812,"l2=brot und":813,"l2=buch N2":814,"l2=buch N3":815,"l2=buche N2":816,"l2=bus N,":817,"l2=bus N3":818,"l2=butter N,":819,"l2=b\xe4cker N,":820,"l2=b\xe4cker N1":821,"l2=b\xe4cker war":822,"l2=c a":823,"l2=cola N,":824,"l2=cola N1":825,"l2=cola N3":826,"l2=da N3":827,"l2=da hab":828,"l2=da kommt":829,"l2=da noch":830,"l2=daf\xfcr eine":831,"l2=dann N3":832,"l2=dann hab":833,"l2=dann tanken":834,"l2=das auf":835,"l2=das erste":836,"l2=das hab":837,"l2=das ist":838,"l2=das kino":839,"l2=das letzte":840,"l2=das mit":841,"l2=das mittlere":842,"l2=das tanken":843,"l2=das taxi":844,"l2=das vorletzte":845,"l2=das war":846,"l2=das waren":847,"l2=das wars":848,"l2=das zu":849,"l2=davon N2":850,"l2=davon N3":851,"l2=davon zahlt":852,"l2=dem tanken":853,"l2=den bon":854,"l2=den kindern":855,"l2=der d\xf6ner":856,"l2=der rest":857,"l2=der rewe":858,"l2=der war":859,"l2=der weihnachtsbaum":860,"l2=die N2":861,"l2=die N3":862,"l2=die beiden":863,"l2=die cola":864,"l2=die kategorie":865,"l2=die kinder":866,"l2=die letzten":867,"l2=die miete":868,"l2=die milch":869,"l2=die schuhe":870,"l2=dm N,":871,"l2=dm N1":872,"l2=dm N3":873,"l2=dm nicht":874,"l2=doch N2":875,"l2=doch edeka":876,"l2=drei tagen":877,"l2=drogerie und":878,"l2=d\xf6ner N,":879,"l2=d\xf6ner N1":880,"l2=d\xf6ner N3":881,"l2=edeka N2":882,"l2=edeka N3":883,"l2=eher weniger":884,"l2=ein buch":885,"l2=ein paar":886,"l2=eine hose":887,"l2=eine jacke":888,"l2=eine kategorie":889,"l2=eine neue":890,"l2=einkauf N2":891,"l2=einkauf N3":892,"l2=einkaufen N3":893,"l2=eintritt N2":894,"l2=eis N1":895,"l2=erst tanken":896,"l2=erstell mir":897,"l2=ersten beiden":898,"l2=erwachsene N2":899,"l2=es N2":900,"l2=escape room":901,"l2=essen N2":902,"l2=essen N3":903,"l2=euro N2":904,"l2=euro am":905,"l2=euro auf":906,"l2=euro aufs":907,"l2=euro bar":908,"l2=euro davon":909,"l2=euro dm":910,"l2=euro d\xf6ner":911,"l2=euro essen":912,"l2=euro f\xfcr":913,"l2=euro im":914,"l2=euro plus":915,"l2=euro rewe":916,"l2=euro und":917,"l2=euro von":918,"l2=euro zu":919,"l2=fahrrad N3":920,"l2=falsche kategorie":921,"l2=farbe N3":922,"l2=fehlt noch":923,"l2=flohmarkt N2":924,"l2=friseur N2":925,"l2=friseur N3":926,"l2=fuffi bezahlt":927,"l2=futter N,":928,"l2=f\xfcnf euro":929,"l2=f\xfcr N,":930,"l2=f\xfcr N1":931,"l2=f\xfcr N2":932,"l2=f\xfcr die":933,"l2=f\xfcr lisa":934,"l2=f\xfcr mama":935,"l2=f\xfcr mich":936,"l2=f\xfcr oma":937,"l2=f\xfcr papa":938,"l2=f\xfcr zusammen":939,"l2=f\xfcr zwei":940,"l2=f\xfcrs kino":941,"l2=gar nicht":942,"l2=gegeben N2":943,"l2=gehalt ist":944,"l2=geh\xf6rt zu":945,"l2=gekauft N2":946,"l2=gekostet und":947,"l2=gekostet wir":948,"l2=geschenk f\xfcr":949,"l2=gestern N2":950,"l2=gestern abend":951,"l2=gestern hab":952,"l2=gestern lidl":953,"l2=gestern rewe":954,"l2=gestern und":955,"l2=geteilt durch":956,"l2=gewesen sein":957,"l2=gibt mir":958,"l2=gibts essen":959,"l2=glaub das":960,"l2=glaub ich":961,"l2=globus N3":962,"l2=griechen N3":963,"l2=h m":964,"l2=h und":965,"l2=hab N2":966,"l2=hab N3":967,"l2=hab beim":968,"l2=hab da":969,"l2=hab die":970,"l2=hab f\xfcr":971,"l2=hab mir":972,"l2=haben N2":973,"l2=haben wir":974,"l2=hamster N3":975,"l2=hat N2":976,"l2=hat lisa":977,"l2=hat mich":978,"l2=heimweg blumen":979,"l2=heute N2":980,"l2=heute einkaufen":981,"l2=heute mittag":982,"l2=heute rewe":983,"l2=hin und":984,"l2=hornbach N3":985,"l2=hose N2":986,"l2=hose gekauft":987,"l2=hotel N2":988,"l2=hotel N3":989,"l2=hufschmied N2":990,"l2=hundefutter N2":991,"l2=hundefutter N3":992,"l2=h\xe4lfte vom":993,"l2=ich N,":994,"l2=ich N1":995,"l2=ich N2":996,"l2=ich N3":997,"l2=ich die":998,"l2=ich doppelt":999,"l2=ich getankt":1000,"l2=ich hab":1001,"l2=ich habe":1002,"l2=ich mein":1003,"l2=ich schau":1004,"l2=ich tanken":1005,"l2=ich vergessen":1006,"l2=ich war":1007,"l2=ich wei\xdf":1008,"l2=ich will":1009,"l2=ikea N3":1010,"l2=im baumarkt":1011,"l2=im jahr":1012,"l2=im kino":1013,"l2=im monat":1014,"l2=im restaurant":1015,"l2=in bar":1016,"l2=in der":1017,"l2=in die":1018,"l2=in eine":1019,"l2=in geschenke":1020,"l2=in neue":1021,"l2=ist falsch":1022,"l2=italiener N3":1023,"l2=jacke N3":1024,"l2=je N1":1025,"l2=je N2":1026,"l2=jede woche":1027,"l2=jeden monat":1028,"l2=jeder zahlt":1029,"l2=kaffee N,":1030,"l2=kaffee N1":1031,"l2=kannst du":1032,"l2=kantine N1":1033,"l2=kasten bier":1034,"l2=kategorie auto":1035,"l2=kategorie f\xfcr":1036,"l2=kategorie haustier":1037,"l2=kategorie hochzeit":1038,"l2=kategorie hund":1039,"l2=kategorie tiere":1040,"l2=kategorie urlaub":1041,"l2=katzenstreu N3":1042,"l2=kaufland N2":1043,"l2=kaufland N3":1044,"l2=keine ahnung":1045,"l2=kino N2":1046,"l2=kino mit":1047,"l2=kino war":1048,"l2=kinokarten N2":1049,"l2=klassenfahrt N3":1050,"l2=kleid N2":1051,"l2=konto aufs":1052,"l2=konzert N3":1053,"l2=kredit N3":1054,"l2=kuchen N3":1055,"l2=laptop N3":1056,"l2=lebensmittel N2":1057,"l2=lebensmittel und":1058,"l2=letzte woche":1059,"l2=lidl N,":1060,"l2=lidl N2":1061,"l2=lidl N3":1062,"l2=liter milch":1063,"l2=l\xf6sch das":1064,"l2=l\xf6sch dm":1065,"l2=m N2":1066,"l2=mach eine":1067,"l2=mal N1":1068,"l2=mal N2":1069,"l2=mal N3":1070,"l2=mal auf":1071,"l2=mal d\xf6ner":1072,"l2=mama N2":1073,"l2=mama hat":1074,"l2=markt N2":1075,"l2=metzger N2":1076,"l2=mich vertan":1077,"l2=minus N1":1078,"l2=minus N2":1079,"l2=minus N3":1080,"l2=mir N2":1081,"l2=mir die":1082,"l2=mir noch":1083,"l2=mit dem":1084,"l2=mit freunden":1085,"l2=mit kollegen":1086,"l2=mit lisa":1087,"l2=mit rewe":1088,"l2=mit trinkgeld":1089,"l2=mittagessen N,":1090,"l2=monat N3":1091,"l2=monat ab":1092,"l2=monat am":1093,"l2=morgen nochmal":1094,"l2=museum N2":1095,"l2=m\xfcller N2":1096,"l2=ne kategorie":1097,"l2=ne neue":1098,"l2=nee N,":1099,"l2=nee N2":1100,"l2=nee am":1101,"l2=nee der":1102,"l2=nee dm":1103,"l2=nee doch":1104,"l2=nee edeka":1105,"l2=nee mehr":1106,"l2=nee quatsch":1107,"l2=nee weniger":1108,"l2=netflix N,":1109,"l2=netto N2":1110,"l2=neue kategorie":1111,"l2=nicht N2":1112,"l2=nicht N3":1113,"l2=nicht das":1114,"l2=nicht dreitausend":1115,"l2=nicht heute":1116,"l2=nicht mehr":1117,"l2=nicht sicher":1118,"l2=noch N1":1119,"l2=noch bei":1120,"l2=noch dm":1121,"l2=noch einen":1122,"l2=noch eis":1123,"l2=noch getankt":1124,"l2=noch kino":1125,"l2=noch schnell":1126,"l2=noch was":1127,"l2=noch waschanlage":1128,"l2=noch weggeschickt":1129,"l2=nochmal N2":1130,"l2=nur kino":1131,"l2=obi N2":1132,"l2=obi N3":1133,"l2=oder N,":1134,"l2=oder N2":1135,"l2=oder N3":1136,"l2=oder so":1137,"l2=oder zusammen":1138,"l2=oma N2":1139,"l2=oma hat":1140,"l2=papa N2":1141,"l2=parkhaus N1":1142,"l2=pass auf":1143,"l2=paypal aufs":1144,"l2=paypal und":1145,"l2=paypal \xfcberwiesen":1146,"l2=penny N2":1147,"l2=penny N3":1148,"l2=person wir":1149,"l2=pfand N1":1150,"l2=pizza N,":1151,"l2=pizza N1":1152,"l2=pizza N2":1153,"l2=pizza N3":1154,"l2=plus N2":1155,"l2=plus trinkgeld":1156,"l2=pommes N3":1157,"l2=popcorn N3":1158,"l2=pro person":1159,"l2=pro st\xfcck":1160,"l2=quatsch das":1161,"l2=rad N3":1162,"l2=reinigung N2":1163,"l2=restaurant N2":1164,"l2=restaurant N3":1165,"l2=rewe N,":1166,"l2=rewe N3":1167,"l2=rewe dreizehn":1168,"l2=rewe gesagt":1169,"l2=rewe waren":1170,"l2=rewe weg":1171,"l2=rewe \xe4h":1172,"l2=rossmann N1":1173,"l2=rossmann N3":1174,"l2=sagen wir":1175,"l2=schieb mal":1176,"l2=schon gesagt":1177,"l2=schon wieder":1178,"l2=schreib mal":1179,"l2=schuhe N,":1180,"l2=schuhe N3":1181,"l2=schwimmbad N1":1182,"l2=shampoo N3":1183,"l2=shirt N,":1184,"l2=sind N2":1185,"l2=so um":1186,"l2=sofa N3":1187,"l2=spotify N,":1188,"l2=spotify N2":1189,"l2=spotify N3":1190,"l2=stimmt nicht":1191,"l2=strafzettel N2":1192,"l2=strom N2":1193,"l2=strom N3":1194,"l2=t shirt":1195,"l2=tanken N,":1196,"l2=tanken N2":1197,"l2=tanken N3":1198,"l2=tanken war":1199,"l2=tankstelle N2":1200,"l2=tante inge":1201,"l2=taxi N,":1202,"l2=tierarzt N,":1203,"l2=tierarzt N2":1204,"l2=tim hat":1205,"l2=to go":1206,"l2=trinkgeld N1":1207,"l2=u bahn":1208,"l2=uber N2":1209,"l2=um die":1210,"l2=und N1":1211,"l2=und N2":1212,"l2=und apotheke":1213,"l2=und auf":1214,"l2=und bei":1215,"l2=und beim":1216,"l2=und brot":1217,"l2=und buch":1218,"l2=und b\xe4cker":1219,"l2=und da":1220,"l2=und das":1221,"l2=und davon":1222,"l2=und der":1223,"l2=und die":1224,"l2=und dm":1225,"l2=und d\xf6ner":1226,"l2=und ein":1227,"l2=und eine":1228,"l2=und f\xfcr":1229,"l2=und hab":1230,"l2=und heute":1231,"l2=und ich":1232,"l2=und kino":1233,"l2=und kuchen":1234,"l2=und kugeln":1235,"l2=und lidl":1236,"l2=und nochmal":1237,"l2=und parken":1238,"l2=und pinsel":1239,"l2=und popcorn":1240,"l2=und rewe":1241,"l2=und spotify":1242,"l2=und tanken":1243,"l2=und zur\xfcck":1244,"l2=und zwar":1245,"l2=und zwei":1246,"l2=verkauft f\xfcr":1247,"l2=versicherung N3":1248,"l2=vielleicht N2":1249,"l2=vier st\xfcck":1250,"l2=vom konto":1251,"l2=vom rewe":1252,"l2=vom tagesgeld":1253,"l2=von N2":1254,"l2=von konto":1255,"l2=von lena":1256,"l2=von paypal":1257,"l2=von rewe":1258,"l2=von tim":1259,"l2=war N,":1260,"l2=war N3":1261,"l2=war aber":1262,"l2=war am":1263,"l2=war bei":1264,"l2=war beim":1265,"l2=war da":1266,"l2=war das":1267,"l2=war doch":1268,"l2=war edeka":1269,"l2=war es":1270,"l2=war falsch":1271,"l2=war gestern":1272,"l2=war heute":1273,"l2=war ich":1274,"l2=war mit":1275,"l2=war nicht":1276,"l2=war noch":1277,"l2=war tanken":1278,"l2=war teurer":1279,"l2=waren N,":1280,"l2=waren N1":1281,"l2=waren N2":1282,"l2=waren N3":1283,"l2=waren das":1284,"l2=waren doch":1285,"l2=waren es":1286,"l2=waren gestern":1287,"l2=waren so":1288,"l2=waren wir":1289,"l2=waren zu":1290,"l2=wart mal":1291,"l2=warte mal":1292,"l2=was vergessen":1293,"l2=was zur\xfcckgegeben":1294,"l2=wei\xdf nicht":1295,"l2=wie immer":1296,"l2=windeln N3":1297,"l2=w\xfcrde gerne":1298,"l2=yoga N3":1299,"l2=zahnarzt N2":1300,"l2=zalando N,":1301,"l2=zalando N3":1302,"l2=zeitung N,":1303,"l2=zeitung N1":1304,"l2=zu N1":1305,"l2=zu aldi":1306,"l2=zu dritt":1307,"l2=zug nach":1308,"l2=zum ersten":1309,"l2=zum geburtstag":1310,"l2=zusammen N1":1311,"l2=zwei euro":1312,"l2=zwei kaffee":1313,"l2=zw\xf6lf euro":1314,"l2=\xe4h N2":1315,"l2=\xfcbrigens gestern":1316,"l2=\u20ac b\xe4cker":1317,"l2=\u20ac f\xfcr":1318,"l2=\u20ac pizza":1319,"l2=\u20ac pro":1320,"l2=\u20ac und":1321,"l2=\u20ac zur\xfcckbekommen":1322,"l=N1":1323,"l=N2":1324,"l=a":1325,"l=ab":1326,"l=abbiegen":1327,"l=abendessen":1328,"l=abends":1329,"l=aber":1330,"l=abgebucht":1331,"l=abgehoben":1332,"l=abo":1333,"l=ach":1334,"l=acht":1335,"l=achtzig":1336,"l=action":1337,"l=alle":1338,"l=allein":1339,"l=als":1340,"l=also":1341,"l=alte":1342,"l=am":1343,"l=anlegen":1344,"l=anna":1345,"l=anteil":1346,"l=anzahlung":1347,"l=anzug":1348,"l=arzt":1349,"l=asiaten":1350,"l=auch":1351,"l=auf":1352,"l=aufgeladen":1353,"l=aus":1354,"l=autow\xe4sche":1355,"l=au\xdfer":1356,"l=baby":1357,"l=bahn":1358,"l=bar":1359,"l=bargeld":1360,"l=batterien":1361,"l=bauhaus":1362,"l=baumarkt":1363,"l=bei":1364,"l=beide":1365,"l=beim":1366,"l=bekommen":1367,"l=berlin":1368,"l=bestellt":1369,"l=bezahlt":1370,"l=billa":1371,"l=bin":1372,"l=bis":1373,"l=boah":1374,"l=brauch":1375,"l=brauchte":1376,"l=brezel":1377,"l=brezeln":1378,"l=brille":1379,"l=buchung":1380,"l=burger":1381,"l=bus":1382,"l=b\xe4cker":1383,"l=b\xfccher":1384,"l=b\xfcro":1385,"l=caf":1386,"l=cent":1387,"l=croissant":1388,"l=dabei":1389,"l=daf\xfcr":1390,"l=danach":1391,"l=danke":1392,"l=dann":1393,"l=das":1394,"l=dass":1395,"l=datum":1396,"l=davon":1397,"l=davor":1398,"l=dazu":1399,"l=decke":1400,"l=dem":1401,"l=den":1402,"l=der":1403,"l=dezember":1404,"l=die":1405,"l=diesel":1406,"l=dings":1407,"l=disney":1408,"l=doch":1409,"l=doppelt":1410,"l=draus":1411,"l=dreitausend":1412,"l=dreiundzwanzig":1413,"l=drin":1414,"l=dritt":1415,"l=drittel":1416,"l=drittens":1417,"l=drogerie":1418,"l=durch":1419,"l=duschgel":1420,"l=d\xf6ner":1421,"l=d\xfcbel":1422,"l=ebay":1423,"l=eben":1424,"l=ec":1425,"l=edeka":1426,"l=egal":1427,"l=eher":1428,"l=eier":1429,"l=ein":1430,"l=eine":1431,"l=einen":1432,"l=eingetragen":1433,"l=einkaufen":1434,"l=einmal":1435,"l=einnahme":1436,"l=eins":1437,"l=eintrag":1438,"l=eintragen":1439,"l=eintritt":1440,"l=ende":1441,"l=er":1442,"l=erde":1443,"l=erst":1444,"l=erstattet":1445,"l=ersten":1446,"l=erstens":1447,"l=erwachsene":1448,"l=es":1449,"l=essen":1450,"l=extra":1451,"l=fahrkarten":1452,"l=falsch":1453,"l=finanzamt":1454,"l=fitness":1455,"l=fixposten":1456,"l=fleisch":1457,"l=flixbus":1458,"l=flughafen":1459,"l=freibad":1460,"l=freizeit":1461,"l=fr\xfchst\xfcck":1462,"l=futter":1463,"l=f\xfcnf":1464,"l=f\xfcnfundneunzig":1465,"l=f\xfcnfzehn":1466,"l=f\xfcnfzehnten":1467,"l=f\xfcnfzig":1468,"l=f\xfcr":1469,"l=f\xfcrs":1470,"l=gar":1471,"l=garten":1472,"l=gebraucht":1473,"l=geburtstag":1474,"l=gefahren":1475,"l=gegeben":1476,"l=gegessen":1477,"l=gehen":1478,"l=geht":1479,"l=geh\xf6rt":1480,"l=gekauft":1481,"l=gelassen":1482,"l=gemacht":1483,"l=gerne":1484,"l=geschenkt":1485,"l=gestern":1486,"l=gesundheit":1487,"l=getankt":1488,"l=geteilt":1489,"l=gewonnen":1490,"l=gibt":1491,"l=gibts":1492,"l=ging":1493,"l=glaub":1494,"l=glaube":1495,"l=gl\xfchwein":1496,"l=go":1497,"l=gramm":1498,"l=gut":1499,"l=guthaben":1500,"l=gutschein":1501,"l=hab":1502,"l=haben":1503,"l=hallo":1504,"l=halt":1505,"l=hamster":1506,"l=handyrechnung":1507,"l=hat":1508,"l=hatschi":1509,"l=hause":1510,"l=haushalt":1511,"l=haustiere":1512,"l=hefte":1513,"l=hei\xdft":1514,"l=hemd":1515,"l=heute":1516,"l=hier":1517,"l=hin":1518,"l=hm":1519,"l=hofer":1520,"l=hose":1521,"l=hotel":1522,"l=hundefutter":1523,"l=hundert":1524,"l=hundertzwanzig":1525,"l=hustensaft":1526,"l=i":1527,"l=ich":1528,"l=ihre":1529,"l=ikea":1530,"l=im":1531,"l=immer":1532,"l=in":1533,"l=inge":1534,"l=inklusive":1535,"l=ins":1536,"l=insgesamt":1537,"l=internet":1538,"l=irgendwas":1539,"l=ist":1540,"l=italiener":1541,"l=ja":1542,"l=jacke":1543,"l=jahr":1544,"l=januar":1545,"l=je":1546,"l=jede":1547,"l=jeden":1548,"l=jeder":1549,"l=jedes":1550,"l=jetzt":1551,"l=jeweils":1552,"l=joghurt":1553,"l=j\xe4hrlich":1554,"l=kaffee":1555,"l=kam":1556,"l=kaputt":1557,"l=karte":1558,"l=kasse":1559,"l=kassenbon":1560,"l=kategorie":1561,"l=katzenfutter":1562,"l=kaufland":1563,"l=kebab":1564,"l=kein":1565,"l=keine":1566,"l=kerze":1567,"l=kerzen":1568,"l=kik":1569,"l=kilo":1570,"l=kinder":1571,"l=kindergarten":1572,"l=kindergeburtstag":1573,"l=kindern":1574,"l=kinderschuhe":1575,"l=kinokarte":1576,"l=kinokarten":1577,"l=kippen":1578,"l=kissen":1579,"l=kita":1580,"l=klassenfahrt":1581,"l=kleid":1582,"l=klempner":1583,"l=kn\xf6llchen":1584,"l=kollegen":1585,"l=komma":1586,"l=kommen":1587,"l=kommt":1588,"l=konto":1589,"l=konzertkarten":1590,"l=kostet":1591,"l=krieg":1592,"l=kriegt":1593,"l=kugeln":1594,"l=kumpel":1595,"l=k\xe4se":1596,"l=k\xe4sten":1597,"l=ladekabel":1598,"l=laden":1599,"l=lampe":1600,"l=laptop":1601,"l=lassen":1602,"l=lebensmittel":1603,"l=leg":1604,"l=lego":1605,"l=leine":1606,"l=leon":1607,"l=letzten":1608,"l=lieber":1609,"l=lieferando":1610,"l=lisa":1611,"l=lohn":1612,"l=l\xf6schen":1613,"l=m":1614,"l=mach":1615,"l=macht":1616,"l=mallorca":1617,"l=markt":1618,"l=mcdonalds":1619,"l=media":1620,"l=mehr":1621,"l=mein":1622,"l=meine":1623,"l=meiner":1624,"l=meinte":1625,"l=mich":1626,"l=minus":1627,"l=mir":1628,"l=mist":1629,"l=mit":1630,"l=mittag":1631,"l=mittagessen":1632,"l=mittags":1633,"l=mittagspause":1634,"l=mittwoch":1635,"l=monatlich":1636,"l=montag":1637,"l=morgen":1638,"l=morgens":1639,"l=musste":1640,"l=m\xf6chte":1641,"l=m\xfcsli":1642,"l=m\xfctze":1643,"l=nachhilfe":1644,"l=nacht":1645,"l=nachzahlung":1646,"l=namens":1647,"l=nasenspray":1648,"l=ne":1649,"l=nein":1650,"l=nen":1651,"l=nenn":1652,"l=netflix":1653,"l=netto":1654,"l=neu":1655,"l=neue":1656,"l=neuer":1657,"l=nimm":1658,"l=nochmal":1659,"l=norma":1660,"l=notiz":1661,"l=nudeln":1662,"l=nur":1663,"l=n\xe4chte":1664,"l=oben":1665,"l=obere":1666,"l=oder":1667,"l=oh":1668,"l=ohne":1669,"l=okay":1670,"l=oma":1671,"l=opa":1672,"l=paar":1673,"l=papa":1674,"l=party":1675,"l=pass":1676,"l=passt":1677,"l=paul":1678,"l=paypal":1679,"l=per":1680,"l=pfandbon":1681,"l=pferd":1682,"l=pflanzen":1683,"l=physiotherapie":1684,"l=pizza":1685,"l=pizzen":1686,"l=playstation":1687,"l=post":1688,"l=pro":1689,"l=proteinriegel":1690,"l=pulli":1691,"l=pullover":1692,"l=punkt":1693,"l=quartal":1694,"l=raketen":1695,"l=raten":1696,"l=raus":1697,"l=re":1698,"l=reduziert":1699,"l=regal":1700,"l=rein":1701,"l=reinigung":1702,"l=reparatur":1703,"l=rest":1704,"l=restaurant":1705,"l=rezept":1706,"l=rollen":1707,"l=room":1708,"l=rosen":1709,"l=runtergesetzt":1710,"l=r\xfcber":1711,"l=sagen":1712,"l=salat":1713,"l=schau":1714,"l=schieb":1715,"l=schluss":1716,"l=schl\xfcsseldienst":1717,"l=schnell":1718,"l=schnitzel":1719,"l=schokolade":1720,"l=schreib":1721,"l=schule":1722,"l=schwester":1723,"l=sein":1724,"l=servietten":1725,"l=shampoo":1726,"l=shell":1727,"l=shirt":1728,"l=sich":1729,"l=sie":1730,"l=sind":1731,"l=sofa":1732,"l=sohn":1733,"l=soll":1734,"l=sondern":1735,"l=sonntag":1736,"l=sorry":1737,"l=sparkonto":1738,"l=spiel":1739,"l=spielzeug":1740,"l=spotify":1741,"l=sp\xe4ter":1742,"l=sp\xfcli":1743,"l=stadt":1744,"l=statt":1745,"l=steht":1746,"l=stopp":1747,"l=strafzettel":1748,"l=streich":1749,"l=stunden":1750,"l=supermarkt":1751,"l=tabletten":1752,"l=tage":1753,"l=tagesgeld":1754,"l=tanke":1755,"l=tanken":1756,"l=taschengeld":1757,"l=tausch":1758,"l=tedi":1759,"l=teil":1760,"l=telefon":1761,"l=test":1762,"l=teuer":1763,"l=teurer":1764,"l=thalia":1765,"l=theater":1766,"l=tickets":1767,"l=tierfutter":1768,"l=tierheim":1769,"l=tisch":1770,"l=trag":1771,"l=trinkgeld":1772,"l=uhr":1773,"l=umbuchen":1774,"l=umbuchung":1775,"l=und":1776,"l=unter":1777,"l=urlaub":1778,"l=vase":1779,"l=vergessen":1780,"l=vergiss":1781,"l=verkauft":1782,"l=versand":1783,"l=verschickt":1784,"l=versprochen":1785,"l=vertan":1786,"l=vinted":1787,"l=voll":1788,"l=vom":1789,"l=von":1790,"l=vorhin":1791,"l=vorletzte":1792,"l=vorne":1793,"l=vorr\xe4te":1794,"l=war":1795,"l=waren":1796,"l=wart":1797,"l=warte":1798,"l=waschanlage":1799,"l=wasserkocher":1800,"l=weg":1801,"l=weggeschickt":1802,"l=weihnachten":1803,"l=weihnachtsbaum":1804,"l=weihnachtsgeschenk":1805,"l=weihnachtsgeschenke":1806,"l=wein":1807,"l=wei\xdf":1808,"l=weniger":1809,"l=wie":1810,"l=will":1811,"l=winterreifen":1812,"l=wir":1813,"l=wobei":1814,"l=woche":1815,"l=wochen":1816,"l=wocheneinkauf":1817,"l=wochenende":1818,"l=wolle":1819,"l=wurst":1820,"l=zahlen":1821,"l=zahlendreher":1822,"l=zahnarzt":1823,"l=zahnb\xfcrste":1824,"l=zara":1825,"l=zehner":1826,"l=zeitschrift":1827,"l=zigaretten":1828,"l=zinsen":1829,"l=zu":1830,"l=zuerst":1831,"l=zug":1832,"l=zugesteckt":1833,"l=zum":1834,"l=zur\xfcck":1835,"l=zur\xfcckgegeben":1836,"l=zur\xfcckgeschickt":1837,"l=zuzahlung":1838,"l=zwanzig":1839,"l=zwar":1840,"l=zwei":1841,"l=zweiten":1842,"l=zweiunddrei\xdfig":1843,"l=\xe4hm":1844,"l=\xe4pfel":1845,"l=\xfcber":1846,"l=\xfcbernimmt":1847,"l=\xfcberweis":1848,"l=\xfcberwiesen":1849,"l=\xfcbrigens":1850,"lb=N,|E":1851,"lb=N,|N,":1852,"lb=N,|N2":1853,"lb=N1|E":1854,"lb=N1|w":1855,"lb=N2|E":1856,"lb=N2|N3":1857,"lb=N2|T":1858,"lb=N2|w":1859,"lb=N3|E":1860,"lb=N3|N3":1861,"lb=abends|T":1862,"lb=abend|T":1863,"lb=aber|T":1864,"lb=aber|w":1865,"lb=abgehoben|T":1866,"lb=abgehoben|w":1867,"lb=abo|N3":1868,"lb=acht|w":1869,"lb=ach|w":1870,"lb=aldi|N,":1871,"lb=aldi|N1":1872,"lb=aldi|N3":1873,"lb=aldi|T":1874,"lb=allein|w":1875,"lb=also|T":1876,"lb=als|T":1877,"lb=als|w":1878,"lb=amazon|N,":1879,"lb=amazon|N2":1880,"lb=amazon|N3":1881,"lb=amazon|T":1882,"lb=amazon|w":1883,"lb=am|N2":1884,"lb=am|w":1885,"lb=anlegen|T":1886,"lb=apotheke|N1":1887,"lb=apotheke|N2":1888,"lb=apotheke|N3":1889,"lb=apotheke|T":1890,"lb=apotheke|w":1891,"lb=arzt|N2":1892,"lb=arzt|w":1893,"lb=auch|N1":1894,"lb=auch|N2":1895,"lb=auch|N3":1896,"lb=auch|w":1897,"lb=aufgeladen|N2":1898,"lb=auf|N3":1899,"lb=ausgabe|T":1900,"lb=aus|T":1901,"lb=aus|w":1902,"lb=automaten|w":1903,"lb=auto|w":1904,"lb=a|T":1905,"lb=baby|w":1906,"lb=bahnhof|w":1907,"lb=bahn|N1":1908,"lb=bahn|N2":1909,"lb=bahn|N3":1910,"lb=bahn|w":1911,"lb=bar|N2":1912,"lb=batterien|N1":1913,"lb=batterien|w":1914,"lb=baumarkt|w":1915,"lb=beides|w":1916,"lb=beide|w":1917,"lb=beim|w":1918,"lb=bei|T":1919,"lb=bei|w":1920,"lb=bekommen|N2":1921,"lb=bestellt|N3":1922,"lb=betrag|N3":1923,"lb=betrag|w":1924,"lb=bezahlt|N3":1925,"lb=bezahlt|T":1926,"lb=bezahlt|w":1927,"lb=bier|N,":1928,"lb=bier|N1":1929,"lb=bier|N2":1930,"lb=bin|w":1931,"lb=bis|w":1932,"lb=bitte|N2":1933,"lb=bitte|T":1934,"lb=bitte|w":1935,"lb=blumenerde|N2":1936,"lb=blumen|N1":1937,"lb=blumen|N2":1938,"lb=blumen|w":1939,"lb=boah|w":1940,"lb=bowling|N2":1941,"lb=brauchte|w":1942,"lb=brauch|w":1943,"lb=brezel|N3":1944,"lb=brot|N3":1945,"lb=brot|w":1946,"lb=bruder|w":1947,"lb=br\xf6tchen|N1":1948,"lb=br\xf6tchen|w":1949,"lb=buch|N3":1950,"lb=buch|w":1951,"lb=burger|N2":1952,"lb=bus|N1":1953,"lb=bus|N3":1954,"lb=b\xe4cker|N,":1955,"lb=b\xe4cker|T":1956,"lb=cent|T":1957,"lb=chips|w":1958,"lb=cola|N,":1959,"lb=cola|N3":1960,"lb=croissant|N1":1961,"lb=croissant|N3":1962,"lb=danach|T":1963,"lb=danke|w":1964,"lb=dann|w":1965,"lb=dass|w":1966,"lb=das|N2":1967,"lb=das|T":1968,"lb=das|w":1969,"lb=davon|w":1970,"lb=davor|w":1971,"lb=da|N2":1972,"lb=da|N3":1973,"lb=da|w":1974,"lb=dem|T":1975,"lb=den|T":1976,"lb=der|T":1977,"lb=der|w":1978,"lb=dezember|T":1979,"lb=dienstag|N1":1980,"lb=dienstag|T":1981,"lb=dienstag|w":1982,"lb=die|w":1983,"lb=disney|w":1984,"lb=dm|T":1985,"lb=dm|w":1986,"lb=doch|N,":1987,"lb=doch|N2":1988,"lb=doch|T":1989,"lb=doppelt|w":1990,"lb=draus|w":1991,"lb=dreitausend|w":1992,"lb=dreiundzwanzig|w":1993,"lb=drei|T":1994,"lb=drei|w":1995,"lb=drittens|T":1996,"lb=drogerie|w":1997,"lb=durch|w":1998,"lb=d\xf6ner|N,":1999,"lb=d\xf6ner|N1":2000,"lb=d\xf6ner|N3":2001,"lb=d\xf6ner|T":2002,"lb=ec|T":2003,"lb=edeka|T":2004,"lb=eier|N1":2005,"lb=eier|N3":2006,"lb=einen|T":2007,"lb=eine|T":2008,"lb=eingekauft|w":2009,"lb=einkauf|w":2010,"lb=einnahme|N2":2011,"lb=eins|T":2012,"lb=eins|w":2013,"lb=eintritt|N3":2014,"lb=eintritt|T":2015,"lb=eintritt|w":2016,"lb=ein|T":2017,"lb=eis|N3":2018,"lb=eis|T":2019,"lb=eis|w":2020,"lb=erde|N3":2021,"lb=erstens|T":2022,"lb=ersten|w":2023,"lb=erste|w":2024,"lb=erst|T":2025,"lb=er|w":2026,"lb=essen|N3":2027,"lb=es|N,":2028,"lb=es|N2":2029,"lb=euro|N1":2030,"lb=euro|N2":2031,"lb=euro|T":2032,"lb=fahrkarten|w":2033,"lb=fahrrad|w":2034,"lb=falsch|N,":2035,"lb=falsch|N2":2036,"lb=falsch|T":2037,"lb=falsch|w":2038,"lb=finanzamt|w":2039,"lb=fitnessstudio|N3":2040,"lb=fitnessstudio|w":2041,"lb=fixposten|T":2042,"lb=flug|N3":2043,"lb=flug|w":2044,"lb=freitag|T":2045,"lb=freitag|w":2046,"lb=freunden|N2":2047,"lb=freunden|T":2048,"lb=friseur|N2":2049,"lb=fr\xfch|T":2050,"lb=futter|N3":2051,"lb=f\xfcnfundneunzig|w":2052,"lb=f\xfcnfzig|T":2053,"lb=f\xfcnf|w":2054,"lb=f\xfcrs|T":2055,"lb=f\xfcr|N,":2056,"lb=f\xfcr|N1":2057,"lb=f\xfcr|N3":2058,"lb=f\xfcr|T":2059,"lb=garten|T":2060,"lb=gar|w":2061,"lb=geburtstag|w":2062,"lb=gegessen|w":2063,"lb=geg\xf6nnt|N3":2064,"lb=gehalt|N3":2065,"lb=gehalt|w":2066,"lb=geholt|N3":2067,"lb=geholt|w":2068,"lb=geht|w":2069,"lb=geh\xf6rt|w":2070,"lb=gekauft|N3":2071,"lb=gekostet|w":2072,"lb=gelassen|w":2073,"lb=genau|T":2074,"lb=genau|w":2075,"lb=gerne|w":2076,"lb=gesagt|w":2077,"lb=geschenke|w":2078,"lb=geschenk|N2":2079,"lb=gestern|N1":2080,"lb=gestern|N3":2081,"lb=gesundheit|w":2082,"lb=getankt|N3":2083,"lb=geteilt|w":2084,"lb=getr\xe4nke|N2":2085,"lb=gibts|w":2086,"lb=gibt|w":2087,"lb=ging|w":2088,"lb=gleich|T":2089,"lb=habe|N2":2090,"lb=habe|w":2091,"lb=hab|N1":2092,"lb=hab|N2":2093,"lb=hab|N3":2094,"lb=halb|T":2095,"lb=halb|w":2096,"lb=handy|N2":2097,"lb=hatschi|T":2098,"lb=hat|N,":2099,"lb=hat|N3":2100,"lb=haushalt|w":2101,"lb=haustier|w":2102,"lb=hei\xdft|w":2103,"lb=hemd|N2":2104,"lb=heute|N2":2105,"lb=heute|T":2106,"lb=hm|w":2107,"lb=hobby|w":2108,"lb=hose|N3":2109,"lb=hose|w":2110,"lb=hotel|N3":2111,"lb=hotel|w":2112,"lb=hundert|E":2113,"lb=hund|N2":2114,"lb=hund|w":2115,"lb=h\xe4lfte|w":2116,"lb=h\xfclle|w":2117,"lb=ich|N,":2118,"lb=ich|N2":2119,"lb=ich|T":2120,"lb=ich|w":2121,"lb=ikea|N2":2122,"lb=ikea|N3":2123,"lb=im|T":2124,"lb=inklusive|T":2125,"lb=insgesamt|N3":2126,"lb=internet|N2":2127,"lb=in|T":2128,"lb=irgendwas|w":2129,"lb=ist|N2":2130,"lb=ist|T":2131,"lb=italiener|N2":2132,"lb=italiener|N3":2133,"lb=italiener|w":2134,"lb=jacke|N3":2135,"lb=jahr|w":2136,"lb=ja|T":2137,"lb=jeans|N2":2138,"lb=jeans|w":2139,"lb=jeder|w":2140,"lb=jede|w":2141,"lb=jetzt|w":2142,"lb=je|N,":2143,"lb=je|N1":2144,"lb=j\xe4hrlich|w":2145,"lb=kaffee|N,":2146,"lb=kaffee|N1":2147,"lb=kaffee|N3":2148,"lb=kam|w":2149,"lb=kaputt|w":2150,"lb=karten|N2":2151,"lb=karte|N1":2152,"lb=karte|N3":2153,"lb=karte|T":2154,"lb=kategorien|T":2155,"lb=kategorie|w":2156,"lb=kaufland|N3":2157,"lb=kaugummi|N1":2158,"lb=kebab|N1":2159,"lb=keine|w":2160,"lb=kerzen|N3":2161,"lb=kfz|w":2162,"lb=kik|N1":2163,"lb=kilo|T":2164,"lb=kino|N,":2165,"lb=kino|N1":2166,"lb=kino|N2":2167,"lb=kiosk|w":2168,"lb=kn\xf6llchen|N2":2169,"lb=konto|w":2170,"lb=konzert|N3":2171,"lb=konzert|w":2172,"lb=kostet|w":2173,"lb=kriegt|w":2174,"lb=krieg|w":2175,"lb=kuchen|N,":2176,"lb=kuchen|w":2177,"lb=kugeln|N2":2178,"lb=kugeln|T":2179,"lb=k\xe4se|N3":2180,"lb=k\xe4sten|T":2181,"lb=ladekabel|w":2182,"lb=laden|T":2183,"lb=lassen|N2":2184,"lb=lebensmittel|N3":2185,"lb=leg|w":2186,"lb=lena|w":2187,"lb=letzten|w":2188,"lb=lidl|N,":2189,"lb=lidl|N3":2190,"lb=lisa|T":2191,"lb=lisa|w":2192,"lb=liter|T":2193,"lb=lotto|N1":2194,"lb=lotto|w":2195,"lb=machen|w":2196,"lb=macht|w":2197,"lb=mallorca|N3":2198,"lb=mal|N2":2199,"lb=mal|N3":2200,"lb=mama|N2":2201,"lb=mama|N3":2202,"lb=media|T":2203,"lb=mehr|N2":2204,"lb=mehr|w":2205,"lb=meinem|w":2206,"lb=meiner|w":2207,"lb=meine|w":2208,"lb=mein|w":2209,"lb=mensa|N1":2210,"lb=mensa|w":2211,"lb=mich|N3":2212,"lb=mich|w":2213,"lb=miete|N3":2214,"lb=milch|N,":2215,"lb=minus|N1":2216,"lb=minus|N2":2217,"lb=mir|N2":2218,"lb=mir|N3":2219,"lb=mittags|w":2220,"lb=mittag|T":2221,"lb=mittag|w":2222,"lb=mittwoch|w":2223,"lb=mit|T":2224,"lb=moment|N2":2225,"lb=moment|T":2226,"lb=moment|w":2227,"lb=monatlich|T":2228,"lb=monatlich|w":2229,"lb=monat|T":2230,"lb=monat|w":2231,"lb=montag|w":2232,"lb=morgens|T":2233,"lb=morgen|T":2234,"lb=morgen|w":2235,"lb=muss|w":2236,"lb=m|N2":2237,"lb=m|w":2238,"lb=m\xfcller|N1":2239,"lb=m\xfcller|w":2240,"lb=nacht|T":2241,"lb=nacht|w":2242,"lb=nasenspray|w":2243,"lb=nee|N,":2244,"lb=nee|N3":2245,"lb=nee|w":2246,"lb=nein|N2":2247,"lb=nein|N3":2248,"lb=nein|T":2249,"lb=nein|w":2250,"lb=nenn|w":2251,"lb=nen|T":2252,"lb=netflix|N2":2253,"lb=netflix|w":2254,"lb=netto|N2":2255,"lb=netto|w":2256,"lb=neuer|w":2257,"lb=neues|T":2258,"lb=neue|T":2259,"lb=ne|w":2260,"lb=nicht|N2":2261,"lb=nicht|N3":2262,"lb=nicht|T":2263,"lb=nicht|w":2264,"lb=nochmal|N1":2265,"lb=nochmal|N2":2266,"lb=nochmal|T":2267,"lb=noch|N,":2268,"lb=noch|N3":2269,"lb=noch|T":2270,"lb=noch|w":2271,"lb=norma|N2":2272,"lb=notiz|w":2273,"lb=nudeln|N2":2274,"lb=nur|N2":2275,"lb=nur|T":2276,"lb=n\xe4chste|w":2277,"lb=n\xe4chte|N3":2278,"lb=oben|w":2279,"lb=obere|w":2280,"lb=obi|T":2281,"lb=obi|w":2282,"lb=oder|N2":2283,"lb=oh|w":2284,"lb=okay|w":2285,"lb=oma|N2":2286,"lb=opa|w":2287,"lb=pack|w":2288,"lb=paket|w":2289,"lb=parken|N2":2290,"lb=parken|N3":2291,"lb=parkhaus|N1":2292,"lb=party|w":2293,"lb=pass|w":2294,"lb=paypal|T":2295,"lb=penny|N2":2296,"lb=penny|N3":2297,"lb=penny|w":2298,"lb=per|w":2299,"lb=pfand|N1":2300,"lb=pfanne|N3":2301,"lb=pferd|w":2302,"lb=pizza|N1":2303,"lb=pizza|N2":2304,"lb=pizza|w":2305,"lb=pizzen|N1":2306,"lb=plus|N1":2307,"lb=plus|N3":2308,"lb=plus|T":2309,"lb=plus|w":2310,"lb=pommes|N1":2311,"lb=pommes|N3":2312,"lb=pommes|w":2313,"lb=popcorn|N,":2314,"lb=popcorn|N3":2315,"lb=proteinriegel|w":2316,"lb=pulli|w":2317,"lb=quatsch|T":2318,"lb=raten|w":2319,"lb=reduziert|w":2320,"lb=regal|N3":2321,"lb=reinigung|N2":2322,"lb=rein|T":2323,"lb=reparatur|w":2324,"lb=restaurant|N2":2325,"lb=restaurant|N3":2326,"lb=restaurant|w":2327,"lb=rest|w":2328,"lb=rewe|N,":2329,"lb=rewe|N1":2330,"lb=rewe|N2":2331,"lb=rewe|N3":2332,"lb=rewe|w":2333,"lb=rezept|N1":2334,"lb=rossmann|N2":2335,"lb=rossmann|N3":2336,"lb=runtergesetzt|w":2337,"lb=r\xfcber|w":2338,"lb=sagen|w":2339,"lb=samstag|w":2340,"lb=schieb|w":2341,"lb=schl\xfcsseldienst|w":2342,"lb=schnell|T":2343,"lb=schnell|w":2344,"lb=schuhe|N2":2345,"lb=schuhe|w":2346,"lb=schwimmbad|N1":2347,"lb=schwimmbad|N3":2348,"lb=sechs|T":2349,"lb=sechs|w":2350,"lb=sein|w":2351,"lb=shampoo|N1":2352,"lb=shampoo|N3":2353,"lb=shampoo|w":2354,"lb=shirts|w":2355,"lb=sicher|w":2356,"lb=sie|w":2357,"lb=sind|N2":2358,"lb=sind|T":2359,"lb=sind|w":2360,"lb=socken|N1":2361,"lb=socken|N3":2362,"lb=socken|w":2363,"lb=soll|w":2364,"lb=sondern|w":2365,"lb=sonntag|T":2366,"lb=sorry|w":2367,"lb=so|N,":2368,"lb=so|T":2369,"lb=so|w":2370,"lb=sparkonto|w":2371,"lb=spende|N2":2372,"lb=spende|w":2373,"lb=spotify|N3":2374,"lb=spotify|w":2375,"lb=sprit|w":2376,"lb=sp\xe4ter|w":2377,"lb=stadt|w":2378,"lb=statt|N3":2379,"lb=statt|T":2380,"lb=streich|w":2381,"lb=strom|N3":2382,"lb=stunden|T":2383,"lb=st\xfcck|T":2384,"lb=tabletten|N1":2385,"lb=tagen|T":2386,"lb=tagesgeld|w":2387,"lb=tanken|N3":2388,"lb=tanken|w":2389,"lb=tankstelle|N2":2390,"lb=tankstelle|N3":2391,"lb=taschengeld|N2":2392,"lb=tausch|w":2393,"lb=taxi|N2":2394,"lb=taxi|N3":2395,"lb=tee|w":2396,"lb=telefon|w":2397,"lb=test|w":2398,"lb=teuer|T":2399,"lb=teurer|N2":2400,"lb=thalia|w":2401,"lb=theater|N2":2402,"lb=theater|w":2403,"lb=tierarzt|N2":2404,"lb=tierfutter|w":2405,"lb=tierheim|N2":2406,"lb=tim|N2":2407,"lb=tim|w":2408,"lb=tom|w":2409,"lb=trinkgeld|N1":2410,"lb=umbuchung|w":2411,"lb=und|N1":2412,"lb=und|N2":2413,"lb=und|N3":2414,"lb=und|T":2415,"lb=und|w":2416,"lb=ungef\xe4hr|N2":2417,"lb=ungef\xe4hr|w":2418,"lb=unter|T":2419,"lb=urlaub|T":2420,"lb=urlaub|w":2421,"lb=vergessen|T":2422,"lb=vergessen|w":2423,"lb=vergiss|w":2424,"lb=versicherung|w":2425,"lb=viel|w":2426,"lb=viert|T":2427,"lb=vier|T":2428,"lb=vier|w":2429,"lb=vinted|w":2430,"lb=vom|T":2431,"lb=vom|w":2432,"lb=von|N2":2433,"lb=von|N3":2434,"lb=von|T":2435,"lb=vorgestern|T":2436,"lb=vorgestern|w":2437,"lb=vorhin|T":2438,"lb=vorletzte|w":2439,"lb=waren|N,":2440,"lb=waren|N1":2441,"lb=waren|N2":2442,"lb=waren|N3":2443,"lb=waren|T":2444,"lb=wars|w":2445,"lb=warte|N,":2446,"lb=warte|w":2447,"lb=wart|w":2448,"lb=war|N1":2449,"lb=war|N2":2450,"lb=war|N3":2451,"lb=war|T":2452,"lb=war|w":2453,"lb=waschen|w":2454,"lb=wasserkocher|w":2455,"lb=wasser|w":2456,"lb=was|T":2457,"lb=was|w":2458,"lb=weg|w":2459,"lb=weihnachten|w":2460,"lb=weihnachtsbaum|N2":2461,"lb=weihnachtsgeschenke|w":2462,"lb=weihnachtsgeschenk|w":2463,"lb=weihnachtsmarkt|T":2464,"lb=weihnachtsmarkt|w":2465,"lb=wei\xdf|w":2466,"lb=weniger|N2":2467,"lb=wieder|T":2468,"lb=wie|w":2469,"lb=windeln|N3":2470,"lb=wir|N2":2471,"lb=wochen|T":2472,"lb=woche|w":2473,"lb=wollte|w":2474,"lb=zahlen|w":2475,"lb=zahnarzt|N,":2476,"lb=zahnarzt|N3":2477,"lb=zahnarzt|w":2478,"lb=zahnpasta|N1":2479,"lb=zahnpasta|N3":2480,"lb=zalando|N3":2481,"lb=zalando|w":2482,"lb=zara|w":2483,"lb=zehner|w":2484,"lb=zeitung|N1":2485,"lb=zeitung|N3":2486,"lb=zigaretten|N1":2487,"lb=zigaretten|N3":2488,"lb=zoo|N2":2489,"lb=zoo|T":2490,"lb=zuerst|T":2491,"lb=zugesteckt|w":2492,"lb=zug|T":2493,"lb=zug|w":2494,"lb=zum|T":2495,"lb=zum|w":2496,"lb=zur\xfcckgegeben|N1":2497,"lb=zur\xfcck|N2":2498,"lb=zur\xfcck|N3":2499,"lb=zusammen|N1":2500,"lb=zusammen|N2":2501,"lb=zusammen|w":2502,"lb=zu|N2":2503,"lb=zu|T":2504,"lb=zu|w":2505,"lb=zwanzig|E":2506,"lb=zwar|w":2507,"lb=zweiunddrei\xdfig|w":2508,"lb=zwei|T":2509,"lb=zwei|w":2510,"lb=zw\xf6lf|w":2511,"lb=\xe4hm|N2":2512,"lb=\xe4hm|w":2513,"lb=\xe4h|N2":2514,"lb=\xe4h|N3":2515,"lb=\xe4h|T":2516,"lb=\xe4h|w":2517,"lb=\xfcberwiesen|w":2518,"lb=\xfcbrigens|w":2519,"lb=\u20ac|N2":2520,"lb=\u20ac|T":2521,leer:2522,"lk=E N2":2523,"lk=E T":2524,"lk=E w":2525,"lk=N, N2":2526,"lk=N, w":2527,"lk=N1 N2":2528,"lk=N1 T":2529,"lk=N2 N2":2530,"lk=N2 T":2531,"lk=N3 N1":2532,"lk=N3 N3":2533,"lk=N3 T":2534,"lk=N3 w":2535,"lk=T N,":2536,"lk=T N1":2537,"lk=T N2":2538,"lk=T N3":2539,"lk=^ E":2540,"lk=^ N,":2541,"lk=^ N1":2542,"lk=^ N2":2543,"lk=^ N3":2544,"lk=^ T":2545,"lk=^ w":2546,"lk=w E":2547,"lk=w N2":2548,"lk=w N3":2549,"lk=w T":2550,"lk=w w":2551,"ll=1":2552,"ll=2":2553,"ll=3":2554,"ll=6":2555,"ll=7":2556,"lr=1101":2557,"lr=1111":2558,"lr=1200":2559,"lr=1201":2560,"lr=1211":2561,"lr=1300":2562,"lr=1301":2563,"lr=1311":2564,"lr=1400":2565,"lr=1401":2566,"lr=1411":2567,"lr=1500":2568,"lr=1501":2569,"lr=1511":2570,"lr=1600":2571,"lr=1601":2572,"lr=1610":2573,"lr=1611":2574,"lr=1700":2575,"lr=1711":2576,"lr=2100":2577,"lr=2110":2578,"lr=2111":2579,"lr=2210":2580,"lr=2211":2581,"lr=2301":2582,"lr=2311":2583,"lr=2401":2584,"lr=2410":2585,"lr=2411":2586,"lr=2501":2587,"lr=2510":2588,"lr=2600":2589,"lr=2601":2590,"lr=2610":2591,"lr=2611":2592,"lr=2700":2593,"lr=2711":2594,"lr=3101":2595,"lr=3110":2596,"lr=3111":2597,"lr=3210":2598,"lr=3300":2599,"lr=3400":2600,"lr=3500":2601,"lr=3510":2602,"lr=3600":2603,"lr=3610":2604,"lr=3611":2605,"lr=3700":2606,"lr=3710":2607,"lr=3711":2608,"lr=4101":2609,"lr=4110":2610,"lr=4111":2611,"lr=4201":2612,"lr=4210":2613,"lr=4211":2614,"lr=4300":2615,"lr=4301":2616,"lr=4310":2617,"lr=4400":2618,"lr=4401":2619,"lr=4410":2620,"lr=4500":2621,"lr=4501":2622,"lr=4510":2623,"lr=4601":2624,"lr=4610":2625,"lr=4700":2626,"lr=4710":2627,"lr=5100":2628,"lr=5101":2629,"lr=5110":2630,"lr=5111":2631,"lr=5201":2632,"lr=5210":2633,"lr=5300":2634,"lr=5301":2635,"lr=5310":2636,"lr=5400":2637,"lr=5410":2638,"lr=5510":2639,"lr=5511":2640,"lr=5601":2641,"lr=5701":2642,"lr=6110":2643,"lr=6111":2644,"lr=6201":2645,"lr=6210":2646,"lr=6300":2647,"lr=6301":2648,"lr=6411":2649,"lr=6611":2650,"lr=6701":2651,"lr=6711":2652,"lr=7100":2653,"lr=7101":2654,"lr=7110":2655,"lr=7111":2656,"lr=7200":2657,"lr=7201":2658,"lr=7300":2659,"lr=7301":2660,"lr=7310":2661,"lr=7311":2662,"lr=7401":2663,"lr=7410":2664,"lr=7411":2665,"lr=7510":2666,"lr=7511":2667,"lr=7610":2668,"lr=7611":2669,"lr=7710":2670,"lr=7711":2671,"ls=N,|11":2672,"ls=N1|10":2673,"ls=N2|10":2674,"ls=aber|00":2675,"ls=aber|01":2676,"ls=aber|10":2677,"ls=abgebucht|01":2678,"ls=abgehoben|00":2679,"ls=abgehoben|01":2680,"ls=abgehoben|10":2681,"ls=abgehoben|11":2682,"ls=abz\xfcglich|11":2683,"ls=ab|01":2684,"ls=achtzig|00":2685,"ls=ach|00":2686,"ls=ach|01":2687,"ls=ach|10":2688,"ls=ahnung|01":2689,"ls=aldi|00":2690,"ls=aldi|01":2691,"ls=aldi|10":2692,"ls=aldi|11":2693,"ls=alles|01":2694,"ls=alles|10":2695,"ls=alle|01":2696,"ls=also|00":2697,"ls=amazon|00":2698,"ls=amazon|01":2699,"ls=anlegen|10":2700,"ls=anteil|01":2701,"ls=anzahlung|01":2702,"ls=anzug|01":2703,"ls=apotheke|01":2704,"ls=apotheke|11":2705,"ls=arzt|00":2706,"ls=asiaten|01":2707,"ls=auch|00":2708,"ls=auch|01":2709,"ls=auch|10":2710,"ls=aufgeladen|01":2711,"ls=aufs|00":2712,"ls=aufs|10":2713,"ls=auf|11":2714,"ls=ausgabe|01":2715,"ls=ausgegeben|00":2716,"ls=automaten|00":2717,"ls=au\xdfer|00":2718,"ls=a|01":2719,"ls=baby|00":2720,"ls=bahn|00":2721,"ls=bargeld|01":2722,"ls=bargeld|10":2723,"ls=bargeld|11":2724,"ls=bar|00":2725,"ls=bar|01":2726,"ls=bar|11":2727,"ls=batterien|01":2728,"ls=baumarkt|00":2729,"ls=beiden|00":2730,"ls=beides|00":2731,"ls=beides|10":2732,"ls=beide|00":2733,"ls=beim|01":2734,"ls=beim|10":2735,"ls=bei|00":2736,"ls=bei|01":2737,"ls=bei|10":2738,"ls=bei|11":2739,"ls=bekommen|00":2740,"ls=bekommen|11":2741,"ls=benzin|00":2742,"ls=benzin|01":2743,"ls=benzin|11":2744,"ls=berlin|01":2745,"ls=bestellt|01":2746,"ls=betrag|00":2747,"ls=betrag|01":2748,"ls=bezahlt|00":2749,"ls=bezahlt|01":2750,"ls=bezahlt|10":2751,"ls=bier|00":2752,"ls=billa|01":2753,"ls=bin|00":2754,"ls=bis|00":2755,"ls=bitte|00":2756,"ls=bitte|11":2757,"ls=blumenerde|01":2758,"ls=blumen|01":2759,"ls=bowling|01":2760,"ls=bratwurst|01":2761,"ls=brauch|00":2762,"ls=brezeln|01":2763,"ls=brezel|01":2764,"ls=brot|00":2765,"ls=brot|01":2766,"ls=buchung|00":2767,"ls=buch|11":2768,"ls=burger|01":2769,"ls=bus|00":2770,"ls=butter|11":2771,"ls=b\xe4cker|00":2772,"ls=b\xe4cker|11":2773,"ls=b\xfccher|00":2774,"ls=b\xfccher|01":2775,"ls=cent|00":2776,"ls=chips|01":2777,"ls=cola|01":2778,"ls=cola|11":2779,"ls=dabei|00":2780,"ls=dabei|01":2781,"ls=danach|00":2782,"ls=danach|01":2783,"ls=danach|10":2784,"ls=danach|11":2785,"ls=danke|01":2786,"ls=dann|00":2787,"ls=dann|01":2788,"ls=dann|10":2789,"ls=dann|11":2790,"ls=das|11":2791,"ls=davon|11":2792,"ls=dazu|00":2793,"ls=dazu|01":2794,"ls=da|00":2795,"ls=da|01":2796,"ls=da|10":2797,"ls=dem|00":2798,"ls=den|00":2799,"ls=der|00":2800,"ls=der|01":2801,"ls=der|10":2802,"ls=dezember|11":2803,"ls=die|00":2804,"ls=die|10":2805,"ls=dings|00":2806,"ls=dm|10":2807,"ls=dm|11":2808,"ls=doch|00":2809,"ls=doch|01":2810,"ls=doppelt|00":2811,"ls=draus|01":2812,"ls=dreitausend|00":2813,"ls=dreiundzwanzig|00":2814,"ls=drittel|00":2815,"ls=dritt|00":2816,"ls=drogeriemarkt|01":2817,"ls=drogerie|01":2818,"ls=durch|00":2819,"ls=durch|10":2820,"ls=du|01":2821,"ls=d\xfcbel|01":2822,"ls=eben|01":2823,"ls=edeka|01":2824,"ls=egal|01":2825,"ls=eher|00":2826,"ls=eier|01":2827,"ls=eier|11":2828,"ls=eigentlich|01":2829,"ls=einen|00":2830,"ls=einen|01":2831,"ls=einen|10":2832,"ls=eine|01":2833,"ls=eine|10":2834,"ls=einkaufen|00":2835,"ls=einkauf|00":2836,"ls=einkauf|01":2837,"ls=einmal|01":2838,"ls=einmal|10":2839,"ls=einnahme|01":2840,"ls=eins|00":2841,"ls=eins|01":2842,"ls=eintrag|01":2843,"ls=eintritt|11":2844,"ls=einzutragen|01":2845,"ls=ein|00":2846,"ls=ein|01":2847,"ls=ein|10":2848,"ls=eis|01":2849,"ls=eis|11":2850,"ls=erde|01":2851,"ls=erstattet|01":2852,"ls=erstens|01":2853,"ls=ersten|01":2854,"ls=erste|00":2855,"ls=erst|01":2856,"ls=essen|00":2857,"ls=es|00":2858,"ls=es|01":2859,"ls=euro|01":2860,"ls=euro|10":2861,"ls=extra|01":2862,"ls=fahrrad|01":2863,"ls=falsch|00":2864,"ls=falsch|01":2865,"ls=farbe|01":2866,"ls=finanzamt|01":2867,"ls=fixposten|00":2868,"ls=flohmarkt|00":2869,"ls=flohmarkt|01":2870,"ls=freibad|01":2871,"ls=freitag|00":2872,"ls=freitag|01":2873,"ls=freizeit|00":2874,"ls=fr\xfch|00":2875,"ls=fr\xfch|01":2876,"ls=f\xfcnfundneunzig|00":2877,"ls=f\xfcnfzehn|00":2878,"ls=f\xfcnfzig|00":2879,"ls=f\xfcnf|00":2880,"ls=f\xfcrs|00":2881,"ls=f\xfcr|01":2882,"ls=f\xfcr|10":2883,"ls=f\xfcr|11":2884,"ls=ganz|00":2885,"ls=garten|00":2886,"ls=gar|00":2887,"ls=geburtstag|00":2888,"ls=geburtstag|01":2889,"ls=gefahren|01":2890,"ls=gegeben|10":2891,"ls=gegeben|11":2892,"ls=gegessen|01":2893,"ls=gehalt|01":2894,"ls=geholt|01":2895,"ls=geht|00":2896,"ls=geht|10":2897,"ls=gekauft|00":2898,"ls=gekauft|01":2899,"ls=gekauft|10":2900,"ls=gekostet|00":2901,"ls=gekostet|01":2902,"ls=gekostet|10":2903,"ls=geld|00":2904,"ls=genau|00":2905,"ls=genau|01":2906,"ls=gerade|00":2907,"ls=gerade|01":2908,"ls=gerne|00":2909,"ls=geschenke|01":2910,"ls=geschenk|00":2911,"ls=geschenk|01":2912,"ls=gestern|00":2913,"ls=gestern|01":2914,"ls=gestern|10":2915,"ls=gesundheit|00":2916,"ls=getankt|00":2917,"ls=getankt|01":2918,"ls=glaub|01":2919,"ls=gleich|00":2920,"ls=gleich|01":2921,"ls=gl\xfchwein|00":2922,"ls=gl\xfchwein|01":2923,"ls=go|01":2924,"ls=grad|00":2925,"ls=grad|01":2926,"ls=griechen|01":2927,"ls=gut|01":2928,"ls=hab|00":2929,"ls=hab|10":2930,"ls=halb|00":2931,"ls=hallo|00":2932,"ls=hamburg|01":2933,"ls=handyrechnung|01":2934,"ls=handy|00":2935,"ls=hatschi|00":2936,"ls=hatte|00":2937,"ls=hat|01":2938,"ls=haustier|01":2939,"ls=hei\xdft|00":2940,"ls=heute|00":2941,"ls=heute|11":2942,"ls=hm|00":2943,"ls=hobby|00":2944,"ls=hochzeit|00":2945,"ls=hose|00":2946,"ls=hotel|00":2947,"ls=hundertzwanzig|00":2948,"ls=hundert|00":2949,"ls=h\xe4lfte|00":2950,"ls=h\xe4lfte|01":2951,"ls=h\xe4lfte|10":2952,"ls=h\xfclle|11":2953,"ls=ich|00":2954,"ls=ikea|00":2955,"ls=immer|01":2956,"ls=im|00":2957,"ls=im|01":2958,"ls=im|10":2959,"ls=insgesamt|01":2960,"ls=internet|01":2961,"ls=internet|11":2962,"ls=in|00":2963,"ls=in|01":2964,"ls=in|10":2965,"ls=irgendwas|00":2966,"ls=ist|00":2967,"ls=ist|01":2968,"ls=ist|10":2969,"ls=italiener|00":2970,"ls=jahr|00":2971,"ls=ja|10":2972,"ls=jeden|00":2973,"ls=jeden|01":2974,"ls=jeder|00":2975,"ls=jeder|10":2976,"ls=jetzt|00":2977,"ls=je|01":2978,"ls=je|11":2979,"ls=kabel|01":2980,"ls=kaffee|01":2981,"ls=kaffee|11":2982,"ls=kam|01":2983,"ls=kannst|00":2984,"ls=kaputt|00":2985,"ls=karte|00":2986,"ls=karte|01":2987,"ls=kasse|01":2988,"ls=kategorie|01":2989,"ls=kategorie|10":2990,"ls=katzenfutter|01":2991,"ls=kaufland|01":2992,"ls=kaugummi|01":2993,"ls=keine|00":2994,"ls=kein|00":2995,"ls=kerzen|00":2996,"ls=kik|01":2997,"ls=kilo|01":2998,"ls=kindergeburtstag|01":2999,"ls=kindern|01":3000,"ls=kinder|01":3001,"ls=kinokarten|01":3002,"ls=kino|00":3003,"ls=kino|11":3004,"ls=kiosk|01":3005,"ls=kommen|01":3006,"ls=konto|00":3007,"ls=konto|10":3008,"ls=kopfh\xf6rer|01":3009,"ls=kriegt|00":3010,"ls=kriegt|01":3011,"ls=kuchen|00":3012,"ls=kuchen|01":3013,"ls=kuchen|11":3014,"ls=kugeln|01":3015,"ls=k\xe4se|00":3016,"ls=k\xe4se|01":3017,"ls=k\xe4se|11":3018,"ls=ladekabel|00":3019,"ls=ladekabel|01":3020,"ls=lampe|01":3021,"ls=lassen|01":3022,"ls=lebensmittel|00":3023,"ls=lebensmittel|01":3024,"ls=lebensmittel|10":3025,"ls=leg|00":3026,"ls=lena|00":3027,"ls=letzten|00":3028,"ls=letzte|00":3029,"ls=letzte|01":3030,"ls=lidl|00":3031,"ls=lidl|01":3032,"ls=lidl|11":3033,"ls=lieber|00":3034,"ls=lisa|00":3035,"ls=lisa|01":3036,"ls=lisa|10":3037,"ls=lisa|11":3038,"ls=liter|11":3039,"ls=l\xf6schen|00":3040,"ls=l\xf6schen|01":3041,"ls=l\xf6sch|00":3042,"ls=macht|01":3043,"ls=mach|00":3044,"ls=mach|01":3045,"ls=mach|10":3046,"ls=mallorca|01":3047,"ls=mal|00":3048,"ls=mal|01":3049,"ls=mal|10":3050,"ls=mal|11":3051,"ls=mama|00":3052,"ls=mandeln|01":3053,"ls=mann|00":3054,"ls=media|01":3055,"ls=mehr|00":3056,"ls=mehr|01":3057,"ls=mehr|10":3058,"ls=meinem|00":3059,"ls=meinte|00":3060,"ls=mein|00":3061,"ls=mein|01":3062,"ls=mein|11":3063,"ls=mensa|00":3064,"ls=mensa|01":3065,"ls=metzger|00":3066,"ls=metzger|01":3067,"ls=mich|00":3068,"ls=miete|11":3069,"ls=milch|00":3070,"ls=milch|01":3071,"ls=minus|11":3072,"ls=mir|00":3073,"ls=mittagessen|11":3074,"ls=mittags|00":3075,"ls=mittag|00":3076,"ls=mittlere|00":3077,"ls=mittwoch|00":3078,"ls=mittwoch|01":3079,"ls=mit|01":3080,"ls=mit|10":3081,"ls=moment|00":3082,"ls=moment|01":3083,"ls=moment|10":3084,"ls=monatlich|00":3085,"ls=monatlich|11":3086,"ls=monat|00":3087,"ls=monat|01":3088,"ls=monat|10":3089,"ls=montag|01":3090,"ls=morgen|01":3091,"ls=muss|00":3092,"ls=m|01":3093,"ls=nach|00":3094,"ls=nach|01":3095,"ls=nasenspray|01":3096,"ls=nee|01":3097,"ls=nee|10":3098,"ls=nee|11":3099,"ls=nein|11":3100,"ls=nenn|00":3101,"ls=netto|00":3102,"ls=netto|01":3103,"ls=neue|01":3104,"ls=neue|10":3105,"ls=ne|01":3106,"ls=ne|10":3107,"ls=nicht|01":3108,"ls=nicht|10":3109,"ls=nochmal|01":3110,"ls=noch|00":3111,"ls=noch|10":3112,"ls=noch|11":3113,"ls=norma|01":3114,"ls=notiz|00":3115,"ls=nudeln|01":3116,"ls=nudeln|11":3117,"ls=nur|01":3118,"ls=n\xe4chsten|00":3119,"ls=n\xe4chte|01":3120,"ls=oben|00":3121,"ls=oder|00":3122,"ls=oder|10":3123,"ls=oder|11":3124,"ls=okay|00":3125,"ls=oma|00":3126,"ls=oma|01":3127,"ls=opa|01":3128,"ls=paar|00":3129,"ls=paar|01":3130,"ls=pack|00":3131,"ls=paket|01":3132,"ls=papa|01":3133,"ls=parf\xfcm|01":3134,"ls=parken|00":3135,"ls=parken|11":3136,"ls=parkhaus|00":3137,"ls=paypal|00":3138,"ls=paypal|01":3139,"ls=paypal|11":3140,"ls=penny|00":3141,"ls=person|00":3142,"ls=pfand|00":3143,"ls=pfand|10":3144,"ls=pfanne|01":3145,"ls=pizza|00":3146,"ls=pizza|11":3147,"ls=playstation|01":3148,"ls=plus|00":3149,"ls=plus|01":3150,"ls=plus|10":3151,"ls=plus|11":3152,"ls=proteinriegel|00":3153,"ls=prozent|10":3154,"ls=pro|00":3155,"ls=pro|10":3156,"ls=pulli|01":3157,"ls=pulli|11":3158,"ls=pullover|01":3159,"ls=quatsch|00":3160,"ls=quatsch|01":3161,"ls=quatsch|10":3162,"ls=quatsch|11":3163,"ls=raus|01":3164,"ls=reinigung|00":3165,"ls=reinigung|01":3166,"ls=rein|01":3167,"ls=reparatur|00":3168,"ls=reparatur|01":3169,"ls=rest|00":3170,"ls=rewe|11":3171,"ls=rezept|01":3172,"ls=room|01":3173,"ls=salat|11":3174,"ls=schieb|01":3175,"ls=schnell|01":3176,"ls=schon|00":3177,"ls=schuhe|11":3178,"ls=schule|01":3179,"ls=schwester|00":3180,"ls=sechs|00":3181,"ls=servietten|01":3182,"ls=shampoo|00":3183,"ls=shampoo|01":3184,"ls=shell|01":3185,"ls=shirt|01":3186,"ls=sicher|01":3187,"ls=sie|00":3188,"ls=sind|00":3189,"ls=sind|01":3190,"ls=socken|01":3191,"ls=sohn|01":3192,"ls=soll|00":3193,"ls=sondern|01":3194,"ls=sondern|11":3195,"ls=spielzeug|01":3196,"ls=spiel|01":3197,"ls=spotify|00":3198,"ls=spotify|01":3199,"ls=spotify|11":3200,"ls=sprit|01":3201,"ls=sprit|11":3202,"ls=stadt|00":3203,"ls=statt|00":3204,"ls=statt|01":3205,"ls=steht|01":3206,"ls=stimmt|00":3207,"ls=strom|00":3208,"ls=st\xfcck|00":3209,"ls=st\xfcck|01":3210,"ls=subway|01":3211,"ls=sushi|00":3212,"ls=sushi|11":3213,"ls=s|01":3214,"ls=tabletten|01":3215,"ls=tagen|00":3216,"ls=tagen|01":3217,"ls=tagesgeld|11":3218,"ls=tanken|00":3219,"ls=tanken|11":3220,"ls=tankstelle|01":3221,"ls=taschengeld|00":3222,"ls=tausch|00":3223,"ls=taxi|00":3224,"ls=taxi|01":3225,"ls=tedi|01":3226,"ls=tee|11":3227,"ls=telefon|00":3228,"ls=test|00":3229,"ls=teuer|01":3230,"ls=teurer|01":3231,"ls=thalia|00":3232,"ls=theater|01":3233,"ls=theater|11":3234,"ls=tickets|01":3235,"ls=tierarzt|00":3236,"ls=tierheim|01":3237,"ls=tim|00":3238,"ls=tim|10":3239,"ls=tisch|01":3240,"ls=tom|01":3241,"ls=trag|01":3242,"ls=trinkgeld|00":3243,"ls=trinkgeld|01":3244,"ls=um|01":3245,"ls=und|00":3246,"ls=und|01":3247,"ls=und|10":3248,"ls=und|11":3249,"ls=unter|00":3250,"ls=urlaub|00":3251,"ls=vase|01":3252,"ls=verkauft|01":3253,"ls=verschickt|01":3254,"ls=versicherung|00":3255,"ls=versicherung|01":3256,"ls=vertan|01":3257,"ls=viel|00":3258,"ls=viel|01":3259,"ls=viert|01":3260,"ls=vinted|01":3261,"ls=vom|10":3262,"ls=von|00":3263,"ls=von|01":3264,"ls=vorgestern|01":3265,"ls=vorhin|11":3266,"ls=vorletzte|00":3267,"ls=waren|01":3268,"ls=warte|00":3269,"ls=warte|01":3270,"ls=war|01":3271,"ls=war|10":3272,"ls=war|11":3273,"ls=waschanlage|01":3274,"ls=wasser|01":3275,"ls=was|00":3276,"ls=weggeschickt|01":3277,"ls=weg|00":3278,"ls=weihnachten|01":3279,"ls=weihnachtsbaum|01":3280,"ls=weihnachtsgeschenke|01":3281,"ls=weihnachtsmarkt|01":3282,"ls=wei\xdf|00":3283,"ls=weniger|01":3284,"ls=wieder|00":3285,"ls=wieder|10":3286,"ls=wie|00":3287,"ls=wie|01":3288,"ls=will|00":3289,"ls=will|01":3290,"ls=winterreifen|01":3291,"ls=wir|00":3292,"ls=wir|01":3293,"ls=wochenende|00":3294,"ls=woche|01":3295,"ls=zahl|00":3296,"ls=zara|00":3297,"ls=zara|01":3298,"ls=zehner|00":3299,"ls=zeitung|01":3300,"ls=zigaretten|01":3301,"ls=zinsen|01":3302,"ls=zuerst|01":3303,"ls=zug|00":3304,"ls=zum|00":3305,"ls=zum|01":3306,"ls=zum|10":3307,"ls=zur\xfcckgegeben|01":3308,"ls=zur\xfcck|00":3309,"ls=zusammen|00":3310,"ls=zuzahlung|01":3311,"ls=zu|00":3312,"ls=zu|10":3313,"ls=zwar|01":3314,"ls=zweite|01":3315,"ls=zweiunddrei\xdfig|00":3316,"ls=zwei|01":3317,"ls=\xe4hm|00":3318,"ls=\xe4hm|11":3319,"ls=\xe4h|00":3320,"ls=\xe4h|01":3321,"ls=\xe4h|10":3322,"ls=\xe4h|11":3323,"ls=\xe4pfel|01":3324,"ls=\xfcbernimmt|00":3325,"ls=\xfcberweis|01":3326,"ls=\xfcberwiesen|00":3327,"ls=\xfcberwiesen|10":3328,"ls=\xfcberwiesen|11":3329,"ls=\xfcber|01":3330,"ls=\xfcbrigens|00":3331,"ls=\u20ac|00":3332,"ls=\u20ac|01":3333,"r2=N, ach":3334,"r2=N, beides":3335,"r2=N, bezahlt":3336,"r2=N, kino":3337,"r2=N, tanken":3338,"r2=N, und":3339,"r2=N, \u20ac":3340,"r2=N1 $":3341,"r2=N1 N2":3342,"r2=N1 bier":3343,"r2=N1 euro":3344,"r2=N1 mal":3345,"r2=N1 shirts":3346,"r2=N1 stunden":3347,"r2=N1 und":3348,"r2=N1 \u20ac":3349,"r2=N2 N2":3350,"r2=N2 N3":3351,"r2=N2 abgehoben":3352,"r2=N2 ach":3353,"r2=N2 aldi":3354,"r2=N2 ausgegeben":3355,"r2=N2 bar":3356,"r2=N2 cent":3357,"r2=N2 dann":3358,"r2=N2 das":3359,"r2=N2 davon":3360,"r2=N2 dazu":3361,"r2=N2 draus":3362,"r2=N2 drogerie":3363,"r2=N2 essen":3364,"r2=N2 euro":3365,"r2=N2 f\xfcrs":3366,"r2=N2 gegeben":3367,"r2=N2 gekostet":3368,"r2=N2 gelassen":3369,"r2=N2 ich":3370,"r2=N2 im":3371,"r2=N2 internet":3372,"r2=N2 kino":3373,"r2=N2 lebensmittel":3374,"r2=N2 liter":3375,"r2=N2 mein":3376,"r2=N2 monatlich":3377,"r2=N2 nee":3378,"r2=N2 nicht":3379,"r2=N2 plus":3380,"r2=N2 prozent":3381,"r2=N2 raten":3382,"r2=N2 rewe":3383,"r2=N2 tanken":3384,"r2=N2 uhr":3385,"r2=N2 und":3386,"r2=N2 vom":3387,"r2=N2 zur\xfcck":3388,"r2=N2 \xe4h":3389,"r2=N2 \u20ac":3390,"r2=N3 N1":3391,"r2=N3 N2":3392,"r2=N3 auf":3393,"r2=N3 beim":3394,"r2=N3 bekommen":3395,"r2=N3 b\xe4cker":3396,"r2=N3 davon":3397,"r2=N3 der":3398,"r2=N3 dm":3399,"r2=N3 drogerie":3400,"r2=N3 d\xf6ner":3401,"r2=N3 euro":3402,"r2=N3 f\xfcr":3403,"r2=N3 g":3404,"r2=N3 gekostet":3405,"r2=N3 gestern":3406,"r2=N3 im":3407,"r2=N3 jeden":3408,"r2=N3 mit":3409,"r2=N3 monatlich":3410,"r2=N3 rewe":3411,"r2=N3 tanken":3412,"r2=N3 waren":3413,"r2=N3 zur\xfcck":3414,"r2=N3 \u20ac":3415,"r2=ab $":3416,"r2=ab februar":3417,"r2=ab januar":3418,"r2=abbrechen $":3419,"r2=abendessen $":3420,"r2=abends kino":3421,"r2=aber $":3422,"r2=aber gestern":3423,"r2=abgebucht N3":3424,"r2=abgehoben $":3425,"r2=abgehoben und":3426,"r2=abgezogen $":3427,"r2=abo $":3428,"r2=ach $":3429,"r2=ach so":3430,"r2=acht $":3431,"r2=achtzig $":3432,"r2=aldi N1":3433,"r2=aldi N2":3434,"r2=aldi N3":3435,"r2=aldi war":3436,"r2=alles gestern":3437,"r2=alles l\xf6schen":3438,"r2=als $":3439,"r2=als geschenk":3440,"r2=also $":3441,"r2=also N2":3442,"r2=also ich":3443,"r2=also rewe":3444,"r2=am $":3445,"r2=am N1":3446,"r2=am N2":3447,"r2=am automaten":3448,"r2=am ersten":3449,"r2=am montag":3450,"r2=am samstag":3451,"r2=amazon $":3452,"r2=amazon N2":3453,"r2=an $":3454,"r2=an lisa":3455,"r2=andersrum $":3456,"r2=anlegen $":3457,"r2=apotheke N1":3458,"r2=apotheke N2":3459,"r2=apotheke N3":3460,"r2=auf N3":3461,"r2=auf dem":3462,"r2=auf den":3463,"r2=auf gestern":3464,"r2=auf paypal":3465,"r2=aufgeladen $":3466,"r2=aufs $":3467,"r2=aufs konto":3468,"r2=aus $":3469,"r2=ausgegeben und":3470,"r2=au\xdfer kino":3471,"r2=bahnhof $":3472,"r2=balkon $":3473,"r2=bar $":3474,"r2=bar bezahlt":3475,"r2=baumarkt $":3476,"r2=baumarkt schrauben":3477,"r2=bei beiden":3478,"r2=bei dm":3479,"r2=bei h":3480,"r2=bei kaufland":3481,"r2=bei m\xfcller":3482,"r2=bei penny":3483,"r2=bei rossmann":3484,"r2=bei thalia":3485,"r2=beides $":3486,"r2=beides gestern":3487,"r2=beides in":3488,"r2=beides mit":3489,"r2=beim $":3490,"r2=beim aldi":3491,"r2=beim b\xe4cker":3492,"r2=beim dm":3493,"r2=beim edeka":3494,"r2=beim ersten":3495,"r2=beim friseur":3496,"r2=beim italiener":3497,"r2=beim metzger":3498,"r2=beim zweiten":3499,"r2=bekommen N2":3500,"r2=benzin $":3501,"r2=betrag $":3502,"r2=betrag N3":3503,"r2=bezahlt N2":3504,"r2=bezahlt mit":3505,"r2=bezahlt und":3506,"r2=bier $":3507,"r2=bier N,":3508,"r2=bier N1":3509,"r2=bier N3":3510,"r2=bis $":3511,"r2=bis auf":3512,"r2=bitte $":3513,"r2=bitte N2":3514,"r2=bitte l\xf6schen":3515,"r2=bratwurst N1":3516,"r2=brauch ich":3517,"r2=brot $":3518,"r2=brot N3":3519,"r2=br\xf6tchen $":3520,"r2=buch N2":3521,"r2=buch N3":3522,"r2=buchen $":3523,"r2=bus $":3524,"r2=bus N1":3525,"r2=bus N3":3526,"r2=butter $":3527,"r2=b\xe4cker $":3528,"r2=b\xe4cker N,":3529,"r2=b\xe4cker N1":3530,"r2=b\xe4cker N3":3531,"r2=b\xe4cker war":3532,"r2=cent $":3533,"r2=cent pro":3534,"r2=chips $":3535,"r2=cola war":3536,"r2=da $":3537,"r2=da N2":3538,"r2=da N3":3539,"r2=da gibt":3540,"r2=da hab":3541,"r2=da noch":3542,"r2=da war":3543,"r2=da waren":3544,"r2=danke $":3545,"r2=dann noch":3546,"r2=das $":3547,"r2=das auf":3548,"r2=das erste":3549,"r2=das geht":3550,"r2=das hat":3551,"r2=das ist":3552,"r2=das kino":3553,"r2=das macht":3554,"r2=das mit":3555,"r2=das mittlere":3556,"r2=das sind":3557,"r2=das soll":3558,"r2=das tanken":3559,"r2=das von":3560,"r2=das war":3561,"r2=das waren":3562,"r2=das wars":3563,"r2=das wieder":3564,"r2=davon $":3565,"r2=davon war":3566,"r2=dazugegeben $":3567,"r2=dem $":3568,"r2=dem bon":3569,"r2=dem heimweg":3570,"r2=den $":3571,"r2=der $":3572,"r2=der apotheke":3573,"r2=der b\xe4cker":3574,"r2=der friseur":3575,"r2=der kaffee":3576,"r2=der rest":3577,"r2=der rewe":3578,"r2=der zweite":3579,"r2=die $":3580,"r2=die beiden":3581,"r2=die cola":3582,"r2=die erste":3583,"r2=die hose":3584,"r2=die h\xe4lfte":3585,"r2=die jacke":3586,"r2=die katze":3587,"r2=die kinder":3588,"r2=die neue":3589,"r2=die soll":3590,"r2=die umbuchung":3591,"r2=die war":3592,"r2=die waren":3593,"r2=dienstag $":3594,"r2=dienstag auch":3595,"r2=dm N1":3596,"r2=dm N2":3597,"r2=dm raus":3598,"r2=dm und":3599,"r2=dm waren":3600,"r2=doch $":3601,"r2=doppelt $":3602,"r2=drei $":3603,"r2=drei n\xe4chte":3604,"r2=drei tagen":3605,"r2=dreiundzwanzig $":3606,"r2=drin $":3607,"r2=drogerie $":3608,"r2=durch $":3609,"r2=durch vier":3610,"r2=durch zwei":3611,"r2=d\xf6ner N,":3612,"r2=d\xf6ner N1":3613,"r2=d\xf6ner N3":3614,"r2=d\xf6ner f\xfcr":3615,"r2=echt $":3616,"r2=edeka N2":3617,"r2=edeka und":3618,"r2=egal $":3619,"r2=eher N2":3620,"r2=eier $":3621,"r2=eier N3":3622,"r2=ein $":3623,"r2=ein drittel":3624,"r2=ein euro":3625,"r2=ein geschenk":3626,"r2=ein kaffee":3627,"r2=eine $":3628,"r2=eine hose":3629,"r2=eine neue":3630,"r2=einen euro":3631,"r2=einer $":3632,"r2=eingekauft $":3633,"r2=eingenommen $":3634,"r2=eingetragen $":3635,"r2=einmal $":3636,"r2=einmal im":3637,"r2=einnahme $":3638,"r2=eins $":3639,"r2=eis N,":3640,"r2=endlich $":3641,"r2=erde $":3642,"r2=erst $":3643,"r2=erste $":3644,"r2=erste war":3645,"r2=ersten $":3646,"r2=erwachsene N2":3647,"r2=es N2":3648,"r2=es war":3649,"r2=essen $":3650,"r2=essen N,":3651,"r2=essen N3":3652,"r2=euro $":3653,"r2=euro N1":3654,"r2=euro N2":3655,"r2=euro am":3656,"r2=euro bargeld":3657,"r2=euro bei":3658,"r2=euro die":3659,"r2=euro d\xf6ner":3660,"r2=euro f\xfcr":3661,"r2=euro gegeben":3662,"r2=euro im":3663,"r2=euro pfand":3664,"r2=euro rewe":3665,"r2=euro und":3666,"r2=euro vom":3667,"r2=euro von":3668,"r2=euro zur\xfcckgegeben":3669,"r2=extra $":3670,"r2=falsch $":3671,"r2=falsche kategorie":3672,"r2=farbe N2":3673,"r2=farbe N3":3674,"r2=farbe und":3675,"r2=fertig $":3676,"r2=fixposten $":3677,"r2=flohmarkt $":3678,"r2=flug N3":3679,"r2=flughafen $":3680,"r2=freizeit $":3681,"r2=fuffzig $":3682,"r2=futter N2":3683,"r2=futter N3":3684,"r2=f\xfcnfzehn $":3685,"r2=f\xfcnfzig $":3686,"r2=f\xfcr $":3687,"r2=f\xfcr N,":3688,"r2=f\xfcr N1":3689,"r2=f\xfcr N3":3690,"r2=f\xfcr alle":3691,"r2=f\xfcr die":3692,"r2=f\xfcr d\xf6ner":3693,"r2=f\xfcr ein":3694,"r2=f\xfcr mama":3695,"r2=f\xfcr meine":3696,"r2=f\xfcr ne":3697,"r2=f\xfcr oma":3698,"r2=f\xfcr papa":3699,"r2=f\xfcr zwei":3700,"r2=f\xfcrs $":3701,"r2=f\xfcrs auto":3702,"r2=f\xfcrs kino":3703,"r2=f\xfcrs parken":3704,"r2=garten $":3705,"r2=garten und":3706,"r2=gefunden $":3707,"r2=gegeben N2":3708,"r2=gegessen $":3709,"r2=gehalt N3":3710,"r2=gehen $":3711,"r2=geholt $":3712,"r2=geht $":3713,"r2=gekauft $":3714,"r2=gekauft das":3715,"r2=gekommen $":3716,"r2=gekostet und":3717,"r2=gelassen $":3718,"r2=gelassen und":3719,"r2=geliehen $":3720,"r2=gemacht $":3721,"r2=gem\xfcse $":3722,"r2=genau $":3723,"r2=genau N,":3724,"r2=genommen $":3725,"r2=geschenk f\xfcr":3726,"r2=gestern $":3727,"r2=gestern abend":3728,"r2=gestern lidl":3729,"r2=gestern und":3730,"r2=gestern war":3731,"r2=gesundheit $":3732,"r2=getankt N2":3733,"r2=getankt hab":3734,"r2=geteilt $":3735,"r2=getr\xe4nke $":3736,"r2=gewesen sein":3737,"r2=gezahlt $":3738,"r2=gibt mir":3739,"r2=gibts $":3740,"r2=glaub $":3741,"r2=glaub ich":3742,"r2=glaube $":3743,"r2=gleich $":3744,"r2=gl\xfchwein $":3745,"r2=gramm $":3746,"r2=gut $":3747,"r2=gutschein $":3748,"r2=h m":3749,"r2=hab $":3750,"r2=hab N2":3751,"r2=hab aber":3752,"r2=hab da":3753,"r2=haben wir":3754,"r2=hallo $":3755,"r2=handschuhe N2":3756,"r2=handyh\xfclle $":3757,"r2=hat N1":3758,"r2=hat N2":3759,"r2=hat die":3760,"r2=hat mich":3761,"r2=hat mir":3762,"r2=hat tim":3763,"r2=hat tom":3764,"r2=hatschi $":3765,"r2=haushalt $":3766,"r2=haustier $":3767,"r2=hei\xdft $":3768,"r2=heute $":3769,"r2=heute N3":3770,"r2=heute auch":3771,"r2=heute bei":3772,"r2=heute rewe":3773,"r2=heute war":3774,"r2=hinzu $":3775,"r2=hobby $":3776,"r2=hochzeit $":3777,"r2=hose $":3778,"r2=hotel N2":3779,"r2=hufschmied N2":3780,"r2=hund $":3781,"r2=h\xe4lfte $":3782,"r2=h\xfclle $":3783,"r2=ich $":3784,"r2=ich N,":3785,"r2=ich N1":3786,"r2=ich N2":3787,"r2=ich N3":3788,"r2=ich glaub":3789,"r2=ich hab":3790,"r2=ich meinte":3791,"r2=ich mir":3792,"r2=ich mit":3793,"r2=ich noch":3794,"r2=ich schau":3795,"r2=ich schon":3796,"r2=ich war":3797,"r2=ich wei\xdf":3798,"r2=ich zahl":3799,"r2=im $":3800,"r2=im jahr":3801,"r2=im kino":3802,"r2=im zoo":3803,"r2=immer am":3804,"r2=in $":3805,"r2=in N2":3806,"r2=in N3":3807,"r2=in der":3808,"r2=in die":3809,"r2=in eine":3810,"r2=in freizeit":3811,"r2=in geschenke":3812,"r2=in neue":3813,"r2=inklusive $":3814,"r2=insgesamt $":3815,"r2=insgesamt N2":3816,"r2=ist $":3817,"r2=ist drogerie":3818,"r2=ist falsch":3819,"r2=ja $":3820,"r2=ja N2":3821,"r2=jacke $":3822,"r2=jacke N2":3823,"r2=je $":3824,"r2=je N,":3825,"r2=je N1":3826,"r2=je N2":3827,"r2=je N3":3828,"r2=jede $":3829,"r2=jede woche":3830,"r2=jeden $":3831,"r2=jeden monats":3832,"r2=jedes jahr":3833,"r2=jobrad $":3834,"r2=kaffee N,":3835,"r2=kaffee N1":3836,"r2=kaffee N3":3837,"r2=kann auch":3838,"r2=kannst du":3839,"r2=karten $":3840,"r2=kategorie $":3841,"r2=kategorie drogerie":3842,"r2=kategorie garten":3843,"r2=kategorie haustier":3844,"r2=kategorie hund":3845,"r2=kategorie urlaub":3846,"r2=kaugummi $":3847,"r2=kebab $":3848,"r2=keine $":3849,"r2=keine ahnung":3850,"r2=kino $":3851,"r2=kino N2":3852,"r2=kino N3":3853,"r2=kino in":3854,"r2=kleidung $":3855,"r2=kommt immer":3856,"r2=konto $":3857,"r2=konto auf":3858,"r2=kopfh\xf6rer $":3859,"r2=kostet $":3860,"r2=krieg $":3861,"r2=kugeln $":3862,"r2=k\xe4se N1":3863,"r2=ladekabel $":3864,"r2=lampe $":3865,"r2=lass mal":3866,"r2=lass mich":3867,"r2=leasing $":3868,"r2=lebensmittel $":3869,"r2=lebensmittel und":3870,"r2=lena $":3871,"r2=letzten $":3872,"r2=lidl N1":3873,"r2=lidl N2":3874,"r2=lidl waren":3875,"r2=lisa $":3876,"r2=lisa hat":3877,"r2=liter $":3878,"r2=l\xf6sch das":3879,"r2=l\xf6sch den":3880,"r2=l\xf6sch die":3881,"r2=l\xf6schen $":3882,"r2=m N2":3883,"r2=mach $":3884,"r2=mach eine":3885,"r2=mach mal":3886,"r2=macht $":3887,"r2=mal $":3888,"r2=mal N1":3889,"r2=mal N2":3890,"r2=mama N2":3891,"r2=markt N2":3892,"r2=mehr $":3893,"r2=mehr war":3894,"r2=mein teil":3895,"r2=meine $":3896,"r2=mensa N1":3897,"r2=metzger $":3898,"r2=miete $":3899,"r2=mir $":3900,"r2=mir N2":3901,"r2=mir N3":3902,"r2=mir die":3903,"r2=mir eine":3904,"r2=mir noch":3905,"r2=mit $":3906,"r2=mit dem":3907,"r2=mit den":3908,"r2=mit karte":3909,"r2=mit lisa":3910,"r2=mit paypal":3911,"r2=mit trinkgeld":3912,"r2=mitgenommen $":3913,"r2=mittag $":3914,"r2=mittag N2":3915,"r2=moment $":3916,"r2=moment das":3917,"r2=monat $":3918,"r2=monat N3":3919,"r2=monate $":3920,"r2=monatlich $":3921,"r2=monats $":3922,"r2=morgen nochmal":3923,"r2=museum N2":3924,"r2=muss $":3925,"r2=musste $":3926,"r2=m\xe4rz $":3927,"r2=nach paypal":3928,"r2=nasenspray $":3929,"r2=ne $":3930,"r2=ne kategorie":3931,"r2=nee N,":3932,"r2=nee N1":3933,"r2=nee N2":3934,"r2=nee N3":3935,"r2=nee das":3936,"r2=nee der":3937,"r2=nee doch":3938,"r2=nee edeka":3939,"r2=nee moment":3940,"r2=nee quatsch":3941,"r2=nee rewe":3942,"r2=nee war":3943,"r2=nein N2":3944,"r2=nein danke":3945,"r2=nein doch":3946,"r2=nein nicht":3947,"r2=nein warte":3948,"r2=nenn sie":3949,"r2=netflix N2":3950,"r2=netto $":3951,"r2=neu $":3952,"r2=neue $":3953,"r2=nicht $":3954,"r2=nicht dm":3955,"r2=nicht rewe":3956,"r2=noch $":3957,"r2=noch einen":3958,"r2=noch eis":3959,"r2=noch keine":3960,"r2=noch nicht":3961,"r2=nochmal N2":3962,"r2=nochmal von":3963,"r2=normal $":3964,"r2=nur $":3965,"r2=nur N3":3966,"r2=nur die":3967,"r2=oben $":3968,"r2=obi N2":3969,"r2=oder $":3970,"r2=oder N,":3971,"r2=oder N2":3972,"r2=oder so":3973,"r2=oder war":3974,"r2=oh warte":3975,"r2=ohne pfand":3976,"r2=okay $":3977,"r2=oma $":3978,"r2=papa $":3979,"r2=papa N2":3980,"r2=parken $":3981,"r2=parken N3":3982,"r2=passt $":3983,"r2=passt so":3984,"r2=paypal $":3985,"r2=paypal N2":3986,"r2=paypal aufs":3987,"r2=paypal und":3988,"r2=penny $":3989,"r2=pfand $":3990,"r2=pferd $":3991,"r2=pizza $":3992,"r2=pizza N3":3993,"r2=pizza bestellt":3994,"r2=pizza f\xfcr":3995,"r2=plus $":3996,"r2=plus N3":3997,"r2=plus trinkgeld":3998,"r2=pommes N1":3999,"r2=popcorn $":4000,"r2=popcorn N2":4001,"r2=popcorn N3":4002,"r2=pro $":4003,"r2=pro N3":4004,"r2=pro karte":4005,"r2=pro person":4006,"r2=proteinriegel N,":4007,"r2=prozent $":4008,"r2=prozent rabatt":4009,"r2=pullover N2":4010,"r2=puzzle N3":4011,"r2=quatsch $":4012,"r2=quatsch das":4013,"r2=rabatt $":4014,"r2=raten $":4015,"r2=reduziert $":4016,"r2=rest $":4017,"r2=rewe N1":4018,"r2=rewe N2":4019,"r2=rewe N3":4020,"r2=rewe ausgegeben":4021,"r2=rewe bar":4022,"r2=rewe das":4023,"r2=rewe in":4024,"r2=rewe nochmal":4025,"r2=rewe war":4026,"r2=rewe weg":4027,"r2=rossmann $":4028,"r2=runter $":4029,"r2=r\xfcckg\xe4ngig $":4030,"r2=salat $":4031,"r2=samstag $":4032,"r2=schnell $":4033,"r2=schon $":4034,"r2=schreib dazu":4035,"r2=schuhe $":4036,"r2=schuhe N2":4037,"r2=schule $":4038,"r2=schwimmbad N1":4039,"r2=sein $":4040,"r2=shampoo N3":4041,"r2=sie $":4042,"r2=sind $":4043,"r2=sind N2":4044,"r2=so $":4045,"r2=so N2":4046,"r2=so um":4047,"r2=socken $":4048,"r2=socken N1":4049,"r2=socken f\xfcr":4050,"r2=sondern $":4051,"r2=sondern N2":4052,"r2=sparkonto $":4053,"r2=speichern $":4054,"r2=sport $":4055,"r2=spotify N3":4056,"r2=spotify auch":4057,"r2=sprit $":4058,"r2=stadt $":4059,"r2=statt $":4060,"r2=statt N2":4061,"r2=statt N3":4062,"r2=steuer $":4063,"r2=stimmt so":4064,"r2=stopp $":4065,"r2=strom N2":4066,"r2=stunden $":4067,"r2=st\xfcck $":4068,"r2=subway N1":4069,"r2=sushi N2":4070,"r2=t shirt":4071,"r2=tabletten $":4072,"r2=tanken $":4073,"r2=tanken N,":4074,"r2=tanken N2":4075,"r2=tanken N3":4076,"r2=tankstelle $":4077,"r2=tankstelle N2":4078,"r2=tante inge":4079,"r2=tausch die":4080,"r2=taxi $":4081,"r2=taxi N2":4082,"r2=taxi N3":4083,"r2=tee $":4084,"r2=teil das":4085,"r2=telefon $":4086,"r2=teuer $":4087,"r2=thalia $":4088,"r2=tim N2":4089,"r2=tim gibt":4090,"r2=tim hat":4091,"r2=trinkgeld $":4092,"r2=trinkgeld N1":4093,"r2=trinkgeld N2":4094,"r2=trinkgeld gegeben":4095,"r2=u bahn":4096,"r2=umgekehrt $":4097,"r2=und $":4098,"r2=und N,":4099,"r2=und N2":4100,"r2=und N3":4101,"r2=und abends":4102,"r2=und am":4103,"r2=und apotheke":4104,"r2=und bar":4105,"r2=und bei":4106,"r2=und cola":4107,"r2=und da":4108,"r2=und dann":4109,"r2=und das":4110,"r2=und davon":4111,"r2=und die":4112,"r2=und drogerie":4113,"r2=und d\xf6ner":4114,"r2=und ein":4115,"r2=und einmal":4116,"r2=und eis":4117,"r2=und futter":4118,"r2=und f\xfcnfzig":4119,"r2=und garten":4120,"r2=und heute":4121,"r2=und ich":4122,"r2=und internet":4123,"r2=und kebab":4124,"r2=und kuchen":4125,"r2=und kugeln":4126,"r2=und k\xe4se":4127,"r2=und leg":4128,"r2=und lidl":4129,"r2=und noch":4130,"r2=und nochmal":4131,"r2=und parken":4132,"r2=und pinsel":4133,"r2=und popcorn":4134,"r2=und pulli":4135,"r2=und socken":4136,"r2=und tanken":4137,"r2=und von":4138,"r2=und zum":4139,"r2=und zur\xfcck":4140,"r2=und zwar":4141,"r2=und zwei":4142,"r2=urlaub $":4143,"r2=verdoppeln $":4144,"r2=vergiss das":4145,"r2=vergiss es":4146,"r2=verkauft $":4147,"r2=verloren $":4148,"r2=versand $":4149,"r2=vertauscht $":4150,"r2=viel $":4151,"r2=vier $":4152,"r2=viert $":4153,"r2=viertelj\xe4hrlich $":4154,"r2=vierunddrei\xdfig f\xfcnfzig":4155,"r2=vom $":4156,"r2=vom konto":4157,"r2=vom tagesgeld":4158,"r2=von $":4159,"r2=von N3":4160,"r2=von konto":4161,"r2=von oma":4162,"r2=von tim":4163,"r2=vorgestern $":4164,"r2=vorhin waren":4165,"r2=vorr\xe4te $":4166,"r2=war N3":4167,"r2=war aber":4168,"r2=war auch":4169,"r2=war bar":4170,"r2=war beim":4171,"r2=war da":4172,"r2=war das":4173,"r2=war dm":4174,"r2=war falsch":4175,"r2=war f\xfcr":4176,"r2=war gestern":4177,"r2=war glaub":4178,"r2=war heute":4179,"r2=war noch":4180,"r2=war s":4181,"r2=war teurer":4182,"r2=waren $":4183,"r2=waren N,":4184,"r2=waren N1":4185,"r2=waren N2":4186,"r2=waren N3":4187,"r2=waren das":4188,"r2=waren doch":4189,"r2=waren drei":4190,"r2=waren gestern":4191,"r2=waren s":4192,"r2=waren wir":4193,"r2=waren zu":4194,"r2=waren zwei":4195,"r2=warte $":4196,"r2=was $":4197,"r2=was hab":4198,"r2=was war":4199,"r2=waschanlage $":4200,"r2=waschen $":4201,"r2=wasser $":4202,"r2=weg damit":4203,"r2=wein $":4204,"r2=wein N1":4205,"r2=wei\xdf $":4206,"r2=wei\xdf ich":4207,"r2=wei\xdf nicht":4208,"r2=wie $":4209,"r2=wie hei\xdft":4210,"r2=wie viel":4211,"r2=wieder raus":4212,"r2=windeln $":4213,"r2=wir $":4214,"r2=wir waren":4215,"r2=woche $":4216,"r2=w\xfcrde gerne":4217,"r2=zahl $":4218,"r2=zahlendreher $":4219,"r2=zahlt $":4220,"r2=zahlt tim":4221,"r2=zahnarzt $":4222,"r2=zahnarzt N2":4223,"r2=zahnpasta $":4224,"r2=zeitung $":4225,"r2=zu $":4226,"r2=zu N2":4227,"r2=zu dritt":4228,"r2=zu freizeit":4229,"r2=zu paypal":4230,"r2=zu viert":4231,"r2=zu zweit":4232,"r2=zug $":4233,"r2=zum $":4234,"r2=zum ersten":4235,"r2=zum geburtstag":4236,"r2=zur\xfcck $":4237,"r2=zur\xfcck N2":4238,"r2=zur\xfcck aufs":4239,"r2=zur\xfcckgezahlt $":4240,"r2=zusammen $":4241,"r2=zusammen N1":4242,"r2=zusammen N3":4243,"r2=zuschuss N2":4244,"r2=zuzahlung $":4245,"r2=zwanzig $":4246,"r2=zwanzig euro":4247,"r2=zwei $":4248,"r2=zwei euro":4249,"r2=zwei kaffee":4250,"r2=zwei karten":4251,"r2=zweimal $":4252,"r2=zweit $":4253,"r2=zweite $":4254,"r2=zw\xf6lf euro":4255,"r2=\xe4h $":4256,"r2=\xe4h wie":4257,"r2=\xe4hm $":4258,"r2=\xfcber $":4259,"r2=\xfcbernommen $":4260,"r2=\xfcberwiesen $":4261,"r2=\u20ac $":4262,"r=N,":4263,"r=a":4264,"r=abbrechen":4265,"r=abend":4266,"r=abendessen":4267,"r=abgebucht":4268,"r=abgehoben":4269,"r=abgezogen":4270,"r=abo":4271,"r=ach":4272,"r=achso":4273,"r=achtzehn":4274,"r=ah":4275,"r=ahnung":4276,"r=aldi":4277,"r=alle":4278,"r=alles":4279,"r=als":4280,"r=also":4281,"r=amazon":4282,"r=andere":4283,"r=andersrum":4284,"r=anteil":4285,"r=anzug":4286,"r=arzt":4287,"r=attest":4288,"r=auf":4289,"r=aufgeladen":4290,"r=aus":4291,"r=ausgegeben":4292,"r=ausgelegt":4293,"r=auto":4294,"r=automaten":4295,"r=au\xdfer":4296,"r=ayran":4297,"r=bahn":4298,"r=bahnhof":4299,"r=balkon":4300,"r=bargeld":4301,"r=batterien":4302,"r=baumarkt":4303,"r=beide":4304,"r=beiden":4305,"r=beides":4306,"r=bekommen":4307,"r=bestellt":4308,"r=betrag":4309,"r=bezahlt":4310,"r=bier":4311,"r=bitte":4312,"r=blumen":4313,"r=bowling":4314,"r=bratwurst":4315,"r=brauch":4316,"r=brezel":4317,"r=bruder":4318,"r=br\xf6tchen":4319,"r=buchen":4320,"r=buchung":4321,"r=bus":4322,"r=b\xfccher":4323,"r=b\xfcro":4324,"r=cent":4325,"r=chips":4326,"r=cocktails":4327,"r=currywurst":4328,"r=dabei":4329,"r=daf\xfcr":4330,"r=damit":4331,"r=danach":4332,"r=danke":4333,"r=das":4334,"r=datum":4335,"r=davon":4336,"r=dazugegeben":4337,"r=decke":4338,"r=der":4339,"r=des":4340,"r=dezember":4341,"r=die":4342,"r=dm":4343,"r=doch":4344,"r=donnerstag":4345,"r=doppelt":4346,"r=drauf":4347,"r=draus":4348,"r=drei":4349,"r=dreiundzwanzig":4350,"r=dreizehn":4351,"r=drei\xdfig":4352,"r=drin":4353,"r=duschgel":4354,"r=d\xfcbel":4355,"r=ebay":4356,"r=eben":4357,"r=edeka":4358,"r=egal":4359,"r=eher":4360,"r=eigentlich":4361,"r=ein":4362,"r=einen":4363,"r=einer":4364,"r=eingekauft":4365,"r=eingetragen":4366,"r=einkauf":4367,"r=einkaufen":4368,"r=einnahme":4369,"r=eins":4370,"r=eintragen":4371,"r=eintritt":4372,"r=einzutragen":4373,"r=ende":4374,"r=endlich":4375,"r=er":4376,"r=erde":4377,"r=erste":4378,"r=ersten":4379,"r=erwachsene":4380,"r=essen":4381,"r=essensgeld":4382,"r=eur":4383,"r=extra":4384,"r=falsche":4385,"r=falscher":4386,"r=fehlt":4387,"r=fertig":4388,"r=firma":4389,"r=fitness":4390,"r=fitnessstudio":4391,"r=flohmarkt":4392,"r=flug":4393,"r=flughafen":4394,"r=fotos":4395,"r=fr\xfch":4396,"r=fuffi":4397,"r=f\xfcr":4398,"r=f\xfcrs":4399,"r=g":4400,"r=gefahren":4401,"r=gefunden":4402,"r=gegessen":4403,"r=geg\xf6nnt":4404,"r=gehalt":4405,"r=geholt":4406,"r=geh\xf6rt":4407,"r=gekauft":4408,"r=gekommen":4409,"r=gekostet":4410,"r=gelassen":4411,"r=geliehen":4412,"r=gemacht":4413,"r=gem\xfcse":4414,"r=genau":4415,"r=gesagt":4416,"r=geschenk":4417,"r=geschenke":4418,"r=geschenkpapier":4419,"r=getankt":4420,"r=geteilt":4421,"r=getr\xe4nk":4422,"r=gewesen":4423,"r=gezahlt":4424,"r=gibt":4425,"r=ging":4426,"r=glaub":4427,"r=glaube":4428,"r=gleich":4429,"r=gl\xfchwein":4430,"r=grad":4431,"r=gramm":4432,"r=h":4433,"r=habe":4434,"r=hackfleisch":4435,"r=halb":4436,"r=hallo":4437,"r=hamburg":4438,"r=hamster":4439,"r=handschuhe":4440,"r=handwerker":4441,"r=handy":4442,"r=hatschi":4443,"r=hatte":4444,"r=haushalt":4445,"r=haustier":4446,"r=haustiere":4447,"r=hefte":4448,"r=heim":4449,"r=heimweg":4450,"r=heute":4451,"r=hier":4452,"r=hin":4453,"r=hinzu":4454,"r=hm":4455,"r=hobby":4456,"r=hornbach":4457,"r=hose":4458,"r=hotel":4459,"r=hufschmied":4460,"r=hundert":4461,"r=ibuprofen":4462,"r=ihm":4463,"r=immer":4464,"r=inklusive":4465,"r=irgendwas":4466,"r=ja":4467,"r=jacke":4468,"r=jana":4469,"r=jeans":4470,"r=jedem":4471,"r=jetzt":4472,"r=jeweils":4473,"r=jobrad":4474,"r=j\xe4hrlich":4475,"r=kam":4476,"r=kann":4477,"r=kartoffeln":4478,"r=kassenzettel":4479,"r=kasten":4480,"r=kategorie":4481,"r=katze":4482,"r=katzenfutter":4483,"r=kaugummi":4484,"r=kein":4485,"r=kerzen":4486,"r=kg":4487,"r=kilo":4488,"r=kind":4489,"r=kindern":4490,"r=kino":4491,"r=kiosk":4492,"r=kippen":4493,"r=klamotten":4494,"r=kleidung":4495,"r=kleinanzeigen":4496,"r=kleine":4497,"r=knapp":4498,"r=komma":4499,"r=kommt":4500,"r=kopfh\xf6rer":4501,"r=korrektur":4502,"r=kriegt":4503,"r=kugeln":4504,"r=kurz":4505,"r=laden":4506,"r=lass":4507,"r=leasing":4508,"r=lebensmittel":4509,"r=leg":4510,"r=leine":4511,"r=lena":4512,"r=letzte":4513,"r=leute":4514,"r=lidl":4515,"r=lieber":4516,"r=lisa":4517,"r=liter":4518,"r=l\xe4uft":4519,"r=l\xf6sch":4520,"r=l\xf6schen":4521,"r=m":4522,"r=mach":4523,"r=machen":4524,"r=mal":4525,"r=mandeln":4526,"r=markt":4527,"r=media":4528,"r=mehr":4529,"r=mein":4530,"r=meins":4531,"r=meter":4532,"r=metzger":4533,"r=mich":4534,"r=miete":4535,"r=mir":4536,"r=mitgenommen":4537,"r=mittag":4538,"r=mittagessen":4539,"r=mittwoch":4540,"r=moment":4541,"r=monate":4542,"r=monatlich":4543,"r=montag":4544,"r=m\xe4rz":4545,"r=na":4546,"r=nach":4547,"r=nachbarin":4548,"r=nachmachen":4549,"r=nacht":4550,"r=nasenspray":4551,"r=ne":4552,"r=nee":4553,"r=nein":4554,"r=nen":4555,"r=nenn":4556,"r=netflix":4557,"r=netto":4558,"r=neu":4559,"r=neuer":4560,"r=neues":4561,"r=neunundneunzig":4562,"r=neunzig":4563,"r=nix":4564,"r=nochmal":4565,"r=norma":4566,"r=normal":4567,"r=notiz":4568,"r=nudeln":4569,"r=null":4570,"r=nur":4571,"r=n\xe4chte":4572,"r=oben":4573,"r=obi":4574,"r=oder":4575,"r=oh":4576,"r=ohne":4577,"r=okay":4578,"r=oma":4579,"r=pack":4580,"r=parken":4581,"r=passt":4582,"r=paypal":4583,"r=penny":4584,"r=personen":4585,"r=pfanne":4586,"r=pferd":4587,"r=pinsel":4588,"r=pizza":4589,"r=popcorn":4590,"r=pralinen":4591,"r=pro":4592,"r=prozent":4593,"r=punkt":4594,"r=quatsch":4595,"r=rabatt":4596,"r=raten":4597,"r=raus":4598,"r=rechnung":4599,"r=reifenwechsel":4600,"r=reparatur":4601,"r=rest":4602,"r=rewe":4603,"r=rezept":4604,"r=richtig":4605,"r=rollen":4606,"r=runter":4607,"r=runtergesetzt":4608,"r=r\xfcber":4609,"r=r\xfcckfahrt":4610,"r=r\xfcckg\xe4ngig":4611,"r=salat":4612,"r=schatz":4613,"r=schl\xfcsseldienst":4614,"r=schreib":4615,"r=schuldet":4616,"r=schule":4617,"r=sechs":4618,"r=seh":4619,"r=sein":4620,"r=servietten":4621,"r=shell":4622,"r=shirt":4623,"r=sieben":4624,"r=siebzig":4625,"r=sind":4626,"r=so":4627,"r=socken":4628,"r=sohn":4629,"r=soll":4630,"r=sonst":4631,"r=sparkonto":4632,"r=speichern":4633,"r=spiel":4634,"r=sport":4635,"r=sportverein":4636,"r=sp\xe4ter":4637,"r=stadt":4638,"r=stattdessen":4639,"r=steuer":4640,"r=stifte":4641,"r=stopp":4642,"r=streich":4643,"r=streichen":4644,"r=stunden":4645,"r=st\xfcck":4646,"r=super":4647,"r=t":4648,"r=tabletten":4649,"r=tag":4650,"r=tage":4651,"r=tagen":4652,"r=tanke":4653,"r=tanken":4654,"r=tante":4655,"r=taschengeld":4656,"r=tausch":4657,"r=telefon":4658,"r=teuer":4659,"r=teurer":4660,"r=thalia":4661,"r=theater":4662,"r=ticket":4663,"r=tierheim":4664,"r=tim":4665,"r=tom":4666,"r=tor":4667,"r=trag":4668,"r=trinken":4669,"r=u":4670,"r=uhr":4671,"r=um":4672,"r=umgekehrt":4673,"r=ungef\xe4hr":4674,"r=uns":4675,"r=unter":4676,"r=ups":4677,"r=urlaub":4678,"r=vase":4679,"r=verdoppeln":4680,"r=vergessen":4681,"r=vergiss":4682,"r=verkauft":4683,"r=verloren":4684,"r=versand":4685,"r=verschickt":4686,"r=versicherung":4687,"r=vertauscht":4688,"r=vielleicht":4689,"r=vier":4690,"r=vierunddrei\xdfig":4691,"r=vom":4692,"r=vor":4693,"r=vorhin":4694,"r=war":4695,"r=wart":4696,"r=warte":4697,"r=was":4698,"r=waschanlage":4699,"r=waschmaschine":4700,"r=wasser":4701,"r=weniger":4702,"r=wieder":4703,"r=windeln":4704,"r=wo":4705,"r=wollte":4706,"r=wurst":4707,"r=w\xe4re":4708,"r=w\xfcrde":4709,"r=zahl":4710,"r=zahlendreher":4711,"r=zahlt":4712,"r=zahnpasta":4713,"r=zalando":4714,"r=zehn":4715,"r=zieh":4716,"r=zigaretten":4717,"r=zur\xfcckbekommen":4718,"r=zur\xfcckgeschickt":4719,"r=zur\xfcckgezahlt":4720,"r=zuschuss":4721,"r=zutaten":4722,"r=zwar":4723,"r=zweimal":4724,"r=zweit":4725,"r=zweitens":4726,"r=zweiunddrei\xdfig":4727,"r=zwischen":4728,"r=zw\xf6lf":4729,"r=z\xe4hlt":4730,"r=\xe4ndere":4731,"r=\xf6l":4732,"r=\xfcbernommen":4733,"r=\xfcberwiesen":4734,"r=\u20ac":4735,"ra=E|abendessen":4736,"ra=E|abgehoben":4737,"ra=E|aldi":4738,"ra=E|alles":4739,"ra=E|amazon":4740,"ra=E|auf":4741,"ra=E|ausgegeben":4742,"ra=E|bar":4743,"ra=E|bei":4744,"ra=E|benzin":4745,"ra=E|bitte":4746,"ra=E|b\xe4cker":4747,"ra=E|dann":4748,"ra=E|davon":4749,"ra=E|dm":4750,"ra=E|doch":4751,"ra=E|durch":4752,"ra=E|d\xf6ner":4753,"ra=E|edeka":4754,"ra=E|ein":4755,"ra=E|eingenommen":4756,"ra=E|essen":4757,"ra=E|fuffzig":4758,"ra=E|f\xfcr":4759,"ra=E|f\xfcrs":4760,"ra=E|gegeben":4761,"ra=E|gehalt":4762,"ra=E|gekostet":4763,"ra=E|gestern":4764,"ra=E|getankt":4765,"ra=E|hab":4766,"ra=E|handyh\xfclle":4767,"ra=E|hotel":4768,"ra=E|ich":4769,"ra=E|ja":4770,"ra=E|jeden":4771,"ra=E|kaffee":4772,"ra=E|kino":4773,"ra=E|mach":4774,"ra=E|miete":4775,"ra=E|mit":4776,"ra=E|monatlich":4777,"ra=E|m\xfcller":4778,"ra=E|nee":4779,"ra=E|netflix":4780,"ra=E|netto":4781,"ra=E|nicht":4782,"ra=E|nimm":4783,"ra=E|noch":4784,"ra=E|nochmal":4785,"ra=E|norma":4786,"ra=E|parken":4787,"ra=E|passt":4788,"ra=E|pizza":4789,"ra=E|popcorn":4790,"ra=E|pro":4791,"ra=E|rewe":4792,"ra=E|schreib":4793,"ra=E|schuhe":4794,"ra=E|subway":4795,"ra=E|tanken":4796,"ra=E|u":4797,"ra=E|und":4798,"ra=E|verdoppeln":4799,"ra=E|verkauft":4800,"ra=E|vom":4801,"ra=E|von":4802,"ra=E|war":4803,"ra=E|waren":4804,"ra=E|wein":4805,"ra=E|weniger":4806,"ra=E|zur\xfcckbekommen":4807,"ra=E|zur\xfcckgegeben":4808,"ra=E|\xe4hm":4809,"ra=N,|N,":4810,"ra=N,|N2":4811,"ra=N,|ach":4812,"ra=N,|aldi":4813,"ra=N,|am":4814,"ra=N,|bar":4815,"ra=N,|bei":4816,"ra=N,|benzin":4817,"ra=N,|bezahlt":4818,"ra=N,|b\xe4cker":4819,"ra=N,|cola":4820,"ra=N,|dann":4821,"ra=N,|davon":4822,"ra=N,|der":4823,"ra=N,|die":4824,"ra=N,|dm":4825,"ra=N,|d\xf6ner":4826,"ra=N,|glaub":4827,"ra=N,|hm":4828,"ra=N,|ich":4829,"ra=N,|im":4830,"ra=N,|ja":4831,"ra=N,|jeden":4832,"ra=N,|kino":4833,"ra=N,|mit":4834,"ra=N,|nee":4835,"ra=N,|netflix":4836,"ra=N,|neue":4837,"ra=N,|nochmal":4838,"ra=N,|oder":4839,"ra=N,|pizza":4840,"ra=N,|pro":4841,"ra=N,|rewe":4842,"ra=N,|statt":4843,"ra=N,|tanken":4844,"ra=N,|tankstelle":4845,"ra=N,|und":4846,"ra=N,|zur\xfcck":4847,"ra=N,|\xe4h":4848,"ra=N,|\xe4hm":4849,"ra=N,|\u20ac":4850,"ra=N1|beides":4851,"ra=N1|das":4852,"ra=N1|dm":4853,"ra=N1|drogerie":4854,"ra=N1|jeden":4855,"ra=N1|karten":4856,"ra=N1|mal":4857,"ra=N1|nee":4858,"ra=N1|n\xe4chte":4859,"ra=N1|personen":4860,"ra=N1|stunden":4861,"ra=N1|und":4862,"ra=N1|zu":4863,"ra=N1|zur\xfcck":4864,"ra=N1|\u20ac":4865,"ra=N2|N3":4866,"ra=N2|abgehoben":4867,"ra=N2|ach":4868,"ra=N2|aldi":4869,"ra=N2|am":4870,"ra=N2|an":4871,"ra=N2|auf":4872,"ra=N2|aufgerundet":4873,"ra=N2|aufs":4874,"ra=N2|ausgegeben":4875,"ra=N2|bar":4876,"ra=N2|bei":4877,"ra=N2|beide":4878,"ra=N2|beim":4879,"ra=N2|bekommen":4880,"ra=N2|bezahlt":4881,"ra=N2|bitte":4882,"ra=N2|blumen":4883,"ra=N2|b\xe4cker":4884,"ra=N2|cent":4885,"ra=N2|da":4886,"ra=N2|danke":4887,"ra=N2|das":4888,"ra=N2|davon":4889,"ra=N2|der":4890,"ra=N2|dezember":4891,"ra=N2|die":4892,"ra=N2|dm":4893,"ra=N2|durch":4894,"ra=N2|d\xf6ner":4895,"ra=N2|ein":4896,"ra=N2|eintritt":4897,"ra=N2|essen":4898,"ra=N2|f\xfcrs":4899,"ra=N2|gegeben":4900,"ra=N2|gekauft":4901,"ra=N2|gelassen":4902,"ra=N2|geschenkt":4903,"ra=N2|gestern":4904,"ra=N2|gewonnen":4905,"ra=N2|hab":4906,"ra=N2|handyh\xfclle":4907,"ra=N2|hatschi":4908,"ra=N2|hose":4909,"ra=N2|im":4910,"ra=N2|immer":4911,"ra=N2|inklusive":4912,"ra=N2|jeden":4913,"ra=N2|jeder":4914,"ra=N2|kaffee":4915,"ra=N2|kategorie":4916,"ra=N2|kino":4917,"ra=N2|komma":4918,"ra=N2|kommt":4919,"ra=N2|kuchen":4920,"ra=N2|ladekabel":4921,"ra=N2|lidl":4922,"ra=N2|liter":4923,"ra=N2|l\xf6sch":4924,"ra=N2|mit":4925,"ra=N2|mittag":4926,"ra=N2|monatlich":4927,"ra=N2|nasenspray":4928,"ra=N2|ne":4929,"ra=N2|nee":4930,"ra=N2|nein":4931,"ra=N2|netflix":4932,"ra=N2|netto":4933,"ra=N2|nochmal":4934,"ra=N2|notiz":4935,"ra=N2|ohne":4936,"ra=N2|papa":4937,"ra=N2|pfand":4938,"ra=N2|pizza":4939,"ra=N2|popcorn":4940,"ra=N2|post":4941,"ra=N2|prozent":4942,"ra=N2|rewe":4943,"ra=N2|sagen":4944,"ra=N2|schuhe":4945,"ra=N2|sondern":4946,"ra=N2|statt":4947,"ra=N2|stimmt":4948,"ra=N2|tanken":4949,"ra=N2|tausch":4950,"ra=N2|thalia":4951,"ra=N2|tim":4952,"ra=N2|uhr":4953,"ra=N2|umgekehrt":4954,"ra=N2|und":4955,"ra=N2|vom":4956,"ra=N2|vorgestern":4957,"ra=N2|war":4958,"ra=N2|waren":4959,"ra=N2|was":4960,"ra=N2|wir":4961,"ra=N2|zur\xfcck":4962,"ra=N2|zur\xfcckbekommen":4963,"ra=N2|\xe4h":4964,"ra=N2|\u20ac":4965,"ra=N3|N3":4966,"ra=N3|abends":4967,"ra=N3|aber":4968,"ra=N3|abgehoben":4969,"ra=N3|also":4970,"ra=N3|am":4971,"ra=N3|auf":4972,"ra=N3|aufs":4973,"ra=N3|aus":4974,"ra=N3|ausgegeben":4975,"ra=N3|bar":4976,"ra=N3|bei":4977,"ra=N3|beide":4978,"ra=N3|bekommen":4979,"ra=N3|bitte":4980,"ra=N3|brot":4981,"ra=N3|cola":4982,"ra=N3|da":4983,"ra=N3|das":4984,"ra=N3|datum":4985,"ra=N3|davon":4986,"ra=N3|den":4987,"ra=N3|der":4988,"ra=N3|dm":4989,"ra=N3|doch":4990,"ra=N3|drogerie":4991,"ra=N3|durch":4992,"ra=N3|edeka":4993,"ra=N3|eher":4994,"ra=N3|es":4995,"ra=N3|falscher":4996,"ra=N3|freizeit":4997,"ra=N3|friseur":4998,"ra=N3|f\xfcrs":4999,"ra=N3|g":5000,"ra=N3|genau":5001,"ra=N3|geteilt":5002,"ra=N3|gramm":5003,"ra=N3|hat":5004,"ra=N3|heute":5005,"ra=N3|im":5006,"ra=N3|immer":5007,"ra=N3|ja":5008,"ra=N3|jeden":5009,"ra=N3|jobrad":5010,"ra=N3|kaffee":5011,"ra=N3|kategorie":5012,"ra=N3|kino":5013,"ra=N3|kleidung":5014,"ra=N3|kommt":5015,"ra=N3|kuchen":5016,"ra=N3|leasing":5017,"ra=N3|miete":5018,"ra=N3|minus":5019,"ra=N3|mittags":5020,"ra=N3|monatlich":5021,"ra=N3|morgen":5022,"ra=N3|neue":5023,"ra=N3|nicht":5024,"ra=N3|noch":5025,"ra=N3|notiz":5026,"ra=N3|oben":5027,"ra=N3|oh":5028,"ra=N3|parken":5029,"ra=N3|pfand":5030,"ra=N3|pizza":5031,"ra=N3|plus":5032,"ra=N3|puzzle":5033,"ra=N3|rein":5034,"ra=N3|rest":5035,"ra=N3|rewe":5036,"ra=N3|schuhe":5037,"ra=N3|tanken":5038,"ra=N3|taxi":5039,"ra=N3|tim":5040,"ra=N3|trinkgeld":5041,"ra=N3|vom":5042,"ra=N3|von":5043,"ra=N3|vorgestern":5044,"ra=N3|waren":5045,"ra=N3|wein":5046,"ra=N3|wie":5047,"ra=N3|wir":5048,"ra=N3|zahlendreher":5049,"ra=N3|zum":5050,"ra=N3|zur\xfcck":5051,"ra=N3|zuschuss":5052,"ra=N3|\u20ac":5053,"ra=T|N,":5054,"ra=T|N3":5055,"ra=T|ab":5056,"ra=T|abgehoben":5057,"ra=T|acht":5058,"ra=T|alles":5059,"ra=T|als":5060,"ra=T|an":5061,"ra=T|attest":5062,"ra=T|auch":5063,"ra=T|ausgegeben":5064,"ra=T|bar":5065,"ra=T|bestellt":5066,"ra=T|betrag":5067,"ra=T|bezahlt":5068,"ra=T|buch":5069,"ra=T|butter":5070,"ra=T|da":5071,"ra=T|danke":5072,"ra=T|dann":5073,"ra=T|davon":5074,"ra=T|dazu":5075,"ra=T|der":5076,"ra=T|die":5077,"ra=T|dm":5078,"ra=T|doch":5079,"ra=T|drogerie":5080,"ra=T|d\xf6ner":5081,"ra=T|eine":5082,"ra=T|eingekauft":5083,"ra=T|eintritt":5084,"ra=T|eis":5085,"ra=T|erwachsene":5086,"ra=T|essen":5087,"ra=T|f\xfcnf":5088,"ra=T|f\xfcrs":5089,"ra=T|gebraucht":5090,"ra=T|gefahren":5091,"ra=T|gegeben":5092,"ra=T|geg\xf6nnt":5093,"ra=T|geholt":5094,"ra=T|geht":5095,"ra=T|geh\xf6rt":5096,"ra=T|gestern":5097,"ra=T|gezahlt":5098,"ra=T|gleich":5099,"ra=T|hab":5100,"ra=T|haben":5101,"ra=T|hat":5102,"ra=T|heim":5103,"ra=T|heute":5104,"ra=T|im":5105,"ra=T|ja":5106,"ra=T|jeden":5107,"ra=T|kannst":5108,"ra=T|kategorie":5109,"ra=T|keine":5110,"ra=T|kino":5111,"ra=T|knapp":5112,"ra=T|kommt":5113,"ra=T|lidl":5114,"ra=T|macht":5115,"ra=T|moment":5116,"ra=T|muss":5117,"ra=T|nach":5118,"ra=T|nachmachen":5119,"ra=T|nee":5120,"ra=T|nein":5121,"ra=T|neu":5122,"ra=T|neun":5123,"ra=T|nicht":5124,"ra=T|noch":5125,"ra=T|nochmal":5126,"ra=T|notiz":5127,"ra=T|nur":5128,"ra=T|raus":5129,"ra=T|rein":5130,"ra=T|rest":5131,"ra=T|rewe":5132,"ra=T|sechs":5133,"ra=T|sondern":5134,"ra=T|sportverein":5135,"ra=T|steuer":5136,"ra=T|stimmt":5137,"ra=T|vergessen":5138,"ra=T|verkauft":5139,"ra=T|vier":5140,"ra=T|vom":5141,"ra=T|von":5142,"ra=T|war":5143,"ra=T|waren":5144,"ra=T|wie":5145,"ra=T|zum":5146,"ra=T|zutaten":5147,"ra=T|zwei":5148,"ra=T|\xe4hm":5149,"ra=w|abend":5150,"ra=w|abends":5151,"ra=w|aber":5152,"ra=w|abo":5153,"ra=w|ach":5154,"ra=w|acht":5155,"ra=w|achtzig":5156,"ra=w|ahnung":5157,"ra=w|alle":5158,"ra=w|alles":5159,"ra=w|als":5160,"ra=w|also":5161,"ra=w|amazon":5162,"ra=w|anteil":5163,"ra=w|apotheke":5164,"ra=w|auch":5165,"ra=w|auf":5166,"ra=w|aufs":5167,"ra=w|auto":5168,"ra=w|automaten":5169,"ra=w|au\xdfer":5170,"ra=w|ayran":5171,"ra=w|bahn":5172,"ra=w|bahnhof":5173,"ra=w|balkon":5174,"ra=w|batterien":5175,"ra=w|baumarkt":5176,"ra=w|beiden":5177,"ra=w|beides":5178,"ra=w|ben":5179,"ra=w|benzin":5180,"ra=w|betrag":5181,"ra=w|bezahlt":5182,"ra=w|bis":5183,"ra=w|bratwurst":5184,"ra=w|brauch":5185,"ra=w|brezel":5186,"ra=w|brot":5187,"ra=w|bruder":5188,"ra=w|buchung":5189,"ra=w|bus":5190,"ra=w|butter":5191,"ra=w|b\xfccher":5192,"ra=w|b\xfcro":5193,"ra=w|cent":5194,"ra=w|chips":5195,"ra=w|cocktails":5196,"ra=w|croissant":5197,"ra=w|da":5198,"ra=w|dabei":5199,"ra=w|daf\xfcr":5200,"ra=w|damit":5201,"ra=w|dann":5202,"ra=w|datum":5203,"ra=w|davon":5204,"ra=w|den":5205,"ra=w|dezember":5206,"ra=w|dienstag":5207,"ra=w|diesmal":5208,"ra=w|dm":5209,"ra=w|doppelt":5210,"ra=w|dreiundzwanzig":5211,"ra=w|drei\xdfig":5212,"ra=w|eben":5213,"ra=w|echt":5214,"ra=w|edeka":5215,"ra=w|egal":5216,"ra=w|eier":5217,"ra=w|ein":5218,"ra=w|eine":5219,"ra=w|einen":5220,"ra=w|einkauf":5221,"ra=w|einkaufen":5222,"ra=w|einmal":5223,"ra=w|eins":5224,"ra=w|eintragen":5225,"ra=w|eis":5226,"ra=w|erde":5227,"ra=w|erste":5228,"ra=w|ersten":5229,"ra=w|essensgeld":5230,"ra=w|euro":5231,"ra=w|farbe":5232,"ra=w|firma":5233,"ra=w|fixposten":5234,"ra=w|flohmarkt":5235,"ra=w|flughafen":5236,"ra=w|freitag":5237,"ra=w|freizeit":5238,"ra=w|fr\xfch":5239,"ra=w|fuffi":5240,"ra=w|futter":5241,"ra=w|f\xfcnf":5242,"ra=w|f\xfcnfundneunzig":5243,"ra=w|f\xfcnfzig":5244,"ra=w|f\xfcr":5245,"ra=w|f\xfcrs":5246,"ra=w|gefunden":5247,"ra=w|gegeben":5248,"ra=w|gehalt":5249,"ra=w|gemacht":5250,"ra=w|genau":5251,"ra=w|genommen":5252,"ra=w|gesagt":5253,"ra=w|geschenk":5254,"ra=w|geschenke":5255,"ra=w|gestern":5256,"ra=w|getankt":5257,"ra=w|geteilt":5258,"ra=w|getr\xe4nke":5259,"ra=w|gleich":5260,"ra=w|gut":5261,"ra=w|gutschein":5262,"ra=w|habe":5263,"ra=w|halb":5264,"ra=w|hamburg":5265,"ra=w|handwerker":5266,"ra=w|handy":5267,"ra=w|haushalt":5268,"ra=w|haustiere":5269,"ra=w|hefte":5270,"ra=w|heimweg":5271,"ra=w|hobby":5272,"ra=w|hose":5273,"ra=w|hotel":5274,"ra=w|hufschmied":5275,"ra=w|h\xfclle":5276,"ra=w|ihm":5277,"ra=w|ikea":5278,"ra=w|irgendwas":5279,"ra=w|ist":5280,"ra=w|ja":5281,"ra=w|jacke":5282,"ra=w|jana":5283,"ra=w|jeans":5284,"ra=w|jeder":5285,"ra=w|jetzt":5286,"ra=w|joghurt":5287,"ra=w|kantine":5288,"ra=w|karte":5289,"ra=w|kasse":5290,"ra=w|kasten":5291,"ra=w|kategorie":5292,"ra=w|katze":5293,"ra=w|kaugummi":5294,"ra=w|kebab":5295,"ra=w|kinder":5296,"ra=w|kleine":5297,"ra=w|konto":5298,"ra=w|kuchen":5299,"ra=w|kugeln":5300,"ra=w|kurz":5301,"ra=w|k\xe4se":5302,"ra=w|laden":5303,"ra=w|lampe":5304,"ra=w|lass":5305,"ra=w|leg":5306,"ra=w|leine":5307,"ra=w|lena":5308,"ra=w|l\xf6sch":5309,"ra=w|m":5310,"ra=w|mach":5311,"ra=w|mal":5312,"ra=w|mandeln":5313,"ra=w|markt":5314,"ra=w|media":5315,"ra=w|mehr":5316,"ra=w|mein":5317,"ra=w|metzger":5318,"ra=w|mich":5319,"ra=w|miete":5320,"ra=w|mir":5321,"ra=w|mit":5322,"ra=w|mittag":5323,"ra=w|mittagessen":5324,"ra=w|monate":5325,"ra=w|monatlich":5326,"ra=w|muss":5327,"ra=w|musste":5328,"ra=w|na":5329,"ra=w|nach":5330,"ra=w|nachbarin":5331,"ra=w|nacht":5332,"ra=w|nee":5333,"ra=w|nenn":5334,"ra=w|neu":5335,"ra=w|neuer":5336,"ra=w|neues":5337,"ra=w|nicht":5338,"ra=w|nix":5339,"ra=w|noch":5340,"ra=w|nochmal":5341,"ra=w|normal":5342,"ra=w|notiz":5343,"ra=w|oder":5344,"ra=w|oma":5345,"ra=w|pack":5346,"ra=w|parken":5347,"ra=w|passt":5348,"ra=w|paypal":5349,"ra=w|penny":5350,"ra=w|personen":5351,"ra=w|pfanne":5352,"ra=w|pferd":5353,"ra=w|pizza":5354,"ra=w|popcorn":5355,"ra=w|pro":5356,"ra=w|proteinriegel":5357,"ra=w|quatsch":5358,"ra=w|raus":5359,"ra=w|regal":5360,"ra=w|reifen":5361,"ra=w|reifenwechsel":5362,"ra=w|rein":5363,"ra=w|reinigung":5364,"ra=w|reparatur":5365,"ra=w|rest":5366,"ra=w|rossmann":5367,"ra=w|runter":5368,"ra=w|sachen":5369,"ra=w|samstag":5370,"ra=w|schnell":5371,"ra=w|schon":5372,"ra=w|schuldet":5373,"ra=w|schule":5374,"ra=w|schwester":5375,"ra=w|seh":5376,"ra=w|servietten":5377,"ra=w|shampoo":5378,"ra=w|sie":5379,"ra=w|siebzig":5380,"ra=w|sind":5381,"ra=w|so":5382,"ra=w|socken":5383,"ra=w|sohn":5384,"ra=w|sparkonto":5385,"ra=w|spielzeug":5386,"ra=w|stimmt":5387,"ra=w|strom":5388,"ra=w|super":5389,"ra=w|sushi":5390,"ra=w|tage":5391,"ra=w|tanke":5392,"ra=w|tankstelle":5393,"ra=w|telefon":5394,"ra=w|teuer":5395,"ra=w|theater":5396,"ra=w|tierarzt":5397,"ra=w|tom":5398,"ra=w|trag":5399,"ra=w|um":5400,"ra=w|und":5401,"ra=w|uns":5402,"ra=w|urlaub":5403,"ra=w|verschickt":5404,"ra=w|vier":5405,"ra=w|vierunddrei\xdfig":5406,"ra=w|vierzig":5407,"ra=w|vor":5408,"ra=w|vorgestern":5409,"ra=w|war":5410,"ra=w|was":5411,"ra=w|waschen":5412,"ra=w|waschmaschine":5413,"ra=w|weg":5414,"ra=w|wein":5415,"ra=w|werkstatt":5416,"ra=w|wie":5417,"ra=w|wieder":5418,"ra=w|will":5419,"ra=w|wir":5420,"ra=w|wocheneinkauf":5421,"ra=w|w\xe4re":5422,"ra=w|w\xfcrde":5423,"ra=w|zahl":5424,"ra=w|zahlt":5425,"ra=w|zalando":5426,"ra=w|zara":5427,"ra=w|zigaretten":5428,"ra=w|zu":5429,"ra=w|zug":5430,"ra=w|zur":5431,"ra=w|zur\xfcckgegeben":5432,"ra=w|zusammen":5433,"ra=w|zwar":5434,"ra=w|zwei":5435,"ra=w|zweimal":5436,"ra=w|zweit":5437,"ra=w|zw\xf6lf":5438,"ra=w|\xe4h":5439,"ra=w|\xe4hm":5440,"ra=w|\xfcberwiesen":5441,"rk=E $":5442,"rk=E N1":5443,"rk=E N2":5444,"rk=E T":5445,"rk=E w":5446,"rk=N, E":5447,"rk=N, T":5448,"rk=N1 $":5449,"rk=N1 E":5450,"rk=N1 N2":5451,"rk=N1 T":5452,"rk=N1 w":5453,"rk=N2 E":5454,"rk=N2 N2":5455,"rk=N2 N3":5456,"rk=N2 T":5457,"rk=N3 N1":5458,"rk=N3 N2":5459,"rk=N3 T":5460,"rk=T $":5461,"rk=T N,":5462,"rk=T N2":5463,"rk=T N3":5464,"rk=T T":5465,"rk=T w":5466,"rk=w $":5467,"rk=w N,":5468,"rk=w N2":5469,"rk=w N3":5470,"rk=w T":5471,"rk=w w":5472,"rl=1":5473,"rl=2":5474,"rl=6":5475,"rl=7":5476,"rs=N,|01":5477,"rs=N,|11":5478,"rs=abbrechen|10":5479,"rs=abendessen|10":5480,"rs=abendessen|11":5481,"rs=abends|00":5482,"rs=abends|11":5483,"rs=abend|00":5484,"rs=aber|01":5485,"rs=abgebucht|10":5486,"rs=abo|00":5487,"rs=ab|01":5488,"rs=achtzehn|00":5489,"rs=achtzig|00":5490,"rs=acht|00":5491,"rs=ach|00":5492,"rs=ach|01":5493,"rs=ach|10":5494,"rs=ach|11":5495,"rs=aldi|00":5496,"rs=aldi|01":5497,"rs=aldi|10":5498,"rs=alles|10":5499,"rs=also|01":5500,"rs=also|10":5501,"rs=also|11":5502,"rs=als|00":5503,"rs=amazon|00":5504,"rs=am|00":5505,"rs=am|01":5506,"rs=am|11":5507,"rs=andersrum|10":5508,"rs=anlegen|00":5509,"rs=an|00":5510,"rs=an|10":5511,"rs=apotheke|10":5512,"rs=apotheke|11":5513,"rs=auch|00":5514,"rs=auch|01":5515,"rs=auch|10":5516,"rs=aufs|00":5517,"rs=aufs|10":5518,"rs=ausgegeben|00":5519,"rs=ausgegeben|10":5520,"rs=aus|00":5521,"rs=automaten|00":5522,"rs=auto|00":5523,"rs=au\xdfer|00":5524,"rs=a|00":5525,"rs=bahnhof|00":5526,"rs=bahnhof|01":5527,"rs=bahn|00":5528,"rs=balkon|00":5529,"rs=bargeld|10":5530,"rs=bar|01":5531,"rs=baumarkt|01":5532,"rs=baumarkt|10":5533,"rs=beiden|00":5534,"rs=beides|00":5535,"rs=beide|10":5536,"rs=beim|00":5537,"rs=beim|01":5538,"rs=beim|10":5539,"rs=bei|00":5540,"rs=bei|01":5541,"rs=bei|10":5542,"rs=bekommen|00":5543,"rs=bestellt|00":5544,"rs=bezahlt|00":5545,"rs=bezahlt|01":5546,"rs=bezahlt|10":5547,"rs=bier|00":5548,"rs=bier|01":5549,"rs=bier|10":5550,"rs=bier|11":5551,"rs=bis|00":5552,"rs=bitte|01":5553,"rs=bitte|11":5554,"rs=blumenerde|01":5555,"rs=bratwurst|11":5556,"rs=brauch|00":5557,"rs=brot|11":5558,"rs=buch|01":5559,"rs=buch|11":5560,"rs=butter|00":5561,"rs=camping|00":5562,"rs=cent|00":5563,"rs=cent|10":5564,"rs=chips|00":5565,"rs=cola|00":5566,"rs=cola|10":5567,"rs=dabei|00":5568,"rs=danach|11":5569,"rs=danke|00":5570,"rs=danke|10":5571,"rs=dann|00":5572,"rs=dann|01":5573,"rs=dann|10":5574,"rs=dann|11":5575,"rs=das|00":5576,"rs=das|01":5577,"rs=das|11":5578,"rs=datum|10":5579,"rs=davon|00":5580,"rs=davon|01":5581,"rs=davon|10":5582,"rs=dazugegeben|10":5583,"rs=da|01":5584,"rs=da|10":5585,"rs=da|11":5586,"rs=dem|01":5587,"rs=dem|10":5588,"rs=der|00":5589,"rs=der|01":5590,"rs=der|10":5591,"rs=dezember|10":5592,"rs=dezember|11":5593,"rs=dienstag|00":5594,"rs=dienstag|01":5595,"rs=dienstag|10":5596,"rs=die|01":5597,"rs=die|11":5598,"rs=dm|01":5599,"rs=doch|00":5600,"rs=doch|01":5601,"rs=doch|10":5602,"rs=doch|11":5603,"rs=doppelt|00":5604,"rs=dreiundzwanzig|00":5605,"rs=dreizehn|00":5606,"rs=drei|10":5607,"rs=drogerie|01":5608,"rs=drogerie|11":5609,"rs=durch|00":5610,"rs=durch|10":5611,"rs=du|00":5612,"rs=d\xf6ner|01":5613,"rs=d\xf6ner|10":5614,"rs=echt|00":5615,"rs=edeka|00":5616,"rs=edeka|01":5617,"rs=egal|00":5618,"rs=eher|10":5619,"rs=eier|01":5620,"rs=eier|11":5621,"rs=eigentlich|01":5622,"rs=eigentlich|10":5623,"rs=einen|00":5624,"rs=einen|10":5625,"rs=einer|00":5626,"rs=eine|00":5627,"rs=eine|10":5628,"rs=eingekauft|00":5629,"rs=eingekauft|01":5630,"rs=eingezahlt|00":5631,"rs=einkauf|01":5632,"rs=einmal|00":5633,"rs=einmal|10":5634,"rs=eins|01":5635,"rs=eins|10":5636,"rs=eintragen|00":5637,"rs=eintritt|11":5638,"rs=einzutragen|00":5639,"rs=ein|00":5640,"rs=ein|01":5641,"rs=ein|11":5642,"rs=eis|01":5643,"rs=eis|11":5644,"rs=endlich|00":5645,"rs=erde|00":5646,"rs=ersten|00":5647,"rs=ersten|10":5648,"rs=erste|00":5649,"rs=erst|01":5650,"rs=erst|10":5651,"rs=erwachsene|01":5652,"rs=essen|00":5653,"rs=essen|01":5654,"rs=essen|11":5655,"rs=es|00":5656,"rs=es|11":5657,"rs=falsch|00":5658,"rs=falsch|10":5659,"rs=farbe|10":5660,"rs=fehlt|00":5661,"rs=fertig|10":5662,"rs=fitness|11":5663,"rs=fixposten|00":5664,"rs=fixposten|10":5665,"rs=flughafen|00":5666,"rs=freizeit|00":5667,"rs=freizeit|10":5668,"rs=fuffzig|00":5669,"rs=fuffzig|10":5670,"rs=futter|01":5671,"rs=f\xfcnfzig|00":5672,"rs=f\xfcr|01":5673,"rs=garten|00":5674,"rs=garten|01":5675,"rs=geburtstag|00":5676,"rs=geburtstag|01":5677,"rs=gefunden|10":5678,"rs=gegeben|00":5679,"rs=gegeben|01":5680,"rs=gegeben|10":5681,"rs=gegessen|00":5682,"rs=gehalt|10":5683,"rs=gehalt|11":5684,"rs=gehen|00":5685,"rs=geholt|01":5686,"rs=geholt|10":5687,"rs=geht|00":5688,"rs=geh\xf6rt|00":5689,"rs=gekauft|00":5690,"rs=gekauft|01":5691,"rs=gekauft|10":5692,"rs=gekommen|10":5693,"rs=gekostet|10":5694,"rs=gekostet|11":5695,"rs=gelassen|10":5696,"rs=geliehen|10":5697,"rs=gemacht|00":5698,"rs=gem\xfcse|00":5699,"rs=genau|01":5700,"rs=gesagt|00":5701,"rs=geschenke|10":5702,"rs=geschenk|00":5703,"rs=gestern|11":5704,"rs=gesundheit|00":5705,"rs=getankt|00":5706,"rs=getankt|01":5707,"rs=getankt|10":5708,"rs=getankt|11":5709,"rs=geteilt|00":5710,"rs=geteilt|10":5711,"rs=gewesen|10":5712,"rs=gezahlt|00":5713,"rs=gezogen|00":5714,"rs=gibts|00":5715,"rs=gibt|10":5716,"rs=glaub|01":5717,"rs=glaub|10":5718,"rs=gleich|00":5719,"rs=gleich|01":5720,"rs=grad|10":5721,"rs=gramm|10":5722,"rs=gut|00":5723,"rs=haben|00":5724,"rs=haben|01":5725,"rs=hab|10":5726,"rs=halb|00":5727,"rs=handschuhe|11":5728,"rs=handyh\xfclle|10":5729,"rs=handy|01":5730,"rs=hatschi|10":5731,"rs=hat|00":5732,"rs=haushalt|00":5733,"rs=haustiere|00":5734,"rs=haustier|00":5735,"rs=heute|01":5736,"rs=heute|10":5737,"rs=hin|11":5738,"rs=hotel|01":5739,"rs=hund|00":5740,"rs=hund|01":5741,"rs=h|10":5742,"rs=h\xe4lfte|00":5743,"rs=immer|00":5744,"rs=immer|10":5745,"rs=immer|11":5746,"rs=im|01":5747,"rs=im|11":5748,"rs=insgesamt|11":5749,"rs=in|01":5750,"rs=in|11":5751,"rs=irgendwas|10":5752,"rs=ist|01":5753,"rs=ist|11":5754,"rs=jacke|01":5755,"rs=januar|00":5756,"rs=ja|00":5757,"rs=ja|01":5758,"rs=ja|11":5759,"rs=jeden|00":5760,"rs=jeden|01":5761,"rs=jeder|00":5762,"rs=jeder|10":5763,"rs=jetzt|10":5764,"rs=je|00":5765,"rs=je|01":5766,"rs=jobrad|10":5767,"rs=kaffee|00":5768,"rs=kaffee|01":5769,"rs=kaffee|10":5770,"rs=kaffee|11":5771,"rs=kam|00":5772,"rs=kam|01":5773,"rs=kantine|00":5774,"rs=kaputt|00":5775,"rs=kaputt|01":5776,"rs=karten|00":5777,"rs=karte|00":5778,"rs=karte|01":5779,"rs=karte|10":5780,"rs=kassenzettel|00":5781,"rs=kategorie|00":5782,"rs=keine|00":5783,"rs=keine|10":5784,"rs=kein|10":5785,"rs=kerzen|11":5786,"rs=kinder|11":5787,"rs=kino|00":5788,"rs=kino|01":5789,"rs=kleidung|10":5790,"rs=komma|10":5791,"rs=komma|11":5792,"rs=kommen|01":5793,"rs=kommt|00":5794,"rs=kommt|11":5795,"rs=konto|00":5796,"rs=konto|10":5797,"rs=korrektur|11":5798,"rs=kostet|00":5799,"rs=kostet|01":5800,"rs=krieg|00":5801,"rs=krieg|10":5802,"rs=kugeln|00":5803,"rs=k\xe4se|00":5804,"rs=k\xe4se|11":5805,"rs=ladekabel|10":5806,"rs=lampe|01":5807,"rs=lass|00":5808,"rs=lass|10":5809,"rs=leasing|10":5810,"rs=leg|00":5811,"rs=leg|10":5812,"rs=leine|01":5813,"rs=lena|11":5814,"rs=lidl|10":5815,"rs=lisa|00":5816,"rs=lisa|01":5817,"rs=lisa|11":5818,"rs=liter|10":5819,"rs=liter|11":5820,"rs=l\xf6schen|10":5821,"rs=l\xf6sch|00":5822,"rs=l\xf6sch|10":5823,"rs=macht|11":5824,"rs=mach|00":5825,"rs=mach|11":5826,"rs=mal|00":5827,"rs=mal|01":5828,"rs=markt|01":5829,"rs=media|00":5830,"rs=mehr|10":5831,"rs=meine|00":5832,"rs=meine|11":5833,"rs=mein|00":5834,"rs=mein|10":5835,"rs=mein|11":5836,"rs=metzger|00":5837,"rs=metzger|01":5838,"rs=metzger|10":5839,"rs=mich|01":5840,"rs=miete|00":5841,"rs=miete|01":5842,"rs=miete|11":5843,"rs=minus|10":5844,"rs=minus|11":5845,"rs=mir|01":5846,"rs=mir|10":5847,"rs=mitgenommen|10":5848,"rs=mittags|11":5849,"rs=mittag|01":5850,"rs=mittag|11":5851,"rs=mit|01":5852,"rs=mit|10":5853,"rs=moment|00":5854,"rs=moment|11":5855,"rs=monate|10":5856,"rs=monatlich|00":5857,"rs=monatlich|10":5858,"rs=monats|00":5859,"rs=monat|01":5860,"rs=montag|00":5861,"rs=montag|01":5862,"rs=montag|10":5863,"rs=morgen|00":5864,"rs=morgen|01":5865,"rs=museum|01":5866,"rs=museum|11":5867,"rs=musste|00":5868,"rs=muss|00":5869,"rs=m|01":5870,"rs=m\xfcller|11":5871,"rs=nach|00":5872,"rs=nach|01":5873,"rs=nasenspray|10":5874,"rs=na|00":5875,"rs=nee|00":5876,"rs=nee|11":5877,"rs=nein|00":5878,"rs=nein|01":5879,"rs=nein|10":5880,"rs=netflix|10":5881,"rs=netto|11":5882,"rs=neue|01":5883,"rs=neue|10":5884,"rs=neunundneunzig|00":5885,"rs=neunzig|00":5886,"rs=neu|00":5887,"rs=ne|00":5888,"rs=ne|01":5889,"rs=ne|11":5890,"rs=nicht|10":5891,"rs=nimm|11":5892,"rs=nochmal|01":5893,"rs=nochmal|10":5894,"rs=nochmal|11":5895,"rs=noch|01":5896,"rs=noch|10":5897,"rs=noch|11":5898,"rs=normal|00":5899,"rs=norma|11":5900,"rs=notiz|00":5901,"rs=notiz|10":5902,"rs=nur|00":5903,"rs=nur|01":5904,"rs=nur|10":5905,"rs=oben|10":5906,"rs=oder|00":5907,"rs=oh|10":5908,"rs=oh|11":5909,"rs=oma|01":5910,"rs=oma|10":5911,"rs=pack|11":5912,"rs=papa|00":5913,"rs=papa|10":5914,"rs=papa|11":5915,"rs=parken|00":5916,"rs=parken|11":5917,"rs=party|00":5918,"rs=passt|10":5919,"rs=penny|00":5920,"rs=personen|11":5921,"rs=pfand|11":5922,"rs=pferd|00":5923,"rs=pizza|11":5924,"rs=plus|00":5925,"rs=plus|01":5926,"rs=pommes|00":5927,"rs=pommes|01":5928,"rs=pommes|10":5929,"rs=popcorn|00":5930,"rs=popcorn|01":5931,"rs=popcorn|11":5932,"rs=post|10":5933,"rs=proteinriegel|10":5934,"rs=prozent|10":5935,"rs=pro|01":5936,"rs=pro|10":5937,"rs=pro|11":5938,"rs=puzzle|11":5939,"rs=rabatt|10":5940,"rs=raten|10":5941,"rs=regal|01":5942,"rs=rein|00":5943,"rs=rein|10":5944,"rs=reparatur|01":5945,"rs=restaurant|00":5946,"rs=restaurant|10":5947,"rs=rest|00":5948,"rs=rest|10":5949,"rs=rewe|01":5950,"rs=rewe|10":5951,"rs=rossmann|00":5952,"rs=rossmann|11":5953,"rs=r\xfcckg\xe4ngig|10":5954,"rs=sagen|10":5955,"rs=sagen|11":5956,"rs=samstag|00":5957,"rs=samstag|01":5958,"rs=schnell|00":5959,"rs=schon|10":5960,"rs=schreib|10":5961,"rs=schuhe|01":5962,"rs=schule|00":5963,"rs=schwimmbad|01":5964,"rs=schwimmbad|11":5965,"rs=sechs|00":5966,"rs=sekt|11":5967,"rs=shampoo|00":5968,"rs=shampoo|11":5969,"rs=sieben|00":5970,"rs=siebzig|00":5971,"rs=socken|00":5972,"rs=socken|01":5973,"rs=socken|10":5974,"rs=socken|11":5975,"rs=soll|00":5976,"rs=sondern|00":5977,"rs=sonst|10":5978,"rs=so|00":5979,"rs=so|01":5980,"rs=so|10":5981,"rs=so|11":5982,"rs=sparkonto|10":5983,"rs=speichern|10":5984,"rs=spielzeug|00":5985,"rs=spotify|10":5986,"rs=statt|10":5987,"rs=statt|11":5988,"rs=stimmt|00":5989,"rs=stimmt|01":5990,"rs=stimmt|10":5991,"rs=streichen|00":5992,"rs=streich|10":5993,"rs=stunden|10":5994,"rs=st\xfcck|00":5995,"rs=st\xfcck|10":5996,"rs=sushi|01":5997,"rs=sushi|10":5998,"rs=tabletten|00":5999,"rs=tanken|00":6000,"rs=tanken|01":6001,"rs=tanken|11":6002,"rs=tankstelle|00":6003,"rs=tankstelle|01":6004,"rs=tankstelle|10":6005,"rs=tausch|10":6006,"rs=taxi|10":6007,"rs=taxi|11":6008,"rs=tee|01":6009,"rs=telefon|00":6010,"rs=thalia|10":6011,"rs=tim|00":6012,"rs=tim|01":6013,"rs=tim|10":6014,"rs=trinkgeld|11":6015,"rs=uhr|10":6016,"rs=uhr|11":6017,"rs=umgekehrt|10":6018,"rs=um|00":6019,"rs=und|00":6020,"rs=und|01":6021,"rs=und|10":6022,"rs=unter|10":6023,"rs=ups|11":6024,"rs=urlaub|00":6025,"rs=verdoppeln|10":6026,"rs=vergessen|00":6027,"rs=vergiss|10":6028,"rs=verkauft|01":6029,"rs=vielleicht|01":6030,"rs=viel|00":6031,"rs=viel|10":6032,"rs=vierunddrei\xdfig|00":6033,"rs=vier|00":6034,"rs=vom|00":6035,"rs=vom|01":6036,"rs=vorgestern|11":6037,"rs=vorr\xe4te|00":6038,"rs=vor|10":6039,"rs=waren|00":6040,"rs=waren|10":6041,"rs=warte|00":6042,"rs=warte|01":6043,"rs=warte|10":6044,"rs=war|01":6045,"rs=was|00":6046,"rs=was|01":6047,"rs=was|10":6048,"rs=weg|10":6049,"rs=wein|00":6050,"rs=wein|10":6051,"rs=wei\xdf|00":6052,"rs=wei\xdf|10":6053,"rs=weniger|10":6054,"rs=werkstatt|00":6055,"rs=wieder|00":6056,"rs=wieder|10":6057,"rs=wie|00":6058,"rs=wie|10":6059,"rs=will|00":6060,"rs=windeln|00":6061,"rs=windeln|10":6062,"rs=wird|00":6063,"rs=wir|01":6064,"rs=wir|10":6065,"rs=wir|11":6066,"rs=woche|00":6067,"rs=woche|10":6068,"rs=wollte|00":6069,"rs=wurde|00":6070,"rs=zahlendreher|10":6071,"rs=zahlt|00":6072,"rs=zahlt|10":6073,"rs=zahl|00":6074,"rs=zahl|10":6075,"rs=zahnarzt|00":6076,"rs=zahnpasta|11":6077,"rs=zalando|01":6078,"rs=zehn|00":6079,"rs=zieh|11":6080,"rs=zigaretten|01":6081,"rs=zum|00":6082,"rs=zum|01":6083,"rs=zum|10":6084,"rs=zum|11":6085,"rs=zur|00":6086,"rs=zur|10":6087,"rs=zur\xfcckbekommen|10":6088,"rs=zur\xfcckgegeben|00":6089,"rs=zur\xfcckgezahlt|10":6090,"rs=zur\xfcck|00":6091,"rs=zur\xfcck|01":6092,"rs=zur\xfcck|10":6093,"rs=zusammen|01":6094,"rs=zusammen|11":6095,"rs=zuschuss|11":6096,"rs=zu|01":6097,"rs=zu|11":6098,"rs=zweimal|10":6099,"rs=zweitens|10":6100,"rs=zweiunddrei\xdfig|00":6101,"rs=zwei|01":6102,"rs=zwei|11":6103,"rs=zw\xf6lf|00":6104,"rs=\xe4hm|00":6105,"rs=\xe4hm|10":6106,"rs=\xe4hm|11":6107,"rs=\xfcber|00":6108,"rs=\u20ac|10":6109,"rs=\u20ac|11":6110,"s=00":6111,"sk=00E|T":6112,"sk=00E|w":6113,"sk=00w|w":6114,"sk=01E|T":6115,"sk=01E|w":6116,"sk=01T|N,":6117,"sk=01T|w":6118,"sk=01w|N,":6119,"sk=10E|T":6120,"sk=10N,|E":6121,"sk=10N1|E":6122,"sk=10N2|E":6123,"sk=10N2|w":6124,"sk=10w|T":6125,"sk=11E|N1":6126,"sk=11E|T":6127,"sk=11N,|N,":6128,"sk=11N,|N2":6129,"sk=11N2|E":6130,"sk=11N2|N3":6131,"sk=11N2|T":6132,"sk=11N3|E":6133,"sk=11N3|N3":6134,"sk=11N3|w":6135,"sk=11T|N,":6136,"sk=11T|N1":6137,"sk=11T|N2":6138,"sk=11T|N3":6139,"sk=11w|N3":6140}
-D.dIM=new B.X(D.dU4,[55,72,-48,-38,52,-35,61,-36,-46,-36,56,-47,63,48,-33,31,31,32,34,42,-59,74,123,155,-63,-110,61,53,-116,62,38,-33,-58,195,-67,-45,-98,-73,37,-35,-48,71,-42,-45,44,-40,56,76,67,-40,99,-51,42,126,-58,-126,56,-157,34,-35,-46,-90,39,31,-31,40,-54,46,-34,-32,31,42,-65,81,-60,47,34,78,-39,-49,-87,109,-94,108,130,-56,-102,54,-37,-124,34,142,-46,40,37,32,-71,-97,-80,-64,79,63,-59,-81,34,46,-91,50,-71,107,-56,91,131,90,70,92,-39,61,-73,-133,43,-80,-69,41,-59,90,-95,89,73,30,-68,36,-54,-42,54,-65,-50,43,45,64,37,93,56,105,60,-59,-36,-45,-38,-104,128,-87,72,106,71,36,-88,-78,71,-63,-75,-39,-92,-88,48,-108,45,-75,-45,-126,31,-43,-62,53,-151,75,84,-47,77,-49,-38,87,-140,49,87,91,-41,-65,65,-41,-33,80,50,-35,105,-66,-70,87,-31,36,-72,-69,44,-54,-42,-70,36,41,61,106,53,50,-71,30,44,-91,118,-177,-152,45,43,64,75,80,-40,94,31,-63,38,77,41,-56,79,-33,30,-89,-80,147,69,-91,-49,-47,69,-38,31,-39,-32,-42,-35,-86,75,52,-57,-63,-47,108,56,38,31,50,101,35,83,52,-87,81,-34,-54,-37,48,-89,73,-101,-72,42,-49,-60,52,75,70,84,-60,79,-56,-67,96,143,56,-31,75,39,38,-87,-35,47,57,154,-129,-42,66,-64,-30,42,71,79,-41,-75,-39,-44,-88,43,-98,47,-38,54,70,32,81,-38,-64,46,87,55,-78,87,-54,-31,-83,33,-68,57,35,-48,42,-50,51,68,-89,62,38,-72,-72,-38,63,49,93,-52,73,-38,-53,-67,-60,-45,67,-41,-142,49,-32,-45,-61,-87,-96,66,78,77,48,38,40,38,-38,-158,-42,45,69,-56,32,88,-100,69,43,30,71,-82,-54,-60,-92,44,34,-58,-59,-103,65,69,69,55,-52,-66,59,-44,-65,-47,-31,-50,36,-61,78,-83,-101,-48,-42,-41,50,-34,-164,52,52,48,47,49,-45,38,30,33,-47,58,-62,47,37,-34,53,-41,-76,61,30,-52,-99,-48,39,90,-41,-52,-80,129,74,64,71,56,42,48,30,94,50,-107,-34,-36,-53,-74,85,83,-112,146,43,-99,37,59,40,30,39,-35,62,48,33,-31,-116,51,-31,52,117,30,125,98,34,90,46,-127,-59,-46,31,-69,-62,66,39,38,-69,101,52,-54,-89,-44,-104,-90,35,55,-44,35,-80,30,-38,-45,78,-74,-84,34,-43,-150,74,31,31,60,86,92,74,-56,73,-81,35,-131,51,31,62,62,-45,90,-82,-32,-62,30,-84,62,53,-108,53,-149,30,31,-70,47,84,-52,-31,-86,39,36,-53,41,51,-31,32,-140,47,37,-69,42,46,-61,-46,-85,34,38,-31,-40,-131,34,33,-89,32,-64,40,31,-30,36,-43,82,41,66,-147,48,34,-46,-80,-80,32,-35,56,39,-91,36,-58,-113,-78,32,-76,60,-131,46,-128,-30,45,-37,40,43,125,-33,63,-44,-98,56,-35,45,-81,-91,40,-72,-181,126,-135,48,-62,75,-148,-39,-154,-197,-136,-63,31,121,112,138,30,-100,38,54,-31,53,-80,37,-78,-64,-92,-69,-93,58,-69,-48,89,30,30,42,50,-86,38,-32,46,-66,40,-64,-42,-92,31,43,-41,-37,-76,34,-130,61,40,31,-42,-128,97,-96,-59,32,42,-50,-88,50,37,-73,-49,39,-42,62,40,42,-40,-49,38,42,-106,92,-79,64,46,32,38,-73,-157,-33,49,-101,38,-58,-43,65,-65,82,-119,74,-76,59,-40,-49,-183,-63,36,39,64,-51,40,-170,-157,-96,43,-86,-67,30,-74,53,43,-53,-60,65,-58,57,-211,-204,-41,109,67,-245,42,37,-45,-36,-55,-283,-43,-34,-69,-51,31,-53,-43,50,-206,51,71,-70,64,-71,78,-70,-95,43,43,33,-54,-131,-86,-191,36,-157,-97,35,32,32,96,30,70,33,73,39,-70,-118,-107,-45,-48,-61,-125,-43,77,-32,-59,133,-89,44,-78,-81,39,-54,-170,39,-34,-46,33,69,-30,-77,180,49,31,-106,-44,-37,-147,53,43,98,92,-173,40,-61,-156,37,39,-63,-95,-34,39,-61,56,37,-43,-114,-150,-35,-32,111,77,30,-48,-95,38,-79,76,-31,-45,-139,-48,51,63,-81,72,-40,45,44,-40,-31,-192,-63,-157,-36,45,57,-39,38,-189,-99,-126,-75,-51,-67,42,35,30,-34,122,93,46,-44,-66,39,-61,35,37,34,-63,56,34,-43,66,92,-127,-96,-106,68,-83,47,-87,-36,-57,-34,32,-90,-77,-49,31,-145,-151,80,-52,52,-103,-194,-33,-104,-118,106,77,127,-91,-42,-64,38,-65,-112,36,-85,35,41,-86,-75,30,32,70,44,-43,78,-93,-40,72,40,44,-96,-44,73,-88,34,-90,-145,-76,42,-84,59,63,51,-119,-118,-94,56,61,32,-108,-76,36,53,-160,62,42,69,51,-102,-151,91,-224,55,-118,-157,-76,46,-171,88,49,103,86,-81,-105,-106,36,57,52,-54,88,31,-175,30,84,-51,52,-50,-49,-66,38,90,71,-62,-57,-61,53,-124,-100,-98,-51,45,-38,-137,76,-77,50,64,-70,61,-87,-65,-36,-32,-71,-39,-30,41,73,-98,-67,-165,-91,31,38,-37,-32,37,-168,-132,-57,-104,121,34,47,-55,-31,-83,54,-235,-90,-45,-231,33,-31,58,-154,37,-98,-67,-84,60,-58,-82,-71,53,-62,53,86,40,-32,42,-156,-151,115,59,53,-31,-47,-198,44,35,72,66,-74,-139,35,37,-35,92,-98,-118,37,-67,-80,74,-48,-342,-63,38,-68,-152,55,-33,57,46,47,-55,-123,-57,54,92,-141,-108,-69,49,31,51,-89,61,-122,-62,-109,-198,-37,77,-44,-62,-89,-39,44,-86,62,-167,53,94,-77,39,-36,-56,68,-59,103,-43,-43,-85,-68,-99,45,-49,-39,-123,-201,55,-80,58,-115,33,45,-132,35,-47,-60,-35,-32,-62,-116,-127,66,47,42,34,-64,-99,81,34,-185,-38,35,77,34,-40,41,-203,35,-57,44,45,-36,-71,-37,31,-50,30,46,67,-90,47,-138,95,82,-40,35,47,-139,83,81,39,-30,100,-41,84,61,117,77,-37,-41,41,-64,-50,-86,-107,95,37,-53,-59,50,36,-97,88,59,41,-92,-107,76,-69,-133,-61,45,50,-39,56,-50,-45,-50,-90,-120,-111,39,60,57,-53,-55,32,-53,35,-48,-203,60,-137,33,86,-110,-127,-62,-56,34,42,-30,-111,57,57,73,35,-39,45,-100,-92,-63,-79,46,30,63,32,-93,51,50,-37,52,-67,-51,-106,-76,34,65,-30,47,73,-54,41,74,-45,43,39,36,-37,71,-104,34,-33,53,-44,-73,41,73,84,-33,-109,-34,104,38,-71,-50,38,-34,89,109,39,52,-102,-49,34,41,-61,-33,49,-79,73,-33,37,40,38,-46,90,-82,-69,-38,33,-60,103,-32,109,-50,60,-31,-94,36,55,-33,-108,39,42,48,48,40,-33,77,33,-38,-91,40,30,57,-42,-81,63,30,-33,129,41,45,-86,49,-31,-45,31,87,114,37,79,78,32,-132,-78,46,-60,-69,-68,-47,-127,-59,-34,48,-91,-53,34,31,40,36,91,43,-30,50,85,32,89,64,78,-39,-33,40,-69,38,49,-61,-57,53,58,-54,117,-53,-73,50,47,80,-46,-67,33,-108,-48,76,-77,37,31,-63,39,-63,44,42,-46,-44,40,39,-50,93,53,35,-87,-95,-30,36,-38,55,45,55,40,-39,54,-36,33,-57,-65,-61,-31,-44,-87,37,62,31,72,47,-133,33,36,-44,-57,-40,69,50,-53,-127,40,-55,36,-105,31,-61,62,32,64,39,36,-82,-105,-91,35,52,62,53,-87,-62,-88,49,55,30,54,79,43,91,44,63,53,64,-35,-72,64,-67,42,38,-38,-51,93,38,46,-30,36,61,57,40,-75,54,48,-64,-30,51,45,-36,-52,49,49,44,33,31,-66,-130,70,33,-30,38,53,-58,30,55,31,38,37,44,39,40,-58,52,-39,56,32,-40,30,47,48,62,-36,37,-49,31,-59,-93,50,35,40,-73,52,55,62,41,-45,32,74,-54,33,-69,97,69,67,32,-45,-81,60,-86,71,69,49,64,55,64,82,52,84,40,69,46,41,41,-123,37,45,-60,38,35,52,60,30,-48,30,33,-73,77,41,61,32,-32,-88,-91,32,-53,46,-44,54,-61,-46,109,-55,-70,-41,75,43,46,-38,-47,-105,33,-45,-54,48,-42,33,-75,34,-73,-77,-201,30,-56,33,-36,-32,47,65,81,-46,-39,-53,-109,-101,-44,51,-57,-42,50,-78,-43,52,49,-70,-45,34,40,-49,-48,-43,93,-49,-37,32,-68,114,42,-47,37,-55,36,-51,41,-36,45,60,44,61,111,30,36,52,97,-70,-66,-86,43,-46,36,-55,41,-111,104,80,-38,-72,-69,56,-108,-34,37,-68,41,-52,-72,-42,-31,45,-123,-46,-53,-75,-135,-49,64,-75,-43,-63,50,-48,78,-157,-33,65,56,-47,36,-44,-47,30,31,37,-180,-46,45,-34,44,122,-56,-136,-106,44,72,108,-61,-31,-121,-55,-52,-89,34,-80,-40,-46,30,49,-137,80,-58,-72,39,-55,36,60,-85,58,-205,51,-34,-170,-55,49,79,-31,30,-33,30,92,79,47,-57,127,-54,-76,-46,-87,-61,76,33,-93,-59,-31,49,63,-101,-41,-77,46,72,-48,-38,52,-35,61,-36,-46,-36,56,-47,57,35,-48,87,42,-31,-35,37,64,-50,63,-79,63,-80,86,33,56,-97,72,59,-51,44,-44,77,-131,35,67,-46,-42,-37,-107,76,-32,-37,-68,50,-37,60,-54,41,-32,-72,42,31,-50,-33,41,45,-69,54,-113,33,-113,-83,-62,-64,108,79,30,-78,-86,-98,54,42,-40,30,-102,53,50,52,-33,-42,-41,30,-61,-144,57,45,-30,-68,42,39,33,-53,-45,-30,-80,38,-38,53,36,35,-85,53,-100,62,-42,40,-139,-38,50,102,-33,38,38,-57,67,72,49,-45,-34,-45,72,109,64,34,64,41,37,-38,-37,33,-97,66,-38,39,44,-69,-30,53,-68,-47,42,-38,44,-54,-61,46,46,-130,36,43,-43,50,-55,54,38,41,-40,-114,51,49,34,-48,80,58,-95,37,56,-141,50,46,-33,86,41,-76,33,56,-93,31,40,33,-35,-43,-43,-38,39,-82,34,-36,-96,-45,40,44,-71,58,76,-78,-51,30,-44,-46,-34,81,-39,70,61,129,-50,35,95,48,-30,-63,51,-54,78,52,40,-50,49,51,-67,-36,33,-58,-34,-67,37,-84,-61,-106,-49,-75,62,37,31,-72,-53,69,54,112,-32,-40,37,-63,-74,78,-45,-61,-54,35,31,82,-59,49,42,-47,71,-43,47,-43,61,-34,-32,44,-64,44,-84,73,33,73,59,35,56,74,77,52,30,43,77,-42,-70,36,-47,-48,-33,50,-75,38,41,46,-35,-79,38,-87,78,42,-34,-47,-37,-82,38,-39,75,32,-179,31,32,-42,30,-60,53,43,34,-81,34,-58,45,37,49,37,31,38,-69,52,-86,47,56,31,-115,-123,32,-113,40,-51,-45,32,-139,-30,-65,59,-146,36,-30,31,31,-61,34,-79,81,59,-84,38,-37,42,56,61,36,-44,58,68,-31,30,-38,45,-82,82,65,91,-79,39,44,64,86,-53,-39,-65,-44,-31,-30,-62,-44,58,-35,38,33,37,-55,39,-88,-82,-39,-90,121,-36,-36,-30,128,32,37,97,-123,86,60,-62,43,30,75,59,70,-33,-68,79,-82,-81,33,-136,60,93,36,-36,54,37,64,-46,63,-70,-41,-89,68,56,43,61,-68,-58,65,-51,-80,56,76,-51,48,-71,56,-74,36,34,-30,-65,-92,-43,-30,37,-39,-79,44,79,-48,-45,65,-51,-43,-38,52,58,-34,-37,-57,-43,-36,37,46,-35,45,39,57,31,-78,60,-48,-30,-70,68,67,48,-48,-43,-49,43,64,40,74,40,-33,30,-45,36,-43,-47,-69,39,-77,76,-31,40,33,31,35,-30,83,71,36,63,33,-68,52,-79,59,-86,36,-73,-44,49,-32,-55,-81,32,43,-77,81,42,39,-37,34,41,-41,-30,-67,40,-58,-55,72,-72,55,-89,-30,56,32,-96,-93,34,46,-83,-43,66,-114,-50,-81,-43,55,-146,-81,49,142,46,-49,33,-67,-52,-57,31,-59,-50,115,49,42,-63,34,-33,68,55,31,39,50,-113,-73,-53,52,35,51,-66,30,-35,-87,32,-61,46,-73,-100,40,124,45,-55,62,-64,91,-53,-43,-91,-39,-40,-40,-52,49,-134,36,80,49,34,45,-40,45,37,33,-58,-86,52,-55,-78,34,73,35,-113,51,59,-87,-35,-56,56,-57,-40,58,80,40,-79,-39,-58,31,72,-148,41,43,-34,-88,37,-73,44,-34,-33,94,-80,32,-30,63,125,-41,38,-60,50,173,141,120,81,40,83,-60,-48,-59,-39,52,48,-31,39,-72,-61,-31,-50,107,129,74,64,71,36,38,-39,51,52,-30,-45,62,74,30,-87,-185,-53,-96,33,76,63,61,70,156,49,131,211,111,121,82,154,117,31,117,104,203,59,81,118,48,-76,42,60,66,-32,47,85,-40,114,58,-52,33,30,-43,-48,100,89,38,-35,-47,-53,-43,-116,-35,37,37,32,-37,-60,115,73,-57,35,49,-80,-45,30,-57,41,-41,-50,57,-35,-36,-33,30,-58,36,-81,95,57,-70,44,-62,-36,-32,-59,32,40,-63,-102,-54,90,92,-59,56,-94,-40,-66,-48,-59,-81,130,36,70,50,42,-70,36,48,-120,-44,-119,-158,-138,-120,-177,-125,-204,-110,-173,-35,41,-33,-54,48,46,-38,57,-35,-71,-61,58,-54,-71,133,-148,52,-34,-47,44,51,-54,-45,72,35,79,-38,51,-52,65,39,-34,-55,39,-33,43,-49,-48,40,-34,37,-30,66,62,70,-39,48,37,42,39,36,-74,-38,-117,111,-84,-63,-107,-82,-51,34,40,103,47,39,60,-38,78,39,-73,-38,-32,47,40,32,43,-64,-78,-71,40,30,31,31,43,30,-60,65,-57,-58,52,38,31,30,54,-72,-96,34,52,86,30,-33,-59,-46,-45,52,-36,-50,74,30,-116,-90,-49,31,137,-32,-51,57,48,79,94,41,-108,36,-119,58,68,103,101,36,-59,72,68,34,45,-96,54,-34,67,-66,-60,-33,-68,-47,32,-33,66,-50,36,-62,35,33,50,-34,39,32,58,-45,-36,53,42,69,93,-43,-31,-73,85,35,-62,-44,46,60,43,-107,48,-39,96,42,-35,68,-83,41,37,-54,-50,89,-45,50,-45,37,-34,-77,-32,-56,-33,-37,-88,-56,40,-57,39,-32,45,-45,-71,68,-44,40,-56,34,60,122,-51,68,36,-89,34,65,-101,34,-100,31,52,-30,-61,39,-54,40,-41,76,-51,-36,64,45,-78,57,48,-36,33,-72,-43,33,-53,-40,49,-91,-45,-50,68,33,-76,-51,-54,33,85,-41,-56,-99,85,47,39,-78,75,-61,45,-101,52,-44,63,37,-69,111,46,42,55,60,38,-62,-87,40,43,-81,-39,81,70,48,58,84,-54,42,-108,59,50,-70,87,43,70,34,-39,-64,-55,77,33,-30,-54,-63,45,120,-55,-85,-48,125,34,45,-83,-117,61,42,37,-42,37,42,-56,36,42,-66,-130,31,32,49,70,37,-57,62,-38,52,-97,57,-51,30,32,52,-102,55,-66,-45,61,-64,-136,70,38,38,-61,-40,33,37,-36,119,42,-57,-102,51,47,31,-36,76,-56,-38,-31,-31,-38,-44,36,51,88,-73,32,-49,46,55,-55,-64,-41,-30,56,95,-111,-63,81,35,78,-61,34,-35,39,44,-129,43,45,41,-55,58,50,39,-63,-47,45,-31,57,135,-39,32,-177,39,-51,-37,-40,49,-31,48,44,38,66,31,-99,-73,-60,-38,71,36,32,45,-46,-37,103,44,55,-43,61,-30,-84,72,46,38,-72,-91,30,64,31,-42,-93,-38,45,76,53,-59,43,-44,65,-41,65,-55,43,-34,37,-49,34,49,61,-165,39,-68,43,-36,51,-42,-38,-46,48,-31,37,-40,33,-32,53,39,32,35,-64,-64,-61,86,41,-63,-34,-74,52,40,-84,59,-79,-101,34,69,-40,30,-44,-34,-82,33,45,37,-103,57,34,33,-31,48,36,39,-77,35,42,40,42,51,31,32,-32,36,53,-51,-81,32,48,50,-50,38,-77,38,32,34,-33,-40,-49,-40,61,-39,-96,33,-48,40,40,54,-68,-31,-55,-123,-30,-44,-51,-78,-36,-35,46,-40,-43,77,-72,-67,48,31,52,-133,141,46,67,-45,55,51,-44,33,45,37,58,-74,-37,55,-32,49,33,47,149,-60,56,-82,-43,65,-117,-85,53,50,30,-36,-33,-50,-89,-37,39,-86,-81,-31,42,-135,54,-38,39,31,40,-42,-62,82,39,32,81,39,31,33,-31,-48,-62,30,71,37,34,32,49,-83,-66,-43,38,125,-41,40,-42,-59,74,-128,69,-40,-30,32,54,31,42,-51,56,-40,-106,35,44,78,83,42,45,54,67,-95,38,51,44,-62,34,-83,-46,-60,46,89,132,-78,32,-89,46,63,-48,-104,-30,48,43,-126,-45,55,-108,70,-69,50,-134,-74,85,36,-79,-33,68,-30,-103,-47,79,-146,-216,70,-103,-109,53,-143,-35,-66,-54,66,30,104,30,-70,46,34,-40,-67,62,31,62,-87,-70,-73,91,42,-55,-31,-50,37,-37,32,-130,55,-90,-78,96,91,-33,-112,-94,-31,91,45,-32,41,-44,34,39,43,106,-99,78,56,43,-84,50,-78,49,-62,50,-121,113,31,73,71,102,35,99,-52,-136,39,-90,-89,65,106,-111,-92,33,50,-61,-44,-58,-161,38,36,34,40,39,108,-30,62,-82,30,-82,-62,-60,-33,-72,-86,-53,80,-50,48,56,-37,-56,-73,-59,93,-48,115,-30,-33,37,-34,-91,-87,-56,-60,-56,-36,48,32,-37,38,-49,47,71,-45,-36,74,72,53,38,67,-81,46,47,44,49,-56,39,-32,-49,69,65,-46,34,63,-35,-34,95,79,66,65,49,-31,119,35,-58,-49,36,30,-54,-62,-69,-32,53,41,-47,-38,41,-56,-37,-79,-113,49,-35,56,-35,37,-100,-96,-107,64,-52,56,35,-64,36,53,48,34,-54,-40,-31,-31,30,-53,-72,129,-88,-46,37,-48,-52,31,-46,-43,59,-124,-47,-68,-82,-65,-44,-66,-88,-31,54,64,-37,-74,40,-74,-139,-47,42,-65,31,-40,-38,-88,44,-35,34,-54,-68,31,-33,34,36,-66,43,-50,-42,43,-124,74,-215,81,-39,30,71,-44,39,-42,-69,-56,40,37,-39,-89,47,-199,34,-90,-89,-31,-30,-53,-55,67,39,31,56,-51,-81,49,48,35,48,-140,55,-98,31,-182,43,-40,-107,39,-34,-92,-38,32,-56,-60,-60,-51,-59,38,-85,-31,-53,-32,-49,-48,32,41,77,34,58,-32,38,102,-139,32,38,-94,30,-44,90,-50,-55,-89,-113,-42,-71,-130,-58,-30,32,50,41,56,58,-66,82,39,87,50,-79,-48,-83,81,-36,30,-178,-60,89,59,-66,-35,39,-81,-46,-101,49,-60,57,45,56,36,31,-101,32,31,-88,39,57,108,-59,46,-56,81,-77,36,-39,-61,-39,37,77,33,-77,-53,-69,42,-72,42,-56,-106,-72,54,38,40,35,35,59,49,-32,-45,-199,-43,55,142,-107,41,97,36,-115,-106,-134,-37,42,76,-37,34,-57,104,-41,163,-64,67,73,-61,140,37,-30,-47,35,118,-113,-73,100,55,31,-49,92,-278,74,-34,-71,32,43,43,41,-90,61,-30,39,-43,31,34,-30,-71,50,-54,50,-58,-31,54,-142,50,50,74,62,-81,-96,38,46,-117,31,-67,71,52,41,-39,-167,50,-56,32,35,35,-39,-41,40,-64,-55,-99,-59,36,-74,54,-38,-58,30,-64,-49,35,-87,36,-36,-88,-69,99,-41,-32,31,71,49,-54,-31,-94,48,-30,56,46,32,-37,-44,-55,-43,38,33,-123,31,81,31,77,-66,66,-154,57,53,-31,-77,-179,33,-108,39,49,-150,-34,-34,51,31,39,41,38,-98,42,36,-40,-52,-31,-104,-46,32,-36,81,50,31,55,-75,35,-49,-46,106,-91,-69,58,51,-64,106,130,-69,-35,67,-100,49,-222,35,53,-52,-99,111,48,40,-52,32,87,40,98,62,32,97,60,-58,-73,77,-39,73,-49,-39,-37,-121,-49,37,41,-54,-119,-110,86,88,40,60,-48,-41,-64,30,87,50,-89,80,57,-73,-99,-33,-44,32,37,-70,-58,-52,35,-81,31,70,54,-72,-109,30,-80,49,45,-62,-79,-72,104,-31,-89,31,-108,-84,-41,-33,36,67,-139,-54,45,52,33,42,-46,53,-52,-83,-65,39,37,-66,50,-60,-34,-65,38,-96,36,-63,51,70,-64,-43,-32,-53,101,-38,-52,35,-48,85,-57,79,-71,77,-151,-31,-39,-54,-38,31,60,-103,32,-43,-84,37,-52,66,-35,-44,-109,-47,34,68,75,-92,33,-38,-43,-105,129,-38,-44,-75,50,66,59,-102,-105,-58,-39,-72,53,57,35,-38,55,-176,-99,64,53,-64,65,52,-179,35,72,-60,-68,-99,-94,-32,-50,63,31,-34,31,178,-30,-90,95,37,-100,-69,31,49,39,33,-47,-56,-37,-34,-42,-47,59,-108,73,133,-91,-34,-56,-59,-76,55,-47,-67,-53,60,46,55,-57,-35,-45,39,-42,-98,-95,66,-164,30,44,173,47,-43,108,34,-92,-31,-133,-70,-197,88,46,-39,-173,48,-49,-140,-62,-46,51,-92,-43,32,39,58,-92,79,-50,-83,-112,41,51,-142,-86,37,30,-107,-86,-42,-46,37,31,33,123,45,-123,-30,-51,-46,-54,35,94,45,-114,35,-84,75,47,-47,-74,71,-41,-57,-35,-49,47,45,89,44,-108,-68,-72,45,-168,31,-198,36,37,73,74,39,47,-94,78,40,53,83,47,-39,-96,-161,-54,-118,57,-67,64,-56,62,-69,32,-43,-87,30,47,31,59,45,65,33,97,84,42,-30,38,45,62,-33,-82,78,-47,-102,-71,45,-133,38,51,-31,115,31,35,30,31,-58,-59,34,-61,-65,-38,52,31,62,-61,115,-56,53,54,66,30,-75,69,-71,-60,-82,35,35,41,-69,95,98,-72,-47,-124,-178,-53,34,40,-47,-100,34,-52,46,36,56,44,31,-127,-108,-39,-166,31,59,-41,79,39,79,50,-54,-36,74,86,-55,38,-76,113,-86,-59,-73,-78,65,-37,36,67,-91,-32,37,-42,-82,34,-31,-71,-92,-37,37,37,36,42,47,56,73,-73,48,33,-83,107,46,114,-39,124,176,50,-54,-33,-75,86,44,-63,61,38,53,31,90,94,88,39,30,34,-50,34,89,83,-30,54,40,-33,-65,39,85,55,38,-49,-69,31,-47,-46,-64,-47,30,-91,52,46,72,44,-153,43,-90,41,-59,-44,41,-94,38,-30,38,-56,-100,55,50,51,-55,84,55,-71,-83,-41,-72,48,-36,32,-41,-35,61,-66,-34,73,33,46,-49,33,-31,43,40,-38,-32,35,-39,-57,38,-58,-40,-51,36,-56,73,47,-111,-99,46,-31,-66,46,38,36,-70,-68,-35,105,-33,-121,-41,-37,-125,36,31,-43,-32,-111,66,66,-61,38,-45,72,-33,48,70,96,51,38,-78,58,30,-44,57,-120,61,-90,32,33,-79,-65,-104,-83,42,-76,-60,-67,-34,-70,61,-65,-30,41,-58,-30,-34,-98,31,56,-84,75,-62,34,-45,36,-67,-85,-88,-80,-46,-47,40,-47,71,47,-70,36,-58,-74,-38,41,61,49,-47,43,-81,61,47,-52,-59,-32,-55,-113,32,-107,-31,52,62,-58,-89,53,65,-40,-63,32,-45,-55,-51,54,-36,66,34,32,-84,42,-47,32,-57,82,59,-50,-35,39,-55,30,-44,-46,-74,-54,52,-45,-42,36,44,43,-36,94,-43,51,44,49,30,-65,-53,50,-37,-61,63,32,-45,-39,69,-98,-37,38,-51,-70,57,75,84,63,-93,-130,34,83,-36,48,49,-100,69,-49,54,39,-51,36,-42,-66,45,-44,-37,43,-41,48,-39,-68,-31,30,-45,-50,70,49,34,82,-77,42,75,-46,42,-51,-101,64,81,-42,-58,-51,-31,49,45,47,-67,-79,-30,-79,-45,53,-66,46,-34,33,-35,68,54,32,114,-43,44,-30,-47,38,-33,49,-88,46,43,-55,-59,68,118,112,-48,73,-59,33,-33,-56,48,-35,68,57,-94,-82,70,-50,30,-63,49,37,40,-44,46,31,48,-30,-53,-52,79,-30,-39,54,-44,-38,-37,-57,-35,-45,33,-77,75,-34,132,-81,-35,33,-31,-71,61,58,-100,-34,-72,96,-58,40,65,33,-96,79,42,-48,-38,75,-74,67,41,-39,-97,52,-111,129,96,-70,-58,-53,60,-137,59,87,-35,38,40,-47,108,-49,80,-123,-69,-43,77,-71,-71,40,-38,52,69,49,-82,55,150,67,-33,-37,-84,42,110,-32,51,-46,47,36,30,-71,-30,88,69,-36,-33,-45,53,-36,-32,86,-35,101,62,31,37,-44,-32,-36,62,51,-83,42,162,-74,82,-48,-30,-33,45,-30,-67,-88,100,89,61,-66,72,105,72,86,-33,71,45,-70,-91,-58,-34,62,38,46,55,-115,-58,-72,-52,-37,-49,-45,-99,45,87,-39,33,-33,30,-33,-87,-65,31,-35,42,-49,-33,-32,-45,-114,-113,-54,-36,58,-76,35,34,51,43,45,-103,-34,-61,-68,130,-114,-45,77,-53,-36,68,-33,45,-38,53,87,103,-47,48,-56,31,61,-59,71,-47,-64,-107,-51,-35,32,49,33,47,-161,47,-108,-49,34,-38,31,101,-45,44,42,-42,-41,-35,-32,-52,32,75,50,38,73,83,-59,132,-53,-35,55,-72,-71,31,-66,-103,31,-69,-67,-99,-92,47,95,-48,-37,60,-38,30,-34,-66,60,-33,119,101,45,-70,-100,118,42,-94,36,-31,41,58,76,40,40,-39,51,35,37,-41,71,53,-67,43,63,48,70,30,-101,-52,84,69,58,-46,57,58,33,-58,33,36,-63,-57,-56,-100,35,46,-37,-55,-208,-44,-53,66,32,42,-39,97,-109,70,62,37,51,70,-63,32,51,46,52,59,34,-92,99,31,34,30,48,-62,-42,-60,50,39,-35,-50,-57,55,58,35,-68,39,-46,32,-82,-79,44,-33,-60,61,32,-84,-50,31,-40,-63,33,-106,-36,30,30,31,41,34,-111,-32,-43,64,-33,42,46,-79,-121,-98,78,33,34,-58,-124,77,-52,57,-42,47,-31,-68,-36,35,-46,177,-93,-38,32,-30,52,30,43,-33,-82,32,51,45,-92,45,61,50,-33,-46,-48,-59,30,53,-61,61,-33,-54,56,-61,-83,-35,53,37,49,48,63,-75,-55,46,-52,66,33,-33,-40,-84,30,37,-77,31,-46,122,51,42,48,58,76,52,45,-65,42,-52,51,-109,-57,-73,-37,31,35,-73,50,-81,-63,-38,108,37,36,-45,-91,-36,31,-53,-107,-51,36,57,52,-63,34,49,49,-30,-31,31,-53,-62,42,-97,-50,34,-73,34,38,-47,-47,-64,-50,-91,49,39,83,-45,49,38,42,-93,113,-40,60,31,35,-58,32,-100,-35,-51,42,31,50,42,-136,48,49,-36,40,87,-51,73,-70,43,79,-79,45,-76,58,-30,-37,-71,44,33,-49,-111,42,31,48,72,76,66,41,48,36,33,77,-55,-67,-116,94,-90,33,-86,-47,37,-69,61,74,39,48,63,-131,51,-118,-59,-32,-61,48,-53,-59,36,30,-70,-51,34,-40,34,-71,-52,30,38,-52,35,-36,-63,-43,-72,-31,38,-77,66,-52,32,-71,40,-51,-72,45,37,-84,-40,-56,-34,-57,-50,-73,55,35,-33,-52,36,30,-35,-56,33,72,43,32,-68,50,37,34,47,36,66,-59,-37,53,-43,30,32,50,34,40,32,51,-67,-64,48,44,-60,-66,42,-70,47,-42,34,40,-42,30,52,-123,31,-30,52,42,-45,-82,-95,-75,32,64,31,57,56,54,52,64,44,55,-62,-65,-46,38,-78,32,47,30,-70,45,36,69,-31,32,-64,-36,53,47,-46,-41,-32,-42,43,59,-50,-101,59,-45,-94,-48,74,-73,88,68,-104,31,42,-31,-54,-36,-32,-106,-45,53,-38,-69,-82,67,-53,-50,78,-89,-35,-74,-49,-77,98,-94,153,64,-41,54,-47,71,-31,-41,-99,30,32,38,34,-69,34,43,31,33,-66,35,-67,60,47,-45,-35,31,-43,-48,-92,48,52,-42,-55,75,52,35,104,40,-59,39,-90,38,43,-55,-42,61,-39,-53,-83,-39,47,-46,33,37,-84,122,50,55,-61,49,70,-54,-36,-91,-121,87,130,-42,-50,-80,-56,41,-33,49,35,-35,55,-36,-36,41,-70,-65,37,35,33,-79,36,41,-35,-102,-178,-43,37,-59,-59,38,-100,34,-42,69,-53,41,-81,59,-73,61,-46,-46,-48,-61,-52,30,-54,-123,-44,40,-34,-56,-32,49,57,-31,36,48,-86,42,43,-39,47,86,55,-37,49,31,89,-45,43,-113,43,-100,-72,49,-51,-89,47,105,-61,56,-37,49,-73,-31,34,-58,34,46,-112,38,63,-80,39,-62,-55,-75,59,-108,40,-89,41,-35,-52,-136,140,36,-64,-49,30,43,38,-37,63,30,-39,96,-51,42,72,109,44,38,36,-72,41,37,38,39,-33,56,-36,-39,58,83,-86,47,47,-40,-98,70,-50,78,-93,34,36,66,-88,62,-53,42,31,30,-63,-76,-69,38,73,-56,-45,102,-63,81,-37,-88,58,47,-58,-128,-37,140,-84,83,-61,60,-45,68,75,-53,30,33,-112,72,-41,-45,45,-36,68,51,37,-34,-71,57,58,-41,-52,35,-47,-38,32,-33,47,-35,-41,48,-36,37,-96,-30,-46,41,-75,38,-67,51,-49,64,-40,77,-86,35,-41,-42,41,-85,-47,87,36,-81,80,-43,-35,-49,-52,-99,49,-65,-68,32,-43,-48,56,-52,58,40,-80,-41,-83,-37,-34,-68,84,-44,-42,-111,32,47,-32,36,61,-32,52,-31,-88,35,-31,63,-54,65,-59,-55,72,53,90,35,49,-65,86,-106,-51,38,-34,47,35,-54,37,-32,-42,71,-51,38,34,-69,81,-69,-41,78,-40,-33,-93,-149,-52,-87,36,-38,-48,-51,86,-91,-65,-30,59,-57,58,-77,-41,-49,45,-63,-42,74,-43,-32,-131,-39,-55,-45,-63,32,-31,-66,-69,81,-46,-58,-64,-49,35,-53,52,-69,50,60,-71,-36,33,-30,-101,-39,59,-47,-66,38,37,51,-92,-43,-36,36,57,-69,31,75,-58,44,-43,-43,80,-90,-34,40,-43,75,-105,-38,-48,-74,49,-89,81,-99,-58,34,49,81,-41,-47,-103,-39,30,-56,-30,-76,81,32,-84,-106,48,34,56,44,-30,47,-34,-94,41,41,-59,-97,-73,-43,-32,34,43,36,-39,30,-52,-36,-48,59,-32,35,-79,41,-120,-41,-47,-37,35,-37,42,-31,-31,-84,-58,103,-69,-63,-64,41,42,-115,30,-38,-114,76,72,-31,42,-100,41,-34,39,32,68,-72,-37,47,-38,73,44,43,-57,-45,75,-46,37,-42,-66,-62,57,40,-42,-36,43,-50,38,40,33,-31,36,-77,33,-38,37,64,34,61,38,-76,34,-52,31,44,-62,-76,40,43,-30,-44,44,64,-49,-50,52,-117,99,35,-33,47,-31,78,68,43,69,-136,67,-33,50,-67,-35,69,-67,47,-66,-46,77,-63,-160,75,68,31,92,128,36,56,34,34,61,46,44,34,48,-30,53,58,42,-54,47,-32,48,-48,-38,93,-36,-54,53,-47,-33,58,68,82,93,79],x.I)
-D.dRB={drei:0,vier:1,"f\xfcnf":2,sechs:3}
-D.dIO=new B.X(D.dRB,[3,4,5,6],x.I)
+D.dIF=new B.X(D.dNo,[D.d74,D.cY0,D.cOX],x.O)
+D.dNW={zwanzig:0,"drei\xdfig":1,dreissig:2,vierzig:3,"f\xfcnfzig":4,fuffzig:5,fufzig:6,fuffzich:7,"f\xfcnfzich":8,zwanzich:9,sechzig:10,siebzig:11,achtzig:12,neunzig:13}
+D.zE=new B.X(D.dNW,[20,30,30,40,50,50,50,50,50,20,60,70,80,90],x.I)
+D.dPg={drittel:0,viertel:1,"f\xfcnftel":2,sechstel:3}
+D.dIL=new B.X(D.dPg,["drei","vier","f\xfcnf","sechs"],x.w)
+D.dNk={"f\xfcnfer":0,zehner:1,zwanziger:2,zwanni:3,fuffi:4,fuffziger:5,"f\xfcnfziger":6,hunni:7,hunderter:8,heiermann:9,"f\xfcnfhunderter":10,zweihunderter:11}
+D.jm=new B.X(D.dNk,[5,10,20,20,50,50,50,100,100,5,500,200],x.I)
+D.dU9={ein:0,eins:1,zwei:2,zwo:3,drei:4,vier:5,"f\xfcnf":6,sechs:7,sieben:8,acht:9,neun:10}
+D.zF=new B.X(D.dU9,[1,1,2,2,3,4,5,6,7,8,9],x.I)
+D.dRo={zwei:0,zweit:1,drei:2,dritt:3,vier:4,viert:5,"f\xfcnf":6,"f\xfcnft":7,sechs:8,sechst:9,sieben:10,siebt:11,acht:12}
+D.dIM=new B.X(D.dRo,[2,2,3,3,4,4,5,5,6,6,7,7,8],x.I)
+D.dU5={"k=E|T":0,"k=N,|E":1,"k=N,|N,":2,"k=N,|N2":3,"k=N1|E":4,"k=N1|w":5,"k=N2|E":6,"k=N2|N3":7,"k=N2|T":8,"k=N2|w":9,"k=N3|E":10,"k=N3|N3":11,"k=T|N,":12,"k=T|N3":13,"k=T|T":14,"k=T|w":15,"k=w|E":16,"k=w|w":17,"kk=E N2|T $":18,"kk=E N2|w $":19,"kk=E N2|w w":20,"kk=E T|N1 $":21,"kk=E T|N2 $":22,"kk=E T|N2 E":23,"kk=E T|w T":24,"kk=E T|w w":25,"kk=E w|N1 E":26,"kk=E w|N2 $":27,"kk=E w|T $":28,"kk=E w|T N1":29,"kk=E w|w $":30,"kk=E w|w N1":31,"kk=E w|w N2":32,"kk=N, E|T N2":33,"kk=N, E|T w":34,"kk=N, E|w $":35,"kk=N, E|w T":36,"kk=N, T|N2 $":37,"kk=N, T|w $":38,"kk=N, w|N, $":39,"kk=N, w|N, T":40,"kk=N, w|N, w":41,"kk=N, w|N2 $":42,"kk=N, w|T N,":43,"kk=N, w|T w":44,"kk=N, w|w $":45,"kk=N, w|w T":46,"kk=N, w|w w":47,"kk=N1 E|N2 $":48,"kk=N1 E|N2 T":49,"kk=N1 E|T $":50,"kk=N1 E|T N,":51,"kk=N1 E|T N1":52,"kk=N1 E|T N2":53,"kk=N1 E|T T":54,"kk=N1 E|T w":55,"kk=N1 E|w $":56,"kk=N1 E|w N,":57,"kk=N1 E|w N1":58,"kk=N1 E|w w":59,"kk=N1 N2|T $":60,"kk=N1 N2|T N2":61,"kk=N1 N2|T w":62,"kk=N1 N2|w $":63,"kk=N1 N2|w N1":64,"kk=N1 N2|w N2":65,"kk=N1 T|N2 N2":66,"kk=N1 T|N3 $":67,"kk=N1 T|N3 w":68,"kk=N1 w|N1 E":69,"kk=N1 w|N3 $":70,"kk=N1 w|T $":71,"kk=N1 w|T N1":72,"kk=N1 w|T N2":73,"kk=N1 w|T N3":74,"kk=N1 w|T w":75,"kk=N1 w|w $":76,"kk=N1 w|w T":77,"kk=N1 w|w w":78,"kk=N2 E|N1 $":79,"kk=N2 E|N2 E":80,"kk=N2 E|N2 T":81,"kk=N2 E|T N,":82,"kk=N2 E|T N1":83,"kk=N2 E|T N2":84,"kk=N2 E|T T":85,"kk=N2 E|T w":86,"kk=N2 E|w $":87,"kk=N2 N2|N2 w":88,"kk=N2 N2|T N2":89,"kk=N2 N2|w $":90,"kk=N2 N2|w N1":91,"kk=N2 N2|w N2":92,"kk=N2 N2|w T":93,"kk=N2 T|N, $":94,"kk=N2 T|N1 N2":95,"kk=N2 T|N2 $":96,"kk=N2 T|N3 T":97,"kk=N2 T|w T":98,"kk=N2 w|N1 $":99,"kk=N2 w|N1 T":100,"kk=N2 w|N2 $":101,"kk=N2 w|N2 E":102,"kk=N2 w|T $":103,"kk=N2 w|T N,":104,"kk=N2 w|T w":105,"kk=N2 w|w N1":106,"kk=N2 w|w N3":107,"kk=N2 w|w w":108,"kk=N3 E|T $":109,"kk=N3 E|T w":110,"kk=N3 E|w $":111,"kk=N3 E|w N2":112,"kk=N3 E|w T":113,"kk=N3 E|w w":114,"kk=N3 N2|w $":115,"kk=N3 T|N2 T":116,"kk=N3 T|N3 $":117,"kk=N3 T|w w":118,"kk=N3 w|N1 $":119,"kk=N3 w|N2 E":120,"kk=N3 w|N3 $":121,"kk=N3 w|N3 T":122,"kk=N3 w|T $":123,"kk=N3 w|T N,":124,"kk=N3 w|T w":125,"kk=N3 w|w N2":126,"kk=N3 w|w T":127,"kk=N3 w|w w":128,"kk=T N,|E w":129,"kk=T N,|N2 w":130,"kk=T N,|T $":131,"kk=T N,|T N2":132,"kk=T N,|T w":133,"kk=T N,|w $":134,"kk=T N,|w N,":135,"kk=T N,|w N2":136,"kk=T N,|w N3":137,"kk=T N,|w T":138,"kk=T N1|E $":139,"kk=T N1|E N2":140,"kk=T N1|E T":141,"kk=T N1|N2 T":142,"kk=T N1|N2 w":143,"kk=T N1|T $":144,"kk=T N1|T N2":145,"kk=T N1|T N3":146,"kk=T N1|T w":147,"kk=T N1|w T":148,"kk=T N1|w w":149,"kk=T N2|E $":150,"kk=T N2|E N2":151,"kk=T N2|E T":152,"kk=T N2|E w":153,"kk=T N2|N2 $":154,"kk=T N2|T N,":155,"kk=T N2|T N1":156,"kk=T N2|T N2":157,"kk=T N2|T N3":158,"kk=T N2|T w":159,"kk=T N2|w N1":160,"kk=T N2|w N2":161,"kk=T N2|w T":162,"kk=T N2|w w":163,"kk=T N3|E $":164,"kk=T N3|E T":165,"kk=T N3|E w":166,"kk=T N3|N1 E":167,"kk=T N3|N2 T":168,"kk=T N3|N2 w":169,"kk=T N3|N3 $":170,"kk=T N3|N3 T":171,"kk=T N3|N3 w":172,"kk=T N3|T $":173,"kk=T N3|T w":174,"kk=T N3|w $":175,"kk=T N3|w N,":176,"kk=T N3|w N2":177,"kk=T N3|w N3":178,"kk=T N3|w w":179,"kk=T T|N1 E":180,"kk=T T|N1 N2":181,"kk=T T|N2 $":182,"kk=T T|N2 E":183,"kk=T T|N2 N2":184,"kk=T T|w N3":185,"kk=T T|w T":186,"kk=T T|w w":187,"kk=T w|N1 $":188,"kk=T w|N1 E":189,"kk=T w|N1 N2":190,"kk=T w|N2 $":191,"kk=T w|N2 E":192,"kk=T w|N2 N2":193,"kk=T w|N2 w":194,"kk=T w|N3 N2":195,"kk=T w|N3 T":196,"kk=T w|N3 w":197,"kk=T w|T $":198,"kk=T w|T N,":199,"kk=T w|T N1":200,"kk=T w|T N3":201,"kk=T w|w N,":202,"kk=T w|w N2":203,"kk=T w|w N3":204,"kk=^ E|N2 $":205,"kk=^ E|N2 w":206,"kk=^ E|T N2":207,"kk=^ E|w T":208,"kk=^ E|w w":209,"kk=^ N,|T $":210,"kk=^ N,|T N,":211,"kk=^ N,|T N2":212,"kk=^ N,|T w":213,"kk=^ N,|w N,":214,"kk=^ N,|w T":215,"kk=^ N,|w w":216,"kk=^ N1|E w":217,"kk=^ N1|N2 $":218,"kk=^ N1|N2 w":219,"kk=^ N1|T w":220,"kk=^ N1|w $":221,"kk=^ N1|w T":222,"kk=^ N1|w w":223,"kk=^ N2|E T":224,"kk=^ N2|E w":225,"kk=^ N2|N2 $":226,"kk=^ N2|N2 T":227,"kk=^ N2|T N2":228,"kk=^ N2|T N3":229,"kk=^ N2|T w":230,"kk=^ N2|w $":231,"kk=^ N2|w N1":232,"kk=^ N2|w T":233,"kk=^ N2|w w":234,"kk=^ N3|N3 $":235,"kk=^ N3|T $":236,"kk=^ N3|T N3":237,"kk=^ N3|T w":238,"kk=^ N3|w $":239,"kk=^ N3|w N3":240,"kk=^ N3|w T":241,"kk=^ T|N, w":242,"kk=^ T|N1 $":243,"kk=^ T|N1 E":244,"kk=^ T|N1 N2":245,"kk=^ T|N1 T":246,"kk=^ T|N1 w":247,"kk=^ T|N2 $":248,"kk=^ T|N2 N2":249,"kk=^ T|N2 T":250,"kk=^ T|N2 w":251,"kk=^ T|N3 $":252,"kk=^ T|N3 E":253,"kk=^ T|N3 N2":254,"kk=^ T|N3 T":255,"kk=^ T|N3 w":256,"kk=^ T|T N,":257,"kk=^ T|T N3":258,"kk=^ T|T T":259,"kk=^ T|T w":260,"kk=^ T|w E":261,"kk=^ T|w N,":262,"kk=^ T|w N1":263,"kk=^ T|w N2":264,"kk=^ T|w N3":265,"kk=^ T|w w":266,"kk=^ w|E $":267,"kk=^ w|E w":268,"kk=^ w|N, w":269,"kk=^ w|N1 $":270,"kk=^ w|N1 E":271,"kk=^ w|N1 N2":272,"kk=^ w|N1 w":273,"kk=^ w|N2 N2":274,"kk=^ w|N2 T":275,"kk=^ w|N2 w":276,"kk=^ w|N3 $":277,"kk=^ w|N3 E":278,"kk=^ w|N3 T":279,"kk=^ w|N3 w":280,"kk=^ w|T $":281,"kk=^ w|T N,":282,"kk=^ w|T N1":283,"kk=^ w|T N2":284,"kk=^ w|T N3":285,"kk=^ w|T w":286,"kk=^ w|w E":287,"kk=^ w|w N1":288,"kk=^ w|w N3":289,"kk=^ w|w w":290,"kk=w E|T $":291,"kk=w E|w $":292,"kk=w E|w T":293,"kk=w N,|T $":294,"kk=w N,|T N2":295,"kk=w N,|w $":296,"kk=w N,|w N,":297,"kk=w N,|w w":298,"kk=w N1|E N2":299,"kk=w N1|E T":300,"kk=w N1|N2 $":301,"kk=w N1|N2 T":302,"kk=w N1|T $":303,"kk=w N1|T N,":304,"kk=w N1|T N1":305,"kk=w N1|w $":306,"kk=w N1|w N1":307,"kk=w N1|w w":308,"kk=w N2|E $":309,"kk=w N2|E T":310,"kk=w N2|E w":311,"kk=w N2|N2 w":312,"kk=w N2|N3 $":313,"kk=w N2|T $":314,"kk=w N2|T N2":315,"kk=w N2|T w":316,"kk=w N2|w $":317,"kk=w N2|w N2":318,"kk=w N3|E $":319,"kk=w N3|E w":320,"kk=w N3|N2 $":321,"kk=w N3|T $":322,"kk=w N3|T N2":323,"kk=w N3|T N3":324,"kk=w N3|T w":325,"kk=w N3|w N2":326,"kk=w T|N, $":327,"kk=w T|N, E":328,"kk=w T|N, w":329,"kk=w T|N1 $":330,"kk=w T|N1 E":331,"kk=w T|N1 N2":332,"kk=w T|N2 E":333,"kk=w T|N3 $":334,"kk=w T|N3 E":335,"kk=w T|N3 T":336,"kk=w T|T $":337,"kk=w T|T N,":338,"kk=w T|T N1":339,"kk=w T|T N2":340,"kk=w T|T N3":341,"kk=w T|T T":342,"kk=w T|T w":343,"kk=w T|w $":344,"kk=w T|w N,":345,"kk=w T|w N1":346,"kk=w T|w N2":347,"kk=w T|w N3":348,"kk=w w|N, $":349,"kk=w w|N, E":350,"kk=w w|N1 E":351,"kk=w w|N1 N2":352,"kk=w w|N1 T":353,"kk=w w|N2 N2":354,"kk=w w|N2 T":355,"kk=w w|N2 w":356,"kk=w w|N3 $":357,"kk=w w|N3 E":358,"kk=w w|N3 w":359,"kk=w w|T $":360,"kk=w w|T N1":361,"kk=w w|T T":362,"kk=w w|T w":363,"kk=w w|w N,":364,"kk=w w|w N1":365,"kk=w w|w N3":366,"l2=N, N2":367,"l2=N, ach":368,"l2=N, am":369,"l2=N, bar":370,"l2=N, b\xe4cker":371,"l2=N, dm":372,"l2=N, euro":373,"l2=N, ich":374,"l2=N, jeden":375,"l2=N, kino":376,"l2=N, monatlich":377,"l2=N, nee":378,"l2=N, nein":379,"l2=N, plus":380,"l2=N, und":381,"l2=N, vorhin":382,"l2=N, \u20ac":383,"l2=N1 N2":384,"l2=N1 drogerie":385,"l2=N1 f\xfcr":386,"l2=N1 st\xfcck":387,"l2=N1 und":388,"l2=N2 N2":389,"l2=N2 abgehoben":390,"l2=N2 alles":391,"l2=N2 am":392,"l2=N2 auf":393,"l2=N2 bar":394,"l2=N2 bei":395,"l2=N2 bitte":396,"l2=N2 das":397,"l2=N2 dm":398,"l2=N2 drogerie":399,"l2=N2 euro":400,"l2=N2 f\xfcr":401,"l2=N2 gegeben":402,"l2=N2 ich":403,"l2=N2 im":404,"l2=N2 jeden":405,"l2=N2 lebensmittel":406,"l2=N2 mit":407,"l2=N2 monatlich":408,"l2=N2 nee":409,"l2=N2 nein":410,"l2=N2 nicht":411,"l2=N2 prozent":412,"l2=N2 tanken":413,"l2=N2 \xe4h":414,"l2=N3 N1":415,"l2=N3 N3":416,"l2=N3 am":417,"l2=N3 bar":418,"l2=N3 b\xe4cker":419,"l2=N3 danach":420,"l2=N3 dann":421,"l2=N3 das":422,"l2=N3 die":423,"l2=N3 dm":424,"l2=N3 einmal":425,"l2=N3 f\xfcr":426,"l2=N3 gekostet":427,"l2=N3 gestern":428,"l2=N3 hab":429,"l2=N3 ich":430,"l2=N3 in":431,"l2=N3 jeden":432,"l2=N3 kategorie":433,"l2=N3 kino":434,"l2=N3 monatlich":435,"l2=N3 plus":436,"l2=N3 rewe":437,"l2=N3 tanken":438,"l2=N3 und":439,"l2=N3 waren":440,"l2=N3 zwei":441,"l2=^ N,":442,"l2=^ N1":443,"l2=^ N2":444,"l2=^ N3":445,"l2=^ ab":446,"l2=^ abend":447,"l2=^ aber":448,"l2=^ abgebucht":449,"l2=^ abgehoben":450,"l2=^ abo":451,"l2=^ ach":452,"l2=^ alle":453,"l2=^ also":454,"l2=^ am":455,"l2=^ amazon":456,"l2=^ an":457,"l2=^ anlegen":458,"l2=^ arzt":459,"l2=^ auch":460,"l2=^ aufgeladen":461,"l2=^ aufs":462,"l2=^ ausgabe":463,"l2=^ ausgegeben":464,"l2=^ auto":465,"l2=^ automaten":466,"l2=^ baby":467,"l2=^ bahn":468,"l2=^ bar":469,"l2=^ bargeld":470,"l2=^ bauhaus":471,"l2=^ baumarkt":472,"l2=^ bei":473,"l2=^ beiden":474,"l2=^ beim":475,"l2=^ bekommen":476,"l2=^ benzin":477,"l2=^ bestellt":478,"l2=^ bezahlt":479,"l2=^ bier":480,"l2=^ bis":481,"l2=^ bitte":482,"l2=^ blumenerde":483,"l2=^ boah":484,"l2=^ bowling":485,"l2=^ bratwurst":486,"l2=^ brille":487,"l2=^ br\xf6tchen":488,"l2=^ bus":489,"l2=^ b\xe4cker":490,"l2=^ cent":491,"l2=^ chips":492,"l2=^ cola":493,"l2=^ da":494,"l2=^ dabei":495,"l2=^ danke":496,"l2=^ dann":497,"l2=^ das":498,"l2=^ datum":499,"l2=^ davon":500,"l2=^ davor":501,"l2=^ dazu":502,"l2=^ dem":503,"l2=^ den":504,"l2=^ der":505,"l2=^ dings":506,"l2=^ dm":507,"l2=^ doch":508,"l2=^ doppelt":509,"l2=^ dreiundzwanzig":510,"l2=^ drogerie":511,"l2=^ du":512,"l2=^ durch":513,"l2=^ d\xf6ner":514,"l2=^ edeka":515,"l2=^ egal":516,"l2=^ eier":517,"l2=^ ein":518,"l2=^ eine":519,"l2=^ einkauf":520,"l2=^ einkaufen":521,"l2=^ eintritt":522,"l2=^ eis":523,"l2=^ erde":524,"l2=^ erst":525,"l2=^ erste":526,"l2=^ ersten":527,"l2=^ erstens":528,"l2=^ es":529,"l2=^ euro":530,"l2=^ fahrrad":531,"l2=^ falsch":532,"l2=^ finanzamt":533,"l2=^ fitnessstudio":534,"l2=^ fixposten":535,"l2=^ flixbus":536,"l2=^ flohmarkt":537,"l2=^ flughafen":538,"l2=^ freizeit":539,"l2=^ f\xfcr":540,"l2=^ f\xfcrs":541,"l2=^ garten":542,"l2=^ gefahren":543,"l2=^ gegeben":544,"l2=^ gehalt":545,"l2=^ geholt":546,"l2=^ gekauft":547,"l2=^ geld":548,"l2=^ gem\xfcse":549,"l2=^ genau":550,"l2=^ gerade":551,"l2=^ gestern":552,"l2=^ gesundheit":553,"l2=^ getankt":554,"l2=^ geteilt":555,"l2=^ getr\xe4nke":556,"l2=^ glaub":557,"l2=^ gleich":558,"l2=^ gl\xfchwein":559,"l2=^ grad":560,"l2=^ habe":561,"l2=^ haben":562,"l2=^ halb":563,"l2=^ handyrechnung":564,"l2=^ hat":565,"l2=^ hatschi":566,"l2=^ hei\xdft":567,"l2=^ heute":568,"l2=^ hier":569,"l2=^ hin":570,"l2=^ hm":571,"l2=^ hochzeit":572,"l2=^ hose":573,"l2=^ hund":574,"l2=^ hundert":575,"l2=^ hundertzwanzig":576,"l2=^ h\xe4lfte":577,"l2=^ h\xfclle":578,"l2=^ ich":579,"l2=^ im":580,"l2=^ immer":581,"l2=^ in":582,"l2=^ internet":583,"l2=^ ist":584,"l2=^ ja":585,"l2=^ jacke":586,"l2=^ je":587,"l2=^ jeans":588,"l2=^ jeden":589,"l2=^ jeder":590,"l2=^ kaffee":591,"l2=^ kantine":592,"l2=^ karte":593,"l2=^ karten":594,"l2=^ kik":595,"l2=^ kinder":596,"l2=^ kinderschuhe":597,"l2=^ komma":598,"l2=^ kommt":599,"l2=^ konzert":600,"l2=^ kopfh\xf6rer":601,"l2=^ kuchen":602,"l2=^ ladekabel":603,"l2=^ lebensmittel":604,"l2=^ lena":605,"l2=^ letzte":606,"l2=^ letzten":607,"l2=^ l\xf6sch":608,"l2=^ l\xf6schen":609,"l2=^ mach":610,"l2=^ mal":611,"l2=^ markt":612,"l2=^ mehr":613,"l2=^ mein":614,"l2=^ meinem":615,"l2=^ mensa":616,"l2=^ metzger":617,"l2=^ mich":618,"l2=^ miete":619,"l2=^ mittag":620,"l2=^ mittagessen":621,"l2=^ mittags":622,"l2=^ moment":623,"l2=^ monat":624,"l2=^ monatlich":625,"l2=^ morgen":626,"l2=^ morgens":627,"l2=^ nach":628,"l2=^ nasenspray":629,"l2=^ ne":630,"l2=^ nee":631,"l2=^ nein":632,"l2=^ neue":633,"l2=^ neuer":634,"l2=^ neunzig":635,"l2=^ nicht":636,"l2=^ noch":637,"l2=^ nochmal":638,"l2=^ norma":639,"l2=^ notiz":640,"l2=^ nudeln":641,"l2=^ nur":642,"l2=^ n\xe4chste":643,"l2=^ n\xe4chte":644,"l2=^ oben":645,"l2=^ obi":646,"l2=^ okay":647,"l2=^ oma":648,"l2=^ opa":649,"l2=^ pack":650,"l2=^ paket":651,"l2=^ papa":652,"l2=^ parken":653,"l2=^ parkhaus":654,"l2=^ paypal":655,"l2=^ pfand":656,"l2=^ physiotherapie":657,"l2=^ pizza":658,"l2=^ playstation":659,"l2=^ plus":660,"l2=^ popcorn":661,"l2=^ post":662,"l2=^ pro":663,"l2=^ pullover":664,"l2=^ raus":665,"l2=^ rechnung":666,"l2=^ reifen":667,"l2=^ reparatur":668,"l2=^ rest":669,"l2=^ rossmann":670,"l2=^ samstag":671,"l2=^ schieb":672,"l2=^ schl\xfcsseldienst":673,"l2=^ schreib":674,"l2=^ schule":675,"l2=^ schwimmbad":676,"l2=^ sechs":677,"l2=^ shampoo":678,"l2=^ so":679,"l2=^ sondern":680,"l2=^ sorry":681,"l2=^ spielzeug":682,"l2=^ spotify":683,"l2=^ sprit":684,"l2=^ stimmt":685,"l2=^ stopp":686,"l2=^ strafzettel":687,"l2=^ st\xfcck":688,"l2=^ subway":689,"l2=^ supermarkt":690,"l2=^ tabletten":691,"l2=^ tagen":692,"l2=^ tagesgeld":693,"l2=^ tanken":694,"l2=^ tausch":695,"l2=^ taxi":696,"l2=^ tee":697,"l2=^ telefon":698,"l2=^ teuer":699,"l2=^ teurer":700,"l2=^ thalia":701,"l2=^ theater":702,"l2=^ tierarzt":703,"l2=^ trinkgeld":704,"l2=^ uber":705,"l2=^ uhr":706,"l2=^ um":707,"l2=^ umbuchung":708,"l2=^ und":709,"l2=^ ungef\xe4hr":710,"l2=^ vergessen":711,"l2=^ versicherung":712,"l2=^ voll":713,"l2=^ von":714,"l2=^ vor":715,"l2=^ vorletzte":716,"l2=^ war":717,"l2=^ waren":718,"l2=^ warte":719,"l2=^ was":720,"l2=^ waschen":721,"l2=^ weihnachtsbaum":722,"l2=^ weihnachtsgeschenk":723,"l2=^ weihnachtsgeschenke":724,"l2=^ weihnachtsmarkt":725,"l2=^ wein":726,"l2=^ wieder":727,"l2=^ windeln":728,"l2=^ winterreifen":729,"l2=^ wocheneinkauf":730,"l2=^ wollte":731,"l2=^ zahlendreher":732,"l2=^ zahlt":733,"l2=^ zahnarzt":734,"l2=^ zahnpasta":735,"l2=^ zalando":736,"l2=^ zeitung":737,"l2=^ zinsen":738,"l2=^ zoo":739,"l2=^ zu":740,"l2=^ zug":741,"l2=^ zuzahlung":742,"l2=^ zwanzig":743,"l2=^ zwei":744,"l2=^ zweimal":745,"l2=^ zw\xf6lf":746,"l2=^ \xe4h":747,"l2=^ \xe4hm":748,"l2=^ \xfcberweis":749,"l2=^ \u20ac":750,"l2=abends kino":751,"l2=aber eigentlich":752,"l2=abgehoben und":753,"l2=ach das":754,"l2=ach ja":755,"l2=ach quatsch":756,"l2=ach und":757,"l2=aldi N,":758,"l2=aldi N1":759,"l2=aldi N2":760,"l2=aldi N3":761,"l2=alles bar":762,"l2=am N1":763,"l2=am automaten":764,"l2=am ersten":765,"l2=am samstag":766,"l2=amazon N3":767,"l2=an der":768,"l2=an und":769,"l2=apotheke N1":770,"l2=apotheke N2":771,"l2=auch noch":772,"l2=auf N2":773,"l2=auf bar":774,"l2=auf bargeld":775,"l2=auf dem":776,"l2=auf der":777,"l2=auf die":778,"l2=auf paypal":779,"l2=aufs konto":780,"l2=aufs sparkonto":781,"l2=aufs tagesgeld":782,"l2=ausgegeben und":783,"l2=bahn N3":784,"l2=baumarkt N2":785,"l2=baumarkt N3":786,"l2=bei amazon":787,"l2=bei der":788,"l2=bei edeka":789,"l2=bei kleinanzeigen":790,"l2=bei lidl":791,"l2=bei zalando":792,"l2=bei zara":793,"l2=beim asiaten":794,"l2=beim b\xe4cker":795,"l2=beim dm":796,"l2=beim ersten":797,"l2=beim friseur":798,"l2=beim griechen":799,"l2=beim italiener":800,"l2=beim kino":801,"l2=beim rewe":802,"l2=beim tanken":803,"l2=beim zahnarzt":804,"l2=benzin N2":805,"l2=bier N3":806,"l2=bier und":807,"l2=bin ich":808,"l2=bitte N2":809,"l2=blumen N3":810,"l2=bowling N2":811,"l2=brille N3":812,"l2=brot und":813,"l2=buch N2":814,"l2=buch N3":815,"l2=buche N2":816,"l2=bus N,":817,"l2=bus N3":818,"l2=butter N,":819,"l2=b\xe4cker N,":820,"l2=b\xe4cker N1":821,"l2=b\xe4cker war":822,"l2=c a":823,"l2=cola N,":824,"l2=cola N1":825,"l2=cola N3":826,"l2=da N3":827,"l2=da hab":828,"l2=da kommt":829,"l2=da noch":830,"l2=daf\xfcr eine":831,"l2=dann N3":832,"l2=dann hab":833,"l2=dann tanken":834,"l2=das auf":835,"l2=das erste":836,"l2=das hab":837,"l2=das ist":838,"l2=das kino":839,"l2=das letzte":840,"l2=das mit":841,"l2=das mittlere":842,"l2=das tanken":843,"l2=das taxi":844,"l2=das vorletzte":845,"l2=das war":846,"l2=das waren":847,"l2=das wars":848,"l2=das zu":849,"l2=davon N2":850,"l2=davon N3":851,"l2=davon zahlt":852,"l2=dem tanken":853,"l2=den bon":854,"l2=den kindern":855,"l2=der d\xf6ner":856,"l2=der rest":857,"l2=der rewe":858,"l2=der war":859,"l2=der weihnachtsbaum":860,"l2=die N2":861,"l2=die N3":862,"l2=die beiden":863,"l2=die cola":864,"l2=die kategorie":865,"l2=die kinder":866,"l2=die letzten":867,"l2=die miete":868,"l2=die milch":869,"l2=die schuhe":870,"l2=dm N,":871,"l2=dm N1":872,"l2=dm N3":873,"l2=dm nicht":874,"l2=doch N2":875,"l2=doch edeka":876,"l2=drei tagen":877,"l2=drogerie und":878,"l2=d\xf6ner N,":879,"l2=d\xf6ner N1":880,"l2=d\xf6ner N3":881,"l2=edeka N2":882,"l2=edeka N3":883,"l2=eher weniger":884,"l2=ein buch":885,"l2=ein paar":886,"l2=eine hose":887,"l2=eine jacke":888,"l2=eine kategorie":889,"l2=eine neue":890,"l2=einkauf N2":891,"l2=einkauf N3":892,"l2=einkaufen N3":893,"l2=eintritt N2":894,"l2=eis N1":895,"l2=erst tanken":896,"l2=erstell mir":897,"l2=ersten beiden":898,"l2=erwachsene N2":899,"l2=es N2":900,"l2=escape room":901,"l2=essen N2":902,"l2=essen N3":903,"l2=euro N2":904,"l2=euro am":905,"l2=euro auf":906,"l2=euro aufs":907,"l2=euro bar":908,"l2=euro davon":909,"l2=euro dm":910,"l2=euro d\xf6ner":911,"l2=euro essen":912,"l2=euro f\xfcr":913,"l2=euro im":914,"l2=euro plus":915,"l2=euro rewe":916,"l2=euro und":917,"l2=euro von":918,"l2=euro zu":919,"l2=fahrrad N3":920,"l2=falsche kategorie":921,"l2=farbe N3":922,"l2=fehlt noch":923,"l2=flohmarkt N2":924,"l2=friseur N2":925,"l2=friseur N3":926,"l2=fuffi bezahlt":927,"l2=futter N,":928,"l2=f\xfcnf euro":929,"l2=f\xfcr N,":930,"l2=f\xfcr N1":931,"l2=f\xfcr N2":932,"l2=f\xfcr die":933,"l2=f\xfcr lisa":934,"l2=f\xfcr mama":935,"l2=f\xfcr mich":936,"l2=f\xfcr oma":937,"l2=f\xfcr papa":938,"l2=f\xfcr zusammen":939,"l2=f\xfcr zwei":940,"l2=f\xfcrs kino":941,"l2=gar nicht":942,"l2=gegeben N2":943,"l2=gehalt ist":944,"l2=geh\xf6rt zu":945,"l2=gekauft N2":946,"l2=gekostet und":947,"l2=gekostet wir":948,"l2=geschenk f\xfcr":949,"l2=gestern N2":950,"l2=gestern abend":951,"l2=gestern hab":952,"l2=gestern lidl":953,"l2=gestern rewe":954,"l2=gestern und":955,"l2=geteilt durch":956,"l2=gewesen sein":957,"l2=gibt mir":958,"l2=gibts essen":959,"l2=glaub das":960,"l2=glaub ich":961,"l2=globus N3":962,"l2=griechen N3":963,"l2=h m":964,"l2=h und":965,"l2=hab N2":966,"l2=hab N3":967,"l2=hab beim":968,"l2=hab da":969,"l2=hab die":970,"l2=hab f\xfcr":971,"l2=hab mir":972,"l2=haben N2":973,"l2=haben wir":974,"l2=hamster N3":975,"l2=hat N2":976,"l2=hat lisa":977,"l2=hat mich":978,"l2=heimweg blumen":979,"l2=heute N2":980,"l2=heute einkaufen":981,"l2=heute mittag":982,"l2=heute rewe":983,"l2=hin und":984,"l2=hornbach N3":985,"l2=hose N2":986,"l2=hose gekauft":987,"l2=hotel N2":988,"l2=hotel N3":989,"l2=hufschmied N2":990,"l2=hundefutter N2":991,"l2=hundefutter N3":992,"l2=h\xe4lfte vom":993,"l2=ich N,":994,"l2=ich N1":995,"l2=ich N2":996,"l2=ich N3":997,"l2=ich die":998,"l2=ich doppelt":999,"l2=ich getankt":1000,"l2=ich hab":1001,"l2=ich habe":1002,"l2=ich mein":1003,"l2=ich schau":1004,"l2=ich tanken":1005,"l2=ich vergessen":1006,"l2=ich war":1007,"l2=ich wei\xdf":1008,"l2=ich will":1009,"l2=ikea N3":1010,"l2=im baumarkt":1011,"l2=im jahr":1012,"l2=im kino":1013,"l2=im monat":1014,"l2=im restaurant":1015,"l2=in bar":1016,"l2=in der":1017,"l2=in die":1018,"l2=in eine":1019,"l2=in geschenke":1020,"l2=in neue":1021,"l2=ist falsch":1022,"l2=italiener N3":1023,"l2=jacke N3":1024,"l2=je N1":1025,"l2=je N2":1026,"l2=jede woche":1027,"l2=jeden monat":1028,"l2=jeder zahlt":1029,"l2=kaffee N,":1030,"l2=kaffee N1":1031,"l2=kannst du":1032,"l2=kantine N1":1033,"l2=kasten bier":1034,"l2=kategorie auto":1035,"l2=kategorie f\xfcr":1036,"l2=kategorie haustier":1037,"l2=kategorie hochzeit":1038,"l2=kategorie hund":1039,"l2=kategorie tiere":1040,"l2=kategorie urlaub":1041,"l2=katzenstreu N3":1042,"l2=kaufland N2":1043,"l2=kaufland N3":1044,"l2=keine ahnung":1045,"l2=kino N2":1046,"l2=kino mit":1047,"l2=kino war":1048,"l2=kinokarten N2":1049,"l2=klassenfahrt N3":1050,"l2=kleid N2":1051,"l2=konto aufs":1052,"l2=konzert N3":1053,"l2=kredit N3":1054,"l2=kuchen N3":1055,"l2=laptop N3":1056,"l2=lebensmittel N2":1057,"l2=lebensmittel und":1058,"l2=letzte woche":1059,"l2=lidl N,":1060,"l2=lidl N2":1061,"l2=lidl N3":1062,"l2=liter milch":1063,"l2=l\xf6sch das":1064,"l2=l\xf6sch dm":1065,"l2=m N2":1066,"l2=mach eine":1067,"l2=mal N1":1068,"l2=mal N2":1069,"l2=mal N3":1070,"l2=mal auf":1071,"l2=mal d\xf6ner":1072,"l2=mama N2":1073,"l2=mama hat":1074,"l2=markt N2":1075,"l2=metzger N2":1076,"l2=mich vertan":1077,"l2=minus N1":1078,"l2=minus N2":1079,"l2=minus N3":1080,"l2=mir N2":1081,"l2=mir die":1082,"l2=mir noch":1083,"l2=mit dem":1084,"l2=mit freunden":1085,"l2=mit kollegen":1086,"l2=mit lisa":1087,"l2=mit rewe":1088,"l2=mit trinkgeld":1089,"l2=mittagessen N,":1090,"l2=monat N3":1091,"l2=monat ab":1092,"l2=monat am":1093,"l2=morgen nochmal":1094,"l2=museum N2":1095,"l2=m\xfcller N2":1096,"l2=ne kategorie":1097,"l2=ne neue":1098,"l2=nee N,":1099,"l2=nee N2":1100,"l2=nee am":1101,"l2=nee der":1102,"l2=nee dm":1103,"l2=nee doch":1104,"l2=nee edeka":1105,"l2=nee mehr":1106,"l2=nee quatsch":1107,"l2=nee weniger":1108,"l2=netflix N,":1109,"l2=netto N2":1110,"l2=neue kategorie":1111,"l2=nicht N2":1112,"l2=nicht N3":1113,"l2=nicht das":1114,"l2=nicht dreitausend":1115,"l2=nicht heute":1116,"l2=nicht mehr":1117,"l2=nicht sicher":1118,"l2=noch N1":1119,"l2=noch bei":1120,"l2=noch dm":1121,"l2=noch einen":1122,"l2=noch eis":1123,"l2=noch getankt":1124,"l2=noch kino":1125,"l2=noch schnell":1126,"l2=noch was":1127,"l2=noch waschanlage":1128,"l2=noch weggeschickt":1129,"l2=nochmal N2":1130,"l2=nur kino":1131,"l2=obi N2":1132,"l2=obi N3":1133,"l2=oder N,":1134,"l2=oder N2":1135,"l2=oder N3":1136,"l2=oder so":1137,"l2=oder zusammen":1138,"l2=oma N2":1139,"l2=oma hat":1140,"l2=papa N2":1141,"l2=parkhaus N1":1142,"l2=pass auf":1143,"l2=paypal aufs":1144,"l2=paypal und":1145,"l2=paypal \xfcberwiesen":1146,"l2=penny N2":1147,"l2=penny N3":1148,"l2=person wir":1149,"l2=pfand N1":1150,"l2=pizza N,":1151,"l2=pizza N1":1152,"l2=pizza N2":1153,"l2=pizza N3":1154,"l2=plus N2":1155,"l2=plus trinkgeld":1156,"l2=pommes N3":1157,"l2=popcorn N3":1158,"l2=pro person":1159,"l2=pro st\xfcck":1160,"l2=quatsch das":1161,"l2=rad N3":1162,"l2=reinigung N2":1163,"l2=restaurant N2":1164,"l2=restaurant N3":1165,"l2=rewe N,":1166,"l2=rewe N3":1167,"l2=rewe dreizehn":1168,"l2=rewe gesagt":1169,"l2=rewe waren":1170,"l2=rewe weg":1171,"l2=rewe \xe4h":1172,"l2=rossmann N1":1173,"l2=rossmann N3":1174,"l2=sagen wir":1175,"l2=schieb mal":1176,"l2=schon gesagt":1177,"l2=schon wieder":1178,"l2=schreib mal":1179,"l2=schuhe N,":1180,"l2=schuhe N3":1181,"l2=schwimmbad N1":1182,"l2=shampoo N3":1183,"l2=shirt N,":1184,"l2=sind N2":1185,"l2=so um":1186,"l2=sofa N3":1187,"l2=spotify N,":1188,"l2=spotify N2":1189,"l2=spotify N3":1190,"l2=stimmt nicht":1191,"l2=strafzettel N2":1192,"l2=strom N2":1193,"l2=strom N3":1194,"l2=t shirt":1195,"l2=tanken N,":1196,"l2=tanken N2":1197,"l2=tanken N3":1198,"l2=tanken war":1199,"l2=tankstelle N2":1200,"l2=tante inge":1201,"l2=taxi N,":1202,"l2=tierarzt N,":1203,"l2=tierarzt N2":1204,"l2=tim hat":1205,"l2=to go":1206,"l2=trinkgeld N1":1207,"l2=u bahn":1208,"l2=uber N2":1209,"l2=um die":1210,"l2=und N1":1211,"l2=und N2":1212,"l2=und apotheke":1213,"l2=und auf":1214,"l2=und bei":1215,"l2=und beim":1216,"l2=und brot":1217,"l2=und buch":1218,"l2=und b\xe4cker":1219,"l2=und da":1220,"l2=und das":1221,"l2=und davon":1222,"l2=und der":1223,"l2=und die":1224,"l2=und dm":1225,"l2=und d\xf6ner":1226,"l2=und ein":1227,"l2=und eine":1228,"l2=und f\xfcr":1229,"l2=und hab":1230,"l2=und heute":1231,"l2=und ich":1232,"l2=und kino":1233,"l2=und kuchen":1234,"l2=und kugeln":1235,"l2=und lidl":1236,"l2=und nochmal":1237,"l2=und parken":1238,"l2=und pinsel":1239,"l2=und popcorn":1240,"l2=und rewe":1241,"l2=und spotify":1242,"l2=und tanken":1243,"l2=und zur\xfcck":1244,"l2=und zwar":1245,"l2=und zwei":1246,"l2=verkauft f\xfcr":1247,"l2=versicherung N3":1248,"l2=vielleicht N2":1249,"l2=vier st\xfcck":1250,"l2=vom konto":1251,"l2=vom rewe":1252,"l2=vom tagesgeld":1253,"l2=von N2":1254,"l2=von konto":1255,"l2=von lena":1256,"l2=von paypal":1257,"l2=von rewe":1258,"l2=von tim":1259,"l2=war N,":1260,"l2=war N3":1261,"l2=war aber":1262,"l2=war am":1263,"l2=war bei":1264,"l2=war beim":1265,"l2=war da":1266,"l2=war das":1267,"l2=war doch":1268,"l2=war edeka":1269,"l2=war es":1270,"l2=war falsch":1271,"l2=war gestern":1272,"l2=war heute":1273,"l2=war ich":1274,"l2=war mit":1275,"l2=war nicht":1276,"l2=war noch":1277,"l2=war tanken":1278,"l2=war teurer":1279,"l2=waren N,":1280,"l2=waren N1":1281,"l2=waren N2":1282,"l2=waren N3":1283,"l2=waren das":1284,"l2=waren doch":1285,"l2=waren es":1286,"l2=waren gestern":1287,"l2=waren so":1288,"l2=waren wir":1289,"l2=waren zu":1290,"l2=wart mal":1291,"l2=warte mal":1292,"l2=was vergessen":1293,"l2=was zur\xfcckgegeben":1294,"l2=wei\xdf nicht":1295,"l2=wie immer":1296,"l2=windeln N3":1297,"l2=w\xfcrde gerne":1298,"l2=yoga N3":1299,"l2=zahnarzt N2":1300,"l2=zalando N,":1301,"l2=zalando N3":1302,"l2=zeitung N,":1303,"l2=zeitung N1":1304,"l2=zu N1":1305,"l2=zu aldi":1306,"l2=zu dritt":1307,"l2=zug nach":1308,"l2=zum ersten":1309,"l2=zum geburtstag":1310,"l2=zusammen N1":1311,"l2=zwei euro":1312,"l2=zwei kaffee":1313,"l2=zw\xf6lf euro":1314,"l2=\xe4h N2":1315,"l2=\xfcbrigens gestern":1316,"l2=\u20ac b\xe4cker":1317,"l2=\u20ac f\xfcr":1318,"l2=\u20ac pizza":1319,"l2=\u20ac pro":1320,"l2=\u20ac und":1321,"l2=\u20ac zur\xfcckbekommen":1322,"l=N1":1323,"l=N2":1324,"l=a":1325,"l=ab":1326,"l=abbiegen":1327,"l=abendessen":1328,"l=abends":1329,"l=aber":1330,"l=abgebucht":1331,"l=abgehoben":1332,"l=abo":1333,"l=ach":1334,"l=acht":1335,"l=achtzig":1336,"l=action":1337,"l=alle":1338,"l=allein":1339,"l=als":1340,"l=also":1341,"l=alte":1342,"l=am":1343,"l=anlegen":1344,"l=anna":1345,"l=anteil":1346,"l=anzahlung":1347,"l=anzug":1348,"l=arzt":1349,"l=asiaten":1350,"l=auch":1351,"l=auf":1352,"l=aufgeladen":1353,"l=aus":1354,"l=autow\xe4sche":1355,"l=au\xdfer":1356,"l=baby":1357,"l=bahn":1358,"l=bar":1359,"l=bargeld":1360,"l=batterien":1361,"l=bauhaus":1362,"l=baumarkt":1363,"l=bei":1364,"l=beide":1365,"l=beim":1366,"l=bekommen":1367,"l=berlin":1368,"l=bestellt":1369,"l=bezahlt":1370,"l=billa":1371,"l=bin":1372,"l=bis":1373,"l=boah":1374,"l=brauch":1375,"l=brauchte":1376,"l=brezel":1377,"l=brezeln":1378,"l=brille":1379,"l=buchung":1380,"l=burger":1381,"l=bus":1382,"l=b\xe4cker":1383,"l=b\xfccher":1384,"l=b\xfcro":1385,"l=caf":1386,"l=cent":1387,"l=croissant":1388,"l=dabei":1389,"l=daf\xfcr":1390,"l=danach":1391,"l=danke":1392,"l=dann":1393,"l=das":1394,"l=dass":1395,"l=datum":1396,"l=davon":1397,"l=davor":1398,"l=dazu":1399,"l=decke":1400,"l=dem":1401,"l=den":1402,"l=der":1403,"l=dezember":1404,"l=die":1405,"l=diesel":1406,"l=dings":1407,"l=disney":1408,"l=doch":1409,"l=doppelt":1410,"l=draus":1411,"l=dreitausend":1412,"l=dreiundzwanzig":1413,"l=drin":1414,"l=dritt":1415,"l=drittel":1416,"l=drittens":1417,"l=drogerie":1418,"l=durch":1419,"l=duschgel":1420,"l=d\xf6ner":1421,"l=d\xfcbel":1422,"l=ebay":1423,"l=eben":1424,"l=ec":1425,"l=edeka":1426,"l=egal":1427,"l=eher":1428,"l=eier":1429,"l=ein":1430,"l=eine":1431,"l=einen":1432,"l=eingetragen":1433,"l=einkaufen":1434,"l=einmal":1435,"l=einnahme":1436,"l=eins":1437,"l=eintrag":1438,"l=eintragen":1439,"l=eintritt":1440,"l=ende":1441,"l=er":1442,"l=erde":1443,"l=erst":1444,"l=erstattet":1445,"l=ersten":1446,"l=erstens":1447,"l=erwachsene":1448,"l=es":1449,"l=essen":1450,"l=extra":1451,"l=fahrkarten":1452,"l=falsch":1453,"l=finanzamt":1454,"l=fitness":1455,"l=fixposten":1456,"l=fleisch":1457,"l=flixbus":1458,"l=flughafen":1459,"l=freibad":1460,"l=freizeit":1461,"l=fr\xfchst\xfcck":1462,"l=futter":1463,"l=f\xfcnf":1464,"l=f\xfcnfundneunzig":1465,"l=f\xfcnfzehn":1466,"l=f\xfcnfzehnten":1467,"l=f\xfcnfzig":1468,"l=f\xfcr":1469,"l=f\xfcrs":1470,"l=gar":1471,"l=garten":1472,"l=gebraucht":1473,"l=geburtstag":1474,"l=gefahren":1475,"l=gegeben":1476,"l=gegessen":1477,"l=gehen":1478,"l=geht":1479,"l=geh\xf6rt":1480,"l=gekauft":1481,"l=gelassen":1482,"l=gemacht":1483,"l=gerne":1484,"l=geschenkt":1485,"l=gestern":1486,"l=gesundheit":1487,"l=getankt":1488,"l=geteilt":1489,"l=gewonnen":1490,"l=gibt":1491,"l=gibts":1492,"l=ging":1493,"l=glaub":1494,"l=glaube":1495,"l=gl\xfchwein":1496,"l=go":1497,"l=gramm":1498,"l=gut":1499,"l=guthaben":1500,"l=gutschein":1501,"l=hab":1502,"l=haben":1503,"l=hallo":1504,"l=halt":1505,"l=hamster":1506,"l=handyrechnung":1507,"l=hat":1508,"l=hatschi":1509,"l=hause":1510,"l=haushalt":1511,"l=haustiere":1512,"l=hefte":1513,"l=hei\xdft":1514,"l=hemd":1515,"l=heute":1516,"l=hier":1517,"l=hin":1518,"l=hm":1519,"l=hofer":1520,"l=hose":1521,"l=hotel":1522,"l=hundefutter":1523,"l=hundert":1524,"l=hundertzwanzig":1525,"l=hustensaft":1526,"l=i":1527,"l=ich":1528,"l=ihre":1529,"l=ikea":1530,"l=im":1531,"l=immer":1532,"l=in":1533,"l=inge":1534,"l=inklusive":1535,"l=ins":1536,"l=insgesamt":1537,"l=internet":1538,"l=irgendwas":1539,"l=ist":1540,"l=italiener":1541,"l=ja":1542,"l=jacke":1543,"l=jahr":1544,"l=januar":1545,"l=je":1546,"l=jede":1547,"l=jeden":1548,"l=jeder":1549,"l=jedes":1550,"l=jetzt":1551,"l=jeweils":1552,"l=joghurt":1553,"l=j\xe4hrlich":1554,"l=kaffee":1555,"l=kam":1556,"l=kaputt":1557,"l=karte":1558,"l=kasse":1559,"l=kassenbon":1560,"l=kategorie":1561,"l=katzenfutter":1562,"l=kaufland":1563,"l=kebab":1564,"l=kein":1565,"l=keine":1566,"l=kerze":1567,"l=kerzen":1568,"l=kik":1569,"l=kilo":1570,"l=kinder":1571,"l=kindergarten":1572,"l=kindergeburtstag":1573,"l=kindern":1574,"l=kinderschuhe":1575,"l=kinokarte":1576,"l=kinokarten":1577,"l=kippen":1578,"l=kissen":1579,"l=kita":1580,"l=klassenfahrt":1581,"l=kleid":1582,"l=klempner":1583,"l=kn\xf6llchen":1584,"l=kollegen":1585,"l=komma":1586,"l=kommen":1587,"l=kommt":1588,"l=konto":1589,"l=konzertkarten":1590,"l=kostet":1591,"l=krieg":1592,"l=kriegt":1593,"l=kugeln":1594,"l=kumpel":1595,"l=k\xe4se":1596,"l=k\xe4sten":1597,"l=ladekabel":1598,"l=laden":1599,"l=lampe":1600,"l=laptop":1601,"l=lassen":1602,"l=lebensmittel":1603,"l=leg":1604,"l=lego":1605,"l=leine":1606,"l=leon":1607,"l=letzten":1608,"l=lieber":1609,"l=lieferando":1610,"l=lisa":1611,"l=lohn":1612,"l=l\xf6schen":1613,"l=m":1614,"l=mach":1615,"l=macht":1616,"l=mallorca":1617,"l=markt":1618,"l=mcdonalds":1619,"l=media":1620,"l=mehr":1621,"l=mein":1622,"l=meine":1623,"l=meiner":1624,"l=meinte":1625,"l=mich":1626,"l=minus":1627,"l=mir":1628,"l=mist":1629,"l=mit":1630,"l=mittag":1631,"l=mittagessen":1632,"l=mittags":1633,"l=mittagspause":1634,"l=mittwoch":1635,"l=monatlich":1636,"l=montag":1637,"l=morgen":1638,"l=morgens":1639,"l=musste":1640,"l=m\xf6chte":1641,"l=m\xfcsli":1642,"l=m\xfctze":1643,"l=nachhilfe":1644,"l=nacht":1645,"l=nachzahlung":1646,"l=namens":1647,"l=nasenspray":1648,"l=ne":1649,"l=nein":1650,"l=nen":1651,"l=nenn":1652,"l=netflix":1653,"l=netto":1654,"l=neu":1655,"l=neue":1656,"l=neuer":1657,"l=nimm":1658,"l=nochmal":1659,"l=norma":1660,"l=notiz":1661,"l=nudeln":1662,"l=nur":1663,"l=n\xe4chte":1664,"l=oben":1665,"l=obere":1666,"l=oder":1667,"l=oh":1668,"l=ohne":1669,"l=okay":1670,"l=oma":1671,"l=opa":1672,"l=paar":1673,"l=papa":1674,"l=party":1675,"l=pass":1676,"l=passt":1677,"l=paul":1678,"l=paypal":1679,"l=per":1680,"l=pfandbon":1681,"l=pferd":1682,"l=pflanzen":1683,"l=physiotherapie":1684,"l=pizza":1685,"l=pizzen":1686,"l=playstation":1687,"l=post":1688,"l=pro":1689,"l=proteinriegel":1690,"l=pulli":1691,"l=pullover":1692,"l=punkt":1693,"l=quartal":1694,"l=raketen":1695,"l=raten":1696,"l=raus":1697,"l=re":1698,"l=reduziert":1699,"l=regal":1700,"l=rein":1701,"l=reinigung":1702,"l=reparatur":1703,"l=rest":1704,"l=restaurant":1705,"l=rezept":1706,"l=rollen":1707,"l=room":1708,"l=rosen":1709,"l=runtergesetzt":1710,"l=r\xfcber":1711,"l=sagen":1712,"l=salat":1713,"l=schau":1714,"l=schieb":1715,"l=schluss":1716,"l=schl\xfcsseldienst":1717,"l=schnell":1718,"l=schnitzel":1719,"l=schokolade":1720,"l=schreib":1721,"l=schule":1722,"l=schwester":1723,"l=sein":1724,"l=servietten":1725,"l=shampoo":1726,"l=shell":1727,"l=shirt":1728,"l=sich":1729,"l=sie":1730,"l=sind":1731,"l=sofa":1732,"l=sohn":1733,"l=soll":1734,"l=sondern":1735,"l=sonntag":1736,"l=sorry":1737,"l=sparkonto":1738,"l=spiel":1739,"l=spielzeug":1740,"l=spotify":1741,"l=sp\xe4ter":1742,"l=sp\xfcli":1743,"l=stadt":1744,"l=statt":1745,"l=steht":1746,"l=stopp":1747,"l=strafzettel":1748,"l=streich":1749,"l=stunden":1750,"l=supermarkt":1751,"l=tabletten":1752,"l=tage":1753,"l=tagesgeld":1754,"l=tanke":1755,"l=tanken":1756,"l=taschengeld":1757,"l=tausch":1758,"l=tedi":1759,"l=teil":1760,"l=telefon":1761,"l=test":1762,"l=teuer":1763,"l=teurer":1764,"l=thalia":1765,"l=theater":1766,"l=tickets":1767,"l=tierfutter":1768,"l=tierheim":1769,"l=tisch":1770,"l=trag":1771,"l=trinkgeld":1772,"l=uhr":1773,"l=umbuchen":1774,"l=umbuchung":1775,"l=und":1776,"l=unter":1777,"l=urlaub":1778,"l=vase":1779,"l=vergessen":1780,"l=vergiss":1781,"l=verkauft":1782,"l=versand":1783,"l=verschickt":1784,"l=versprochen":1785,"l=vertan":1786,"l=vinted":1787,"l=voll":1788,"l=vom":1789,"l=von":1790,"l=vorhin":1791,"l=vorletzte":1792,"l=vorne":1793,"l=vorr\xe4te":1794,"l=war":1795,"l=waren":1796,"l=wart":1797,"l=warte":1798,"l=waschanlage":1799,"l=wasserkocher":1800,"l=weg":1801,"l=weggeschickt":1802,"l=weihnachten":1803,"l=weihnachtsbaum":1804,"l=weihnachtsgeschenk":1805,"l=weihnachtsgeschenke":1806,"l=wein":1807,"l=wei\xdf":1808,"l=weniger":1809,"l=wie":1810,"l=will":1811,"l=winterreifen":1812,"l=wir":1813,"l=wobei":1814,"l=woche":1815,"l=wochen":1816,"l=wocheneinkauf":1817,"l=wochenende":1818,"l=wolle":1819,"l=wurst":1820,"l=zahlen":1821,"l=zahlendreher":1822,"l=zahnarzt":1823,"l=zahnb\xfcrste":1824,"l=zara":1825,"l=zehner":1826,"l=zeitschrift":1827,"l=zigaretten":1828,"l=zinsen":1829,"l=zu":1830,"l=zuerst":1831,"l=zug":1832,"l=zugesteckt":1833,"l=zum":1834,"l=zur\xfcck":1835,"l=zur\xfcckgegeben":1836,"l=zur\xfcckgeschickt":1837,"l=zuzahlung":1838,"l=zwanzig":1839,"l=zwar":1840,"l=zwei":1841,"l=zweiten":1842,"l=zweiunddrei\xdfig":1843,"l=\xe4hm":1844,"l=\xe4pfel":1845,"l=\xfcber":1846,"l=\xfcbernimmt":1847,"l=\xfcberweis":1848,"l=\xfcberwiesen":1849,"l=\xfcbrigens":1850,"lb=N,|E":1851,"lb=N,|N,":1852,"lb=N,|N2":1853,"lb=N1|E":1854,"lb=N1|w":1855,"lb=N2|E":1856,"lb=N2|N3":1857,"lb=N2|T":1858,"lb=N2|w":1859,"lb=N3|E":1860,"lb=N3|N3":1861,"lb=abends|T":1862,"lb=abend|T":1863,"lb=aber|T":1864,"lb=aber|w":1865,"lb=abgehoben|T":1866,"lb=abgehoben|w":1867,"lb=abo|N3":1868,"lb=acht|w":1869,"lb=ach|w":1870,"lb=aldi|N,":1871,"lb=aldi|N1":1872,"lb=aldi|N3":1873,"lb=aldi|T":1874,"lb=allein|w":1875,"lb=also|T":1876,"lb=als|T":1877,"lb=als|w":1878,"lb=amazon|N,":1879,"lb=amazon|N2":1880,"lb=amazon|N3":1881,"lb=amazon|T":1882,"lb=amazon|w":1883,"lb=am|N2":1884,"lb=am|w":1885,"lb=anlegen|T":1886,"lb=apotheke|N1":1887,"lb=apotheke|N2":1888,"lb=apotheke|N3":1889,"lb=apotheke|T":1890,"lb=apotheke|w":1891,"lb=arzt|N2":1892,"lb=arzt|w":1893,"lb=auch|N1":1894,"lb=auch|N2":1895,"lb=auch|N3":1896,"lb=auch|w":1897,"lb=aufgeladen|N2":1898,"lb=auf|N3":1899,"lb=ausgabe|T":1900,"lb=aus|T":1901,"lb=aus|w":1902,"lb=automaten|w":1903,"lb=auto|w":1904,"lb=a|T":1905,"lb=baby|w":1906,"lb=bahnhof|w":1907,"lb=bahn|N1":1908,"lb=bahn|N2":1909,"lb=bahn|N3":1910,"lb=bahn|w":1911,"lb=bar|N2":1912,"lb=batterien|N1":1913,"lb=batterien|w":1914,"lb=baumarkt|w":1915,"lb=beides|w":1916,"lb=beide|w":1917,"lb=beim|w":1918,"lb=bei|T":1919,"lb=bei|w":1920,"lb=bekommen|N2":1921,"lb=bestellt|N3":1922,"lb=betrag|N3":1923,"lb=betrag|w":1924,"lb=bezahlt|N3":1925,"lb=bezahlt|T":1926,"lb=bezahlt|w":1927,"lb=bier|N,":1928,"lb=bier|N1":1929,"lb=bier|N2":1930,"lb=bin|w":1931,"lb=bis|w":1932,"lb=bitte|N2":1933,"lb=bitte|T":1934,"lb=bitte|w":1935,"lb=blumenerde|N2":1936,"lb=blumen|N1":1937,"lb=blumen|N2":1938,"lb=blumen|w":1939,"lb=boah|w":1940,"lb=bowling|N2":1941,"lb=brauchte|w":1942,"lb=brauch|w":1943,"lb=brezel|N3":1944,"lb=brot|N3":1945,"lb=brot|w":1946,"lb=bruder|w":1947,"lb=br\xf6tchen|N1":1948,"lb=br\xf6tchen|w":1949,"lb=buch|N3":1950,"lb=buch|w":1951,"lb=burger|N2":1952,"lb=bus|N1":1953,"lb=bus|N3":1954,"lb=b\xe4cker|N,":1955,"lb=b\xe4cker|T":1956,"lb=cent|T":1957,"lb=chips|w":1958,"lb=cola|N,":1959,"lb=cola|N3":1960,"lb=croissant|N1":1961,"lb=croissant|N3":1962,"lb=danach|T":1963,"lb=danke|w":1964,"lb=dann|w":1965,"lb=dass|w":1966,"lb=das|N2":1967,"lb=das|T":1968,"lb=das|w":1969,"lb=davon|w":1970,"lb=davor|w":1971,"lb=da|N2":1972,"lb=da|N3":1973,"lb=da|w":1974,"lb=dem|T":1975,"lb=den|T":1976,"lb=der|T":1977,"lb=der|w":1978,"lb=dezember|T":1979,"lb=dienstag|N1":1980,"lb=dienstag|T":1981,"lb=dienstag|w":1982,"lb=die|w":1983,"lb=disney|w":1984,"lb=dm|T":1985,"lb=dm|w":1986,"lb=doch|N,":1987,"lb=doch|N2":1988,"lb=doch|T":1989,"lb=doppelt|w":1990,"lb=draus|w":1991,"lb=dreitausend|w":1992,"lb=dreiundzwanzig|w":1993,"lb=drei|T":1994,"lb=drei|w":1995,"lb=drittens|T":1996,"lb=drogerie|w":1997,"lb=durch|w":1998,"lb=d\xf6ner|N,":1999,"lb=d\xf6ner|N1":2000,"lb=d\xf6ner|N3":2001,"lb=d\xf6ner|T":2002,"lb=ec|T":2003,"lb=edeka|T":2004,"lb=eier|N1":2005,"lb=eier|N3":2006,"lb=einen|T":2007,"lb=eine|T":2008,"lb=eingekauft|w":2009,"lb=einkauf|w":2010,"lb=einnahme|N2":2011,"lb=eins|T":2012,"lb=eins|w":2013,"lb=eintritt|N3":2014,"lb=eintritt|T":2015,"lb=eintritt|w":2016,"lb=ein|T":2017,"lb=eis|N3":2018,"lb=eis|T":2019,"lb=eis|w":2020,"lb=erde|N3":2021,"lb=erstens|T":2022,"lb=ersten|w":2023,"lb=erste|w":2024,"lb=erst|T":2025,"lb=er|w":2026,"lb=essen|N3":2027,"lb=es|N,":2028,"lb=es|N2":2029,"lb=euro|N1":2030,"lb=euro|N2":2031,"lb=euro|T":2032,"lb=fahrkarten|w":2033,"lb=fahrrad|w":2034,"lb=falsch|N,":2035,"lb=falsch|N2":2036,"lb=falsch|T":2037,"lb=falsch|w":2038,"lb=finanzamt|w":2039,"lb=fitnessstudio|N3":2040,"lb=fitnessstudio|w":2041,"lb=fixposten|T":2042,"lb=flug|N3":2043,"lb=flug|w":2044,"lb=freitag|T":2045,"lb=freitag|w":2046,"lb=freunden|N2":2047,"lb=freunden|T":2048,"lb=friseur|N2":2049,"lb=fr\xfch|T":2050,"lb=futter|N3":2051,"lb=f\xfcnfundneunzig|w":2052,"lb=f\xfcnfzig|T":2053,"lb=f\xfcnf|w":2054,"lb=f\xfcrs|T":2055,"lb=f\xfcr|N,":2056,"lb=f\xfcr|N1":2057,"lb=f\xfcr|N3":2058,"lb=f\xfcr|T":2059,"lb=garten|T":2060,"lb=gar|w":2061,"lb=geburtstag|w":2062,"lb=gegessen|w":2063,"lb=geg\xf6nnt|N3":2064,"lb=gehalt|N3":2065,"lb=gehalt|w":2066,"lb=geholt|N3":2067,"lb=geholt|w":2068,"lb=geht|w":2069,"lb=geh\xf6rt|w":2070,"lb=gekauft|N3":2071,"lb=gekostet|w":2072,"lb=gelassen|w":2073,"lb=genau|T":2074,"lb=genau|w":2075,"lb=gerne|w":2076,"lb=gesagt|w":2077,"lb=geschenke|w":2078,"lb=geschenk|N2":2079,"lb=gestern|N1":2080,"lb=gestern|N3":2081,"lb=gesundheit|w":2082,"lb=getankt|N3":2083,"lb=geteilt|w":2084,"lb=getr\xe4nke|N2":2085,"lb=gibts|w":2086,"lb=gibt|w":2087,"lb=ging|w":2088,"lb=gleich|T":2089,"lb=habe|N2":2090,"lb=habe|w":2091,"lb=hab|N1":2092,"lb=hab|N2":2093,"lb=hab|N3":2094,"lb=halb|T":2095,"lb=halb|w":2096,"lb=handy|N2":2097,"lb=hatschi|T":2098,"lb=hat|N,":2099,"lb=hat|N3":2100,"lb=haushalt|w":2101,"lb=haustier|w":2102,"lb=hei\xdft|w":2103,"lb=hemd|N2":2104,"lb=heute|N2":2105,"lb=heute|T":2106,"lb=hm|w":2107,"lb=hobby|w":2108,"lb=hose|N3":2109,"lb=hose|w":2110,"lb=hotel|N3":2111,"lb=hotel|w":2112,"lb=hundert|E":2113,"lb=hund|N2":2114,"lb=hund|w":2115,"lb=h\xe4lfte|w":2116,"lb=h\xfclle|w":2117,"lb=ich|N,":2118,"lb=ich|N2":2119,"lb=ich|T":2120,"lb=ich|w":2121,"lb=ikea|N2":2122,"lb=ikea|N3":2123,"lb=im|T":2124,"lb=inklusive|T":2125,"lb=insgesamt|N3":2126,"lb=internet|N2":2127,"lb=in|T":2128,"lb=irgendwas|w":2129,"lb=ist|N2":2130,"lb=ist|T":2131,"lb=italiener|N2":2132,"lb=italiener|N3":2133,"lb=italiener|w":2134,"lb=jacke|N3":2135,"lb=jahr|w":2136,"lb=ja|T":2137,"lb=jeans|N2":2138,"lb=jeans|w":2139,"lb=jeder|w":2140,"lb=jede|w":2141,"lb=jetzt|w":2142,"lb=je|N,":2143,"lb=je|N1":2144,"lb=j\xe4hrlich|w":2145,"lb=kaffee|N,":2146,"lb=kaffee|N1":2147,"lb=kaffee|N3":2148,"lb=kam|w":2149,"lb=kaputt|w":2150,"lb=karten|N2":2151,"lb=karte|N1":2152,"lb=karte|N3":2153,"lb=karte|T":2154,"lb=kategorien|T":2155,"lb=kategorie|w":2156,"lb=kaufland|N3":2157,"lb=kaugummi|N1":2158,"lb=kebab|N1":2159,"lb=keine|w":2160,"lb=kerzen|N3":2161,"lb=kfz|w":2162,"lb=kik|N1":2163,"lb=kilo|T":2164,"lb=kino|N,":2165,"lb=kino|N1":2166,"lb=kino|N2":2167,"lb=kiosk|w":2168,"lb=kn\xf6llchen|N2":2169,"lb=konto|w":2170,"lb=konzert|N3":2171,"lb=konzert|w":2172,"lb=kostet|w":2173,"lb=kriegt|w":2174,"lb=krieg|w":2175,"lb=kuchen|N,":2176,"lb=kuchen|w":2177,"lb=kugeln|N2":2178,"lb=kugeln|T":2179,"lb=k\xe4se|N3":2180,"lb=k\xe4sten|T":2181,"lb=ladekabel|w":2182,"lb=laden|T":2183,"lb=lassen|N2":2184,"lb=lebensmittel|N3":2185,"lb=leg|w":2186,"lb=lena|w":2187,"lb=letzten|w":2188,"lb=lidl|N,":2189,"lb=lidl|N3":2190,"lb=lisa|T":2191,"lb=lisa|w":2192,"lb=liter|T":2193,"lb=lotto|N1":2194,"lb=lotto|w":2195,"lb=machen|w":2196,"lb=macht|w":2197,"lb=mallorca|N3":2198,"lb=mal|N2":2199,"lb=mal|N3":2200,"lb=mama|N2":2201,"lb=mama|N3":2202,"lb=media|T":2203,"lb=mehr|N2":2204,"lb=mehr|w":2205,"lb=meinem|w":2206,"lb=meiner|w":2207,"lb=meine|w":2208,"lb=mein|w":2209,"lb=mensa|N1":2210,"lb=mensa|w":2211,"lb=mich|N3":2212,"lb=mich|w":2213,"lb=miete|N3":2214,"lb=milch|N,":2215,"lb=minus|N1":2216,"lb=minus|N2":2217,"lb=mir|N2":2218,"lb=mir|N3":2219,"lb=mittags|w":2220,"lb=mittag|T":2221,"lb=mittag|w":2222,"lb=mittwoch|w":2223,"lb=mit|T":2224,"lb=moment|N2":2225,"lb=moment|T":2226,"lb=moment|w":2227,"lb=monatlich|T":2228,"lb=monatlich|w":2229,"lb=monat|T":2230,"lb=monat|w":2231,"lb=montag|w":2232,"lb=morgens|T":2233,"lb=morgen|T":2234,"lb=morgen|w":2235,"lb=muss|w":2236,"lb=m|N2":2237,"lb=m|w":2238,"lb=m\xfcller|N1":2239,"lb=m\xfcller|w":2240,"lb=nacht|T":2241,"lb=nacht|w":2242,"lb=nasenspray|w":2243,"lb=nee|N,":2244,"lb=nee|N3":2245,"lb=nee|w":2246,"lb=nein|N2":2247,"lb=nein|N3":2248,"lb=nein|T":2249,"lb=nein|w":2250,"lb=nenn|w":2251,"lb=nen|T":2252,"lb=netflix|N2":2253,"lb=netflix|w":2254,"lb=netto|N2":2255,"lb=netto|w":2256,"lb=neuer|w":2257,"lb=neues|T":2258,"lb=neue|T":2259,"lb=ne|w":2260,"lb=nicht|N2":2261,"lb=nicht|N3":2262,"lb=nicht|T":2263,"lb=nicht|w":2264,"lb=nochmal|N1":2265,"lb=nochmal|N2":2266,"lb=nochmal|T":2267,"lb=noch|N,":2268,"lb=noch|N3":2269,"lb=noch|T":2270,"lb=noch|w":2271,"lb=norma|N2":2272,"lb=notiz|w":2273,"lb=nudeln|N2":2274,"lb=nur|N2":2275,"lb=nur|T":2276,"lb=n\xe4chste|w":2277,"lb=n\xe4chte|N3":2278,"lb=oben|w":2279,"lb=obere|w":2280,"lb=obi|T":2281,"lb=obi|w":2282,"lb=oder|N2":2283,"lb=oh|w":2284,"lb=okay|w":2285,"lb=oma|N2":2286,"lb=opa|w":2287,"lb=pack|w":2288,"lb=paket|w":2289,"lb=parken|N2":2290,"lb=parken|N3":2291,"lb=parkhaus|N1":2292,"lb=party|w":2293,"lb=pass|w":2294,"lb=paypal|T":2295,"lb=penny|N2":2296,"lb=penny|N3":2297,"lb=penny|w":2298,"lb=per|w":2299,"lb=pfand|N1":2300,"lb=pfanne|N3":2301,"lb=pferd|w":2302,"lb=pizza|N1":2303,"lb=pizza|N2":2304,"lb=pizza|w":2305,"lb=pizzen|N1":2306,"lb=plus|N1":2307,"lb=plus|N3":2308,"lb=plus|T":2309,"lb=plus|w":2310,"lb=pommes|N1":2311,"lb=pommes|N3":2312,"lb=pommes|w":2313,"lb=popcorn|N,":2314,"lb=popcorn|N3":2315,"lb=proteinriegel|w":2316,"lb=pulli|w":2317,"lb=quatsch|T":2318,"lb=raten|w":2319,"lb=reduziert|w":2320,"lb=regal|N3":2321,"lb=reinigung|N2":2322,"lb=rein|T":2323,"lb=reparatur|w":2324,"lb=restaurant|N2":2325,"lb=restaurant|N3":2326,"lb=restaurant|w":2327,"lb=rest|w":2328,"lb=rewe|N,":2329,"lb=rewe|N1":2330,"lb=rewe|N2":2331,"lb=rewe|N3":2332,"lb=rewe|w":2333,"lb=rezept|N1":2334,"lb=rossmann|N2":2335,"lb=rossmann|N3":2336,"lb=runtergesetzt|w":2337,"lb=r\xfcber|w":2338,"lb=sagen|w":2339,"lb=samstag|w":2340,"lb=schieb|w":2341,"lb=schl\xfcsseldienst|w":2342,"lb=schnell|T":2343,"lb=schnell|w":2344,"lb=schuhe|N2":2345,"lb=schuhe|w":2346,"lb=schwimmbad|N1":2347,"lb=schwimmbad|N3":2348,"lb=sechs|T":2349,"lb=sechs|w":2350,"lb=sein|w":2351,"lb=shampoo|N1":2352,"lb=shampoo|N3":2353,"lb=shampoo|w":2354,"lb=shirts|w":2355,"lb=sicher|w":2356,"lb=sie|w":2357,"lb=sind|N2":2358,"lb=sind|T":2359,"lb=sind|w":2360,"lb=socken|N1":2361,"lb=socken|N3":2362,"lb=socken|w":2363,"lb=soll|w":2364,"lb=sondern|w":2365,"lb=sonntag|T":2366,"lb=sorry|w":2367,"lb=so|N,":2368,"lb=so|T":2369,"lb=so|w":2370,"lb=sparkonto|w":2371,"lb=spende|N2":2372,"lb=spende|w":2373,"lb=spotify|N3":2374,"lb=spotify|w":2375,"lb=sprit|w":2376,"lb=sp\xe4ter|w":2377,"lb=stadt|w":2378,"lb=statt|N3":2379,"lb=statt|T":2380,"lb=streich|w":2381,"lb=strom|N3":2382,"lb=stunden|T":2383,"lb=st\xfcck|T":2384,"lb=tabletten|N1":2385,"lb=tagen|T":2386,"lb=tagesgeld|w":2387,"lb=tanken|N3":2388,"lb=tanken|w":2389,"lb=tankstelle|N2":2390,"lb=tankstelle|N3":2391,"lb=taschengeld|N2":2392,"lb=tausch|w":2393,"lb=taxi|N2":2394,"lb=taxi|N3":2395,"lb=tee|w":2396,"lb=telefon|w":2397,"lb=test|w":2398,"lb=teuer|T":2399,"lb=teurer|N2":2400,"lb=thalia|w":2401,"lb=theater|N2":2402,"lb=theater|w":2403,"lb=tierarzt|N2":2404,"lb=tierfutter|w":2405,"lb=tierheim|N2":2406,"lb=tim|N2":2407,"lb=tim|w":2408,"lb=tom|w":2409,"lb=trinkgeld|N1":2410,"lb=umbuchung|w":2411,"lb=und|N1":2412,"lb=und|N2":2413,"lb=und|N3":2414,"lb=und|T":2415,"lb=und|w":2416,"lb=ungef\xe4hr|N2":2417,"lb=ungef\xe4hr|w":2418,"lb=unter|T":2419,"lb=urlaub|T":2420,"lb=urlaub|w":2421,"lb=vergessen|T":2422,"lb=vergessen|w":2423,"lb=vergiss|w":2424,"lb=versicherung|w":2425,"lb=viel|w":2426,"lb=viert|T":2427,"lb=vier|T":2428,"lb=vier|w":2429,"lb=vinted|w":2430,"lb=vom|T":2431,"lb=vom|w":2432,"lb=von|N2":2433,"lb=von|N3":2434,"lb=von|T":2435,"lb=vorgestern|T":2436,"lb=vorgestern|w":2437,"lb=vorhin|T":2438,"lb=vorletzte|w":2439,"lb=waren|N,":2440,"lb=waren|N1":2441,"lb=waren|N2":2442,"lb=waren|N3":2443,"lb=waren|T":2444,"lb=wars|w":2445,"lb=warte|N,":2446,"lb=warte|w":2447,"lb=wart|w":2448,"lb=war|N1":2449,"lb=war|N2":2450,"lb=war|N3":2451,"lb=war|T":2452,"lb=war|w":2453,"lb=waschen|w":2454,"lb=wasserkocher|w":2455,"lb=wasser|w":2456,"lb=was|T":2457,"lb=was|w":2458,"lb=weg|w":2459,"lb=weihnachten|w":2460,"lb=weihnachtsbaum|N2":2461,"lb=weihnachtsgeschenke|w":2462,"lb=weihnachtsgeschenk|w":2463,"lb=weihnachtsmarkt|T":2464,"lb=weihnachtsmarkt|w":2465,"lb=wei\xdf|w":2466,"lb=weniger|N2":2467,"lb=wieder|T":2468,"lb=wie|w":2469,"lb=windeln|N3":2470,"lb=wir|N2":2471,"lb=wochen|T":2472,"lb=woche|w":2473,"lb=wollte|w":2474,"lb=zahlen|w":2475,"lb=zahnarzt|N,":2476,"lb=zahnarzt|N3":2477,"lb=zahnarzt|w":2478,"lb=zahnpasta|N1":2479,"lb=zahnpasta|N3":2480,"lb=zalando|N3":2481,"lb=zalando|w":2482,"lb=zara|w":2483,"lb=zehner|w":2484,"lb=zeitung|N1":2485,"lb=zeitung|N3":2486,"lb=zigaretten|N1":2487,"lb=zigaretten|N3":2488,"lb=zoo|N2":2489,"lb=zoo|T":2490,"lb=zuerst|T":2491,"lb=zugesteckt|w":2492,"lb=zug|T":2493,"lb=zug|w":2494,"lb=zum|T":2495,"lb=zum|w":2496,"lb=zur\xfcckgegeben|N1":2497,"lb=zur\xfcck|N2":2498,"lb=zur\xfcck|N3":2499,"lb=zusammen|N1":2500,"lb=zusammen|N2":2501,"lb=zusammen|w":2502,"lb=zu|N2":2503,"lb=zu|T":2504,"lb=zu|w":2505,"lb=zwanzig|E":2506,"lb=zwar|w":2507,"lb=zweiunddrei\xdfig|w":2508,"lb=zwei|T":2509,"lb=zwei|w":2510,"lb=zw\xf6lf|w":2511,"lb=\xe4hm|N2":2512,"lb=\xe4hm|w":2513,"lb=\xe4h|N2":2514,"lb=\xe4h|N3":2515,"lb=\xe4h|T":2516,"lb=\xe4h|w":2517,"lb=\xfcberwiesen|w":2518,"lb=\xfcbrigens|w":2519,"lb=\u20ac|N2":2520,"lb=\u20ac|T":2521,leer:2522,"lk=E N2":2523,"lk=E T":2524,"lk=E w":2525,"lk=N, N2":2526,"lk=N, w":2527,"lk=N1 N2":2528,"lk=N1 T":2529,"lk=N2 N2":2530,"lk=N2 T":2531,"lk=N3 N1":2532,"lk=N3 N3":2533,"lk=N3 T":2534,"lk=N3 w":2535,"lk=T N,":2536,"lk=T N1":2537,"lk=T N2":2538,"lk=T N3":2539,"lk=^ E":2540,"lk=^ N,":2541,"lk=^ N1":2542,"lk=^ N2":2543,"lk=^ N3":2544,"lk=^ T":2545,"lk=^ w":2546,"lk=w E":2547,"lk=w N2":2548,"lk=w N3":2549,"lk=w T":2550,"lk=w w":2551,"ll=1":2552,"ll=2":2553,"ll=3":2554,"ll=6":2555,"ll=7":2556,"lr=1101":2557,"lr=1111":2558,"lr=1200":2559,"lr=1201":2560,"lr=1211":2561,"lr=1300":2562,"lr=1301":2563,"lr=1311":2564,"lr=1400":2565,"lr=1401":2566,"lr=1411":2567,"lr=1500":2568,"lr=1501":2569,"lr=1511":2570,"lr=1600":2571,"lr=1601":2572,"lr=1610":2573,"lr=1611":2574,"lr=1700":2575,"lr=1711":2576,"lr=2100":2577,"lr=2110":2578,"lr=2111":2579,"lr=2210":2580,"lr=2211":2581,"lr=2301":2582,"lr=2311":2583,"lr=2401":2584,"lr=2410":2585,"lr=2411":2586,"lr=2501":2587,"lr=2510":2588,"lr=2600":2589,"lr=2601":2590,"lr=2610":2591,"lr=2611":2592,"lr=2700":2593,"lr=2711":2594,"lr=3101":2595,"lr=3110":2596,"lr=3111":2597,"lr=3210":2598,"lr=3300":2599,"lr=3400":2600,"lr=3500":2601,"lr=3510":2602,"lr=3600":2603,"lr=3610":2604,"lr=3611":2605,"lr=3700":2606,"lr=3710":2607,"lr=3711":2608,"lr=4101":2609,"lr=4110":2610,"lr=4111":2611,"lr=4201":2612,"lr=4210":2613,"lr=4211":2614,"lr=4300":2615,"lr=4301":2616,"lr=4310":2617,"lr=4400":2618,"lr=4401":2619,"lr=4410":2620,"lr=4500":2621,"lr=4501":2622,"lr=4510":2623,"lr=4601":2624,"lr=4610":2625,"lr=4700":2626,"lr=4710":2627,"lr=5100":2628,"lr=5101":2629,"lr=5110":2630,"lr=5111":2631,"lr=5201":2632,"lr=5210":2633,"lr=5300":2634,"lr=5301":2635,"lr=5310":2636,"lr=5400":2637,"lr=5410":2638,"lr=5510":2639,"lr=5511":2640,"lr=5601":2641,"lr=5701":2642,"lr=6110":2643,"lr=6111":2644,"lr=6201":2645,"lr=6210":2646,"lr=6300":2647,"lr=6301":2648,"lr=6411":2649,"lr=6611":2650,"lr=6701":2651,"lr=6711":2652,"lr=7100":2653,"lr=7101":2654,"lr=7110":2655,"lr=7111":2656,"lr=7200":2657,"lr=7201":2658,"lr=7300":2659,"lr=7301":2660,"lr=7310":2661,"lr=7311":2662,"lr=7401":2663,"lr=7410":2664,"lr=7411":2665,"lr=7510":2666,"lr=7511":2667,"lr=7610":2668,"lr=7611":2669,"lr=7710":2670,"lr=7711":2671,"ls=N,|11":2672,"ls=N1|10":2673,"ls=N2|10":2674,"ls=aber|00":2675,"ls=aber|01":2676,"ls=aber|10":2677,"ls=abgebucht|01":2678,"ls=abgehoben|00":2679,"ls=abgehoben|01":2680,"ls=abgehoben|10":2681,"ls=abgehoben|11":2682,"ls=abz\xfcglich|11":2683,"ls=ab|01":2684,"ls=achtzig|00":2685,"ls=ach|00":2686,"ls=ach|01":2687,"ls=ach|10":2688,"ls=ahnung|01":2689,"ls=aldi|00":2690,"ls=aldi|01":2691,"ls=aldi|10":2692,"ls=aldi|11":2693,"ls=alles|01":2694,"ls=alles|10":2695,"ls=alle|01":2696,"ls=also|00":2697,"ls=amazon|00":2698,"ls=amazon|01":2699,"ls=anlegen|10":2700,"ls=anteil|01":2701,"ls=anzahlung|01":2702,"ls=anzug|01":2703,"ls=apotheke|01":2704,"ls=apotheke|11":2705,"ls=arzt|00":2706,"ls=asiaten|01":2707,"ls=auch|00":2708,"ls=auch|01":2709,"ls=auch|10":2710,"ls=aufgeladen|01":2711,"ls=aufs|00":2712,"ls=aufs|10":2713,"ls=auf|11":2714,"ls=ausgabe|01":2715,"ls=ausgegeben|00":2716,"ls=automaten|00":2717,"ls=au\xdfer|00":2718,"ls=a|01":2719,"ls=baby|00":2720,"ls=bahn|00":2721,"ls=bargeld|01":2722,"ls=bargeld|10":2723,"ls=bargeld|11":2724,"ls=bar|00":2725,"ls=bar|01":2726,"ls=bar|11":2727,"ls=batterien|01":2728,"ls=baumarkt|00":2729,"ls=beiden|00":2730,"ls=beides|00":2731,"ls=beides|10":2732,"ls=beide|00":2733,"ls=beim|01":2734,"ls=beim|10":2735,"ls=bei|00":2736,"ls=bei|01":2737,"ls=bei|10":2738,"ls=bei|11":2739,"ls=bekommen|00":2740,"ls=bekommen|11":2741,"ls=benzin|00":2742,"ls=benzin|01":2743,"ls=benzin|11":2744,"ls=berlin|01":2745,"ls=bestellt|01":2746,"ls=betrag|00":2747,"ls=betrag|01":2748,"ls=bezahlt|00":2749,"ls=bezahlt|01":2750,"ls=bezahlt|10":2751,"ls=bier|00":2752,"ls=billa|01":2753,"ls=bin|00":2754,"ls=bis|00":2755,"ls=bitte|00":2756,"ls=bitte|11":2757,"ls=blumenerde|01":2758,"ls=blumen|01":2759,"ls=bowling|01":2760,"ls=bratwurst|01":2761,"ls=brauch|00":2762,"ls=brezeln|01":2763,"ls=brezel|01":2764,"ls=brot|00":2765,"ls=brot|01":2766,"ls=buchung|00":2767,"ls=buch|11":2768,"ls=burger|01":2769,"ls=bus|00":2770,"ls=butter|11":2771,"ls=b\xe4cker|00":2772,"ls=b\xe4cker|11":2773,"ls=b\xfccher|00":2774,"ls=b\xfccher|01":2775,"ls=cent|00":2776,"ls=chips|01":2777,"ls=cola|01":2778,"ls=cola|11":2779,"ls=dabei|00":2780,"ls=dabei|01":2781,"ls=danach|00":2782,"ls=danach|01":2783,"ls=danach|10":2784,"ls=danach|11":2785,"ls=danke|01":2786,"ls=dann|00":2787,"ls=dann|01":2788,"ls=dann|10":2789,"ls=dann|11":2790,"ls=das|11":2791,"ls=davon|11":2792,"ls=dazu|00":2793,"ls=dazu|01":2794,"ls=da|00":2795,"ls=da|01":2796,"ls=da|10":2797,"ls=dem|00":2798,"ls=den|00":2799,"ls=der|00":2800,"ls=der|01":2801,"ls=der|10":2802,"ls=dezember|11":2803,"ls=die|00":2804,"ls=die|10":2805,"ls=dings|00":2806,"ls=dm|10":2807,"ls=dm|11":2808,"ls=doch|00":2809,"ls=doch|01":2810,"ls=doppelt|00":2811,"ls=draus|01":2812,"ls=dreitausend|00":2813,"ls=dreiundzwanzig|00":2814,"ls=drittel|00":2815,"ls=dritt|00":2816,"ls=drogeriemarkt|01":2817,"ls=drogerie|01":2818,"ls=durch|00":2819,"ls=durch|10":2820,"ls=du|01":2821,"ls=d\xfcbel|01":2822,"ls=eben|01":2823,"ls=edeka|01":2824,"ls=egal|01":2825,"ls=eher|00":2826,"ls=eier|01":2827,"ls=eier|11":2828,"ls=eigentlich|01":2829,"ls=einen|00":2830,"ls=einen|01":2831,"ls=einen|10":2832,"ls=eine|01":2833,"ls=eine|10":2834,"ls=einkaufen|00":2835,"ls=einkauf|00":2836,"ls=einkauf|01":2837,"ls=einmal|01":2838,"ls=einmal|10":2839,"ls=einnahme|01":2840,"ls=eins|00":2841,"ls=eins|01":2842,"ls=eintrag|01":2843,"ls=eintritt|11":2844,"ls=einzutragen|01":2845,"ls=ein|00":2846,"ls=ein|01":2847,"ls=ein|10":2848,"ls=eis|01":2849,"ls=eis|11":2850,"ls=erde|01":2851,"ls=erstattet|01":2852,"ls=erstens|01":2853,"ls=ersten|01":2854,"ls=erste|00":2855,"ls=erst|01":2856,"ls=essen|00":2857,"ls=es|00":2858,"ls=es|01":2859,"ls=euro|01":2860,"ls=euro|10":2861,"ls=extra|01":2862,"ls=fahrrad|01":2863,"ls=falsch|00":2864,"ls=falsch|01":2865,"ls=farbe|01":2866,"ls=finanzamt|01":2867,"ls=fixposten|00":2868,"ls=flohmarkt|00":2869,"ls=flohmarkt|01":2870,"ls=freibad|01":2871,"ls=freitag|00":2872,"ls=freitag|01":2873,"ls=freizeit|00":2874,"ls=fr\xfch|00":2875,"ls=fr\xfch|01":2876,"ls=f\xfcnfundneunzig|00":2877,"ls=f\xfcnfzehn|00":2878,"ls=f\xfcnfzig|00":2879,"ls=f\xfcnf|00":2880,"ls=f\xfcrs|00":2881,"ls=f\xfcr|01":2882,"ls=f\xfcr|10":2883,"ls=f\xfcr|11":2884,"ls=ganz|00":2885,"ls=garten|00":2886,"ls=gar|00":2887,"ls=geburtstag|00":2888,"ls=geburtstag|01":2889,"ls=gefahren|01":2890,"ls=gegeben|10":2891,"ls=gegeben|11":2892,"ls=gegessen|01":2893,"ls=gehalt|01":2894,"ls=geholt|01":2895,"ls=geht|00":2896,"ls=geht|10":2897,"ls=gekauft|00":2898,"ls=gekauft|01":2899,"ls=gekauft|10":2900,"ls=gekostet|00":2901,"ls=gekostet|01":2902,"ls=gekostet|10":2903,"ls=geld|00":2904,"ls=genau|00":2905,"ls=genau|01":2906,"ls=gerade|00":2907,"ls=gerade|01":2908,"ls=gerne|00":2909,"ls=geschenke|01":2910,"ls=geschenk|00":2911,"ls=geschenk|01":2912,"ls=gestern|00":2913,"ls=gestern|01":2914,"ls=gestern|10":2915,"ls=gesundheit|00":2916,"ls=getankt|00":2917,"ls=getankt|01":2918,"ls=glaub|01":2919,"ls=gleich|00":2920,"ls=gleich|01":2921,"ls=gl\xfchwein|00":2922,"ls=gl\xfchwein|01":2923,"ls=go|01":2924,"ls=grad|00":2925,"ls=grad|01":2926,"ls=griechen|01":2927,"ls=gut|01":2928,"ls=hab|00":2929,"ls=hab|10":2930,"ls=halb|00":2931,"ls=hallo|00":2932,"ls=hamburg|01":2933,"ls=handyrechnung|01":2934,"ls=handy|00":2935,"ls=hatschi|00":2936,"ls=hatte|00":2937,"ls=hat|01":2938,"ls=haustier|01":2939,"ls=hei\xdft|00":2940,"ls=heute|00":2941,"ls=heute|11":2942,"ls=hm|00":2943,"ls=hobby|00":2944,"ls=hochzeit|00":2945,"ls=hose|00":2946,"ls=hotel|00":2947,"ls=hundertzwanzig|00":2948,"ls=hundert|00":2949,"ls=h\xe4lfte|00":2950,"ls=h\xe4lfte|01":2951,"ls=h\xe4lfte|10":2952,"ls=h\xfclle|11":2953,"ls=ich|00":2954,"ls=ikea|00":2955,"ls=immer|01":2956,"ls=im|00":2957,"ls=im|01":2958,"ls=im|10":2959,"ls=insgesamt|01":2960,"ls=internet|01":2961,"ls=internet|11":2962,"ls=in|00":2963,"ls=in|01":2964,"ls=in|10":2965,"ls=irgendwas|00":2966,"ls=ist|00":2967,"ls=ist|01":2968,"ls=ist|10":2969,"ls=italiener|00":2970,"ls=jahr|00":2971,"ls=ja|10":2972,"ls=jeden|00":2973,"ls=jeden|01":2974,"ls=jeder|00":2975,"ls=jeder|10":2976,"ls=jetzt|00":2977,"ls=je|01":2978,"ls=je|11":2979,"ls=kabel|01":2980,"ls=kaffee|01":2981,"ls=kaffee|11":2982,"ls=kam|01":2983,"ls=kannst|00":2984,"ls=kaputt|00":2985,"ls=karte|00":2986,"ls=karte|01":2987,"ls=kasse|01":2988,"ls=kategorie|01":2989,"ls=kategorie|10":2990,"ls=katzenfutter|01":2991,"ls=kaufland|01":2992,"ls=kaugummi|01":2993,"ls=keine|00":2994,"ls=kein|00":2995,"ls=kerzen|00":2996,"ls=kik|01":2997,"ls=kilo|01":2998,"ls=kindergeburtstag|01":2999,"ls=kindern|01":3000,"ls=kinder|01":3001,"ls=kinokarten|01":3002,"ls=kino|00":3003,"ls=kino|11":3004,"ls=kiosk|01":3005,"ls=kommen|01":3006,"ls=konto|00":3007,"ls=konto|10":3008,"ls=kopfh\xf6rer|01":3009,"ls=kriegt|00":3010,"ls=kriegt|01":3011,"ls=kuchen|00":3012,"ls=kuchen|01":3013,"ls=kuchen|11":3014,"ls=kugeln|01":3015,"ls=k\xe4se|00":3016,"ls=k\xe4se|01":3017,"ls=k\xe4se|11":3018,"ls=ladekabel|00":3019,"ls=ladekabel|01":3020,"ls=lampe|01":3021,"ls=lassen|01":3022,"ls=lebensmittel|00":3023,"ls=lebensmittel|01":3024,"ls=lebensmittel|10":3025,"ls=leg|00":3026,"ls=lena|00":3027,"ls=letzten|00":3028,"ls=letzte|00":3029,"ls=letzte|01":3030,"ls=lidl|00":3031,"ls=lidl|01":3032,"ls=lidl|11":3033,"ls=lieber|00":3034,"ls=lisa|00":3035,"ls=lisa|01":3036,"ls=lisa|10":3037,"ls=lisa|11":3038,"ls=liter|11":3039,"ls=l\xf6schen|00":3040,"ls=l\xf6schen|01":3041,"ls=l\xf6sch|00":3042,"ls=macht|01":3043,"ls=mach|00":3044,"ls=mach|01":3045,"ls=mach|10":3046,"ls=mallorca|01":3047,"ls=mal|00":3048,"ls=mal|01":3049,"ls=mal|10":3050,"ls=mal|11":3051,"ls=mama|00":3052,"ls=mandeln|01":3053,"ls=mann|00":3054,"ls=media|01":3055,"ls=mehr|00":3056,"ls=mehr|01":3057,"ls=mehr|10":3058,"ls=meinem|00":3059,"ls=meinte|00":3060,"ls=mein|00":3061,"ls=mein|01":3062,"ls=mein|11":3063,"ls=mensa|00":3064,"ls=mensa|01":3065,"ls=metzger|00":3066,"ls=metzger|01":3067,"ls=mich|00":3068,"ls=miete|11":3069,"ls=milch|00":3070,"ls=milch|01":3071,"ls=minus|11":3072,"ls=mir|00":3073,"ls=mittagessen|11":3074,"ls=mittags|00":3075,"ls=mittag|00":3076,"ls=mittlere|00":3077,"ls=mittwoch|00":3078,"ls=mittwoch|01":3079,"ls=mit|01":3080,"ls=mit|10":3081,"ls=moment|00":3082,"ls=moment|01":3083,"ls=moment|10":3084,"ls=monatlich|00":3085,"ls=monatlich|11":3086,"ls=monat|00":3087,"ls=monat|01":3088,"ls=monat|10":3089,"ls=montag|01":3090,"ls=morgen|01":3091,"ls=muss|00":3092,"ls=m|01":3093,"ls=nach|00":3094,"ls=nach|01":3095,"ls=nasenspray|01":3096,"ls=nee|01":3097,"ls=nee|10":3098,"ls=nee|11":3099,"ls=nein|11":3100,"ls=nenn|00":3101,"ls=netto|00":3102,"ls=netto|01":3103,"ls=neue|01":3104,"ls=neue|10":3105,"ls=ne|01":3106,"ls=ne|10":3107,"ls=nicht|01":3108,"ls=nicht|10":3109,"ls=nochmal|01":3110,"ls=noch|00":3111,"ls=noch|10":3112,"ls=noch|11":3113,"ls=norma|01":3114,"ls=notiz|00":3115,"ls=nudeln|01":3116,"ls=nudeln|11":3117,"ls=nur|01":3118,"ls=n\xe4chsten|00":3119,"ls=n\xe4chte|01":3120,"ls=oben|00":3121,"ls=oder|00":3122,"ls=oder|10":3123,"ls=oder|11":3124,"ls=okay|00":3125,"ls=oma|00":3126,"ls=oma|01":3127,"ls=opa|01":3128,"ls=paar|00":3129,"ls=paar|01":3130,"ls=pack|00":3131,"ls=paket|01":3132,"ls=papa|01":3133,"ls=parf\xfcm|01":3134,"ls=parken|00":3135,"ls=parken|11":3136,"ls=parkhaus|00":3137,"ls=paypal|00":3138,"ls=paypal|01":3139,"ls=paypal|11":3140,"ls=penny|00":3141,"ls=person|00":3142,"ls=pfand|00":3143,"ls=pfand|10":3144,"ls=pfanne|01":3145,"ls=pizza|00":3146,"ls=pizza|11":3147,"ls=playstation|01":3148,"ls=plus|00":3149,"ls=plus|01":3150,"ls=plus|10":3151,"ls=plus|11":3152,"ls=proteinriegel|00":3153,"ls=prozent|10":3154,"ls=pro|00":3155,"ls=pro|10":3156,"ls=pulli|01":3157,"ls=pulli|11":3158,"ls=pullover|01":3159,"ls=quatsch|00":3160,"ls=quatsch|01":3161,"ls=quatsch|10":3162,"ls=quatsch|11":3163,"ls=raus|01":3164,"ls=reinigung|00":3165,"ls=reinigung|01":3166,"ls=rein|01":3167,"ls=reparatur|00":3168,"ls=reparatur|01":3169,"ls=rest|00":3170,"ls=rewe|11":3171,"ls=rezept|01":3172,"ls=room|01":3173,"ls=salat|11":3174,"ls=schieb|01":3175,"ls=schnell|01":3176,"ls=schon|00":3177,"ls=schuhe|11":3178,"ls=schule|01":3179,"ls=schwester|00":3180,"ls=sechs|00":3181,"ls=servietten|01":3182,"ls=shampoo|00":3183,"ls=shampoo|01":3184,"ls=shell|01":3185,"ls=shirt|01":3186,"ls=sicher|01":3187,"ls=sie|00":3188,"ls=sind|00":3189,"ls=sind|01":3190,"ls=socken|01":3191,"ls=sohn|01":3192,"ls=soll|00":3193,"ls=sondern|01":3194,"ls=sondern|11":3195,"ls=spielzeug|01":3196,"ls=spiel|01":3197,"ls=spotify|00":3198,"ls=spotify|01":3199,"ls=spotify|11":3200,"ls=sprit|01":3201,"ls=sprit|11":3202,"ls=stadt|00":3203,"ls=statt|00":3204,"ls=statt|01":3205,"ls=steht|01":3206,"ls=stimmt|00":3207,"ls=strom|00":3208,"ls=st\xfcck|00":3209,"ls=st\xfcck|01":3210,"ls=subway|01":3211,"ls=sushi|00":3212,"ls=sushi|11":3213,"ls=s|01":3214,"ls=tabletten|01":3215,"ls=tagen|00":3216,"ls=tagen|01":3217,"ls=tagesgeld|11":3218,"ls=tanken|00":3219,"ls=tanken|11":3220,"ls=tankstelle|01":3221,"ls=taschengeld|00":3222,"ls=tausch|00":3223,"ls=taxi|00":3224,"ls=taxi|01":3225,"ls=tedi|01":3226,"ls=tee|11":3227,"ls=telefon|00":3228,"ls=test|00":3229,"ls=teuer|01":3230,"ls=teurer|01":3231,"ls=thalia|00":3232,"ls=theater|01":3233,"ls=theater|11":3234,"ls=tickets|01":3235,"ls=tierarzt|00":3236,"ls=tierheim|01":3237,"ls=tim|00":3238,"ls=tim|10":3239,"ls=tisch|01":3240,"ls=tom|01":3241,"ls=trag|01":3242,"ls=trinkgeld|00":3243,"ls=trinkgeld|01":3244,"ls=um|01":3245,"ls=und|00":3246,"ls=und|01":3247,"ls=und|10":3248,"ls=und|11":3249,"ls=unter|00":3250,"ls=urlaub|00":3251,"ls=vase|01":3252,"ls=verkauft|01":3253,"ls=verschickt|01":3254,"ls=versicherung|00":3255,"ls=versicherung|01":3256,"ls=vertan|01":3257,"ls=viel|00":3258,"ls=viel|01":3259,"ls=viert|01":3260,"ls=vinted|01":3261,"ls=vom|10":3262,"ls=von|00":3263,"ls=von|01":3264,"ls=vorgestern|01":3265,"ls=vorhin|11":3266,"ls=vorletzte|00":3267,"ls=waren|01":3268,"ls=warte|00":3269,"ls=warte|01":3270,"ls=war|01":3271,"ls=war|10":3272,"ls=war|11":3273,"ls=waschanlage|01":3274,"ls=wasser|01":3275,"ls=was|00":3276,"ls=weggeschickt|01":3277,"ls=weg|00":3278,"ls=weihnachten|01":3279,"ls=weihnachtsbaum|01":3280,"ls=weihnachtsgeschenke|01":3281,"ls=weihnachtsmarkt|01":3282,"ls=wei\xdf|00":3283,"ls=weniger|01":3284,"ls=wieder|00":3285,"ls=wieder|10":3286,"ls=wie|00":3287,"ls=wie|01":3288,"ls=will|00":3289,"ls=will|01":3290,"ls=winterreifen|01":3291,"ls=wir|00":3292,"ls=wir|01":3293,"ls=wochenende|00":3294,"ls=woche|01":3295,"ls=zahl|00":3296,"ls=zara|00":3297,"ls=zara|01":3298,"ls=zehner|00":3299,"ls=zeitung|01":3300,"ls=zigaretten|01":3301,"ls=zinsen|01":3302,"ls=zuerst|01":3303,"ls=zug|00":3304,"ls=zum|00":3305,"ls=zum|01":3306,"ls=zum|10":3307,"ls=zur\xfcckgegeben|01":3308,"ls=zur\xfcck|00":3309,"ls=zusammen|00":3310,"ls=zuzahlung|01":3311,"ls=zu|00":3312,"ls=zu|10":3313,"ls=zwar|01":3314,"ls=zweite|01":3315,"ls=zweiunddrei\xdfig|00":3316,"ls=zwei|01":3317,"ls=\xe4hm|00":3318,"ls=\xe4hm|11":3319,"ls=\xe4h|00":3320,"ls=\xe4h|01":3321,"ls=\xe4h|10":3322,"ls=\xe4h|11":3323,"ls=\xe4pfel|01":3324,"ls=\xfcbernimmt|00":3325,"ls=\xfcberweis|01":3326,"ls=\xfcberwiesen|00":3327,"ls=\xfcberwiesen|10":3328,"ls=\xfcberwiesen|11":3329,"ls=\xfcber|01":3330,"ls=\xfcbrigens|00":3331,"ls=\u20ac|00":3332,"ls=\u20ac|01":3333,"r2=N, ach":3334,"r2=N, beides":3335,"r2=N, bezahlt":3336,"r2=N, kino":3337,"r2=N, tanken":3338,"r2=N, und":3339,"r2=N, \u20ac":3340,"r2=N1 $":3341,"r2=N1 N2":3342,"r2=N1 bier":3343,"r2=N1 euro":3344,"r2=N1 mal":3345,"r2=N1 shirts":3346,"r2=N1 stunden":3347,"r2=N1 und":3348,"r2=N1 \u20ac":3349,"r2=N2 N2":3350,"r2=N2 N3":3351,"r2=N2 abgehoben":3352,"r2=N2 ach":3353,"r2=N2 aldi":3354,"r2=N2 ausgegeben":3355,"r2=N2 bar":3356,"r2=N2 cent":3357,"r2=N2 dann":3358,"r2=N2 das":3359,"r2=N2 davon":3360,"r2=N2 dazu":3361,"r2=N2 draus":3362,"r2=N2 drogerie":3363,"r2=N2 essen":3364,"r2=N2 euro":3365,"r2=N2 f\xfcrs":3366,"r2=N2 gegeben":3367,"r2=N2 gekostet":3368,"r2=N2 gelassen":3369,"r2=N2 ich":3370,"r2=N2 im":3371,"r2=N2 internet":3372,"r2=N2 kino":3373,"r2=N2 lebensmittel":3374,"r2=N2 liter":3375,"r2=N2 mein":3376,"r2=N2 monatlich":3377,"r2=N2 nee":3378,"r2=N2 nicht":3379,"r2=N2 plus":3380,"r2=N2 prozent":3381,"r2=N2 raten":3382,"r2=N2 rewe":3383,"r2=N2 tanken":3384,"r2=N2 uhr":3385,"r2=N2 und":3386,"r2=N2 vom":3387,"r2=N2 zur\xfcck":3388,"r2=N2 \xe4h":3389,"r2=N2 \u20ac":3390,"r2=N3 N1":3391,"r2=N3 N2":3392,"r2=N3 auf":3393,"r2=N3 beim":3394,"r2=N3 bekommen":3395,"r2=N3 b\xe4cker":3396,"r2=N3 davon":3397,"r2=N3 der":3398,"r2=N3 dm":3399,"r2=N3 drogerie":3400,"r2=N3 d\xf6ner":3401,"r2=N3 euro":3402,"r2=N3 f\xfcr":3403,"r2=N3 g":3404,"r2=N3 gekostet":3405,"r2=N3 gestern":3406,"r2=N3 im":3407,"r2=N3 jeden":3408,"r2=N3 mit":3409,"r2=N3 monatlich":3410,"r2=N3 rewe":3411,"r2=N3 tanken":3412,"r2=N3 waren":3413,"r2=N3 zur\xfcck":3414,"r2=N3 \u20ac":3415,"r2=ab $":3416,"r2=ab februar":3417,"r2=ab januar":3418,"r2=abbrechen $":3419,"r2=abendessen $":3420,"r2=abends kino":3421,"r2=aber $":3422,"r2=aber gestern":3423,"r2=abgebucht N3":3424,"r2=abgehoben $":3425,"r2=abgehoben und":3426,"r2=abgezogen $":3427,"r2=abo $":3428,"r2=ach $":3429,"r2=ach so":3430,"r2=acht $":3431,"r2=achtzig $":3432,"r2=aldi N1":3433,"r2=aldi N2":3434,"r2=aldi N3":3435,"r2=aldi war":3436,"r2=alles gestern":3437,"r2=alles l\xf6schen":3438,"r2=als $":3439,"r2=als geschenk":3440,"r2=also $":3441,"r2=also N2":3442,"r2=also ich":3443,"r2=also rewe":3444,"r2=am $":3445,"r2=am N1":3446,"r2=am N2":3447,"r2=am automaten":3448,"r2=am ersten":3449,"r2=am montag":3450,"r2=am samstag":3451,"r2=amazon $":3452,"r2=amazon N2":3453,"r2=an $":3454,"r2=an lisa":3455,"r2=andersrum $":3456,"r2=anlegen $":3457,"r2=apotheke N1":3458,"r2=apotheke N2":3459,"r2=apotheke N3":3460,"r2=auf N3":3461,"r2=auf dem":3462,"r2=auf den":3463,"r2=auf gestern":3464,"r2=auf paypal":3465,"r2=aufgeladen $":3466,"r2=aufs $":3467,"r2=aufs konto":3468,"r2=aus $":3469,"r2=ausgegeben und":3470,"r2=au\xdfer kino":3471,"r2=bahnhof $":3472,"r2=balkon $":3473,"r2=bar $":3474,"r2=bar bezahlt":3475,"r2=baumarkt $":3476,"r2=baumarkt schrauben":3477,"r2=bei beiden":3478,"r2=bei dm":3479,"r2=bei h":3480,"r2=bei kaufland":3481,"r2=bei m\xfcller":3482,"r2=bei penny":3483,"r2=bei rossmann":3484,"r2=bei thalia":3485,"r2=beides $":3486,"r2=beides gestern":3487,"r2=beides in":3488,"r2=beides mit":3489,"r2=beim $":3490,"r2=beim aldi":3491,"r2=beim b\xe4cker":3492,"r2=beim dm":3493,"r2=beim edeka":3494,"r2=beim ersten":3495,"r2=beim friseur":3496,"r2=beim italiener":3497,"r2=beim metzger":3498,"r2=beim zweiten":3499,"r2=bekommen N2":3500,"r2=benzin $":3501,"r2=betrag $":3502,"r2=betrag N3":3503,"r2=bezahlt N2":3504,"r2=bezahlt mit":3505,"r2=bezahlt und":3506,"r2=bier $":3507,"r2=bier N,":3508,"r2=bier N1":3509,"r2=bier N3":3510,"r2=bis $":3511,"r2=bis auf":3512,"r2=bitte $":3513,"r2=bitte N2":3514,"r2=bitte l\xf6schen":3515,"r2=bratwurst N1":3516,"r2=brauch ich":3517,"r2=brot $":3518,"r2=brot N3":3519,"r2=br\xf6tchen $":3520,"r2=buch N2":3521,"r2=buch N3":3522,"r2=buchen $":3523,"r2=bus $":3524,"r2=bus N1":3525,"r2=bus N3":3526,"r2=butter $":3527,"r2=b\xe4cker $":3528,"r2=b\xe4cker N,":3529,"r2=b\xe4cker N1":3530,"r2=b\xe4cker N3":3531,"r2=b\xe4cker war":3532,"r2=cent $":3533,"r2=cent pro":3534,"r2=chips $":3535,"r2=cola war":3536,"r2=da $":3537,"r2=da N2":3538,"r2=da N3":3539,"r2=da gibt":3540,"r2=da hab":3541,"r2=da noch":3542,"r2=da war":3543,"r2=da waren":3544,"r2=danke $":3545,"r2=dann noch":3546,"r2=das $":3547,"r2=das auf":3548,"r2=das erste":3549,"r2=das geht":3550,"r2=das hat":3551,"r2=das ist":3552,"r2=das kino":3553,"r2=das macht":3554,"r2=das mit":3555,"r2=das mittlere":3556,"r2=das sind":3557,"r2=das soll":3558,"r2=das tanken":3559,"r2=das von":3560,"r2=das war":3561,"r2=das waren":3562,"r2=das wars":3563,"r2=das wieder":3564,"r2=davon $":3565,"r2=davon war":3566,"r2=dazugegeben $":3567,"r2=dem $":3568,"r2=dem bon":3569,"r2=dem heimweg":3570,"r2=den $":3571,"r2=der $":3572,"r2=der apotheke":3573,"r2=der b\xe4cker":3574,"r2=der friseur":3575,"r2=der kaffee":3576,"r2=der rest":3577,"r2=der rewe":3578,"r2=der zweite":3579,"r2=die $":3580,"r2=die beiden":3581,"r2=die cola":3582,"r2=die erste":3583,"r2=die hose":3584,"r2=die h\xe4lfte":3585,"r2=die jacke":3586,"r2=die katze":3587,"r2=die kinder":3588,"r2=die neue":3589,"r2=die soll":3590,"r2=die umbuchung":3591,"r2=die war":3592,"r2=die waren":3593,"r2=dienstag $":3594,"r2=dienstag auch":3595,"r2=dm N1":3596,"r2=dm N2":3597,"r2=dm raus":3598,"r2=dm und":3599,"r2=dm waren":3600,"r2=doch $":3601,"r2=doppelt $":3602,"r2=drei $":3603,"r2=drei n\xe4chte":3604,"r2=drei tagen":3605,"r2=dreiundzwanzig $":3606,"r2=drin $":3607,"r2=drogerie $":3608,"r2=durch $":3609,"r2=durch vier":3610,"r2=durch zwei":3611,"r2=d\xf6ner N,":3612,"r2=d\xf6ner N1":3613,"r2=d\xf6ner N3":3614,"r2=d\xf6ner f\xfcr":3615,"r2=echt $":3616,"r2=edeka N2":3617,"r2=edeka und":3618,"r2=egal $":3619,"r2=eher N2":3620,"r2=eier $":3621,"r2=eier N3":3622,"r2=ein $":3623,"r2=ein drittel":3624,"r2=ein euro":3625,"r2=ein geschenk":3626,"r2=ein kaffee":3627,"r2=eine $":3628,"r2=eine hose":3629,"r2=eine neue":3630,"r2=einen euro":3631,"r2=einer $":3632,"r2=eingekauft $":3633,"r2=eingenommen $":3634,"r2=eingetragen $":3635,"r2=einmal $":3636,"r2=einmal im":3637,"r2=einnahme $":3638,"r2=eins $":3639,"r2=eis N,":3640,"r2=endlich $":3641,"r2=erde $":3642,"r2=erst $":3643,"r2=erste $":3644,"r2=erste war":3645,"r2=ersten $":3646,"r2=erwachsene N2":3647,"r2=es N2":3648,"r2=es war":3649,"r2=essen $":3650,"r2=essen N,":3651,"r2=essen N3":3652,"r2=euro $":3653,"r2=euro N1":3654,"r2=euro N2":3655,"r2=euro am":3656,"r2=euro bargeld":3657,"r2=euro bei":3658,"r2=euro die":3659,"r2=euro d\xf6ner":3660,"r2=euro f\xfcr":3661,"r2=euro gegeben":3662,"r2=euro im":3663,"r2=euro pfand":3664,"r2=euro rewe":3665,"r2=euro und":3666,"r2=euro vom":3667,"r2=euro von":3668,"r2=euro zur\xfcckgegeben":3669,"r2=extra $":3670,"r2=falsch $":3671,"r2=falsche kategorie":3672,"r2=farbe N2":3673,"r2=farbe N3":3674,"r2=farbe und":3675,"r2=fertig $":3676,"r2=fixposten $":3677,"r2=flohmarkt $":3678,"r2=flug N3":3679,"r2=flughafen $":3680,"r2=freizeit $":3681,"r2=fuffzig $":3682,"r2=futter N2":3683,"r2=futter N3":3684,"r2=f\xfcnfzehn $":3685,"r2=f\xfcnfzig $":3686,"r2=f\xfcr $":3687,"r2=f\xfcr N,":3688,"r2=f\xfcr N1":3689,"r2=f\xfcr N3":3690,"r2=f\xfcr alle":3691,"r2=f\xfcr die":3692,"r2=f\xfcr d\xf6ner":3693,"r2=f\xfcr ein":3694,"r2=f\xfcr mama":3695,"r2=f\xfcr meine":3696,"r2=f\xfcr ne":3697,"r2=f\xfcr oma":3698,"r2=f\xfcr papa":3699,"r2=f\xfcr zwei":3700,"r2=f\xfcrs $":3701,"r2=f\xfcrs auto":3702,"r2=f\xfcrs kino":3703,"r2=f\xfcrs parken":3704,"r2=garten $":3705,"r2=garten und":3706,"r2=gefunden $":3707,"r2=gegeben N2":3708,"r2=gegessen $":3709,"r2=gehalt N3":3710,"r2=gehen $":3711,"r2=geholt $":3712,"r2=geht $":3713,"r2=gekauft $":3714,"r2=gekauft das":3715,"r2=gekommen $":3716,"r2=gekostet und":3717,"r2=gelassen $":3718,"r2=gelassen und":3719,"r2=geliehen $":3720,"r2=gemacht $":3721,"r2=gem\xfcse $":3722,"r2=genau $":3723,"r2=genau N,":3724,"r2=genommen $":3725,"r2=geschenk f\xfcr":3726,"r2=gestern $":3727,"r2=gestern abend":3728,"r2=gestern lidl":3729,"r2=gestern und":3730,"r2=gestern war":3731,"r2=gesundheit $":3732,"r2=getankt N2":3733,"r2=getankt hab":3734,"r2=geteilt $":3735,"r2=getr\xe4nke $":3736,"r2=gewesen sein":3737,"r2=gezahlt $":3738,"r2=gibt mir":3739,"r2=gibts $":3740,"r2=glaub $":3741,"r2=glaub ich":3742,"r2=glaube $":3743,"r2=gleich $":3744,"r2=gl\xfchwein $":3745,"r2=gramm $":3746,"r2=gut $":3747,"r2=gutschein $":3748,"r2=h m":3749,"r2=hab $":3750,"r2=hab N2":3751,"r2=hab aber":3752,"r2=hab da":3753,"r2=haben wir":3754,"r2=hallo $":3755,"r2=handschuhe N2":3756,"r2=handyh\xfclle $":3757,"r2=hat N1":3758,"r2=hat N2":3759,"r2=hat die":3760,"r2=hat mich":3761,"r2=hat mir":3762,"r2=hat tim":3763,"r2=hat tom":3764,"r2=hatschi $":3765,"r2=haushalt $":3766,"r2=haustier $":3767,"r2=hei\xdft $":3768,"r2=heute $":3769,"r2=heute N3":3770,"r2=heute auch":3771,"r2=heute bei":3772,"r2=heute rewe":3773,"r2=heute war":3774,"r2=hinzu $":3775,"r2=hobby $":3776,"r2=hochzeit $":3777,"r2=hose $":3778,"r2=hotel N2":3779,"r2=hufschmied N2":3780,"r2=hund $":3781,"r2=h\xe4lfte $":3782,"r2=h\xfclle $":3783,"r2=ich $":3784,"r2=ich N,":3785,"r2=ich N1":3786,"r2=ich N2":3787,"r2=ich N3":3788,"r2=ich glaub":3789,"r2=ich hab":3790,"r2=ich meinte":3791,"r2=ich mir":3792,"r2=ich mit":3793,"r2=ich noch":3794,"r2=ich schau":3795,"r2=ich schon":3796,"r2=ich war":3797,"r2=ich wei\xdf":3798,"r2=ich zahl":3799,"r2=im $":3800,"r2=im jahr":3801,"r2=im kino":3802,"r2=im zoo":3803,"r2=immer am":3804,"r2=in $":3805,"r2=in N2":3806,"r2=in N3":3807,"r2=in der":3808,"r2=in die":3809,"r2=in eine":3810,"r2=in freizeit":3811,"r2=in geschenke":3812,"r2=in neue":3813,"r2=inklusive $":3814,"r2=insgesamt $":3815,"r2=insgesamt N2":3816,"r2=ist $":3817,"r2=ist drogerie":3818,"r2=ist falsch":3819,"r2=ja $":3820,"r2=ja N2":3821,"r2=jacke $":3822,"r2=jacke N2":3823,"r2=je $":3824,"r2=je N,":3825,"r2=je N1":3826,"r2=je N2":3827,"r2=je N3":3828,"r2=jede $":3829,"r2=jede woche":3830,"r2=jeden $":3831,"r2=jeden monats":3832,"r2=jedes jahr":3833,"r2=jobrad $":3834,"r2=kaffee N,":3835,"r2=kaffee N1":3836,"r2=kaffee N3":3837,"r2=kann auch":3838,"r2=kannst du":3839,"r2=karten $":3840,"r2=kategorie $":3841,"r2=kategorie drogerie":3842,"r2=kategorie garten":3843,"r2=kategorie haustier":3844,"r2=kategorie hund":3845,"r2=kategorie urlaub":3846,"r2=kaugummi $":3847,"r2=kebab $":3848,"r2=keine $":3849,"r2=keine ahnung":3850,"r2=kino $":3851,"r2=kino N2":3852,"r2=kino N3":3853,"r2=kino in":3854,"r2=kleidung $":3855,"r2=kommt immer":3856,"r2=konto $":3857,"r2=konto auf":3858,"r2=kopfh\xf6rer $":3859,"r2=kostet $":3860,"r2=krieg $":3861,"r2=kugeln $":3862,"r2=k\xe4se N1":3863,"r2=ladekabel $":3864,"r2=lampe $":3865,"r2=lass mal":3866,"r2=lass mich":3867,"r2=leasing $":3868,"r2=lebensmittel $":3869,"r2=lebensmittel und":3870,"r2=lena $":3871,"r2=letzten $":3872,"r2=lidl N1":3873,"r2=lidl N2":3874,"r2=lidl waren":3875,"r2=lisa $":3876,"r2=lisa hat":3877,"r2=liter $":3878,"r2=l\xf6sch das":3879,"r2=l\xf6sch den":3880,"r2=l\xf6sch die":3881,"r2=l\xf6schen $":3882,"r2=m N2":3883,"r2=mach $":3884,"r2=mach eine":3885,"r2=mach mal":3886,"r2=macht $":3887,"r2=mal $":3888,"r2=mal N1":3889,"r2=mal N2":3890,"r2=mama N2":3891,"r2=markt N2":3892,"r2=mehr $":3893,"r2=mehr war":3894,"r2=mein teil":3895,"r2=meine $":3896,"r2=mensa N1":3897,"r2=metzger $":3898,"r2=miete $":3899,"r2=mir $":3900,"r2=mir N2":3901,"r2=mir N3":3902,"r2=mir die":3903,"r2=mir eine":3904,"r2=mir noch":3905,"r2=mit $":3906,"r2=mit dem":3907,"r2=mit den":3908,"r2=mit karte":3909,"r2=mit lisa":3910,"r2=mit paypal":3911,"r2=mit trinkgeld":3912,"r2=mitgenommen $":3913,"r2=mittag $":3914,"r2=mittag N2":3915,"r2=moment $":3916,"r2=moment das":3917,"r2=monat $":3918,"r2=monat N3":3919,"r2=monate $":3920,"r2=monatlich $":3921,"r2=monats $":3922,"r2=morgen nochmal":3923,"r2=museum N2":3924,"r2=muss $":3925,"r2=musste $":3926,"r2=m\xe4rz $":3927,"r2=nach paypal":3928,"r2=nasenspray $":3929,"r2=ne $":3930,"r2=ne kategorie":3931,"r2=nee N,":3932,"r2=nee N1":3933,"r2=nee N2":3934,"r2=nee N3":3935,"r2=nee das":3936,"r2=nee der":3937,"r2=nee doch":3938,"r2=nee edeka":3939,"r2=nee moment":3940,"r2=nee quatsch":3941,"r2=nee rewe":3942,"r2=nee war":3943,"r2=nein N2":3944,"r2=nein danke":3945,"r2=nein doch":3946,"r2=nein nicht":3947,"r2=nein warte":3948,"r2=nenn sie":3949,"r2=netflix N2":3950,"r2=netto $":3951,"r2=neu $":3952,"r2=neue $":3953,"r2=nicht $":3954,"r2=nicht dm":3955,"r2=nicht rewe":3956,"r2=noch $":3957,"r2=noch einen":3958,"r2=noch eis":3959,"r2=noch keine":3960,"r2=noch nicht":3961,"r2=nochmal N2":3962,"r2=nochmal von":3963,"r2=normal $":3964,"r2=nur $":3965,"r2=nur N3":3966,"r2=nur die":3967,"r2=oben $":3968,"r2=obi N2":3969,"r2=oder $":3970,"r2=oder N,":3971,"r2=oder N2":3972,"r2=oder so":3973,"r2=oder war":3974,"r2=oh warte":3975,"r2=ohne pfand":3976,"r2=okay $":3977,"r2=oma $":3978,"r2=papa $":3979,"r2=papa N2":3980,"r2=parken $":3981,"r2=parken N3":3982,"r2=passt $":3983,"r2=passt so":3984,"r2=paypal $":3985,"r2=paypal N2":3986,"r2=paypal aufs":3987,"r2=paypal und":3988,"r2=penny $":3989,"r2=pfand $":3990,"r2=pferd $":3991,"r2=pizza $":3992,"r2=pizza N3":3993,"r2=pizza bestellt":3994,"r2=pizza f\xfcr":3995,"r2=plus $":3996,"r2=plus N3":3997,"r2=plus trinkgeld":3998,"r2=pommes N1":3999,"r2=popcorn $":4000,"r2=popcorn N2":4001,"r2=popcorn N3":4002,"r2=pro $":4003,"r2=pro N3":4004,"r2=pro karte":4005,"r2=pro person":4006,"r2=proteinriegel N,":4007,"r2=prozent $":4008,"r2=prozent rabatt":4009,"r2=pullover N2":4010,"r2=puzzle N3":4011,"r2=quatsch $":4012,"r2=quatsch das":4013,"r2=rabatt $":4014,"r2=raten $":4015,"r2=reduziert $":4016,"r2=rest $":4017,"r2=rewe N1":4018,"r2=rewe N2":4019,"r2=rewe N3":4020,"r2=rewe ausgegeben":4021,"r2=rewe bar":4022,"r2=rewe das":4023,"r2=rewe in":4024,"r2=rewe nochmal":4025,"r2=rewe war":4026,"r2=rewe weg":4027,"r2=rossmann $":4028,"r2=runter $":4029,"r2=r\xfcckg\xe4ngig $":4030,"r2=salat $":4031,"r2=samstag $":4032,"r2=schnell $":4033,"r2=schon $":4034,"r2=schreib dazu":4035,"r2=schuhe $":4036,"r2=schuhe N2":4037,"r2=schule $":4038,"r2=schwimmbad N1":4039,"r2=sein $":4040,"r2=shampoo N3":4041,"r2=sie $":4042,"r2=sind $":4043,"r2=sind N2":4044,"r2=so $":4045,"r2=so N2":4046,"r2=so um":4047,"r2=socken $":4048,"r2=socken N1":4049,"r2=socken f\xfcr":4050,"r2=sondern $":4051,"r2=sondern N2":4052,"r2=sparkonto $":4053,"r2=speichern $":4054,"r2=sport $":4055,"r2=spotify N3":4056,"r2=spotify auch":4057,"r2=sprit $":4058,"r2=stadt $":4059,"r2=statt $":4060,"r2=statt N2":4061,"r2=statt N3":4062,"r2=steuer $":4063,"r2=stimmt so":4064,"r2=stopp $":4065,"r2=strom N2":4066,"r2=stunden $":4067,"r2=st\xfcck $":4068,"r2=subway N1":4069,"r2=sushi N2":4070,"r2=t shirt":4071,"r2=tabletten $":4072,"r2=tanken $":4073,"r2=tanken N,":4074,"r2=tanken N2":4075,"r2=tanken N3":4076,"r2=tankstelle $":4077,"r2=tankstelle N2":4078,"r2=tante inge":4079,"r2=tausch die":4080,"r2=taxi $":4081,"r2=taxi N2":4082,"r2=taxi N3":4083,"r2=tee $":4084,"r2=teil das":4085,"r2=telefon $":4086,"r2=teuer $":4087,"r2=thalia $":4088,"r2=tim N2":4089,"r2=tim gibt":4090,"r2=tim hat":4091,"r2=trinkgeld $":4092,"r2=trinkgeld N1":4093,"r2=trinkgeld N2":4094,"r2=trinkgeld gegeben":4095,"r2=u bahn":4096,"r2=umgekehrt $":4097,"r2=und $":4098,"r2=und N,":4099,"r2=und N2":4100,"r2=und N3":4101,"r2=und abends":4102,"r2=und am":4103,"r2=und apotheke":4104,"r2=und bar":4105,"r2=und bei":4106,"r2=und cola":4107,"r2=und da":4108,"r2=und dann":4109,"r2=und das":4110,"r2=und davon":4111,"r2=und die":4112,"r2=und drogerie":4113,"r2=und d\xf6ner":4114,"r2=und ein":4115,"r2=und einmal":4116,"r2=und eis":4117,"r2=und futter":4118,"r2=und f\xfcnfzig":4119,"r2=und garten":4120,"r2=und heute":4121,"r2=und ich":4122,"r2=und internet":4123,"r2=und kebab":4124,"r2=und kuchen":4125,"r2=und kugeln":4126,"r2=und k\xe4se":4127,"r2=und leg":4128,"r2=und lidl":4129,"r2=und noch":4130,"r2=und nochmal":4131,"r2=und parken":4132,"r2=und pinsel":4133,"r2=und popcorn":4134,"r2=und pulli":4135,"r2=und socken":4136,"r2=und tanken":4137,"r2=und von":4138,"r2=und zum":4139,"r2=und zur\xfcck":4140,"r2=und zwar":4141,"r2=und zwei":4142,"r2=urlaub $":4143,"r2=verdoppeln $":4144,"r2=vergiss das":4145,"r2=vergiss es":4146,"r2=verkauft $":4147,"r2=verloren $":4148,"r2=versand $":4149,"r2=vertauscht $":4150,"r2=viel $":4151,"r2=vier $":4152,"r2=viert $":4153,"r2=viertelj\xe4hrlich $":4154,"r2=vierunddrei\xdfig f\xfcnfzig":4155,"r2=vom $":4156,"r2=vom konto":4157,"r2=vom tagesgeld":4158,"r2=von $":4159,"r2=von N3":4160,"r2=von konto":4161,"r2=von oma":4162,"r2=von tim":4163,"r2=vorgestern $":4164,"r2=vorhin waren":4165,"r2=vorr\xe4te $":4166,"r2=war N3":4167,"r2=war aber":4168,"r2=war auch":4169,"r2=war bar":4170,"r2=war beim":4171,"r2=war da":4172,"r2=war das":4173,"r2=war dm":4174,"r2=war falsch":4175,"r2=war f\xfcr":4176,"r2=war gestern":4177,"r2=war glaub":4178,"r2=war heute":4179,"r2=war noch":4180,"r2=war s":4181,"r2=war teurer":4182,"r2=waren $":4183,"r2=waren N,":4184,"r2=waren N1":4185,"r2=waren N2":4186,"r2=waren N3":4187,"r2=waren das":4188,"r2=waren doch":4189,"r2=waren drei":4190,"r2=waren gestern":4191,"r2=waren s":4192,"r2=waren wir":4193,"r2=waren zu":4194,"r2=waren zwei":4195,"r2=warte $":4196,"r2=was $":4197,"r2=was hab":4198,"r2=was war":4199,"r2=waschanlage $":4200,"r2=waschen $":4201,"r2=wasser $":4202,"r2=weg damit":4203,"r2=wein $":4204,"r2=wein N1":4205,"r2=wei\xdf $":4206,"r2=wei\xdf ich":4207,"r2=wei\xdf nicht":4208,"r2=wie $":4209,"r2=wie hei\xdft":4210,"r2=wie viel":4211,"r2=wieder raus":4212,"r2=windeln $":4213,"r2=wir $":4214,"r2=wir waren":4215,"r2=woche $":4216,"r2=w\xfcrde gerne":4217,"r2=zahl $":4218,"r2=zahlendreher $":4219,"r2=zahlt $":4220,"r2=zahlt tim":4221,"r2=zahnarzt $":4222,"r2=zahnarzt N2":4223,"r2=zahnpasta $":4224,"r2=zeitung $":4225,"r2=zu $":4226,"r2=zu N2":4227,"r2=zu dritt":4228,"r2=zu freizeit":4229,"r2=zu paypal":4230,"r2=zu viert":4231,"r2=zu zweit":4232,"r2=zug $":4233,"r2=zum $":4234,"r2=zum ersten":4235,"r2=zum geburtstag":4236,"r2=zur\xfcck $":4237,"r2=zur\xfcck N2":4238,"r2=zur\xfcck aufs":4239,"r2=zur\xfcckgezahlt $":4240,"r2=zusammen $":4241,"r2=zusammen N1":4242,"r2=zusammen N3":4243,"r2=zuschuss N2":4244,"r2=zuzahlung $":4245,"r2=zwanzig $":4246,"r2=zwanzig euro":4247,"r2=zwei $":4248,"r2=zwei euro":4249,"r2=zwei kaffee":4250,"r2=zwei karten":4251,"r2=zweimal $":4252,"r2=zweit $":4253,"r2=zweite $":4254,"r2=zw\xf6lf euro":4255,"r2=\xe4h $":4256,"r2=\xe4h wie":4257,"r2=\xe4hm $":4258,"r2=\xfcber $":4259,"r2=\xfcbernommen $":4260,"r2=\xfcberwiesen $":4261,"r2=\u20ac $":4262,"r=N,":4263,"r=a":4264,"r=abbrechen":4265,"r=abend":4266,"r=abendessen":4267,"r=abgebucht":4268,"r=abgehoben":4269,"r=abgezogen":4270,"r=abo":4271,"r=ach":4272,"r=achso":4273,"r=achtzehn":4274,"r=ah":4275,"r=ahnung":4276,"r=aldi":4277,"r=alle":4278,"r=alles":4279,"r=als":4280,"r=also":4281,"r=amazon":4282,"r=andere":4283,"r=andersrum":4284,"r=anteil":4285,"r=anzug":4286,"r=arzt":4287,"r=attest":4288,"r=auf":4289,"r=aufgeladen":4290,"r=aus":4291,"r=ausgegeben":4292,"r=ausgelegt":4293,"r=auto":4294,"r=automaten":4295,"r=au\xdfer":4296,"r=ayran":4297,"r=bahn":4298,"r=bahnhof":4299,"r=balkon":4300,"r=bargeld":4301,"r=batterien":4302,"r=baumarkt":4303,"r=beide":4304,"r=beiden":4305,"r=beides":4306,"r=bekommen":4307,"r=bestellt":4308,"r=betrag":4309,"r=bezahlt":4310,"r=bier":4311,"r=bitte":4312,"r=blumen":4313,"r=bowling":4314,"r=bratwurst":4315,"r=brauch":4316,"r=brezel":4317,"r=bruder":4318,"r=br\xf6tchen":4319,"r=buchen":4320,"r=buchung":4321,"r=bus":4322,"r=b\xfccher":4323,"r=b\xfcro":4324,"r=cent":4325,"r=chips":4326,"r=cocktails":4327,"r=currywurst":4328,"r=dabei":4329,"r=daf\xfcr":4330,"r=damit":4331,"r=danach":4332,"r=danke":4333,"r=das":4334,"r=datum":4335,"r=davon":4336,"r=dazugegeben":4337,"r=decke":4338,"r=der":4339,"r=des":4340,"r=dezember":4341,"r=die":4342,"r=dm":4343,"r=doch":4344,"r=donnerstag":4345,"r=doppelt":4346,"r=drauf":4347,"r=draus":4348,"r=drei":4349,"r=dreiundzwanzig":4350,"r=dreizehn":4351,"r=drei\xdfig":4352,"r=drin":4353,"r=duschgel":4354,"r=d\xfcbel":4355,"r=ebay":4356,"r=eben":4357,"r=edeka":4358,"r=egal":4359,"r=eher":4360,"r=eigentlich":4361,"r=ein":4362,"r=einen":4363,"r=einer":4364,"r=eingekauft":4365,"r=eingetragen":4366,"r=einkauf":4367,"r=einkaufen":4368,"r=einnahme":4369,"r=eins":4370,"r=eintragen":4371,"r=eintritt":4372,"r=einzutragen":4373,"r=ende":4374,"r=endlich":4375,"r=er":4376,"r=erde":4377,"r=erste":4378,"r=ersten":4379,"r=erwachsene":4380,"r=essen":4381,"r=essensgeld":4382,"r=eur":4383,"r=extra":4384,"r=falsche":4385,"r=falscher":4386,"r=fehlt":4387,"r=fertig":4388,"r=firma":4389,"r=fitness":4390,"r=fitnessstudio":4391,"r=flohmarkt":4392,"r=flug":4393,"r=flughafen":4394,"r=fotos":4395,"r=fr\xfch":4396,"r=fuffi":4397,"r=f\xfcr":4398,"r=f\xfcrs":4399,"r=g":4400,"r=gefahren":4401,"r=gefunden":4402,"r=gegessen":4403,"r=geg\xf6nnt":4404,"r=gehalt":4405,"r=geholt":4406,"r=geh\xf6rt":4407,"r=gekauft":4408,"r=gekommen":4409,"r=gekostet":4410,"r=gelassen":4411,"r=geliehen":4412,"r=gemacht":4413,"r=gem\xfcse":4414,"r=genau":4415,"r=gesagt":4416,"r=geschenk":4417,"r=geschenke":4418,"r=geschenkpapier":4419,"r=getankt":4420,"r=geteilt":4421,"r=getr\xe4nk":4422,"r=gewesen":4423,"r=gezahlt":4424,"r=gibt":4425,"r=ging":4426,"r=glaub":4427,"r=glaube":4428,"r=gleich":4429,"r=gl\xfchwein":4430,"r=grad":4431,"r=gramm":4432,"r=h":4433,"r=habe":4434,"r=hackfleisch":4435,"r=halb":4436,"r=hallo":4437,"r=hamburg":4438,"r=hamster":4439,"r=handschuhe":4440,"r=handwerker":4441,"r=handy":4442,"r=hatschi":4443,"r=hatte":4444,"r=haushalt":4445,"r=haustier":4446,"r=haustiere":4447,"r=hefte":4448,"r=heim":4449,"r=heimweg":4450,"r=heute":4451,"r=hier":4452,"r=hin":4453,"r=hinzu":4454,"r=hm":4455,"r=hobby":4456,"r=hornbach":4457,"r=hose":4458,"r=hotel":4459,"r=hufschmied":4460,"r=hundert":4461,"r=ibuprofen":4462,"r=ihm":4463,"r=immer":4464,"r=inklusive":4465,"r=irgendwas":4466,"r=ja":4467,"r=jacke":4468,"r=jana":4469,"r=jeans":4470,"r=jedem":4471,"r=jetzt":4472,"r=jeweils":4473,"r=jobrad":4474,"r=j\xe4hrlich":4475,"r=kam":4476,"r=kann":4477,"r=kartoffeln":4478,"r=kassenzettel":4479,"r=kasten":4480,"r=kategorie":4481,"r=katze":4482,"r=katzenfutter":4483,"r=kaugummi":4484,"r=kein":4485,"r=kerzen":4486,"r=kg":4487,"r=kilo":4488,"r=kind":4489,"r=kindern":4490,"r=kino":4491,"r=kiosk":4492,"r=kippen":4493,"r=klamotten":4494,"r=kleidung":4495,"r=kleinanzeigen":4496,"r=kleine":4497,"r=knapp":4498,"r=komma":4499,"r=kommt":4500,"r=kopfh\xf6rer":4501,"r=korrektur":4502,"r=kriegt":4503,"r=kugeln":4504,"r=kurz":4505,"r=laden":4506,"r=lass":4507,"r=leasing":4508,"r=lebensmittel":4509,"r=leg":4510,"r=leine":4511,"r=lena":4512,"r=letzte":4513,"r=leute":4514,"r=lidl":4515,"r=lieber":4516,"r=lisa":4517,"r=liter":4518,"r=l\xe4uft":4519,"r=l\xf6sch":4520,"r=l\xf6schen":4521,"r=m":4522,"r=mach":4523,"r=machen":4524,"r=mal":4525,"r=mandeln":4526,"r=markt":4527,"r=media":4528,"r=mehr":4529,"r=mein":4530,"r=meins":4531,"r=meter":4532,"r=metzger":4533,"r=mich":4534,"r=miete":4535,"r=mir":4536,"r=mitgenommen":4537,"r=mittag":4538,"r=mittagessen":4539,"r=mittwoch":4540,"r=moment":4541,"r=monate":4542,"r=monatlich":4543,"r=montag":4544,"r=m\xe4rz":4545,"r=na":4546,"r=nach":4547,"r=nachbarin":4548,"r=nachmachen":4549,"r=nacht":4550,"r=nasenspray":4551,"r=ne":4552,"r=nee":4553,"r=nein":4554,"r=nen":4555,"r=nenn":4556,"r=netflix":4557,"r=netto":4558,"r=neu":4559,"r=neuer":4560,"r=neues":4561,"r=neunundneunzig":4562,"r=neunzig":4563,"r=nix":4564,"r=nochmal":4565,"r=norma":4566,"r=normal":4567,"r=notiz":4568,"r=nudeln":4569,"r=null":4570,"r=nur":4571,"r=n\xe4chte":4572,"r=oben":4573,"r=obi":4574,"r=oder":4575,"r=oh":4576,"r=ohne":4577,"r=okay":4578,"r=oma":4579,"r=pack":4580,"r=parken":4581,"r=passt":4582,"r=paypal":4583,"r=penny":4584,"r=personen":4585,"r=pfanne":4586,"r=pferd":4587,"r=pinsel":4588,"r=pizza":4589,"r=popcorn":4590,"r=pralinen":4591,"r=pro":4592,"r=prozent":4593,"r=punkt":4594,"r=quatsch":4595,"r=rabatt":4596,"r=raten":4597,"r=raus":4598,"r=rechnung":4599,"r=reifenwechsel":4600,"r=reparatur":4601,"r=rest":4602,"r=rewe":4603,"r=rezept":4604,"r=richtig":4605,"r=rollen":4606,"r=runter":4607,"r=runtergesetzt":4608,"r=r\xfcber":4609,"r=r\xfcckfahrt":4610,"r=r\xfcckg\xe4ngig":4611,"r=salat":4612,"r=schatz":4613,"r=schl\xfcsseldienst":4614,"r=schreib":4615,"r=schuldet":4616,"r=schule":4617,"r=sechs":4618,"r=seh":4619,"r=sein":4620,"r=servietten":4621,"r=shell":4622,"r=shirt":4623,"r=sieben":4624,"r=siebzig":4625,"r=sind":4626,"r=so":4627,"r=socken":4628,"r=sohn":4629,"r=soll":4630,"r=sonst":4631,"r=sparkonto":4632,"r=speichern":4633,"r=spiel":4634,"r=sport":4635,"r=sportverein":4636,"r=sp\xe4ter":4637,"r=stadt":4638,"r=stattdessen":4639,"r=steuer":4640,"r=stifte":4641,"r=stopp":4642,"r=streich":4643,"r=streichen":4644,"r=stunden":4645,"r=st\xfcck":4646,"r=super":4647,"r=t":4648,"r=tabletten":4649,"r=tag":4650,"r=tage":4651,"r=tagen":4652,"r=tanke":4653,"r=tanken":4654,"r=tante":4655,"r=taschengeld":4656,"r=tausch":4657,"r=telefon":4658,"r=teuer":4659,"r=teurer":4660,"r=thalia":4661,"r=theater":4662,"r=ticket":4663,"r=tierheim":4664,"r=tim":4665,"r=tom":4666,"r=tor":4667,"r=trag":4668,"r=trinken":4669,"r=u":4670,"r=uhr":4671,"r=um":4672,"r=umgekehrt":4673,"r=ungef\xe4hr":4674,"r=uns":4675,"r=unter":4676,"r=ups":4677,"r=urlaub":4678,"r=vase":4679,"r=verdoppeln":4680,"r=vergessen":4681,"r=vergiss":4682,"r=verkauft":4683,"r=verloren":4684,"r=versand":4685,"r=verschickt":4686,"r=versicherung":4687,"r=vertauscht":4688,"r=vielleicht":4689,"r=vier":4690,"r=vierunddrei\xdfig":4691,"r=vom":4692,"r=vor":4693,"r=vorhin":4694,"r=war":4695,"r=wart":4696,"r=warte":4697,"r=was":4698,"r=waschanlage":4699,"r=waschmaschine":4700,"r=wasser":4701,"r=weniger":4702,"r=wieder":4703,"r=windeln":4704,"r=wo":4705,"r=wollte":4706,"r=wurst":4707,"r=w\xe4re":4708,"r=w\xfcrde":4709,"r=zahl":4710,"r=zahlendreher":4711,"r=zahlt":4712,"r=zahnpasta":4713,"r=zalando":4714,"r=zehn":4715,"r=zieh":4716,"r=zigaretten":4717,"r=zur\xfcckbekommen":4718,"r=zur\xfcckgeschickt":4719,"r=zur\xfcckgezahlt":4720,"r=zuschuss":4721,"r=zutaten":4722,"r=zwar":4723,"r=zweimal":4724,"r=zweit":4725,"r=zweitens":4726,"r=zweiunddrei\xdfig":4727,"r=zwischen":4728,"r=zw\xf6lf":4729,"r=z\xe4hlt":4730,"r=\xe4ndere":4731,"r=\xf6l":4732,"r=\xfcbernommen":4733,"r=\xfcberwiesen":4734,"r=\u20ac":4735,"ra=E|abendessen":4736,"ra=E|abgehoben":4737,"ra=E|aldi":4738,"ra=E|alles":4739,"ra=E|amazon":4740,"ra=E|auf":4741,"ra=E|ausgegeben":4742,"ra=E|bar":4743,"ra=E|bei":4744,"ra=E|benzin":4745,"ra=E|bitte":4746,"ra=E|b\xe4cker":4747,"ra=E|dann":4748,"ra=E|davon":4749,"ra=E|dm":4750,"ra=E|doch":4751,"ra=E|durch":4752,"ra=E|d\xf6ner":4753,"ra=E|edeka":4754,"ra=E|ein":4755,"ra=E|eingenommen":4756,"ra=E|essen":4757,"ra=E|fuffzig":4758,"ra=E|f\xfcr":4759,"ra=E|f\xfcrs":4760,"ra=E|gegeben":4761,"ra=E|gehalt":4762,"ra=E|gekostet":4763,"ra=E|gestern":4764,"ra=E|getankt":4765,"ra=E|hab":4766,"ra=E|handyh\xfclle":4767,"ra=E|hotel":4768,"ra=E|ich":4769,"ra=E|ja":4770,"ra=E|jeden":4771,"ra=E|kaffee":4772,"ra=E|kino":4773,"ra=E|mach":4774,"ra=E|miete":4775,"ra=E|mit":4776,"ra=E|monatlich":4777,"ra=E|m\xfcller":4778,"ra=E|nee":4779,"ra=E|netflix":4780,"ra=E|netto":4781,"ra=E|nicht":4782,"ra=E|nimm":4783,"ra=E|noch":4784,"ra=E|nochmal":4785,"ra=E|norma":4786,"ra=E|parken":4787,"ra=E|passt":4788,"ra=E|pizza":4789,"ra=E|popcorn":4790,"ra=E|pro":4791,"ra=E|rewe":4792,"ra=E|schreib":4793,"ra=E|schuhe":4794,"ra=E|subway":4795,"ra=E|tanken":4796,"ra=E|u":4797,"ra=E|und":4798,"ra=E|verdoppeln":4799,"ra=E|verkauft":4800,"ra=E|vom":4801,"ra=E|von":4802,"ra=E|war":4803,"ra=E|waren":4804,"ra=E|wein":4805,"ra=E|weniger":4806,"ra=E|zur\xfcckbekommen":4807,"ra=E|zur\xfcckgegeben":4808,"ra=E|\xe4hm":4809,"ra=N,|N,":4810,"ra=N,|N2":4811,"ra=N,|ach":4812,"ra=N,|aldi":4813,"ra=N,|am":4814,"ra=N,|bar":4815,"ra=N,|bei":4816,"ra=N,|benzin":4817,"ra=N,|bezahlt":4818,"ra=N,|b\xe4cker":4819,"ra=N,|cola":4820,"ra=N,|dann":4821,"ra=N,|davon":4822,"ra=N,|der":4823,"ra=N,|die":4824,"ra=N,|dm":4825,"ra=N,|d\xf6ner":4826,"ra=N,|glaub":4827,"ra=N,|hm":4828,"ra=N,|ich":4829,"ra=N,|im":4830,"ra=N,|ja":4831,"ra=N,|jeden":4832,"ra=N,|kino":4833,"ra=N,|mit":4834,"ra=N,|nee":4835,"ra=N,|netflix":4836,"ra=N,|neue":4837,"ra=N,|nochmal":4838,"ra=N,|oder":4839,"ra=N,|pizza":4840,"ra=N,|pro":4841,"ra=N,|rewe":4842,"ra=N,|statt":4843,"ra=N,|tanken":4844,"ra=N,|tankstelle":4845,"ra=N,|und":4846,"ra=N,|zur\xfcck":4847,"ra=N,|\xe4h":4848,"ra=N,|\xe4hm":4849,"ra=N,|\u20ac":4850,"ra=N1|beides":4851,"ra=N1|das":4852,"ra=N1|dm":4853,"ra=N1|drogerie":4854,"ra=N1|jeden":4855,"ra=N1|karten":4856,"ra=N1|mal":4857,"ra=N1|nee":4858,"ra=N1|n\xe4chte":4859,"ra=N1|personen":4860,"ra=N1|stunden":4861,"ra=N1|und":4862,"ra=N1|zu":4863,"ra=N1|zur\xfcck":4864,"ra=N1|\u20ac":4865,"ra=N2|N3":4866,"ra=N2|abgehoben":4867,"ra=N2|ach":4868,"ra=N2|aldi":4869,"ra=N2|am":4870,"ra=N2|an":4871,"ra=N2|auf":4872,"ra=N2|aufgerundet":4873,"ra=N2|aufs":4874,"ra=N2|ausgegeben":4875,"ra=N2|bar":4876,"ra=N2|bei":4877,"ra=N2|beide":4878,"ra=N2|beim":4879,"ra=N2|bekommen":4880,"ra=N2|bezahlt":4881,"ra=N2|bitte":4882,"ra=N2|blumen":4883,"ra=N2|b\xe4cker":4884,"ra=N2|cent":4885,"ra=N2|da":4886,"ra=N2|danke":4887,"ra=N2|das":4888,"ra=N2|davon":4889,"ra=N2|der":4890,"ra=N2|dezember":4891,"ra=N2|die":4892,"ra=N2|dm":4893,"ra=N2|durch":4894,"ra=N2|d\xf6ner":4895,"ra=N2|ein":4896,"ra=N2|eintritt":4897,"ra=N2|essen":4898,"ra=N2|f\xfcrs":4899,"ra=N2|gegeben":4900,"ra=N2|gekauft":4901,"ra=N2|gelassen":4902,"ra=N2|geschenkt":4903,"ra=N2|gestern":4904,"ra=N2|gewonnen":4905,"ra=N2|hab":4906,"ra=N2|handyh\xfclle":4907,"ra=N2|hatschi":4908,"ra=N2|hose":4909,"ra=N2|im":4910,"ra=N2|immer":4911,"ra=N2|inklusive":4912,"ra=N2|jeden":4913,"ra=N2|jeder":4914,"ra=N2|kaffee":4915,"ra=N2|kategorie":4916,"ra=N2|kino":4917,"ra=N2|komma":4918,"ra=N2|kommt":4919,"ra=N2|kuchen":4920,"ra=N2|ladekabel":4921,"ra=N2|lidl":4922,"ra=N2|liter":4923,"ra=N2|l\xf6sch":4924,"ra=N2|mit":4925,"ra=N2|mittag":4926,"ra=N2|monatlich":4927,"ra=N2|nasenspray":4928,"ra=N2|ne":4929,"ra=N2|nee":4930,"ra=N2|nein":4931,"ra=N2|netflix":4932,"ra=N2|netto":4933,"ra=N2|nochmal":4934,"ra=N2|notiz":4935,"ra=N2|ohne":4936,"ra=N2|papa":4937,"ra=N2|pfand":4938,"ra=N2|pizza":4939,"ra=N2|popcorn":4940,"ra=N2|post":4941,"ra=N2|prozent":4942,"ra=N2|rewe":4943,"ra=N2|sagen":4944,"ra=N2|schuhe":4945,"ra=N2|sondern":4946,"ra=N2|statt":4947,"ra=N2|stimmt":4948,"ra=N2|tanken":4949,"ra=N2|tausch":4950,"ra=N2|thalia":4951,"ra=N2|tim":4952,"ra=N2|uhr":4953,"ra=N2|umgekehrt":4954,"ra=N2|und":4955,"ra=N2|vom":4956,"ra=N2|vorgestern":4957,"ra=N2|war":4958,"ra=N2|waren":4959,"ra=N2|was":4960,"ra=N2|wir":4961,"ra=N2|zur\xfcck":4962,"ra=N2|zur\xfcckbekommen":4963,"ra=N2|\xe4h":4964,"ra=N2|\u20ac":4965,"ra=N3|N3":4966,"ra=N3|abends":4967,"ra=N3|aber":4968,"ra=N3|abgehoben":4969,"ra=N3|also":4970,"ra=N3|am":4971,"ra=N3|auf":4972,"ra=N3|aufs":4973,"ra=N3|aus":4974,"ra=N3|ausgegeben":4975,"ra=N3|bar":4976,"ra=N3|bei":4977,"ra=N3|beide":4978,"ra=N3|bekommen":4979,"ra=N3|bitte":4980,"ra=N3|brot":4981,"ra=N3|cola":4982,"ra=N3|da":4983,"ra=N3|das":4984,"ra=N3|datum":4985,"ra=N3|davon":4986,"ra=N3|den":4987,"ra=N3|der":4988,"ra=N3|dm":4989,"ra=N3|doch":4990,"ra=N3|drogerie":4991,"ra=N3|durch":4992,"ra=N3|edeka":4993,"ra=N3|eher":4994,"ra=N3|es":4995,"ra=N3|falscher":4996,"ra=N3|freizeit":4997,"ra=N3|friseur":4998,"ra=N3|f\xfcrs":4999,"ra=N3|g":5000,"ra=N3|genau":5001,"ra=N3|geteilt":5002,"ra=N3|gramm":5003,"ra=N3|hat":5004,"ra=N3|heute":5005,"ra=N3|im":5006,"ra=N3|immer":5007,"ra=N3|ja":5008,"ra=N3|jeden":5009,"ra=N3|jobrad":5010,"ra=N3|kaffee":5011,"ra=N3|kategorie":5012,"ra=N3|kino":5013,"ra=N3|kleidung":5014,"ra=N3|kommt":5015,"ra=N3|kuchen":5016,"ra=N3|leasing":5017,"ra=N3|miete":5018,"ra=N3|minus":5019,"ra=N3|mittags":5020,"ra=N3|monatlich":5021,"ra=N3|morgen":5022,"ra=N3|neue":5023,"ra=N3|nicht":5024,"ra=N3|noch":5025,"ra=N3|notiz":5026,"ra=N3|oben":5027,"ra=N3|oh":5028,"ra=N3|parken":5029,"ra=N3|pfand":5030,"ra=N3|pizza":5031,"ra=N3|plus":5032,"ra=N3|puzzle":5033,"ra=N3|rein":5034,"ra=N3|rest":5035,"ra=N3|rewe":5036,"ra=N3|schuhe":5037,"ra=N3|tanken":5038,"ra=N3|taxi":5039,"ra=N3|tim":5040,"ra=N3|trinkgeld":5041,"ra=N3|vom":5042,"ra=N3|von":5043,"ra=N3|vorgestern":5044,"ra=N3|waren":5045,"ra=N3|wein":5046,"ra=N3|wie":5047,"ra=N3|wir":5048,"ra=N3|zahlendreher":5049,"ra=N3|zum":5050,"ra=N3|zur\xfcck":5051,"ra=N3|zuschuss":5052,"ra=N3|\u20ac":5053,"ra=T|N,":5054,"ra=T|N3":5055,"ra=T|ab":5056,"ra=T|abgehoben":5057,"ra=T|acht":5058,"ra=T|alles":5059,"ra=T|als":5060,"ra=T|an":5061,"ra=T|attest":5062,"ra=T|auch":5063,"ra=T|ausgegeben":5064,"ra=T|bar":5065,"ra=T|bestellt":5066,"ra=T|betrag":5067,"ra=T|bezahlt":5068,"ra=T|buch":5069,"ra=T|butter":5070,"ra=T|da":5071,"ra=T|danke":5072,"ra=T|dann":5073,"ra=T|davon":5074,"ra=T|dazu":5075,"ra=T|der":5076,"ra=T|die":5077,"ra=T|dm":5078,"ra=T|doch":5079,"ra=T|drogerie":5080,"ra=T|d\xf6ner":5081,"ra=T|eine":5082,"ra=T|eingekauft":5083,"ra=T|eintritt":5084,"ra=T|eis":5085,"ra=T|erwachsene":5086,"ra=T|essen":5087,"ra=T|f\xfcnf":5088,"ra=T|f\xfcrs":5089,"ra=T|gebraucht":5090,"ra=T|gefahren":5091,"ra=T|gegeben":5092,"ra=T|geg\xf6nnt":5093,"ra=T|geholt":5094,"ra=T|geht":5095,"ra=T|geh\xf6rt":5096,"ra=T|gestern":5097,"ra=T|gezahlt":5098,"ra=T|gleich":5099,"ra=T|hab":5100,"ra=T|haben":5101,"ra=T|hat":5102,"ra=T|heim":5103,"ra=T|heute":5104,"ra=T|im":5105,"ra=T|ja":5106,"ra=T|jeden":5107,"ra=T|kannst":5108,"ra=T|kategorie":5109,"ra=T|keine":5110,"ra=T|kino":5111,"ra=T|knapp":5112,"ra=T|kommt":5113,"ra=T|lidl":5114,"ra=T|macht":5115,"ra=T|moment":5116,"ra=T|muss":5117,"ra=T|nach":5118,"ra=T|nachmachen":5119,"ra=T|nee":5120,"ra=T|nein":5121,"ra=T|neu":5122,"ra=T|neun":5123,"ra=T|nicht":5124,"ra=T|noch":5125,"ra=T|nochmal":5126,"ra=T|notiz":5127,"ra=T|nur":5128,"ra=T|raus":5129,"ra=T|rein":5130,"ra=T|rest":5131,"ra=T|rewe":5132,"ra=T|sechs":5133,"ra=T|sondern":5134,"ra=T|sportverein":5135,"ra=T|steuer":5136,"ra=T|stimmt":5137,"ra=T|vergessen":5138,"ra=T|verkauft":5139,"ra=T|vier":5140,"ra=T|vom":5141,"ra=T|von":5142,"ra=T|war":5143,"ra=T|waren":5144,"ra=T|wie":5145,"ra=T|zum":5146,"ra=T|zutaten":5147,"ra=T|zwei":5148,"ra=T|\xe4hm":5149,"ra=w|abend":5150,"ra=w|abends":5151,"ra=w|aber":5152,"ra=w|abo":5153,"ra=w|ach":5154,"ra=w|acht":5155,"ra=w|achtzig":5156,"ra=w|ahnung":5157,"ra=w|alle":5158,"ra=w|alles":5159,"ra=w|als":5160,"ra=w|also":5161,"ra=w|amazon":5162,"ra=w|anteil":5163,"ra=w|apotheke":5164,"ra=w|auch":5165,"ra=w|auf":5166,"ra=w|aufs":5167,"ra=w|auto":5168,"ra=w|automaten":5169,"ra=w|au\xdfer":5170,"ra=w|ayran":5171,"ra=w|bahn":5172,"ra=w|bahnhof":5173,"ra=w|balkon":5174,"ra=w|batterien":5175,"ra=w|baumarkt":5176,"ra=w|beiden":5177,"ra=w|beides":5178,"ra=w|ben":5179,"ra=w|benzin":5180,"ra=w|betrag":5181,"ra=w|bezahlt":5182,"ra=w|bis":5183,"ra=w|bratwurst":5184,"ra=w|brauch":5185,"ra=w|brezel":5186,"ra=w|brot":5187,"ra=w|bruder":5188,"ra=w|buchung":5189,"ra=w|bus":5190,"ra=w|butter":5191,"ra=w|b\xfccher":5192,"ra=w|b\xfcro":5193,"ra=w|cent":5194,"ra=w|chips":5195,"ra=w|cocktails":5196,"ra=w|croissant":5197,"ra=w|da":5198,"ra=w|dabei":5199,"ra=w|daf\xfcr":5200,"ra=w|damit":5201,"ra=w|dann":5202,"ra=w|datum":5203,"ra=w|davon":5204,"ra=w|den":5205,"ra=w|dezember":5206,"ra=w|dienstag":5207,"ra=w|diesmal":5208,"ra=w|dm":5209,"ra=w|doppelt":5210,"ra=w|dreiundzwanzig":5211,"ra=w|drei\xdfig":5212,"ra=w|eben":5213,"ra=w|echt":5214,"ra=w|edeka":5215,"ra=w|egal":5216,"ra=w|eier":5217,"ra=w|ein":5218,"ra=w|eine":5219,"ra=w|einen":5220,"ra=w|einkauf":5221,"ra=w|einkaufen":5222,"ra=w|einmal":5223,"ra=w|eins":5224,"ra=w|eintragen":5225,"ra=w|eis":5226,"ra=w|erde":5227,"ra=w|erste":5228,"ra=w|ersten":5229,"ra=w|essensgeld":5230,"ra=w|euro":5231,"ra=w|farbe":5232,"ra=w|firma":5233,"ra=w|fixposten":5234,"ra=w|flohmarkt":5235,"ra=w|flughafen":5236,"ra=w|freitag":5237,"ra=w|freizeit":5238,"ra=w|fr\xfch":5239,"ra=w|fuffi":5240,"ra=w|futter":5241,"ra=w|f\xfcnf":5242,"ra=w|f\xfcnfundneunzig":5243,"ra=w|f\xfcnfzig":5244,"ra=w|f\xfcr":5245,"ra=w|f\xfcrs":5246,"ra=w|gefunden":5247,"ra=w|gegeben":5248,"ra=w|gehalt":5249,"ra=w|gemacht":5250,"ra=w|genau":5251,"ra=w|genommen":5252,"ra=w|gesagt":5253,"ra=w|geschenk":5254,"ra=w|geschenke":5255,"ra=w|gestern":5256,"ra=w|getankt":5257,"ra=w|geteilt":5258,"ra=w|getr\xe4nke":5259,"ra=w|gleich":5260,"ra=w|gut":5261,"ra=w|gutschein":5262,"ra=w|habe":5263,"ra=w|halb":5264,"ra=w|hamburg":5265,"ra=w|handwerker":5266,"ra=w|handy":5267,"ra=w|haushalt":5268,"ra=w|haustiere":5269,"ra=w|hefte":5270,"ra=w|heimweg":5271,"ra=w|hobby":5272,"ra=w|hose":5273,"ra=w|hotel":5274,"ra=w|hufschmied":5275,"ra=w|h\xfclle":5276,"ra=w|ihm":5277,"ra=w|ikea":5278,"ra=w|irgendwas":5279,"ra=w|ist":5280,"ra=w|ja":5281,"ra=w|jacke":5282,"ra=w|jana":5283,"ra=w|jeans":5284,"ra=w|jeder":5285,"ra=w|jetzt":5286,"ra=w|joghurt":5287,"ra=w|kantine":5288,"ra=w|karte":5289,"ra=w|kasse":5290,"ra=w|kasten":5291,"ra=w|kategorie":5292,"ra=w|katze":5293,"ra=w|kaugummi":5294,"ra=w|kebab":5295,"ra=w|kinder":5296,"ra=w|kleine":5297,"ra=w|konto":5298,"ra=w|kuchen":5299,"ra=w|kugeln":5300,"ra=w|kurz":5301,"ra=w|k\xe4se":5302,"ra=w|laden":5303,"ra=w|lampe":5304,"ra=w|lass":5305,"ra=w|leg":5306,"ra=w|leine":5307,"ra=w|lena":5308,"ra=w|l\xf6sch":5309,"ra=w|m":5310,"ra=w|mach":5311,"ra=w|mal":5312,"ra=w|mandeln":5313,"ra=w|markt":5314,"ra=w|media":5315,"ra=w|mehr":5316,"ra=w|mein":5317,"ra=w|metzger":5318,"ra=w|mich":5319,"ra=w|miete":5320,"ra=w|mir":5321,"ra=w|mit":5322,"ra=w|mittag":5323,"ra=w|mittagessen":5324,"ra=w|monate":5325,"ra=w|monatlich":5326,"ra=w|muss":5327,"ra=w|musste":5328,"ra=w|na":5329,"ra=w|nach":5330,"ra=w|nachbarin":5331,"ra=w|nacht":5332,"ra=w|nee":5333,"ra=w|nenn":5334,"ra=w|neu":5335,"ra=w|neuer":5336,"ra=w|neues":5337,"ra=w|nicht":5338,"ra=w|nix":5339,"ra=w|noch":5340,"ra=w|nochmal":5341,"ra=w|normal":5342,"ra=w|notiz":5343,"ra=w|oder":5344,"ra=w|oma":5345,"ra=w|pack":5346,"ra=w|parken":5347,"ra=w|passt":5348,"ra=w|paypal":5349,"ra=w|penny":5350,"ra=w|personen":5351,"ra=w|pfanne":5352,"ra=w|pferd":5353,"ra=w|pizza":5354,"ra=w|popcorn":5355,"ra=w|pro":5356,"ra=w|proteinriegel":5357,"ra=w|quatsch":5358,"ra=w|raus":5359,"ra=w|regal":5360,"ra=w|reifen":5361,"ra=w|reifenwechsel":5362,"ra=w|rein":5363,"ra=w|reinigung":5364,"ra=w|reparatur":5365,"ra=w|rest":5366,"ra=w|rossmann":5367,"ra=w|runter":5368,"ra=w|sachen":5369,"ra=w|samstag":5370,"ra=w|schnell":5371,"ra=w|schon":5372,"ra=w|schuldet":5373,"ra=w|schule":5374,"ra=w|schwester":5375,"ra=w|seh":5376,"ra=w|servietten":5377,"ra=w|shampoo":5378,"ra=w|sie":5379,"ra=w|siebzig":5380,"ra=w|sind":5381,"ra=w|so":5382,"ra=w|socken":5383,"ra=w|sohn":5384,"ra=w|sparkonto":5385,"ra=w|spielzeug":5386,"ra=w|stimmt":5387,"ra=w|strom":5388,"ra=w|super":5389,"ra=w|sushi":5390,"ra=w|tage":5391,"ra=w|tanke":5392,"ra=w|tankstelle":5393,"ra=w|telefon":5394,"ra=w|teuer":5395,"ra=w|theater":5396,"ra=w|tierarzt":5397,"ra=w|tom":5398,"ra=w|trag":5399,"ra=w|um":5400,"ra=w|und":5401,"ra=w|uns":5402,"ra=w|urlaub":5403,"ra=w|verschickt":5404,"ra=w|vier":5405,"ra=w|vierunddrei\xdfig":5406,"ra=w|vierzig":5407,"ra=w|vor":5408,"ra=w|vorgestern":5409,"ra=w|war":5410,"ra=w|was":5411,"ra=w|waschen":5412,"ra=w|waschmaschine":5413,"ra=w|weg":5414,"ra=w|wein":5415,"ra=w|werkstatt":5416,"ra=w|wie":5417,"ra=w|wieder":5418,"ra=w|will":5419,"ra=w|wir":5420,"ra=w|wocheneinkauf":5421,"ra=w|w\xe4re":5422,"ra=w|w\xfcrde":5423,"ra=w|zahl":5424,"ra=w|zahlt":5425,"ra=w|zalando":5426,"ra=w|zara":5427,"ra=w|zigaretten":5428,"ra=w|zu":5429,"ra=w|zug":5430,"ra=w|zur":5431,"ra=w|zur\xfcckgegeben":5432,"ra=w|zusammen":5433,"ra=w|zwar":5434,"ra=w|zwei":5435,"ra=w|zweimal":5436,"ra=w|zweit":5437,"ra=w|zw\xf6lf":5438,"ra=w|\xe4h":5439,"ra=w|\xe4hm":5440,"ra=w|\xfcberwiesen":5441,"rk=E $":5442,"rk=E N1":5443,"rk=E N2":5444,"rk=E T":5445,"rk=E w":5446,"rk=N, E":5447,"rk=N, T":5448,"rk=N1 $":5449,"rk=N1 E":5450,"rk=N1 N2":5451,"rk=N1 T":5452,"rk=N1 w":5453,"rk=N2 E":5454,"rk=N2 N2":5455,"rk=N2 N3":5456,"rk=N2 T":5457,"rk=N3 N1":5458,"rk=N3 N2":5459,"rk=N3 T":5460,"rk=T $":5461,"rk=T N,":5462,"rk=T N2":5463,"rk=T N3":5464,"rk=T T":5465,"rk=T w":5466,"rk=w $":5467,"rk=w N,":5468,"rk=w N2":5469,"rk=w N3":5470,"rk=w T":5471,"rk=w w":5472,"rl=1":5473,"rl=2":5474,"rl=6":5475,"rl=7":5476,"rs=N,|01":5477,"rs=N,|11":5478,"rs=abbrechen|10":5479,"rs=abendessen|10":5480,"rs=abendessen|11":5481,"rs=abends|00":5482,"rs=abends|11":5483,"rs=abend|00":5484,"rs=aber|01":5485,"rs=abgebucht|10":5486,"rs=abo|00":5487,"rs=ab|01":5488,"rs=achtzehn|00":5489,"rs=achtzig|00":5490,"rs=acht|00":5491,"rs=ach|00":5492,"rs=ach|01":5493,"rs=ach|10":5494,"rs=ach|11":5495,"rs=aldi|00":5496,"rs=aldi|01":5497,"rs=aldi|10":5498,"rs=alles|10":5499,"rs=also|01":5500,"rs=also|10":5501,"rs=also|11":5502,"rs=als|00":5503,"rs=amazon|00":5504,"rs=am|00":5505,"rs=am|01":5506,"rs=am|11":5507,"rs=andersrum|10":5508,"rs=anlegen|00":5509,"rs=an|00":5510,"rs=an|10":5511,"rs=apotheke|10":5512,"rs=apotheke|11":5513,"rs=auch|00":5514,"rs=auch|01":5515,"rs=auch|10":5516,"rs=aufs|00":5517,"rs=aufs|10":5518,"rs=ausgegeben|00":5519,"rs=ausgegeben|10":5520,"rs=aus|00":5521,"rs=automaten|00":5522,"rs=auto|00":5523,"rs=au\xdfer|00":5524,"rs=a|00":5525,"rs=bahnhof|00":5526,"rs=bahnhof|01":5527,"rs=bahn|00":5528,"rs=balkon|00":5529,"rs=bargeld|10":5530,"rs=bar|01":5531,"rs=baumarkt|01":5532,"rs=baumarkt|10":5533,"rs=beiden|00":5534,"rs=beides|00":5535,"rs=beide|10":5536,"rs=beim|00":5537,"rs=beim|01":5538,"rs=beim|10":5539,"rs=bei|00":5540,"rs=bei|01":5541,"rs=bei|10":5542,"rs=bekommen|00":5543,"rs=bestellt|00":5544,"rs=bezahlt|00":5545,"rs=bezahlt|01":5546,"rs=bezahlt|10":5547,"rs=bier|00":5548,"rs=bier|01":5549,"rs=bier|10":5550,"rs=bier|11":5551,"rs=bis|00":5552,"rs=bitte|01":5553,"rs=bitte|11":5554,"rs=blumenerde|01":5555,"rs=bratwurst|11":5556,"rs=brauch|00":5557,"rs=brot|11":5558,"rs=buch|01":5559,"rs=buch|11":5560,"rs=butter|00":5561,"rs=camping|00":5562,"rs=cent|00":5563,"rs=cent|10":5564,"rs=chips|00":5565,"rs=cola|00":5566,"rs=cola|10":5567,"rs=dabei|00":5568,"rs=danach|11":5569,"rs=danke|00":5570,"rs=danke|10":5571,"rs=dann|00":5572,"rs=dann|01":5573,"rs=dann|10":5574,"rs=dann|11":5575,"rs=das|00":5576,"rs=das|01":5577,"rs=das|11":5578,"rs=datum|10":5579,"rs=davon|00":5580,"rs=davon|01":5581,"rs=davon|10":5582,"rs=dazugegeben|10":5583,"rs=da|01":5584,"rs=da|10":5585,"rs=da|11":5586,"rs=dem|01":5587,"rs=dem|10":5588,"rs=der|00":5589,"rs=der|01":5590,"rs=der|10":5591,"rs=dezember|10":5592,"rs=dezember|11":5593,"rs=dienstag|00":5594,"rs=dienstag|01":5595,"rs=dienstag|10":5596,"rs=die|01":5597,"rs=die|11":5598,"rs=dm|01":5599,"rs=doch|00":5600,"rs=doch|01":5601,"rs=doch|10":5602,"rs=doch|11":5603,"rs=doppelt|00":5604,"rs=dreiundzwanzig|00":5605,"rs=dreizehn|00":5606,"rs=drei|10":5607,"rs=drogerie|01":5608,"rs=drogerie|11":5609,"rs=durch|00":5610,"rs=durch|10":5611,"rs=du|00":5612,"rs=d\xf6ner|01":5613,"rs=d\xf6ner|10":5614,"rs=echt|00":5615,"rs=edeka|00":5616,"rs=edeka|01":5617,"rs=egal|00":5618,"rs=eher|10":5619,"rs=eier|01":5620,"rs=eier|11":5621,"rs=eigentlich|01":5622,"rs=eigentlich|10":5623,"rs=einen|00":5624,"rs=einen|10":5625,"rs=einer|00":5626,"rs=eine|00":5627,"rs=eine|10":5628,"rs=eingekauft|00":5629,"rs=eingekauft|01":5630,"rs=eingezahlt|00":5631,"rs=einkauf|01":5632,"rs=einmal|00":5633,"rs=einmal|10":5634,"rs=eins|01":5635,"rs=eins|10":5636,"rs=eintragen|00":5637,"rs=eintritt|11":5638,"rs=einzutragen|00":5639,"rs=ein|00":5640,"rs=ein|01":5641,"rs=ein|11":5642,"rs=eis|01":5643,"rs=eis|11":5644,"rs=endlich|00":5645,"rs=erde|00":5646,"rs=ersten|00":5647,"rs=ersten|10":5648,"rs=erste|00":5649,"rs=erst|01":5650,"rs=erst|10":5651,"rs=erwachsene|01":5652,"rs=essen|00":5653,"rs=essen|01":5654,"rs=essen|11":5655,"rs=es|00":5656,"rs=es|11":5657,"rs=falsch|00":5658,"rs=falsch|10":5659,"rs=farbe|10":5660,"rs=fehlt|00":5661,"rs=fertig|10":5662,"rs=fitness|11":5663,"rs=fixposten|00":5664,"rs=fixposten|10":5665,"rs=flughafen|00":5666,"rs=freizeit|00":5667,"rs=freizeit|10":5668,"rs=fuffzig|00":5669,"rs=fuffzig|10":5670,"rs=futter|01":5671,"rs=f\xfcnfzig|00":5672,"rs=f\xfcr|01":5673,"rs=garten|00":5674,"rs=garten|01":5675,"rs=geburtstag|00":5676,"rs=geburtstag|01":5677,"rs=gefunden|10":5678,"rs=gegeben|00":5679,"rs=gegeben|01":5680,"rs=gegeben|10":5681,"rs=gegessen|00":5682,"rs=gehalt|10":5683,"rs=gehalt|11":5684,"rs=gehen|00":5685,"rs=geholt|01":5686,"rs=geholt|10":5687,"rs=geht|00":5688,"rs=geh\xf6rt|00":5689,"rs=gekauft|00":5690,"rs=gekauft|01":5691,"rs=gekauft|10":5692,"rs=gekommen|10":5693,"rs=gekostet|10":5694,"rs=gekostet|11":5695,"rs=gelassen|10":5696,"rs=geliehen|10":5697,"rs=gemacht|00":5698,"rs=gem\xfcse|00":5699,"rs=genau|01":5700,"rs=gesagt|00":5701,"rs=geschenke|10":5702,"rs=geschenk|00":5703,"rs=gestern|11":5704,"rs=gesundheit|00":5705,"rs=getankt|00":5706,"rs=getankt|01":5707,"rs=getankt|10":5708,"rs=getankt|11":5709,"rs=geteilt|00":5710,"rs=geteilt|10":5711,"rs=gewesen|10":5712,"rs=gezahlt|00":5713,"rs=gezogen|00":5714,"rs=gibts|00":5715,"rs=gibt|10":5716,"rs=glaub|01":5717,"rs=glaub|10":5718,"rs=gleich|00":5719,"rs=gleich|01":5720,"rs=grad|10":5721,"rs=gramm|10":5722,"rs=gut|00":5723,"rs=haben|00":5724,"rs=haben|01":5725,"rs=hab|10":5726,"rs=halb|00":5727,"rs=handschuhe|11":5728,"rs=handyh\xfclle|10":5729,"rs=handy|01":5730,"rs=hatschi|10":5731,"rs=hat|00":5732,"rs=haushalt|00":5733,"rs=haustiere|00":5734,"rs=haustier|00":5735,"rs=heute|01":5736,"rs=heute|10":5737,"rs=hin|11":5738,"rs=hotel|01":5739,"rs=hund|00":5740,"rs=hund|01":5741,"rs=h|10":5742,"rs=h\xe4lfte|00":5743,"rs=immer|00":5744,"rs=immer|10":5745,"rs=immer|11":5746,"rs=im|01":5747,"rs=im|11":5748,"rs=insgesamt|11":5749,"rs=in|01":5750,"rs=in|11":5751,"rs=irgendwas|10":5752,"rs=ist|01":5753,"rs=ist|11":5754,"rs=jacke|01":5755,"rs=januar|00":5756,"rs=ja|00":5757,"rs=ja|01":5758,"rs=ja|11":5759,"rs=jeden|00":5760,"rs=jeden|01":5761,"rs=jeder|00":5762,"rs=jeder|10":5763,"rs=jetzt|10":5764,"rs=je|00":5765,"rs=je|01":5766,"rs=jobrad|10":5767,"rs=kaffee|00":5768,"rs=kaffee|01":5769,"rs=kaffee|10":5770,"rs=kaffee|11":5771,"rs=kam|00":5772,"rs=kam|01":5773,"rs=kantine|00":5774,"rs=kaputt|00":5775,"rs=kaputt|01":5776,"rs=karten|00":5777,"rs=karte|00":5778,"rs=karte|01":5779,"rs=karte|10":5780,"rs=kassenzettel|00":5781,"rs=kategorie|00":5782,"rs=keine|00":5783,"rs=keine|10":5784,"rs=kein|10":5785,"rs=kerzen|11":5786,"rs=kinder|11":5787,"rs=kino|00":5788,"rs=kino|01":5789,"rs=kleidung|10":5790,"rs=komma|10":5791,"rs=komma|11":5792,"rs=kommen|01":5793,"rs=kommt|00":5794,"rs=kommt|11":5795,"rs=konto|00":5796,"rs=konto|10":5797,"rs=korrektur|11":5798,"rs=kostet|00":5799,"rs=kostet|01":5800,"rs=krieg|00":5801,"rs=krieg|10":5802,"rs=kugeln|00":5803,"rs=k\xe4se|00":5804,"rs=k\xe4se|11":5805,"rs=ladekabel|10":5806,"rs=lampe|01":5807,"rs=lass|00":5808,"rs=lass|10":5809,"rs=leasing|10":5810,"rs=leg|00":5811,"rs=leg|10":5812,"rs=leine|01":5813,"rs=lena|11":5814,"rs=lidl|10":5815,"rs=lisa|00":5816,"rs=lisa|01":5817,"rs=lisa|11":5818,"rs=liter|10":5819,"rs=liter|11":5820,"rs=l\xf6schen|10":5821,"rs=l\xf6sch|00":5822,"rs=l\xf6sch|10":5823,"rs=macht|11":5824,"rs=mach|00":5825,"rs=mach|11":5826,"rs=mal|00":5827,"rs=mal|01":5828,"rs=markt|01":5829,"rs=media|00":5830,"rs=mehr|10":5831,"rs=meine|00":5832,"rs=meine|11":5833,"rs=mein|00":5834,"rs=mein|10":5835,"rs=mein|11":5836,"rs=metzger|00":5837,"rs=metzger|01":5838,"rs=metzger|10":5839,"rs=mich|01":5840,"rs=miete|00":5841,"rs=miete|01":5842,"rs=miete|11":5843,"rs=minus|10":5844,"rs=minus|11":5845,"rs=mir|01":5846,"rs=mir|10":5847,"rs=mitgenommen|10":5848,"rs=mittags|11":5849,"rs=mittag|01":5850,"rs=mittag|11":5851,"rs=mit|01":5852,"rs=mit|10":5853,"rs=moment|00":5854,"rs=moment|11":5855,"rs=monate|10":5856,"rs=monatlich|00":5857,"rs=monatlich|10":5858,"rs=monats|00":5859,"rs=monat|01":5860,"rs=montag|00":5861,"rs=montag|01":5862,"rs=montag|10":5863,"rs=morgen|00":5864,"rs=morgen|01":5865,"rs=museum|01":5866,"rs=museum|11":5867,"rs=musste|00":5868,"rs=muss|00":5869,"rs=m|01":5870,"rs=m\xfcller|11":5871,"rs=nach|00":5872,"rs=nach|01":5873,"rs=nasenspray|10":5874,"rs=na|00":5875,"rs=nee|00":5876,"rs=nee|11":5877,"rs=nein|00":5878,"rs=nein|01":5879,"rs=nein|10":5880,"rs=netflix|10":5881,"rs=netto|11":5882,"rs=neue|01":5883,"rs=neue|10":5884,"rs=neunundneunzig|00":5885,"rs=neunzig|00":5886,"rs=neu|00":5887,"rs=ne|00":5888,"rs=ne|01":5889,"rs=ne|11":5890,"rs=nicht|10":5891,"rs=nimm|11":5892,"rs=nochmal|01":5893,"rs=nochmal|10":5894,"rs=nochmal|11":5895,"rs=noch|01":5896,"rs=noch|10":5897,"rs=noch|11":5898,"rs=normal|00":5899,"rs=norma|11":5900,"rs=notiz|00":5901,"rs=notiz|10":5902,"rs=nur|00":5903,"rs=nur|01":5904,"rs=nur|10":5905,"rs=oben|10":5906,"rs=oder|00":5907,"rs=oh|10":5908,"rs=oh|11":5909,"rs=oma|01":5910,"rs=oma|10":5911,"rs=pack|11":5912,"rs=papa|00":5913,"rs=papa|10":5914,"rs=papa|11":5915,"rs=parken|00":5916,"rs=parken|11":5917,"rs=party|00":5918,"rs=passt|10":5919,"rs=penny|00":5920,"rs=personen|11":5921,"rs=pfand|11":5922,"rs=pferd|00":5923,"rs=pizza|11":5924,"rs=plus|00":5925,"rs=plus|01":5926,"rs=pommes|00":5927,"rs=pommes|01":5928,"rs=pommes|10":5929,"rs=popcorn|00":5930,"rs=popcorn|01":5931,"rs=popcorn|11":5932,"rs=post|10":5933,"rs=proteinriegel|10":5934,"rs=prozent|10":5935,"rs=pro|01":5936,"rs=pro|10":5937,"rs=pro|11":5938,"rs=puzzle|11":5939,"rs=rabatt|10":5940,"rs=raten|10":5941,"rs=regal|01":5942,"rs=rein|00":5943,"rs=rein|10":5944,"rs=reparatur|01":5945,"rs=restaurant|00":5946,"rs=restaurant|10":5947,"rs=rest|00":5948,"rs=rest|10":5949,"rs=rewe|01":5950,"rs=rewe|10":5951,"rs=rossmann|00":5952,"rs=rossmann|11":5953,"rs=r\xfcckg\xe4ngig|10":5954,"rs=sagen|10":5955,"rs=sagen|11":5956,"rs=samstag|00":5957,"rs=samstag|01":5958,"rs=schnell|00":5959,"rs=schon|10":5960,"rs=schreib|10":5961,"rs=schuhe|01":5962,"rs=schule|00":5963,"rs=schwimmbad|01":5964,"rs=schwimmbad|11":5965,"rs=sechs|00":5966,"rs=sekt|11":5967,"rs=shampoo|00":5968,"rs=shampoo|11":5969,"rs=sieben|00":5970,"rs=siebzig|00":5971,"rs=socken|00":5972,"rs=socken|01":5973,"rs=socken|10":5974,"rs=socken|11":5975,"rs=soll|00":5976,"rs=sondern|00":5977,"rs=sonst|10":5978,"rs=so|00":5979,"rs=so|01":5980,"rs=so|10":5981,"rs=so|11":5982,"rs=sparkonto|10":5983,"rs=speichern|10":5984,"rs=spielzeug|00":5985,"rs=spotify|10":5986,"rs=statt|10":5987,"rs=statt|11":5988,"rs=stimmt|00":5989,"rs=stimmt|01":5990,"rs=stimmt|10":5991,"rs=streichen|00":5992,"rs=streich|10":5993,"rs=stunden|10":5994,"rs=st\xfcck|00":5995,"rs=st\xfcck|10":5996,"rs=sushi|01":5997,"rs=sushi|10":5998,"rs=tabletten|00":5999,"rs=tanken|00":6000,"rs=tanken|01":6001,"rs=tanken|11":6002,"rs=tankstelle|00":6003,"rs=tankstelle|01":6004,"rs=tankstelle|10":6005,"rs=tausch|10":6006,"rs=taxi|10":6007,"rs=taxi|11":6008,"rs=tee|01":6009,"rs=telefon|00":6010,"rs=thalia|10":6011,"rs=tim|00":6012,"rs=tim|01":6013,"rs=tim|10":6014,"rs=trinkgeld|11":6015,"rs=uhr|10":6016,"rs=uhr|11":6017,"rs=umgekehrt|10":6018,"rs=um|00":6019,"rs=und|00":6020,"rs=und|01":6021,"rs=und|10":6022,"rs=unter|10":6023,"rs=ups|11":6024,"rs=urlaub|00":6025,"rs=verdoppeln|10":6026,"rs=vergessen|00":6027,"rs=vergiss|10":6028,"rs=verkauft|01":6029,"rs=vielleicht|01":6030,"rs=viel|00":6031,"rs=viel|10":6032,"rs=vierunddrei\xdfig|00":6033,"rs=vier|00":6034,"rs=vom|00":6035,"rs=vom|01":6036,"rs=vorgestern|11":6037,"rs=vorr\xe4te|00":6038,"rs=vor|10":6039,"rs=waren|00":6040,"rs=waren|10":6041,"rs=warte|00":6042,"rs=warte|01":6043,"rs=warte|10":6044,"rs=war|01":6045,"rs=was|00":6046,"rs=was|01":6047,"rs=was|10":6048,"rs=weg|10":6049,"rs=wein|00":6050,"rs=wein|10":6051,"rs=wei\xdf|00":6052,"rs=wei\xdf|10":6053,"rs=weniger|10":6054,"rs=werkstatt|00":6055,"rs=wieder|00":6056,"rs=wieder|10":6057,"rs=wie|00":6058,"rs=wie|10":6059,"rs=will|00":6060,"rs=windeln|00":6061,"rs=windeln|10":6062,"rs=wird|00":6063,"rs=wir|01":6064,"rs=wir|10":6065,"rs=wir|11":6066,"rs=woche|00":6067,"rs=woche|10":6068,"rs=wollte|00":6069,"rs=wurde|00":6070,"rs=zahlendreher|10":6071,"rs=zahlt|00":6072,"rs=zahlt|10":6073,"rs=zahl|00":6074,"rs=zahl|10":6075,"rs=zahnarzt|00":6076,"rs=zahnpasta|11":6077,"rs=zalando|01":6078,"rs=zehn|00":6079,"rs=zieh|11":6080,"rs=zigaretten|01":6081,"rs=zum|00":6082,"rs=zum|01":6083,"rs=zum|10":6084,"rs=zum|11":6085,"rs=zur|00":6086,"rs=zur|10":6087,"rs=zur\xfcckbekommen|10":6088,"rs=zur\xfcckgegeben|00":6089,"rs=zur\xfcckgezahlt|10":6090,"rs=zur\xfcck|00":6091,"rs=zur\xfcck|01":6092,"rs=zur\xfcck|10":6093,"rs=zusammen|01":6094,"rs=zusammen|11":6095,"rs=zuschuss|11":6096,"rs=zu|01":6097,"rs=zu|11":6098,"rs=zweimal|10":6099,"rs=zweitens|10":6100,"rs=zweiunddrei\xdfig|00":6101,"rs=zwei|01":6102,"rs=zwei|11":6103,"rs=zw\xf6lf|00":6104,"rs=\xe4hm|00":6105,"rs=\xe4hm|10":6106,"rs=\xe4hm|11":6107,"rs=\xfcber|00":6108,"rs=\u20ac|10":6109,"rs=\u20ac|11":6110,"s=00":6111,"sk=00E|T":6112,"sk=00E|w":6113,"sk=00w|w":6114,"sk=01E|T":6115,"sk=01E|w":6116,"sk=01T|N,":6117,"sk=01T|w":6118,"sk=01w|N,":6119,"sk=10E|T":6120,"sk=10N,|E":6121,"sk=10N1|E":6122,"sk=10N2|E":6123,"sk=10N2|w":6124,"sk=10w|T":6125,"sk=11E|N1":6126,"sk=11E|T":6127,"sk=11N,|N,":6128,"sk=11N,|N2":6129,"sk=11N2|E":6130,"sk=11N2|N3":6131,"sk=11N2|T":6132,"sk=11N3|E":6133,"sk=11N3|N3":6134,"sk=11N3|w":6135,"sk=11T|N,":6136,"sk=11T|N1":6137,"sk=11T|N2":6138,"sk=11T|N3":6139,"sk=11w|N3":6140}
+D.dIN=new B.X(D.dU5,[55,72,-48,-38,52,-35,61,-36,-46,-36,56,-47,63,48,-33,31,31,32,34,42,-59,74,123,155,-63,-110,61,53,-116,62,38,-33,-58,195,-67,-45,-98,-73,37,-35,-48,71,-42,-45,44,-40,56,76,67,-40,99,-51,42,126,-58,-126,56,-157,34,-35,-46,-90,39,31,-31,40,-54,46,-34,-32,31,42,-65,81,-60,47,34,78,-39,-49,-87,109,-94,108,130,-56,-102,54,-37,-124,34,142,-46,40,37,32,-71,-97,-80,-64,79,63,-59,-81,34,46,-91,50,-71,107,-56,91,131,90,70,92,-39,61,-73,-133,43,-80,-69,41,-59,90,-95,89,73,30,-68,36,-54,-42,54,-65,-50,43,45,64,37,93,56,105,60,-59,-36,-45,-38,-104,128,-87,72,106,71,36,-88,-78,71,-63,-75,-39,-92,-88,48,-108,45,-75,-45,-126,31,-43,-62,53,-151,75,84,-47,77,-49,-38,87,-140,49,87,91,-41,-65,65,-41,-33,80,50,-35,105,-66,-70,87,-31,36,-72,-69,44,-54,-42,-70,36,41,61,106,53,50,-71,30,44,-91,118,-177,-152,45,43,64,75,80,-40,94,31,-63,38,77,41,-56,79,-33,30,-89,-80,147,69,-91,-49,-47,69,-38,31,-39,-32,-42,-35,-86,75,52,-57,-63,-47,108,56,38,31,50,101,35,83,52,-87,81,-34,-54,-37,48,-89,73,-101,-72,42,-49,-60,52,75,70,84,-60,79,-56,-67,96,143,56,-31,75,39,38,-87,-35,47,57,154,-129,-42,66,-64,-30,42,71,79,-41,-75,-39,-44,-88,43,-98,47,-38,54,70,32,81,-38,-64,46,87,55,-78,87,-54,-31,-83,33,-68,57,35,-48,42,-50,51,68,-89,62,38,-72,-72,-38,63,49,93,-52,73,-38,-53,-67,-60,-45,67,-41,-142,49,-32,-45,-61,-87,-96,66,78,77,48,38,40,38,-38,-158,-42,45,69,-56,32,88,-100,69,43,30,71,-82,-54,-60,-92,44,34,-58,-59,-103,65,69,69,55,-52,-66,59,-44,-65,-47,-31,-50,36,-61,78,-83,-101,-48,-42,-41,50,-34,-164,52,52,48,47,49,-45,38,30,33,-47,58,-62,47,37,-34,53,-41,-76,61,30,-52,-99,-48,39,90,-41,-52,-80,129,74,64,71,56,42,48,30,94,50,-107,-34,-36,-53,-74,85,83,-112,146,43,-99,37,59,40,30,39,-35,62,48,33,-31,-116,51,-31,52,117,30,125,98,34,90,46,-127,-59,-46,31,-69,-62,66,39,38,-69,101,52,-54,-89,-44,-104,-90,35,55,-44,35,-80,30,-38,-45,78,-74,-84,34,-43,-150,74,31,31,60,86,92,74,-56,73,-81,35,-131,51,31,62,62,-45,90,-82,-32,-62,30,-84,62,53,-108,53,-149,30,31,-70,47,84,-52,-31,-86,39,36,-53,41,51,-31,32,-140,47,37,-69,42,46,-61,-46,-85,34,38,-31,-40,-131,34,33,-89,32,-64,40,31,-30,36,-43,82,41,66,-147,48,34,-46,-80,-80,32,-35,56,39,-91,36,-58,-113,-78,32,-76,60,-131,46,-128,-30,45,-37,40,43,125,-33,63,-44,-98,56,-35,45,-81,-91,40,-72,-181,126,-135,48,-62,75,-148,-39,-154,-197,-136,-63,31,121,112,138,30,-100,38,54,-31,53,-80,37,-78,-64,-92,-69,-93,58,-69,-48,89,30,30,42,50,-86,38,-32,46,-66,40,-64,-42,-92,31,43,-41,-37,-76,34,-130,61,40,31,-42,-128,97,-96,-59,32,42,-50,-88,50,37,-73,-49,39,-42,62,40,42,-40,-49,38,42,-106,92,-79,64,46,32,38,-73,-157,-33,49,-101,38,-58,-43,65,-65,82,-119,74,-76,59,-40,-49,-183,-63,36,39,64,-51,40,-170,-157,-96,43,-86,-67,30,-74,53,43,-53,-60,65,-58,57,-211,-204,-41,109,67,-245,42,37,-45,-36,-55,-283,-43,-34,-69,-51,31,-53,-43,50,-206,51,71,-70,64,-71,78,-70,-95,43,43,33,-54,-131,-86,-191,36,-157,-97,35,32,32,96,30,70,33,73,39,-70,-118,-107,-45,-48,-61,-125,-43,77,-32,-59,133,-89,44,-78,-81,39,-54,-170,39,-34,-46,33,69,-30,-77,180,49,31,-106,-44,-37,-147,53,43,98,92,-173,40,-61,-156,37,39,-63,-95,-34,39,-61,56,37,-43,-114,-150,-35,-32,111,77,30,-48,-95,38,-79,76,-31,-45,-139,-48,51,63,-81,72,-40,45,44,-40,-31,-192,-63,-157,-36,45,57,-39,38,-189,-99,-126,-75,-51,-67,42,35,30,-34,122,93,46,-44,-66,39,-61,35,37,34,-63,56,34,-43,66,92,-127,-96,-106,68,-83,47,-87,-36,-57,-34,32,-90,-77,-49,31,-145,-151,80,-52,52,-103,-194,-33,-104,-118,106,77,127,-91,-42,-64,38,-65,-112,36,-85,35,41,-86,-75,30,32,70,44,-43,78,-93,-40,72,40,44,-96,-44,73,-88,34,-90,-145,-76,42,-84,59,63,51,-119,-118,-94,56,61,32,-108,-76,36,53,-160,62,42,69,51,-102,-151,91,-224,55,-118,-157,-76,46,-171,88,49,103,86,-81,-105,-106,36,57,52,-54,88,31,-175,30,84,-51,52,-50,-49,-66,38,90,71,-62,-57,-61,53,-124,-100,-98,-51,45,-38,-137,76,-77,50,64,-70,61,-87,-65,-36,-32,-71,-39,-30,41,73,-98,-67,-165,-91,31,38,-37,-32,37,-168,-132,-57,-104,121,34,47,-55,-31,-83,54,-235,-90,-45,-231,33,-31,58,-154,37,-98,-67,-84,60,-58,-82,-71,53,-62,53,86,40,-32,42,-156,-151,115,59,53,-31,-47,-198,44,35,72,66,-74,-139,35,37,-35,92,-98,-118,37,-67,-80,74,-48,-342,-63,38,-68,-152,55,-33,57,46,47,-55,-123,-57,54,92,-141,-108,-69,49,31,51,-89,61,-122,-62,-109,-198,-37,77,-44,-62,-89,-39,44,-86,62,-167,53,94,-77,39,-36,-56,68,-59,103,-43,-43,-85,-68,-99,45,-49,-39,-123,-201,55,-80,58,-115,33,45,-132,35,-47,-60,-35,-32,-62,-116,-127,66,47,42,34,-64,-99,81,34,-185,-38,35,77,34,-40,41,-203,35,-57,44,45,-36,-71,-37,31,-50,30,46,67,-90,47,-138,95,82,-40,35,47,-139,83,81,39,-30,100,-41,84,61,117,77,-37,-41,41,-64,-50,-86,-107,95,37,-53,-59,50,36,-97,88,59,41,-92,-107,76,-69,-133,-61,45,50,-39,56,-50,-45,-50,-90,-120,-111,39,60,57,-53,-55,32,-53,35,-48,-203,60,-137,33,86,-110,-127,-62,-56,34,42,-30,-111,57,57,73,35,-39,45,-100,-92,-63,-79,46,30,63,32,-93,51,50,-37,52,-67,-51,-106,-76,34,65,-30,47,73,-54,41,74,-45,43,39,36,-37,71,-104,34,-33,53,-44,-73,41,73,84,-33,-109,-34,104,38,-71,-50,38,-34,89,109,39,52,-102,-49,34,41,-61,-33,49,-79,73,-33,37,40,38,-46,90,-82,-69,-38,33,-60,103,-32,109,-50,60,-31,-94,36,55,-33,-108,39,42,48,48,40,-33,77,33,-38,-91,40,30,57,-42,-81,63,30,-33,129,41,45,-86,49,-31,-45,31,87,114,37,79,78,32,-132,-78,46,-60,-69,-68,-47,-127,-59,-34,48,-91,-53,34,31,40,36,91,43,-30,50,85,32,89,64,78,-39,-33,40,-69,38,49,-61,-57,53,58,-54,117,-53,-73,50,47,80,-46,-67,33,-108,-48,76,-77,37,31,-63,39,-63,44,42,-46,-44,40,39,-50,93,53,35,-87,-95,-30,36,-38,55,45,55,40,-39,54,-36,33,-57,-65,-61,-31,-44,-87,37,62,31,72,47,-133,33,36,-44,-57,-40,69,50,-53,-127,40,-55,36,-105,31,-61,62,32,64,39,36,-82,-105,-91,35,52,62,53,-87,-62,-88,49,55,30,54,79,43,91,44,63,53,64,-35,-72,64,-67,42,38,-38,-51,93,38,46,-30,36,61,57,40,-75,54,48,-64,-30,51,45,-36,-52,49,49,44,33,31,-66,-130,70,33,-30,38,53,-58,30,55,31,38,37,44,39,40,-58,52,-39,56,32,-40,30,47,48,62,-36,37,-49,31,-59,-93,50,35,40,-73,52,55,62,41,-45,32,74,-54,33,-69,97,69,67,32,-45,-81,60,-86,71,69,49,64,55,64,82,52,84,40,69,46,41,41,-123,37,45,-60,38,35,52,60,30,-48,30,33,-73,77,41,61,32,-32,-88,-91,32,-53,46,-44,54,-61,-46,109,-55,-70,-41,75,43,46,-38,-47,-105,33,-45,-54,48,-42,33,-75,34,-73,-77,-201,30,-56,33,-36,-32,47,65,81,-46,-39,-53,-109,-101,-44,51,-57,-42,50,-78,-43,52,49,-70,-45,34,40,-49,-48,-43,93,-49,-37,32,-68,114,42,-47,37,-55,36,-51,41,-36,45,60,44,61,111,30,36,52,97,-70,-66,-86,43,-46,36,-55,41,-111,104,80,-38,-72,-69,56,-108,-34,37,-68,41,-52,-72,-42,-31,45,-123,-46,-53,-75,-135,-49,64,-75,-43,-63,50,-48,78,-157,-33,65,56,-47,36,-44,-47,30,31,37,-180,-46,45,-34,44,122,-56,-136,-106,44,72,108,-61,-31,-121,-55,-52,-89,34,-80,-40,-46,30,49,-137,80,-58,-72,39,-55,36,60,-85,58,-205,51,-34,-170,-55,49,79,-31,30,-33,30,92,79,47,-57,127,-54,-76,-46,-87,-61,76,33,-93,-59,-31,49,63,-101,-41,-77,46,72,-48,-38,52,-35,61,-36,-46,-36,56,-47,57,35,-48,87,42,-31,-35,37,64,-50,63,-79,63,-80,86,33,56,-97,72,59,-51,44,-44,77,-131,35,67,-46,-42,-37,-107,76,-32,-37,-68,50,-37,60,-54,41,-32,-72,42,31,-50,-33,41,45,-69,54,-113,33,-113,-83,-62,-64,108,79,30,-78,-86,-98,54,42,-40,30,-102,53,50,52,-33,-42,-41,30,-61,-144,57,45,-30,-68,42,39,33,-53,-45,-30,-80,38,-38,53,36,35,-85,53,-100,62,-42,40,-139,-38,50,102,-33,38,38,-57,67,72,49,-45,-34,-45,72,109,64,34,64,41,37,-38,-37,33,-97,66,-38,39,44,-69,-30,53,-68,-47,42,-38,44,-54,-61,46,46,-130,36,43,-43,50,-55,54,38,41,-40,-114,51,49,34,-48,80,58,-95,37,56,-141,50,46,-33,86,41,-76,33,56,-93,31,40,33,-35,-43,-43,-38,39,-82,34,-36,-96,-45,40,44,-71,58,76,-78,-51,30,-44,-46,-34,81,-39,70,61,129,-50,35,95,48,-30,-63,51,-54,78,52,40,-50,49,51,-67,-36,33,-58,-34,-67,37,-84,-61,-106,-49,-75,62,37,31,-72,-53,69,54,112,-32,-40,37,-63,-74,78,-45,-61,-54,35,31,82,-59,49,42,-47,71,-43,47,-43,61,-34,-32,44,-64,44,-84,73,33,73,59,35,56,74,77,52,30,43,77,-42,-70,36,-47,-48,-33,50,-75,38,41,46,-35,-79,38,-87,78,42,-34,-47,-37,-82,38,-39,75,32,-179,31,32,-42,30,-60,53,43,34,-81,34,-58,45,37,49,37,31,38,-69,52,-86,47,56,31,-115,-123,32,-113,40,-51,-45,32,-139,-30,-65,59,-146,36,-30,31,31,-61,34,-79,81,59,-84,38,-37,42,56,61,36,-44,58,68,-31,30,-38,45,-82,82,65,91,-79,39,44,64,86,-53,-39,-65,-44,-31,-30,-62,-44,58,-35,38,33,37,-55,39,-88,-82,-39,-90,121,-36,-36,-30,128,32,37,97,-123,86,60,-62,43,30,75,59,70,-33,-68,79,-82,-81,33,-136,60,93,36,-36,54,37,64,-46,63,-70,-41,-89,68,56,43,61,-68,-58,65,-51,-80,56,76,-51,48,-71,56,-74,36,34,-30,-65,-92,-43,-30,37,-39,-79,44,79,-48,-45,65,-51,-43,-38,52,58,-34,-37,-57,-43,-36,37,46,-35,45,39,57,31,-78,60,-48,-30,-70,68,67,48,-48,-43,-49,43,64,40,74,40,-33,30,-45,36,-43,-47,-69,39,-77,76,-31,40,33,31,35,-30,83,71,36,63,33,-68,52,-79,59,-86,36,-73,-44,49,-32,-55,-81,32,43,-77,81,42,39,-37,34,41,-41,-30,-67,40,-58,-55,72,-72,55,-89,-30,56,32,-96,-93,34,46,-83,-43,66,-114,-50,-81,-43,55,-146,-81,49,142,46,-49,33,-67,-52,-57,31,-59,-50,115,49,42,-63,34,-33,68,55,31,39,50,-113,-73,-53,52,35,51,-66,30,-35,-87,32,-61,46,-73,-100,40,124,45,-55,62,-64,91,-53,-43,-91,-39,-40,-40,-52,49,-134,36,80,49,34,45,-40,45,37,33,-58,-86,52,-55,-78,34,73,35,-113,51,59,-87,-35,-56,56,-57,-40,58,80,40,-79,-39,-58,31,72,-148,41,43,-34,-88,37,-73,44,-34,-33,94,-80,32,-30,63,125,-41,38,-60,50,173,141,120,81,40,83,-60,-48,-59,-39,52,48,-31,39,-72,-61,-31,-50,107,129,74,64,71,36,38,-39,51,52,-30,-45,62,74,30,-87,-185,-53,-96,33,76,63,61,70,156,49,131,211,111,121,82,154,117,31,117,104,203,59,81,118,48,-76,42,60,66,-32,47,85,-40,114,58,-52,33,30,-43,-48,100,89,38,-35,-47,-53,-43,-116,-35,37,37,32,-37,-60,115,73,-57,35,49,-80,-45,30,-57,41,-41,-50,57,-35,-36,-33,30,-58,36,-81,95,57,-70,44,-62,-36,-32,-59,32,40,-63,-102,-54,90,92,-59,56,-94,-40,-66,-48,-59,-81,130,36,70,50,42,-70,36,48,-120,-44,-119,-158,-138,-120,-177,-125,-204,-110,-173,-35,41,-33,-54,48,46,-38,57,-35,-71,-61,58,-54,-71,133,-148,52,-34,-47,44,51,-54,-45,72,35,79,-38,51,-52,65,39,-34,-55,39,-33,43,-49,-48,40,-34,37,-30,66,62,70,-39,48,37,42,39,36,-74,-38,-117,111,-84,-63,-107,-82,-51,34,40,103,47,39,60,-38,78,39,-73,-38,-32,47,40,32,43,-64,-78,-71,40,30,31,31,43,30,-60,65,-57,-58,52,38,31,30,54,-72,-96,34,52,86,30,-33,-59,-46,-45,52,-36,-50,74,30,-116,-90,-49,31,137,-32,-51,57,48,79,94,41,-108,36,-119,58,68,103,101,36,-59,72,68,34,45,-96,54,-34,67,-66,-60,-33,-68,-47,32,-33,66,-50,36,-62,35,33,50,-34,39,32,58,-45,-36,53,42,69,93,-43,-31,-73,85,35,-62,-44,46,60,43,-107,48,-39,96,42,-35,68,-83,41,37,-54,-50,89,-45,50,-45,37,-34,-77,-32,-56,-33,-37,-88,-56,40,-57,39,-32,45,-45,-71,68,-44,40,-56,34,60,122,-51,68,36,-89,34,65,-101,34,-100,31,52,-30,-61,39,-54,40,-41,76,-51,-36,64,45,-78,57,48,-36,33,-72,-43,33,-53,-40,49,-91,-45,-50,68,33,-76,-51,-54,33,85,-41,-56,-99,85,47,39,-78,75,-61,45,-101,52,-44,63,37,-69,111,46,42,55,60,38,-62,-87,40,43,-81,-39,81,70,48,58,84,-54,42,-108,59,50,-70,87,43,70,34,-39,-64,-55,77,33,-30,-54,-63,45,120,-55,-85,-48,125,34,45,-83,-117,61,42,37,-42,37,42,-56,36,42,-66,-130,31,32,49,70,37,-57,62,-38,52,-97,57,-51,30,32,52,-102,55,-66,-45,61,-64,-136,70,38,38,-61,-40,33,37,-36,119,42,-57,-102,51,47,31,-36,76,-56,-38,-31,-31,-38,-44,36,51,88,-73,32,-49,46,55,-55,-64,-41,-30,56,95,-111,-63,81,35,78,-61,34,-35,39,44,-129,43,45,41,-55,58,50,39,-63,-47,45,-31,57,135,-39,32,-177,39,-51,-37,-40,49,-31,48,44,38,66,31,-99,-73,-60,-38,71,36,32,45,-46,-37,103,44,55,-43,61,-30,-84,72,46,38,-72,-91,30,64,31,-42,-93,-38,45,76,53,-59,43,-44,65,-41,65,-55,43,-34,37,-49,34,49,61,-165,39,-68,43,-36,51,-42,-38,-46,48,-31,37,-40,33,-32,53,39,32,35,-64,-64,-61,86,41,-63,-34,-74,52,40,-84,59,-79,-101,34,69,-40,30,-44,-34,-82,33,45,37,-103,57,34,33,-31,48,36,39,-77,35,42,40,42,51,31,32,-32,36,53,-51,-81,32,48,50,-50,38,-77,38,32,34,-33,-40,-49,-40,61,-39,-96,33,-48,40,40,54,-68,-31,-55,-123,-30,-44,-51,-78,-36,-35,46,-40,-43,77,-72,-67,48,31,52,-133,141,46,67,-45,55,51,-44,33,45,37,58,-74,-37,55,-32,49,33,47,149,-60,56,-82,-43,65,-117,-85,53,50,30,-36,-33,-50,-89,-37,39,-86,-81,-31,42,-135,54,-38,39,31,40,-42,-62,82,39,32,81,39,31,33,-31,-48,-62,30,71,37,34,32,49,-83,-66,-43,38,125,-41,40,-42,-59,74,-128,69,-40,-30,32,54,31,42,-51,56,-40,-106,35,44,78,83,42,45,54,67,-95,38,51,44,-62,34,-83,-46,-60,46,89,132,-78,32,-89,46,63,-48,-104,-30,48,43,-126,-45,55,-108,70,-69,50,-134,-74,85,36,-79,-33,68,-30,-103,-47,79,-146,-216,70,-103,-109,53,-143,-35,-66,-54,66,30,104,30,-70,46,34,-40,-67,62,31,62,-87,-70,-73,91,42,-55,-31,-50,37,-37,32,-130,55,-90,-78,96,91,-33,-112,-94,-31,91,45,-32,41,-44,34,39,43,106,-99,78,56,43,-84,50,-78,49,-62,50,-121,113,31,73,71,102,35,99,-52,-136,39,-90,-89,65,106,-111,-92,33,50,-61,-44,-58,-161,38,36,34,40,39,108,-30,62,-82,30,-82,-62,-60,-33,-72,-86,-53,80,-50,48,56,-37,-56,-73,-59,93,-48,115,-30,-33,37,-34,-91,-87,-56,-60,-56,-36,48,32,-37,38,-49,47,71,-45,-36,74,72,53,38,67,-81,46,47,44,49,-56,39,-32,-49,69,65,-46,34,63,-35,-34,95,79,66,65,49,-31,119,35,-58,-49,36,30,-54,-62,-69,-32,53,41,-47,-38,41,-56,-37,-79,-113,49,-35,56,-35,37,-100,-96,-107,64,-52,56,35,-64,36,53,48,34,-54,-40,-31,-31,30,-53,-72,129,-88,-46,37,-48,-52,31,-46,-43,59,-124,-47,-68,-82,-65,-44,-66,-88,-31,54,64,-37,-74,40,-74,-139,-47,42,-65,31,-40,-38,-88,44,-35,34,-54,-68,31,-33,34,36,-66,43,-50,-42,43,-124,74,-215,81,-39,30,71,-44,39,-42,-69,-56,40,37,-39,-89,47,-199,34,-90,-89,-31,-30,-53,-55,67,39,31,56,-51,-81,49,48,35,48,-140,55,-98,31,-182,43,-40,-107,39,-34,-92,-38,32,-56,-60,-60,-51,-59,38,-85,-31,-53,-32,-49,-48,32,41,77,34,58,-32,38,102,-139,32,38,-94,30,-44,90,-50,-55,-89,-113,-42,-71,-130,-58,-30,32,50,41,56,58,-66,82,39,87,50,-79,-48,-83,81,-36,30,-178,-60,89,59,-66,-35,39,-81,-46,-101,49,-60,57,45,56,36,31,-101,32,31,-88,39,57,108,-59,46,-56,81,-77,36,-39,-61,-39,37,77,33,-77,-53,-69,42,-72,42,-56,-106,-72,54,38,40,35,35,59,49,-32,-45,-199,-43,55,142,-107,41,97,36,-115,-106,-134,-37,42,76,-37,34,-57,104,-41,163,-64,67,73,-61,140,37,-30,-47,35,118,-113,-73,100,55,31,-49,92,-278,74,-34,-71,32,43,43,41,-90,61,-30,39,-43,31,34,-30,-71,50,-54,50,-58,-31,54,-142,50,50,74,62,-81,-96,38,46,-117,31,-67,71,52,41,-39,-167,50,-56,32,35,35,-39,-41,40,-64,-55,-99,-59,36,-74,54,-38,-58,30,-64,-49,35,-87,36,-36,-88,-69,99,-41,-32,31,71,49,-54,-31,-94,48,-30,56,46,32,-37,-44,-55,-43,38,33,-123,31,81,31,77,-66,66,-154,57,53,-31,-77,-179,33,-108,39,49,-150,-34,-34,51,31,39,41,38,-98,42,36,-40,-52,-31,-104,-46,32,-36,81,50,31,55,-75,35,-49,-46,106,-91,-69,58,51,-64,106,130,-69,-35,67,-100,49,-222,35,53,-52,-99,111,48,40,-52,32,87,40,98,62,32,97,60,-58,-73,77,-39,73,-49,-39,-37,-121,-49,37,41,-54,-119,-110,86,88,40,60,-48,-41,-64,30,87,50,-89,80,57,-73,-99,-33,-44,32,37,-70,-58,-52,35,-81,31,70,54,-72,-109,30,-80,49,45,-62,-79,-72,104,-31,-89,31,-108,-84,-41,-33,36,67,-139,-54,45,52,33,42,-46,53,-52,-83,-65,39,37,-66,50,-60,-34,-65,38,-96,36,-63,51,70,-64,-43,-32,-53,101,-38,-52,35,-48,85,-57,79,-71,77,-151,-31,-39,-54,-38,31,60,-103,32,-43,-84,37,-52,66,-35,-44,-109,-47,34,68,75,-92,33,-38,-43,-105,129,-38,-44,-75,50,66,59,-102,-105,-58,-39,-72,53,57,35,-38,55,-176,-99,64,53,-64,65,52,-179,35,72,-60,-68,-99,-94,-32,-50,63,31,-34,31,178,-30,-90,95,37,-100,-69,31,49,39,33,-47,-56,-37,-34,-42,-47,59,-108,73,133,-91,-34,-56,-59,-76,55,-47,-67,-53,60,46,55,-57,-35,-45,39,-42,-98,-95,66,-164,30,44,173,47,-43,108,34,-92,-31,-133,-70,-197,88,46,-39,-173,48,-49,-140,-62,-46,51,-92,-43,32,39,58,-92,79,-50,-83,-112,41,51,-142,-86,37,30,-107,-86,-42,-46,37,31,33,123,45,-123,-30,-51,-46,-54,35,94,45,-114,35,-84,75,47,-47,-74,71,-41,-57,-35,-49,47,45,89,44,-108,-68,-72,45,-168,31,-198,36,37,73,74,39,47,-94,78,40,53,83,47,-39,-96,-161,-54,-118,57,-67,64,-56,62,-69,32,-43,-87,30,47,31,59,45,65,33,97,84,42,-30,38,45,62,-33,-82,78,-47,-102,-71,45,-133,38,51,-31,115,31,35,30,31,-58,-59,34,-61,-65,-38,52,31,62,-61,115,-56,53,54,66,30,-75,69,-71,-60,-82,35,35,41,-69,95,98,-72,-47,-124,-178,-53,34,40,-47,-100,34,-52,46,36,56,44,31,-127,-108,-39,-166,31,59,-41,79,39,79,50,-54,-36,74,86,-55,38,-76,113,-86,-59,-73,-78,65,-37,36,67,-91,-32,37,-42,-82,34,-31,-71,-92,-37,37,37,36,42,47,56,73,-73,48,33,-83,107,46,114,-39,124,176,50,-54,-33,-75,86,44,-63,61,38,53,31,90,94,88,39,30,34,-50,34,89,83,-30,54,40,-33,-65,39,85,55,38,-49,-69,31,-47,-46,-64,-47,30,-91,52,46,72,44,-153,43,-90,41,-59,-44,41,-94,38,-30,38,-56,-100,55,50,51,-55,84,55,-71,-83,-41,-72,48,-36,32,-41,-35,61,-66,-34,73,33,46,-49,33,-31,43,40,-38,-32,35,-39,-57,38,-58,-40,-51,36,-56,73,47,-111,-99,46,-31,-66,46,38,36,-70,-68,-35,105,-33,-121,-41,-37,-125,36,31,-43,-32,-111,66,66,-61,38,-45,72,-33,48,70,96,51,38,-78,58,30,-44,57,-120,61,-90,32,33,-79,-65,-104,-83,42,-76,-60,-67,-34,-70,61,-65,-30,41,-58,-30,-34,-98,31,56,-84,75,-62,34,-45,36,-67,-85,-88,-80,-46,-47,40,-47,71,47,-70,36,-58,-74,-38,41,61,49,-47,43,-81,61,47,-52,-59,-32,-55,-113,32,-107,-31,52,62,-58,-89,53,65,-40,-63,32,-45,-55,-51,54,-36,66,34,32,-84,42,-47,32,-57,82,59,-50,-35,39,-55,30,-44,-46,-74,-54,52,-45,-42,36,44,43,-36,94,-43,51,44,49,30,-65,-53,50,-37,-61,63,32,-45,-39,69,-98,-37,38,-51,-70,57,75,84,63,-93,-130,34,83,-36,48,49,-100,69,-49,54,39,-51,36,-42,-66,45,-44,-37,43,-41,48,-39,-68,-31,30,-45,-50,70,49,34,82,-77,42,75,-46,42,-51,-101,64,81,-42,-58,-51,-31,49,45,47,-67,-79,-30,-79,-45,53,-66,46,-34,33,-35,68,54,32,114,-43,44,-30,-47,38,-33,49,-88,46,43,-55,-59,68,118,112,-48,73,-59,33,-33,-56,48,-35,68,57,-94,-82,70,-50,30,-63,49,37,40,-44,46,31,48,-30,-53,-52,79,-30,-39,54,-44,-38,-37,-57,-35,-45,33,-77,75,-34,132,-81,-35,33,-31,-71,61,58,-100,-34,-72,96,-58,40,65,33,-96,79,42,-48,-38,75,-74,67,41,-39,-97,52,-111,129,96,-70,-58,-53,60,-137,59,87,-35,38,40,-47,108,-49,80,-123,-69,-43,77,-71,-71,40,-38,52,69,49,-82,55,150,67,-33,-37,-84,42,110,-32,51,-46,47,36,30,-71,-30,88,69,-36,-33,-45,53,-36,-32,86,-35,101,62,31,37,-44,-32,-36,62,51,-83,42,162,-74,82,-48,-30,-33,45,-30,-67,-88,100,89,61,-66,72,105,72,86,-33,71,45,-70,-91,-58,-34,62,38,46,55,-115,-58,-72,-52,-37,-49,-45,-99,45,87,-39,33,-33,30,-33,-87,-65,31,-35,42,-49,-33,-32,-45,-114,-113,-54,-36,58,-76,35,34,51,43,45,-103,-34,-61,-68,130,-114,-45,77,-53,-36,68,-33,45,-38,53,87,103,-47,48,-56,31,61,-59,71,-47,-64,-107,-51,-35,32,49,33,47,-161,47,-108,-49,34,-38,31,101,-45,44,42,-42,-41,-35,-32,-52,32,75,50,38,73,83,-59,132,-53,-35,55,-72,-71,31,-66,-103,31,-69,-67,-99,-92,47,95,-48,-37,60,-38,30,-34,-66,60,-33,119,101,45,-70,-100,118,42,-94,36,-31,41,58,76,40,40,-39,51,35,37,-41,71,53,-67,43,63,48,70,30,-101,-52,84,69,58,-46,57,58,33,-58,33,36,-63,-57,-56,-100,35,46,-37,-55,-208,-44,-53,66,32,42,-39,97,-109,70,62,37,51,70,-63,32,51,46,52,59,34,-92,99,31,34,30,48,-62,-42,-60,50,39,-35,-50,-57,55,58,35,-68,39,-46,32,-82,-79,44,-33,-60,61,32,-84,-50,31,-40,-63,33,-106,-36,30,30,31,41,34,-111,-32,-43,64,-33,42,46,-79,-121,-98,78,33,34,-58,-124,77,-52,57,-42,47,-31,-68,-36,35,-46,177,-93,-38,32,-30,52,30,43,-33,-82,32,51,45,-92,45,61,50,-33,-46,-48,-59,30,53,-61,61,-33,-54,56,-61,-83,-35,53,37,49,48,63,-75,-55,46,-52,66,33,-33,-40,-84,30,37,-77,31,-46,122,51,42,48,58,76,52,45,-65,42,-52,51,-109,-57,-73,-37,31,35,-73,50,-81,-63,-38,108,37,36,-45,-91,-36,31,-53,-107,-51,36,57,52,-63,34,49,49,-30,-31,31,-53,-62,42,-97,-50,34,-73,34,38,-47,-47,-64,-50,-91,49,39,83,-45,49,38,42,-93,113,-40,60,31,35,-58,32,-100,-35,-51,42,31,50,42,-136,48,49,-36,40,87,-51,73,-70,43,79,-79,45,-76,58,-30,-37,-71,44,33,-49,-111,42,31,48,72,76,66,41,48,36,33,77,-55,-67,-116,94,-90,33,-86,-47,37,-69,61,74,39,48,63,-131,51,-118,-59,-32,-61,48,-53,-59,36,30,-70,-51,34,-40,34,-71,-52,30,38,-52,35,-36,-63,-43,-72,-31,38,-77,66,-52,32,-71,40,-51,-72,45,37,-84,-40,-56,-34,-57,-50,-73,55,35,-33,-52,36,30,-35,-56,33,72,43,32,-68,50,37,34,47,36,66,-59,-37,53,-43,30,32,50,34,40,32,51,-67,-64,48,44,-60,-66,42,-70,47,-42,34,40,-42,30,52,-123,31,-30,52,42,-45,-82,-95,-75,32,64,31,57,56,54,52,64,44,55,-62,-65,-46,38,-78,32,47,30,-70,45,36,69,-31,32,-64,-36,53,47,-46,-41,-32,-42,43,59,-50,-101,59,-45,-94,-48,74,-73,88,68,-104,31,42,-31,-54,-36,-32,-106,-45,53,-38,-69,-82,67,-53,-50,78,-89,-35,-74,-49,-77,98,-94,153,64,-41,54,-47,71,-31,-41,-99,30,32,38,34,-69,34,43,31,33,-66,35,-67,60,47,-45,-35,31,-43,-48,-92,48,52,-42,-55,75,52,35,104,40,-59,39,-90,38,43,-55,-42,61,-39,-53,-83,-39,47,-46,33,37,-84,122,50,55,-61,49,70,-54,-36,-91,-121,87,130,-42,-50,-80,-56,41,-33,49,35,-35,55,-36,-36,41,-70,-65,37,35,33,-79,36,41,-35,-102,-178,-43,37,-59,-59,38,-100,34,-42,69,-53,41,-81,59,-73,61,-46,-46,-48,-61,-52,30,-54,-123,-44,40,-34,-56,-32,49,57,-31,36,48,-86,42,43,-39,47,86,55,-37,49,31,89,-45,43,-113,43,-100,-72,49,-51,-89,47,105,-61,56,-37,49,-73,-31,34,-58,34,46,-112,38,63,-80,39,-62,-55,-75,59,-108,40,-89,41,-35,-52,-136,140,36,-64,-49,30,43,38,-37,63,30,-39,96,-51,42,72,109,44,38,36,-72,41,37,38,39,-33,56,-36,-39,58,83,-86,47,47,-40,-98,70,-50,78,-93,34,36,66,-88,62,-53,42,31,30,-63,-76,-69,38,73,-56,-45,102,-63,81,-37,-88,58,47,-58,-128,-37,140,-84,83,-61,60,-45,68,75,-53,30,33,-112,72,-41,-45,45,-36,68,51,37,-34,-71,57,58,-41,-52,35,-47,-38,32,-33,47,-35,-41,48,-36,37,-96,-30,-46,41,-75,38,-67,51,-49,64,-40,77,-86,35,-41,-42,41,-85,-47,87,36,-81,80,-43,-35,-49,-52,-99,49,-65,-68,32,-43,-48,56,-52,58,40,-80,-41,-83,-37,-34,-68,84,-44,-42,-111,32,47,-32,36,61,-32,52,-31,-88,35,-31,63,-54,65,-59,-55,72,53,90,35,49,-65,86,-106,-51,38,-34,47,35,-54,37,-32,-42,71,-51,38,34,-69,81,-69,-41,78,-40,-33,-93,-149,-52,-87,36,-38,-48,-51,86,-91,-65,-30,59,-57,58,-77,-41,-49,45,-63,-42,74,-43,-32,-131,-39,-55,-45,-63,32,-31,-66,-69,81,-46,-58,-64,-49,35,-53,52,-69,50,60,-71,-36,33,-30,-101,-39,59,-47,-66,38,37,51,-92,-43,-36,36,57,-69,31,75,-58,44,-43,-43,80,-90,-34,40,-43,75,-105,-38,-48,-74,49,-89,81,-99,-58,34,49,81,-41,-47,-103,-39,30,-56,-30,-76,81,32,-84,-106,48,34,56,44,-30,47,-34,-94,41,41,-59,-97,-73,-43,-32,34,43,36,-39,30,-52,-36,-48,59,-32,35,-79,41,-120,-41,-47,-37,35,-37,42,-31,-31,-84,-58,103,-69,-63,-64,41,42,-115,30,-38,-114,76,72,-31,42,-100,41,-34,39,32,68,-72,-37,47,-38,73,44,43,-57,-45,75,-46,37,-42,-66,-62,57,40,-42,-36,43,-50,38,40,33,-31,36,-77,33,-38,37,64,34,61,38,-76,34,-52,31,44,-62,-76,40,43,-30,-44,44,64,-49,-50,52,-117,99,35,-33,47,-31,78,68,43,69,-136,67,-33,50,-67,-35,69,-67,47,-66,-46,77,-63,-160,75,68,31,92,128,36,56,34,34,61,46,44,34,48,-30,53,58,42,-54,47,-32,48,-48,-38,93,-36,-54,53,-47,-33,58,68,82,93,79],x.I)
+D.dRC={drei:0,vier:1,"f\xfcnf":2,sechs:3}
+D.dIP=new B.X(D.dRC,[3,4,5,6],x.I)
 D.XC={"2":0,"3":1,"4":2,"5":3}
-D.dIQ=new B.X(D.XC,["zwei","drei","vier","f\xfcnf"],x.w)
-D.dIR=new B.X(D.XC,["zweimal","dreimal","viermal","f\xfcnfmal"],x.w)
-D.dRp={lebensmittel:0,einkauf:1,essen:2,restaurant:3,drogerie:4,kleidung:5,freizeit:6,geschenk:7,gesundheit:8,tanken:9,mobil:10,bus:11,abo:12,haushalt:13,einrichtung:14,technik:15,auto:16}
-D.dJ0=new B.X(D.dRp,[9,25,10,25,12,50,25,30,20,60,25,10,15,20,25,80,90],x.I)
-D.dJ2=new B.cX(["zwei",2,"2",2,"drei",3,"3",3,"vier",4,"4",4],B.a4("cX<j,k>"))
-D.dOO={scooter:0,steuerberaterin:1,"anw\xe4ltin":2,gasabrechnung:3,nebenkostenabrechnung:4,stromabrechnung:5,gartenhaus:6,strandkorb:7,wintergarten:8,zaun:9,gerichtskosten:10,feuerschale:11,sonnenliege:12,amt:13,jobcenter:14,arbeitsamt:15,mallorca:16,griechenland:17,italien:18,spanien:19,"t\xfcrkei":20,kroatien:21,"\xf6sterreich":22,"\xe4gypten":23,portugal:24,frankreich:25,"d\xe4nemark":26,holland:27,kreta:28,teneriffa:29,"gran-canaria":30,ibiza:31,fuerteventura:32,thailand:33,bali:34,dubai:35,schweden:36,norwegen:37,london:38,paris:39,rom:40,barcelona:41,amsterdam:42,kindergarten:43,vermieter:44,vermieterin:45,"kindertagesst\xe4tte":46,krippe:47,pflegeheim:48,alimente:49,putzhilfe:50,abschlag:51,rechnung:52,reinigungskraft:53,haushaltshilfe:54,gebraucht:55,privatpatient:56,kfz:57,abschleppdienst:58,kurs:59,schulung:60,weiterbildung:61,camping:62,zeltplatz:63,fahrkosten:64,"m\xf6belpacker":65,"k\xfchltruhe":66,autoscooter:67,shake:68,milchshake:69,"eiwei\xdfshake":70,reitstunde:71,reitunterricht:72,gokart:73,reservierung:74,sitzplatzreservierung:75,sitzplatz:76,clubeintritt:77,kegelabend:78,turnbeutel:79,skript:80,"gep\xe4ckaufbewahrung":81,monster:82,"bleigie\xdfen":83,druckkosten:84,fastfood:85,takeaway:86,kurzstrecke:87,schaukelpferd:88,steckenpferd:89,reisebett:90,feldbett:91,tretroller:92,levis:93,ice:94,kopierkarte:95,kosmetikerin:96,klavierunterricht:97,sofortbildkamera:98,"kinderk\xfcche":99,club:100,disco:101,diskothek:102,karaoke:103,escaperoom:104,minigolf:105,billard:106,lasertag:107,trampolinhalle:108,kletterhalle:109,boulderhalle:110,bouldern:111,eislaufen:112,eishalle:113,schlittschuhlaufen:114,tierpark:115,therme:116,kirmes:117,weihnachtsmarkt:118,planetarium:119,theater:120,oper:121,zirkus:122,casino:123,spielhalle:124,shisha:125,shishabar:126,kneipe:127,biergarten:128,klo:129,souvenir:130,postkarten:131,miete:132,warmmiete:133,kaltmiete:134,kaution:135,nebenkosten:136,"heiz\xf6l":137,hausgeld:138,kredit:139,rate:140,darlehen:141,grundsteuer:142,steuer:143,steuern:144,finanzamt:145,nachzahlung:146,laptop:147,notebook:148,macbook:149,computer:150,pc:151,imac:152,iphone:153,smartphone:154,handy:155,ipad:156,tablet:157,fernseher:158,tv:159,beamer:160,kamera:161,playstation:162,ps:163,xbox:164,konsole:165,drohne:166,monitor:167,grafikkarte:168,galaxy:169,thermomix:170,kaffeemaschine:171,kitchenaid:172,staubsauger:173,saugroboter:174,airfryer:175,mikrowelle:176,waschmaschine:177,trockner:178,"k\xfchlschrank":179,"sp\xfclmaschine":180,"geschirrsp\xfcler":181,herd:182,backofen:183,gefrierschrank:184,dyson:185,kaffeevollautomat:186,"k\xfcche":187,sofa:188,couch:189,bett:190,boxspringbett:191,matratze:192,schrank:193,kleiderschrank:194,esstisch:195,tisch:196,stuhl:197,regal:198,teppich:199,"m\xf6bel":200,auto:201,motorrad:202,roller:203,fahrrad:204,ebike:205,"e-bike":206,werkstatt:207,reparatur:208,inspektion:209,reifen:210,winterreifen:211,"t\xfcv":212,autoreparatur:213,"f\xfchrerschein":214,fahrschule:215,urlaub:216,reise:217,flug:218,"fl\xfcge":219,hotel:220,ferienwohnung:221,kreuzfahrt:222,pauschalreise:223,airbnb:224,mietwagen:225,versicherung:226,autoversicherung:227,"kfz-versicherung":228,"kfz-steuer":229,brille:230,optiker:231,fielmann:232,apollo:233,"gl\xe4ser":234,kontaktlinsen:235,zahnersatz:236,zahnarzt:237,"h\xf6rger\xe4t":238,operation:239,tierarzt:240,hochzeit:241,umzug:242,anzug:243,brautkleid:244,ring:245,uhr:246,kette:247,schmuck:248,tattoo:249,handwerker:250,klempner:251,elektriker:252,maler:253,anwalt:254,notar:255,semesterbeitrag:256,"studiengeb\xfchr":257,kita:258,klassenfahrt:259,kinderwagen:260,kindersitz:261,schulranzen:262,klavier:263,gitarre:264,grill:265,"rasenm\xe4her":266,trampolin:267,gold:268,aktien:269,etf:270,depot:271,sparen:272,sparplan:273,tagesgeld:274,sparkonto:275,spielkonsole:276,skipass:277,skiurlaub:278,zahnspange:279,heizkosten:280,gebrauchtwagen:281,neuwagen:282,wagen:283,kaminholz:284,brennholz:285,aquarium:286,wellness:287,feier:288,weihnachtsgeschenke:289,wochenende:290,festival:291,"schl\xfcsseldienst":292,catering:293,pool:294,whirlpool:295,sauna:296,solaranlage:297,heizung:298,dach:299,fenster:300,gutachten:301,pass:302,reisepass:303,personalausweis:304,umbau:305,garage:306,stellplatz:307,ski:308,snowboard:309,skischuhe:310,"schl\xe4ger":311,zahnkrone:312,implantat:313,dachdecker:314,hochzeitskleid:315,"haarverl\xe4ngerung":316,jahresbeitrag:317,jahresabo:318,jahreskarte:319,dauerkarte:320,lego:321,"parf\xfcm":322,chanel:323,dior:324,gucci:325,prada:326,akkuschrauber:327,bohrmaschine:328,werkzeugkoffer:329,behandlung:330,wechsel:331,surfbrett:332,kajak:333,"n\xe4hmaschine":334,teleskop:335,objektiv:336,keyboard:337,umzugsfirma:338,weihnachtsessen:339,firmenessen:340,grillfest:341,taufe:342,makler:343,steuerberater:344,minijob:345,nebenjob:346,wohngeld:347,haftpflicht:348,topfset:349,handwerkerrechnung:350,arztrechnung:351,zahnarztrechnung:352,werkstattrechnung:353,tierarztrechnung:354,stromrechnung:355,gasrechnung:356,heizkostenabrechnung:357,nachhilfe:358,putzfrau:359,tagesmutter:360,"g\xe4rtner":361,botox:362,"m\xe4hroboter":363,roboter:364,hochdruckreiniger:365,"k\xfcchenmaschine":366,dampfreiniger:367,fensterputzer:368,"b\xfcgelstation":369,"dampfb\xfcgelstation":370,kratzbaum:371,parfum:372,"zahnb\xfcrste":373,"gl\xe4tteisen":374,lockenstab:375,"f\xf6hn":376,haartrockner:377,ehering:378,trauringe:379,verlobungsring:380,whisky:381,luftreiniger:382,luftentfeuchter:383,klimaanlage:384,"klimager\xe4t":385,waschtrockner:386,gefriertruhe:387,kochfeld:388,dunstabzugshaube:389,"sp\xfcle":390,armatur:391,wasserhahn:392,toaster:393,wasserkocher:394,mixer:395,standmixer:396,stabmixer:397,"hei\xdfluftfritteuse":398,fritteuse:399,"racletteger\xe4t":400,waffeleisen:401,"siebtr\xe4ger":402,espressomaschine:403,nespressomaschine:404,kapselmaschine:405,"kaffeem\xfchle":406,entsafter:407,brotbackautomat:408,eismaschine:409,schnellkochtopf:410,"br\xe4ter":411,babyphone:412,babybett:413,wickelkommode:414,hochstuhl:415,laufrad:416,inliner:417,schlitten:418,skates:419,skateboard:420,skihelm:421,skibrille:422,skijacke:423,skihose:424,neoprenanzug:425,sup:426,"golfschl\xe4ger":427,"tennisschl\xe4ger":428,hanteln:429,hantelbank:430,heimtrainer:431,laufband:432,crosstrainer:433,"ruderger\xe4t":434,boxsack:435,massagepistole:436,massagesessel:437,matratzentopper:438,topper:439,"g\xe4stebett":440,luftbett:441,lattenrost:442,kopfkissen:443,daunendecke:444,hocker:445,barhocker:446,sideboard:447,vitrine:448,schuhschrank:449,"kleiderst\xe4nder":450,"b\xfccherregal":451,wandregal:452,beistelltisch:453,couchtisch:454,nachttisch:455,stehlampe:456,kronleuchter:457,deckenleuchte:458,markise:459,"gew\xe4chshaus":460,hochbeet:461,"kettens\xe4ge":462,"laubbl\xe4ser":463,"h\xe4cksler":464,rasentrimmer:465,"k\xe4rcher":466,kompressor:467,"stichs\xe4ge":468,"kreiss\xe4ge":469,schleifer:470,schwingschleifer:471,"schwei\xdfger\xe4t":472,generator:473,balkonkraftwerk:474,powerstation:475,wallbox:476,dachbox:477,"fahrradtr\xe4ger":478,"anh\xe4nger":479,dashcam:480,babyschale:481,navi:482,autoradio:483,motorradhelm:484,lederjacke:485,abendkleid:486,smoking:487,sakko:488,trenchcoat:489,daunenjacke:490,parka:491,dirndl:492,lederhose:493,handtasche:494,aktentasche:495,reisetasche:496,trolley:497,soundbar:498,lautsprecher:499,bluetoothbox:500,plattenspieler:501,"verst\xe4rker":502,subwoofer:503,mischpult:504,mikrofon:505,"e-gitarre":506,schlagzeug:507,geige:508,trompete:509,saxophon:510,ukulele:511,stativ:512,gopro:513,actioncam:514,smartwatch:515,fitnesstracker:516,"ebook-reader":517,kindle:518,mainboard:519,prozessor:520,arbeitsspeicher:521,"gaming-stuhl":522,controller:523,"vr-brille":524,festplatte:525,nas:526,scanner:527,aktenvernichter:528,"laminierger\xe4t":529,schreibmaschine:530,fernglas:531,mikroskop:532,briefkasten:533,tresor:534,alarmanlage:535,rauchmelder:536,"t\xfcrschloss":537,"haust\xfcr":538,rollladen:539,jalousie:540,rollstuhl:541,rollator:542,"blutdruckmessger\xe4t":543,inhalator:544,einlagen:545,krone:546,wurzelbehandlung:547,zahnreinigung:548,osteopath:549,psychotherapie:550,heilpraktiker:551,ultraschall:552,piercing:553,laserbehandlung:554,"per\xfccke":555,terrarium:556,pferd:557,hufschmied:558,hundeschule:559,hundepension:560,katzenpension:561,kastration:562,"w\xe4rmepumpe":563,kanalreinigung:564,umzugswagen:565,"sperrm\xfcll":566,schornsteinfeger:567,fahrstunde:568,semesterticket:569,"studiengeb\xfchren":570,sprachkurs:571,seminar:572,fortbildung:573,workshop:574,zeltlager:575,ferienlager:576,internat:577,hort:578,babysitter:579,"au-pair":580,gutachter:581,fliesenleger:582,fensterbauer:583,installateur:584,monteur:585,heizungsmonteur:586,schreiner:587,tischler:588,architekt:589,fotograf:590,hochzeitstorte:591,dj:592,ferienhaus:593,campingplatz:594,wohnmobil:595,wohnwagen:596,"st\xe4dtereise":597,busreise:598,flugticket:599,hotelzimmer:600,hostel:601,festivalticket:602,konzertkarte:603,musicalkarte:604,opernkarte:605,chef:606,arbeitgeber:607,gehalt:608,lohn:609,rente:610,honorar:611,"baf\xf6g":612,elterngeld:613,arbeitslosengeld:614,kindergeld:615,"b\xfcrgergeld":616,"\xfcberstunden":617,jahresausgleich:618,lohnsteuerjahresausgleich:619,"steuererkl\xe4rung":620,kunde:621,kunden:622,jahresbonus:623,bonuszahlung:624,"pr\xe4mie":625,krankengeld:626,pflegegeld:627,witwenrente:628,bonus:629,weihnachtsgeld:630,provision:631,unterhalt:632,mieteinnahmen:633,mieteinnahme:634,steuererstattung:635,"steuerr\xfcckzahlung":636,"steuerr\xfcckerstattung":637,stipendium:638,erbe:639,dividende:640,vorschuss:641,abfindung:642}
-D.mM=new B.X(D.dOO,[400,300,300,300,300,300,900,600,5000,400,200,90,90,60,500,500,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,60,700,700,200,200,1500,400,60,90,60,60,100,100,100,300,200,80,200,300,80,60,60,300,300,8,6,6,5,35,60,30,6,6,6,12,18,12,8,6,2,4,6,12,15,3,70,30,70,50,90,80,60,5,50,60,90,90,20,15,15,15,30,8,12,25,15,15,13,13,8,8,8,15,30,15,15,10,35,50,25,50,20,15,20,20,20,1,10,5,800,900,700,1000,250,1000,300,400,200,400,200,300,500,400,200,900,900,1300,900,900,1500,900,500,400,500,350,600,600,500,500,450,450,450,400,500,250,500,600,1300,250,400,200,350,120,100,500,500,500,500,500,600,500,400,400,500,3000,800,800,400,1000,400,300,400,400,150,90,80,150,400,3000,2000,800,300,1500,1500,400,120,300,300,400,120,400,1000,400,800,700,250,400,250,500,1500,1000,300,200,70,400,400,150,250,250,250,200,100,50,500,120,800,800,100,500,500,250,1000,200,200,120,200,250,300,200,200,500,400,500,250,500,250,250,500,200,180,2000,300,250,300,200,1000,500,300,500,300,200,500,500,400,60,900,800,250,6000,2e4,300,120,120,100,90,100,100,150,120,150,300,300,600,40,3000,1000,2000,500,200,50,70,37,1000,90,70,400,350,250,120,600,1000,1500,1000,400,60,100,150,250,45,60,100,120,400,400,120,110,120,120,120,400,500,250,250,400,200,800,60,80,60,100,1500,350,500,450,200,90,90,150,100,150,200,120,90,90,200,50,60,200,90,200,600,300,120,250,100,40,150,150,80,60,20,60,50,40,40,500,900,900,45,150,150,500,400,600,400,400,250,150,80,60,35,35,60,80,40,120,80,60,35,400,300,100,80,60,80,90,80,90,80,80,150,200,120,80,90,50,80,70,90,80,180,100,150,300,200,90,60,120,250,500,400,400,80,80,500,100,100,120,60,100,30,120,40,80,200,200,90,40,90,40,60,120,60,80,150,60,300,200,80,180,100,150,80,120,120,70,120,60,60,150,300,500,400,600,300,300,120,100,180,120,120,200,200,120,250,120,150,150,140,120,150,80,100,70,90,200,80,70,180,250,200,200,80,300,400,300,300,500,60,50,300,200,200,80,120,120,150,250,80,180,60,400,80,250,120,60,35,120,100,120,50,150,200,25,60,900,150,50,400,150,40,50,60,500,300,90,90,100,80,60,60,120,200,120,400,80,80,120,120,150,900,200,120,50,70,65,200,500,180,200,300,90,180,250,900,120,50,300,250,500,500,180,180,200,400,400,600,250,250,300,500,90,600,600,300,200,200,120,60,150,80,90,80,2000,2000,2300,2000,1400,800,700,1100,1000,255,563,230,500,500,200,300,300,1200,700,300,900,350,800,800,1000,500,400,700,700,500,500,500,400,5000,100,400,5000],x.I)
-D.dMQ={car:0,food:1,eating:2,care:3,clothes:4,travel:5,fun:6,sport:7,tech:8,health:9,home:10,power:11,furniture:12,pets:13,kids:14}
-D.dJb=new B.X(D.dMQ,["jet tankstelle|sprint tankstelle|classic tankstelle|q1|allego|maingau|ewe go|carglass|atu","denner|volg|landi|unimarkt|adeg|mpreis|nah und frisch|penny markt|getr\xe4nke hoffmann|trink und spare|hol ab|knuspr|rewe lieferservice|edeka lieferservice|too good to go|hofpfisterei|gosch|march\xe9|tegut teo|smark|motatos|koro|myprotein|esn|more nutrition|lebkuchen schmidt|lindt|hussel|arko|jacques weindepot|hawesko|combi markt","lieferando|wolt|uber eats|losteria|l osteria|cotidiano|sausalitos|cafe del sol|enchilada|maredo|beets und roots|haferkater|coffee fellows|einstein kaffee|espresso house|mcdonalds|mc donalds|dominos|dunkin donuts|loco chicken|happy slice|gangstarella|the ash|haus des d\xf6ners|swing kitchen|kfc|pret a manger|wiener feinb\xe4cker|dean david","body shop|flaconi|notino|parfumdreams|the ordinary|m-asam|barber shop","tk maxx|bonprix|asos|boohoo|best secret|zalando lounge|limango|vestiaire collective|momox fashion|sellpy|mister spex sonnenbrille|armedangels|snocks|gymshark|oceans apart|bershka|stradivarius|weekday|arket|monki|ecco|birkenstock|g\xf6rtz|goertz|sidestep|jd sports|nkd|takko|c und a|ulla popken|witt weiden|lascana|calida|hunkem\xf6ller|intimissimi|calzedonia|tezenis|bijou brigitte|juwelier christ|fossil|engelhorn","flixtrain|omio|trainline|blablacar|check24 mietwagen|condor|easyjet|wizz air|tuifly|holidaycheck|expedia|trivago|opodo|agoda|hostelworld|interrail|center parcs|landal|a-rosa|bvg|mvg|hvv|rmv|vrr|deutsche bahn|db","cineplex|kinopolis|cinestar|ticketmaster|reservix|jochen schweizer|mydays|heide park|phantasialand|europapark|hansa park|movie park|tropical islands|legoland|jump house|superfly|lotto24|tipp24|tipico|bwin|riot games|epic games|nintendo eshop|ravensburger","john reed|clever fit|fit one|fitness first|kieser|wellpass|egym|urban sports|urban sports club|gympass|bouldergarten|einstein boulder|sportscheck|decathlon|bergfreunde|bergzeit|bike24|fahrrad xxl|rose bikes|peloton|zwift|komoot","alternate|mindfactory|cyberport|notebooksbilliger|back market|refurbed|rebuy|ugreen|logitech|jbl|sonos|fritzbox|avm|gravis|apple store|samsung store|expert technikmarkt|grover","docmorris|shop apotheke|medpex|medikamente per klick|sanicare|apotal|doctolib|teleclinic|orthomol|doppelherz","brunata|cosmosdirekt|debeka|devk|lvm|signal iduna","vattenfall|e on|eon|e.on|enbw|ewe|rwe|swm|lichtblick|naturstrom|tibber|octopus energy|yello|yello strom|e wie einfach|eprimo|mainova|rheinenergie|enercity|entega|vonovia|techem|ista","westwing|home24|wayfair|made com|emma matratze|bett1|bett 1|ikea|m\xf6max|segm\xfcller|porta m\xf6bel|m\xf6bel boss|sconto|who s perfect|maisons du monde|h&m home|zara home|s\xf8strene grene|sostrene grene|flying tiger|xenos|manufactum|otto m\xf6bel|lampenwelt|teppich kibek|contorion|bosch professional|tepro","zooplus|bitiba|medpets|futterhaus|das futterhaus|barkbox|purina|royal canin|k\xf6lle zoo|zoo und co","toys r us|toysrus|smyths|babyone|baby one|baby walz|babywalz|tonies|jako-o|vertbaudet|mytoys|windeln de|pampers"],x.w)
-D.dSu={zwei:0,drei:1,vier:2,"f\xfcnf":3,sechs:4,zehn:5,"zw\xf6lf":6}
-D.dJd=new B.X(D.dSu,[2,3,4,5,6,10,12],x.I)
-D.dOY={ein:0,eine:1,einen:2,zwei:3,drei:4,vier:5,"f\xfcnf":6,sechs:7,sieben:8,acht:9,neun:10,zehn:11,elf:12,"zw\xf6lf":13,vierzehn:14,achtzehn:15,zwanzig:16,vierundzwanzig:17,"sechsunddrei\xdfig":18,achtundvierzig:19,"drei\xdfig":20}
-D.WN=new B.X(D.dOY,[1,1,1,2,3,4,5,6,7,8,9,10,11,12,14,18,20,24,36,48,30],x.I)
-D.dPF={essen:0,geschenk:1,abo:2,einrichtung:3,kind:4,reise:5,versicherung:6,internet:7,streaming:8,steuer:9}
-D.dJe=new B.X(D.dPF,["Essen gehen","Geschenke","Abos","M\xf6bel","Kinder","Reisen","Versicherungen","Internet & Handy","Abos","Steuern"],x.w)
-D.dTe={ein:0,einen:1,zwei:2,drei:3,vier:4,"f\xfcnf":5}
-D.dJf=new B.X(D.dTe,["1","1","2","3","4","5"],x.w)
-D.dQR={"f\xfcnfer":0,zehner:1,zwanni:2,zwanziger:3,fuffi:4,fuffziger:5,"f\xfcnfziger":6,hunni:7,hunderter:8}
-D.WO=new B.X(D.dQR,[5,10,20,20,50,50,50,100,100],x.I)
-D.dNb={zweit:0,dritt:1,viert:2,"f\xfcnft":3,sechst:4}
-D.WP=new B.X(D.dNb,["zwei","drei","vier","f\xfcnf","sechs"],x.w)
-D.dOB={real:0,rand:1,won:2}
-D.dKM=new B.X(D.dOB,["BRL","ZAR","KRW"],x.w)
-D.dR0={eins:0,zwei:1,drei:2,vier:3,"f\xfcnf":4,sechs:5}
-D.dKN=new B.X(D.dR0,[1,2,3,4,5,6],x.I)
-D.dR5={Lebensmittel:0,"Essen gehen":1,Drogerie:2,Kleidung:3,Einrichtung:4,Tanken:5,"Mobilit\xe4t":6,Freizeit:7,Technik:8,Geschenke:9,Gesundheit:10,Abos:11,Wohnen:12,Sparen:13,Gehalt:14}
-D.zI=new B.X(D.dR5,["shopping_cart_rounded","restaurant_rounded","soap_rounded","checkroom_rounded","chair_rounded","local_gas_station_rounded","directions_bus_rounded","sports_esports_rounded","devices_rounded","mdi_gift","local_pharmacy_rounded","subscriptions_rounded","home_rounded","savings_rounded","payments_rounded"],x.w)
-D.dQQ={rad:0,spa:1,tier:2,auto:3,spiele:4,haus:5,mode:6,essen:7,uni:8,sport:9}
-D.drN=w(["radio"],x.s)
+D.dIR=new B.X(D.XC,["zwei","drei","vier","f\xfcnf"],x.w)
+D.dIS=new B.X(D.XC,["zweimal","dreimal","viermal","f\xfcnfmal"],x.w)
+D.dRq={lebensmittel:0,einkauf:1,essen:2,restaurant:3,drogerie:4,kleidung:5,freizeit:6,geschenk:7,gesundheit:8,tanken:9,mobil:10,bus:11,abo:12,haushalt:13,einrichtung:14,technik:15,auto:16}
+D.dJ1=new B.X(D.dRq,[9,25,10,25,12,50,25,30,20,60,25,10,15,20,25,80,90],x.I)
+D.dJ3=new B.cX(["zwei",2,"2",2,"drei",3,"3",3,"vier",4,"4",4],B.a4("cX<j,k>"))
+D.dOP={scooter:0,steuerberaterin:1,"anw\xe4ltin":2,gasabrechnung:3,nebenkostenabrechnung:4,stromabrechnung:5,gartenhaus:6,strandkorb:7,wintergarten:8,zaun:9,gerichtskosten:10,feuerschale:11,sonnenliege:12,amt:13,jobcenter:14,arbeitsamt:15,mallorca:16,griechenland:17,italien:18,spanien:19,"t\xfcrkei":20,kroatien:21,"\xf6sterreich":22,"\xe4gypten":23,portugal:24,frankreich:25,"d\xe4nemark":26,holland:27,kreta:28,teneriffa:29,"gran-canaria":30,ibiza:31,fuerteventura:32,thailand:33,bali:34,dubai:35,schweden:36,norwegen:37,london:38,paris:39,rom:40,barcelona:41,amsterdam:42,kindergarten:43,vermieter:44,vermieterin:45,"kindertagesst\xe4tte":46,krippe:47,pflegeheim:48,alimente:49,putzhilfe:50,abschlag:51,rechnung:52,reinigungskraft:53,haushaltshilfe:54,gebraucht:55,privatpatient:56,kfz:57,abschleppdienst:58,kurs:59,schulung:60,weiterbildung:61,camping:62,zeltplatz:63,fahrkosten:64,"m\xf6belpacker":65,"k\xfchltruhe":66,autoscooter:67,shake:68,milchshake:69,"eiwei\xdfshake":70,reitstunde:71,reitunterricht:72,gokart:73,reservierung:74,sitzplatzreservierung:75,sitzplatz:76,clubeintritt:77,kegelabend:78,turnbeutel:79,skript:80,"gep\xe4ckaufbewahrung":81,monster:82,"bleigie\xdfen":83,druckkosten:84,fastfood:85,takeaway:86,kurzstrecke:87,schaukelpferd:88,steckenpferd:89,reisebett:90,feldbett:91,tretroller:92,levis:93,ice:94,kopierkarte:95,kosmetikerin:96,klavierunterricht:97,sofortbildkamera:98,"kinderk\xfcche":99,club:100,disco:101,diskothek:102,karaoke:103,escaperoom:104,minigolf:105,billard:106,lasertag:107,trampolinhalle:108,kletterhalle:109,boulderhalle:110,bouldern:111,eislaufen:112,eishalle:113,schlittschuhlaufen:114,tierpark:115,therme:116,kirmes:117,weihnachtsmarkt:118,planetarium:119,theater:120,oper:121,zirkus:122,casino:123,spielhalle:124,shisha:125,shishabar:126,kneipe:127,biergarten:128,klo:129,souvenir:130,postkarten:131,miete:132,warmmiete:133,kaltmiete:134,kaution:135,nebenkosten:136,"heiz\xf6l":137,hausgeld:138,kredit:139,rate:140,darlehen:141,grundsteuer:142,steuer:143,steuern:144,finanzamt:145,nachzahlung:146,laptop:147,notebook:148,macbook:149,computer:150,pc:151,imac:152,iphone:153,smartphone:154,handy:155,ipad:156,tablet:157,fernseher:158,tv:159,beamer:160,kamera:161,playstation:162,ps:163,xbox:164,konsole:165,drohne:166,monitor:167,grafikkarte:168,galaxy:169,thermomix:170,kaffeemaschine:171,kitchenaid:172,staubsauger:173,saugroboter:174,airfryer:175,mikrowelle:176,waschmaschine:177,trockner:178,"k\xfchlschrank":179,"sp\xfclmaschine":180,"geschirrsp\xfcler":181,herd:182,backofen:183,gefrierschrank:184,dyson:185,kaffeevollautomat:186,"k\xfcche":187,sofa:188,couch:189,bett:190,boxspringbett:191,matratze:192,schrank:193,kleiderschrank:194,esstisch:195,tisch:196,stuhl:197,regal:198,teppich:199,"m\xf6bel":200,auto:201,motorrad:202,roller:203,fahrrad:204,ebike:205,"e-bike":206,werkstatt:207,reparatur:208,inspektion:209,reifen:210,winterreifen:211,"t\xfcv":212,autoreparatur:213,"f\xfchrerschein":214,fahrschule:215,urlaub:216,reise:217,flug:218,"fl\xfcge":219,hotel:220,ferienwohnung:221,kreuzfahrt:222,pauschalreise:223,airbnb:224,mietwagen:225,versicherung:226,autoversicherung:227,"kfz-versicherung":228,"kfz-steuer":229,brille:230,optiker:231,fielmann:232,apollo:233,"gl\xe4ser":234,kontaktlinsen:235,zahnersatz:236,zahnarzt:237,"h\xf6rger\xe4t":238,operation:239,tierarzt:240,hochzeit:241,umzug:242,anzug:243,brautkleid:244,ring:245,uhr:246,kette:247,schmuck:248,tattoo:249,handwerker:250,klempner:251,elektriker:252,maler:253,anwalt:254,notar:255,semesterbeitrag:256,"studiengeb\xfchr":257,kita:258,klassenfahrt:259,kinderwagen:260,kindersitz:261,schulranzen:262,klavier:263,gitarre:264,grill:265,"rasenm\xe4her":266,trampolin:267,gold:268,aktien:269,etf:270,depot:271,sparen:272,sparplan:273,tagesgeld:274,sparkonto:275,spielkonsole:276,skipass:277,skiurlaub:278,zahnspange:279,heizkosten:280,gebrauchtwagen:281,neuwagen:282,wagen:283,kaminholz:284,brennholz:285,aquarium:286,wellness:287,feier:288,weihnachtsgeschenke:289,wochenende:290,festival:291,"schl\xfcsseldienst":292,catering:293,pool:294,whirlpool:295,sauna:296,solaranlage:297,heizung:298,dach:299,fenster:300,gutachten:301,pass:302,reisepass:303,personalausweis:304,umbau:305,garage:306,stellplatz:307,ski:308,snowboard:309,skischuhe:310,"schl\xe4ger":311,zahnkrone:312,implantat:313,dachdecker:314,hochzeitskleid:315,"haarverl\xe4ngerung":316,jahresbeitrag:317,jahresabo:318,jahreskarte:319,dauerkarte:320,lego:321,"parf\xfcm":322,chanel:323,dior:324,gucci:325,prada:326,akkuschrauber:327,bohrmaschine:328,werkzeugkoffer:329,behandlung:330,wechsel:331,surfbrett:332,kajak:333,"n\xe4hmaschine":334,teleskop:335,objektiv:336,keyboard:337,umzugsfirma:338,weihnachtsessen:339,firmenessen:340,grillfest:341,taufe:342,makler:343,steuerberater:344,minijob:345,nebenjob:346,wohngeld:347,haftpflicht:348,topfset:349,handwerkerrechnung:350,arztrechnung:351,zahnarztrechnung:352,werkstattrechnung:353,tierarztrechnung:354,stromrechnung:355,gasrechnung:356,heizkostenabrechnung:357,nachhilfe:358,putzfrau:359,tagesmutter:360,"g\xe4rtner":361,botox:362,"m\xe4hroboter":363,roboter:364,hochdruckreiniger:365,"k\xfcchenmaschine":366,dampfreiniger:367,fensterputzer:368,"b\xfcgelstation":369,"dampfb\xfcgelstation":370,kratzbaum:371,parfum:372,"zahnb\xfcrste":373,"gl\xe4tteisen":374,lockenstab:375,"f\xf6hn":376,haartrockner:377,ehering:378,trauringe:379,verlobungsring:380,whisky:381,luftreiniger:382,luftentfeuchter:383,klimaanlage:384,"klimager\xe4t":385,waschtrockner:386,gefriertruhe:387,kochfeld:388,dunstabzugshaube:389,"sp\xfcle":390,armatur:391,wasserhahn:392,toaster:393,wasserkocher:394,mixer:395,standmixer:396,stabmixer:397,"hei\xdfluftfritteuse":398,fritteuse:399,"racletteger\xe4t":400,waffeleisen:401,"siebtr\xe4ger":402,espressomaschine:403,nespressomaschine:404,kapselmaschine:405,"kaffeem\xfchle":406,entsafter:407,brotbackautomat:408,eismaschine:409,schnellkochtopf:410,"br\xe4ter":411,babyphone:412,babybett:413,wickelkommode:414,hochstuhl:415,laufrad:416,inliner:417,schlitten:418,skates:419,skateboard:420,skihelm:421,skibrille:422,skijacke:423,skihose:424,neoprenanzug:425,sup:426,"golfschl\xe4ger":427,"tennisschl\xe4ger":428,hanteln:429,hantelbank:430,heimtrainer:431,laufband:432,crosstrainer:433,"ruderger\xe4t":434,boxsack:435,massagepistole:436,massagesessel:437,matratzentopper:438,topper:439,"g\xe4stebett":440,luftbett:441,lattenrost:442,kopfkissen:443,daunendecke:444,hocker:445,barhocker:446,sideboard:447,vitrine:448,schuhschrank:449,"kleiderst\xe4nder":450,"b\xfccherregal":451,wandregal:452,beistelltisch:453,couchtisch:454,nachttisch:455,stehlampe:456,kronleuchter:457,deckenleuchte:458,markise:459,"gew\xe4chshaus":460,hochbeet:461,"kettens\xe4ge":462,"laubbl\xe4ser":463,"h\xe4cksler":464,rasentrimmer:465,"k\xe4rcher":466,kompressor:467,"stichs\xe4ge":468,"kreiss\xe4ge":469,schleifer:470,schwingschleifer:471,"schwei\xdfger\xe4t":472,generator:473,balkonkraftwerk:474,powerstation:475,wallbox:476,dachbox:477,"fahrradtr\xe4ger":478,"anh\xe4nger":479,dashcam:480,babyschale:481,navi:482,autoradio:483,motorradhelm:484,lederjacke:485,abendkleid:486,smoking:487,sakko:488,trenchcoat:489,daunenjacke:490,parka:491,dirndl:492,lederhose:493,handtasche:494,aktentasche:495,reisetasche:496,trolley:497,soundbar:498,lautsprecher:499,bluetoothbox:500,plattenspieler:501,"verst\xe4rker":502,subwoofer:503,mischpult:504,mikrofon:505,"e-gitarre":506,schlagzeug:507,geige:508,trompete:509,saxophon:510,ukulele:511,stativ:512,gopro:513,actioncam:514,smartwatch:515,fitnesstracker:516,"ebook-reader":517,kindle:518,mainboard:519,prozessor:520,arbeitsspeicher:521,"gaming-stuhl":522,controller:523,"vr-brille":524,festplatte:525,nas:526,scanner:527,aktenvernichter:528,"laminierger\xe4t":529,schreibmaschine:530,fernglas:531,mikroskop:532,briefkasten:533,tresor:534,alarmanlage:535,rauchmelder:536,"t\xfcrschloss":537,"haust\xfcr":538,rollladen:539,jalousie:540,rollstuhl:541,rollator:542,"blutdruckmessger\xe4t":543,inhalator:544,einlagen:545,krone:546,wurzelbehandlung:547,zahnreinigung:548,osteopath:549,psychotherapie:550,heilpraktiker:551,ultraschall:552,piercing:553,laserbehandlung:554,"per\xfccke":555,terrarium:556,pferd:557,hufschmied:558,hundeschule:559,hundepension:560,katzenpension:561,kastration:562,"w\xe4rmepumpe":563,kanalreinigung:564,umzugswagen:565,"sperrm\xfcll":566,schornsteinfeger:567,fahrstunde:568,semesterticket:569,"studiengeb\xfchren":570,sprachkurs:571,seminar:572,fortbildung:573,workshop:574,zeltlager:575,ferienlager:576,internat:577,hort:578,babysitter:579,"au-pair":580,gutachter:581,fliesenleger:582,fensterbauer:583,installateur:584,monteur:585,heizungsmonteur:586,schreiner:587,tischler:588,architekt:589,fotograf:590,hochzeitstorte:591,dj:592,ferienhaus:593,campingplatz:594,wohnmobil:595,wohnwagen:596,"st\xe4dtereise":597,busreise:598,flugticket:599,hotelzimmer:600,hostel:601,festivalticket:602,konzertkarte:603,musicalkarte:604,opernkarte:605,chef:606,arbeitgeber:607,gehalt:608,lohn:609,rente:610,honorar:611,"baf\xf6g":612,elterngeld:613,arbeitslosengeld:614,kindergeld:615,"b\xfcrgergeld":616,"\xfcberstunden":617,jahresausgleich:618,lohnsteuerjahresausgleich:619,"steuererkl\xe4rung":620,kunde:621,kunden:622,jahresbonus:623,bonuszahlung:624,"pr\xe4mie":625,krankengeld:626,pflegegeld:627,witwenrente:628,bonus:629,weihnachtsgeld:630,provision:631,unterhalt:632,mieteinnahmen:633,mieteinnahme:634,steuererstattung:635,"steuerr\xfcckzahlung":636,"steuerr\xfcckerstattung":637,stipendium:638,erbe:639,dividende:640,vorschuss:641,abfindung:642}
+D.mM=new B.X(D.dOP,[400,300,300,300,300,300,900,600,5000,400,200,90,90,60,500,500,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,60,700,700,200,200,1500,400,60,90,60,60,100,100,100,300,200,80,200,300,80,60,60,300,300,8,6,6,5,35,60,30,6,6,6,12,18,12,8,6,2,4,6,12,15,3,70,30,70,50,90,80,60,5,50,60,90,90,20,15,15,15,30,8,12,25,15,15,13,13,8,8,8,15,30,15,15,10,35,50,25,50,20,15,20,20,20,1,10,5,800,900,700,1000,250,1000,300,400,200,400,200,300,500,400,200,900,900,1300,900,900,1500,900,500,400,500,350,600,600,500,500,450,450,450,400,500,250,500,600,1300,250,400,200,350,120,100,500,500,500,500,500,600,500,400,400,500,3000,800,800,400,1000,400,300,400,400,150,90,80,150,400,3000,2000,800,300,1500,1500,400,120,300,300,400,120,400,1000,400,800,700,250,400,250,500,1500,1000,300,200,70,400,400,150,250,250,250,200,100,50,500,120,800,800,100,500,500,250,1000,200,200,120,200,250,300,200,200,500,400,500,250,500,250,250,500,200,180,2000,300,250,300,200,1000,500,300,500,300,200,500,500,400,60,900,800,250,6000,2e4,300,120,120,100,90,100,100,150,120,150,300,300,600,40,3000,1000,2000,500,200,50,70,37,1000,90,70,400,350,250,120,600,1000,1500,1000,400,60,100,150,250,45,60,100,120,400,400,120,110,120,120,120,400,500,250,250,400,200,800,60,80,60,100,1500,350,500,450,200,90,90,150,100,150,200,120,90,90,200,50,60,200,90,200,600,300,120,250,100,40,150,150,80,60,20,60,50,40,40,500,900,900,45,150,150,500,400,600,400,400,250,150,80,60,35,35,60,80,40,120,80,60,35,400,300,100,80,60,80,90,80,90,80,80,150,200,120,80,90,50,80,70,90,80,180,100,150,300,200,90,60,120,250,500,400,400,80,80,500,100,100,120,60,100,30,120,40,80,200,200,90,40,90,40,60,120,60,80,150,60,300,200,80,180,100,150,80,120,120,70,120,60,60,150,300,500,400,600,300,300,120,100,180,120,120,200,200,120,250,120,150,150,140,120,150,80,100,70,90,200,80,70,180,250,200,200,80,300,400,300,300,500,60,50,300,200,200,80,120,120,150,250,80,180,60,400,80,250,120,60,35,120,100,120,50,150,200,25,60,900,150,50,400,150,40,50,60,500,300,90,90,100,80,60,60,120,200,120,400,80,80,120,120,150,900,200,120,50,70,65,200,500,180,200,300,90,180,250,900,120,50,300,250,500,500,180,180,200,400,400,600,250,250,300,500,90,600,600,300,200,200,120,60,150,80,90,80,2000,2000,2300,2000,1400,800,700,1100,1000,255,563,230,500,500,200,300,300,1200,700,300,900,350,800,800,1000,500,400,700,700,500,500,500,400,5000,100,400,5000],x.I)
+D.dMR={car:0,food:1,eating:2,care:3,clothes:4,travel:5,fun:6,sport:7,tech:8,health:9,home:10,power:11,furniture:12,pets:13,kids:14}
+D.dJc=new B.X(D.dMR,["jet tankstelle|sprint tankstelle|classic tankstelle|q1|allego|maingau|ewe go|carglass|atu","denner|volg|landi|unimarkt|adeg|mpreis|nah und frisch|penny markt|getr\xe4nke hoffmann|trink und spare|hol ab|knuspr|rewe lieferservice|edeka lieferservice|too good to go|hofpfisterei|gosch|march\xe9|tegut teo|smark|motatos|koro|myprotein|esn|more nutrition|lebkuchen schmidt|lindt|hussel|arko|jacques weindepot|hawesko|combi markt","lieferando|wolt|uber eats|losteria|l osteria|cotidiano|sausalitos|cafe del sol|enchilada|maredo|beets und roots|haferkater|coffee fellows|einstein kaffee|espresso house|mcdonalds|mc donalds|dominos|dunkin donuts|loco chicken|happy slice|gangstarella|the ash|haus des d\xf6ners|swing kitchen|kfc|pret a manger|wiener feinb\xe4cker|dean david","body shop|flaconi|notino|parfumdreams|the ordinary|m-asam|barber shop","tk maxx|bonprix|asos|boohoo|best secret|zalando lounge|limango|vestiaire collective|momox fashion|sellpy|mister spex sonnenbrille|armedangels|snocks|gymshark|oceans apart|bershka|stradivarius|weekday|arket|monki|ecco|birkenstock|g\xf6rtz|goertz|sidestep|jd sports|nkd|takko|c und a|ulla popken|witt weiden|lascana|calida|hunkem\xf6ller|intimissimi|calzedonia|tezenis|bijou brigitte|juwelier christ|fossil|engelhorn","flixtrain|omio|trainline|blablacar|check24 mietwagen|condor|easyjet|wizz air|tuifly|holidaycheck|expedia|trivago|opodo|agoda|hostelworld|interrail|center parcs|landal|a-rosa|bvg|mvg|hvv|rmv|vrr|deutsche bahn|db","cineplex|kinopolis|cinestar|ticketmaster|reservix|jochen schweizer|mydays|heide park|phantasialand|europapark|hansa park|movie park|tropical islands|legoland|jump house|superfly|lotto24|tipp24|tipico|bwin|riot games|epic games|nintendo eshop|ravensburger","john reed|clever fit|fit one|fitness first|kieser|wellpass|egym|urban sports|urban sports club|gympass|bouldergarten|einstein boulder|sportscheck|decathlon|bergfreunde|bergzeit|bike24|fahrrad xxl|rose bikes|peloton|zwift|komoot","alternate|mindfactory|cyberport|notebooksbilliger|back market|refurbed|rebuy|ugreen|logitech|jbl|sonos|fritzbox|avm|gravis|apple store|samsung store|expert technikmarkt|grover","docmorris|shop apotheke|medpex|medikamente per klick|sanicare|apotal|doctolib|teleclinic|orthomol|doppelherz","brunata|cosmosdirekt|debeka|devk|lvm|signal iduna","vattenfall|e on|eon|e.on|enbw|ewe|rwe|swm|lichtblick|naturstrom|tibber|octopus energy|yello|yello strom|e wie einfach|eprimo|mainova|rheinenergie|enercity|entega|vonovia|techem|ista","westwing|home24|wayfair|made com|emma matratze|bett1|bett 1|ikea|m\xf6max|segm\xfcller|porta m\xf6bel|m\xf6bel boss|sconto|who s perfect|maisons du monde|h&m home|zara home|s\xf8strene grene|sostrene grene|flying tiger|xenos|manufactum|otto m\xf6bel|lampenwelt|teppich kibek|contorion|bosch professional|tepro","zooplus|bitiba|medpets|futterhaus|das futterhaus|barkbox|purina|royal canin|k\xf6lle zoo|zoo und co","toys r us|toysrus|smyths|babyone|baby one|baby walz|babywalz|tonies|jako-o|vertbaudet|mytoys|windeln de|pampers"],x.w)
+D.dSv={zwei:0,drei:1,vier:2,"f\xfcnf":3,sechs:4,zehn:5,"zw\xf6lf":6}
+D.dJe=new B.X(D.dSv,[2,3,4,5,6,10,12],x.I)
+D.dOZ={ein:0,eine:1,einen:2,zwei:3,drei:4,vier:5,"f\xfcnf":6,sechs:7,sieben:8,acht:9,neun:10,zehn:11,elf:12,"zw\xf6lf":13,vierzehn:14,achtzehn:15,zwanzig:16,vierundzwanzig:17,"sechsunddrei\xdfig":18,achtundvierzig:19,"drei\xdfig":20}
+D.WN=new B.X(D.dOZ,[1,1,1,2,3,4,5,6,7,8,9,10,11,12,14,18,20,24,36,48,30],x.I)
+D.dPG={essen:0,geschenk:1,abo:2,einrichtung:3,kind:4,reise:5,versicherung:6,internet:7,streaming:8,steuer:9}
+D.dJf=new B.X(D.dPG,["Essen gehen","Geschenke","Abos","M\xf6bel","Kinder","Reisen","Versicherungen","Internet & Handy","Abos","Steuern"],x.w)
+D.dTf={ein:0,einen:1,zwei:2,drei:3,vier:4,"f\xfcnf":5}
+D.dJg=new B.X(D.dTf,["1","1","2","3","4","5"],x.w)
+D.dQS={"f\xfcnfer":0,zehner:1,zwanni:2,zwanziger:3,fuffi:4,fuffziger:5,"f\xfcnfziger":6,hunni:7,hunderter:8}
+D.WO=new B.X(D.dQS,[5,10,20,20,50,50,50,100,100],x.I)
+D.dNc={zweit:0,dritt:1,viert:2,"f\xfcnft":3,sechst:4}
+D.WP=new B.X(D.dNc,["zwei","drei","vier","f\xfcnf","sechs"],x.w)
+D.dOC={real:0,rand:1,won:2}
+D.dKN=new B.X(D.dOC,["BRL","ZAR","KRW"],x.w)
+D.dR1={eins:0,zwei:1,drei:2,vier:3,"f\xfcnf":4,sechs:5}
+D.dKO=new B.X(D.dR1,[1,2,3,4,5,6],x.I)
+D.dR6={Lebensmittel:0,"Essen gehen":1,Drogerie:2,Kleidung:3,Einrichtung:4,Tanken:5,"Mobilit\xe4t":6,Freizeit:7,Technik:8,Geschenke:9,Gesundheit:10,Abos:11,Wohnen:12,Sparen:13,Gehalt:14}
+D.zI=new B.X(D.dR6,["shopping_cart_rounded","restaurant_rounded","soap_rounded","checkroom_rounded","chair_rounded","local_gas_station_rounded","directions_bus_rounded","sports_esports_rounded","devices_rounded","mdi_gift","local_pharmacy_rounded","subscriptions_rounded","home_rounded","savings_rounded","payments_rounded"],x.w)
+D.dQR={rad:0,spa:1,tier:2,auto:3,spiele:4,haus:5,mode:6,essen:7,uni:8,sport:9}
+D.drO=w(["radio"],x.s)
 D.cvl=w(["spar","spa\xdf","spass","spaz","spani"],x.s)
-D.dyd=w(["tierarzt"],x.s)
+D.dye=w(["tierarzt"],x.s)
 D.d0Z=w(["automat"],x.s)
-D.dwd=w(["spielerei"],x.s)
-D.dk5=w(["haushalt","haustier","krankenhaus","versandhaus","kaufhaus","autohaus","gasthaus","wirtshaus","kaffeehaus","brauhaus","m\xf6belhaus","warenhaus","reformhaus"],x.s)
-D.dl5=w(["model"],x.s)
-D.dfh=w(["interessen","messen","vergessen"],x.s)
-D.dA3=w(["univers","uniform","unikat"],x.s)
+D.dwe=w(["spielerei"],x.s)
+D.dk6=w(["haushalt","haustier","krankenhaus","versandhaus","kaufhaus","autohaus","gasthaus","wirtshaus","kaffeehaus","brauhaus","m\xf6belhaus","warenhaus","reformhaus"],x.s)
+D.dl6=w(["model"],x.s)
+D.dfi=w(["interessen","messen","vergessen"],x.s)
+D.dA4=w(["univers","uniform","unikat"],x.s)
 D.cMU=w(["transport","tiertransport","abtransport","eurosport"],x.s)
-D.dKX=new B.X(D.dQQ,[D.drN,D.cvl,D.dyd,D.d0Z,D.dwd,D.dk5,D.dl5,D.dfh,D.dA3,D.cMU],x.O)
-D.dRg={$:0,"\xa3":1,"\xa5":2,"\u20a9":3,"\u20ba":4,"\u20b9":5,"\u20aa":6,"\u20b1":7,a$:8,c$:9,r$:10,hk$:11,nz$:12,s$:13,mx$:14}
-D.dKY=new B.X(D.dRg,["dollar","GBP","JPY","KRW","TRY","INR","ILS","PHP","AUD","CAD","BRL","HKD","NZD","SGD","MXN"],x.w)
-D.dRE={null:0,ein:1,eins:2,eine:3,einen:4,zwei:5,"zw\xf6i":6,"dr\xfc":7,"f\xfcf":8,"s\xe4chs":9,"n\xfcn":10,"z\xe4h":11,zwo:12,zwoa:13,zwee:14,drei:15,vier:16,"f\xfcnf":17,"f\xfcnfe":18,"f\xfcmf":19,fuenf:20,sechs:21,sieben:22,siem:23,siebn:24,siebe:25,acht:26,neun:27,zehn:28,zehne:29,elf:30,elfe:31,"zw\xf6lf":32,zwoelf:33,"zw\xf6lfe":34,dreizehn:35,vierzehn:36,"f\xfcnfzehn":37,fuffzehn:38,fuchzehn:39,sechzehn:40,siebzehn:41,siebenzehn:42,achtzehn:43,neunzehn:44}
-D.WV=new B.X(D.dRE,[0,1,1,1,1,2,2,3,5,6,9,10,2,2,2,3,4,5,5,5,5,6,7,7,7,7,8,9,10,10,11,11,12,12,12,13,14,15,15,15,16,17,17,18,19],x.I)
-D.dOp={zweit:0,dritt:1,viert:2,"f\xfcnft":3,sechst:4,siebt:5,acht:6}
-D.X_=new B.X(D.dOp,[2,3,4,5,6,7,8],x.I)
-D.dL8=new B.cX([4,"kakao smoothie smoothies frappuccino americano flat-white kaltgetr\xe4nk spezi\nsofteis kugeln gelato apfelstrudel kaffeeklatsch radler aperol prosecco pils\nhefeweizen k\xf6lsch helles ma\xdf hoibe schoppen stange-bier melange verl\xe4ngerter\neinsp\xe4nner gspritzter latte-macchiato milchkaffee kinderpunsch punsch flatwhite\ntankstellenkaffee koffee strudel macchiato caf\xe9 cafe chai matcha bierchen eisbecher\neiskugel w\xfcrstchen drink drinks shots schnaps bagel wrap torte waffel cr\xeape\ncrepe donut bubbletea bubble-tea leberk\xe4se leberk\xe4s leberkas w\xfcrstel k\xe4sekrainer krainer bosna\nstulle langos cervelat fleischk\xe4seweckle fleischk\xe4sweckle leberkasweckle\nspiegelei r\xfchrei omelett omelette zn\xfcni zvieri znacht sprite nimm2 proteinshake\nproteinshakes absacker sixpack briefumschlag radierer\ngeschirrtuch topflappen teller tasse tassen gabel gabeln l\xf6ffel sieb\nk\xfcchenrolle kaffeefilter kochl\xf6ffel dosen\xf6ffner flaschen\xf6ffner sparsch\xe4ler\nsp\xfcllappen putzschwamm schwamm strohhalme trinkhalme streichh\xf6lzer z\xfcndh\xf6lzer\nzahnstocher grillanz\xfcnder haken n\xe4gel muttern d\xfcbel unterlegscheiben schrauben\nschraube kabelbinder zewa sp\xfcli watte magnet gru\xdfkarte gl\xfcckwunschkarte\nweihnachtskarte gru\xdfkarten luftballons luftschlangen konfetti pappbecher\npappteller girlande w\xe4scheklammern knopfzelle knopfzellen batterien batterie\ntaschent\xfccher rosen tulpen comic magazin korrekturroller tintenroller\nmangold bismarckhering brathering chicor\xe9e kausnack kauknochen seife duschseife\nbrief briefe slipeinlagen slipeinlage",3,"plektrum parkscheibe trillerpfeife wunderbaum triangel kapodaster osterei\nschl\xfcssel-kopie nagel",6,"haarband duftkerze raumduft tennisball z\xfcndkerze spucktuch flicken\ng\xfcrtelschnalle jutebeutel federb\xe4lle magnesia weihnachtskugel kerzenhalter\nwindlicht scheibenklar steckdosenschutz badethermometer l\xf6tzinn sanduhr\nsim-karte sim poolnudel schwimmnudel sprite penaten meister-proper osternest\nosterhase kondolenzkarte trauerkarte gips",10,"kurzparken kurzparker audioguide erdbeerhof schleifen spielkarten\nkartenspiel w\xfcrfel murmeln jojo yoyo flummi knete badeente quietscheente\nm\xfctze knallerbsen slime fidget-spinner wasserbomben wasserpistole spielgeld\nluftballon windel k\xfchlpack w\xe4rmepflaster schnelltest coronatest globuli\nelektrolyte ohrst\xf6psel ohrenst\xf6psel verband masken h\xf6rger\xe4tebatterien\nmagnesium zink vitamine kaktus sukkulente blumenerde blumentopf \xfcbertopf\nsaatgut setzlinge d\xfcnger rasensamen schneckenkorn holzkohle rindenmulch\ntulpenzwiebeln blumenzwiebeln tomatenpflanze tomatenpflanzen kr\xe4utertopf\ngartenhandschuhe fahrscheine fahrschein einzelfahrt fahrausweis busfahrt\nbusfahrkarte pastellkreide kopierkosten briefumschlag radierer schreibwaren\nlesezeichen plakate opferkerze klebeband feuerzeug zigarillos bahnhofsparken\nbastelmaterial teelichter tippschein lottoschein losbude schie\xdfbude\ngeisterbahn riesenrad karussellfahrt karussellfahrten skat\n\nmousepad hdmi displayschutz handyhalterung popsocket kerzenst\xe4nder\nkissenbezug handtuch fu\xdfmatte aufbewahrungsbox k\xf6rbchen korb deko ball\ngymnastikmatte fitnessband theraband schienbeinschoner golfball golfb\xe4lle\ndartpfeile thermobecher wasserflasche shaker fahrradlicht luftpumpe klingel\nschraubenset scheibenfrostschutz flickzeug frostschutzmittel warndreieck adblue babynahrung fl\xe4schchen baby\xf6l\nschuhl\xf6ffel n\xe4hset stulpen ohrensch\xfctzer stirnband unterhemd tanga str\xfcmpfe\nkniestr\xfcmpfe kartenetui kartenhalter zehentrenner schwimmfl\xfcgel puck frisbee\nfederball bumerang knieschoner ellbogenschoner weihnachtskugeln\nchristbaumkugeln kunstblumen trockenblumen laterne duftlampe traumf\xe4nger felgenreiniger\nfelgenb\xfcrste autoshampoo k\xfchlerfrostschutz slipeinlagen t\xf6pfchen dvd\neingabestift touchpen sch\xe4rpe f\xe4cher etui bremsfl\xfcssigkeit \xf6lfilter\nluftfilter innenraumfilter pollenfilter tankdeckel radkappen einmachgl\xe4ser\nmarmeladengl\xe4ser schneekugel wd-40 drumsticks trommelst\xf6cke notenbl\xe4tter\ngerudert alete hipp slip sch\xfcrze h\xf6schen slips tiefgarage parkgarage\nparkschein-automat parkscheinautomat strafzettel-parken autow\xe4scherei\nautowaschen wagenw\xe4sche feiern apps gastgeschenk wichteln wichtelgeschenk\nflyingtiger sostrene hema dekoartikel kiste-deko regalbrett matte nachtlicht\ngem\xfcsepflanzen dekoration action",15,"eisl\xf6ffel kuscheltier stofftier pl\xfcschtier teddy teddyb\xe4r puzzle uno kniffel\njenga spielfigur spielfiguren matchbox tonie tonies barbie duplo\nfieberthermometer thermometer w\xe4rmflasche salbe bandage paracetamol voltaren\naspirin iberogast dolormin nasendusche kamerafilm sofortbild plektren bluray\ncd cds poster bilderrahmen gie\xdfkanne harke spaten schaufel orchidee lavendel\ngeranien petunien begonien vogelhaus pflanzk\xfcbel blumenkasten blumenk\xfcbel\nbuchladen buchhandlung thalia hugendubel action tageskarte waschstra\xdfe\nskibrille lesung schlittschuhverleih schuhverleih eisbahn bowlen badesee\nschwimmhalle\n\nmaus m\xe4use computermaus funkmaus druckerpatrone druckerpatronen tinte\nsd-karte steckdosenleiste mehrfachsteckdose filmrolle gitarrensaiten fl\xf6te\nblockfl\xf6te noten notenst\xe4nder schallplatte schallplatten vinyl mundharmonika\nhandschuhe schirm regenschirm hut kappe cap krawatte fliege reiseadapter\nnackenkissen kulturbeutel kofferanh\xe4nger reisekissen armband brosche\nflipflops hausschuhe unterw\xe4sche weingl\xe4ser kegelbahn rodelbahn\nsommerrodelbahn wolldecke kuscheldecke kissen bettlaken spannbettlaken\nbadvorleger duschvorhang vorhang rollo wanduhr wecker sitzkissen fu\xdfball\nbasketball volleyball yogamatte schnorchel sporttasche thermoskanne isomatte\nkompass taschenmesser stirnlampe karabiner fahrradschloss fahrradkette\nsatteltasche fahrradst\xe4nder fahrradkorb fahrradpumpe scheibenwischer motor\xf6l\nautopolitur gew\xfcrzregal sektgl\xe4ser biergl\xe4ser whiskygl\xe4ser dreieckstuch\nhalstuch tuch tanktop top boxershorts hosentr\xe4ger einkaufstasche sportbeutel\ngymnastikball skiwachs christbaumst\xe4nder adventskranz lichterbogen\nbilderleiste bild schl\xfcsselbrett wischerbl\xe4tter wischerblatt autowachs\nwarnblinklampe kennzeichenhalter reifendruckpr\xfcfer babydecke krabbeldecke\nwickelunterlage dvds blu-ray blurays wanderkarte regencape regenponcho\ncampinggeschirr zeltheringe beanie beanies sturmhaube benzinkanister kreatin\nkollagen figur fotoalbum fotoalben buchst\xfctzen metronom schwimmflossen\nflossen baseball rugbyball handball fahrradhandschuhe strohhut cowboyhut\nh\xfcte winterm\xfctze strickm\xfctze stick strampler babybody bodys tauchmaske\npampers aptamil milupa oberteil tops shorts basecap boxershort body tshirt\nsonnenhut badeschuhe kravatte tintenpatrone ostern nikolaus valentinstag\nmuttertag vatertag gespendet rotes unicef almosen bilder rahmen laken\nbadematte lasur zement lampenschirm xbox-gamepass",25,"weihnachtsdeko osterdeko herbstdeko halloweendeko\ntoner headset hub netzteil l\xfcfter laptoptasche laptopst\xe4nder ladeger\xe4t\npowerbank gamepad ohrh\xf6rer fernbedienung smarthome kameratasche joystick\ngeldbeutel geldb\xf6rse portemonnaie portmonee brieftasche tasche umh\xe4ngetasche\nbauchtasche halskette ohrringe manschettenkn\xf6pfe sandalen gummistiefel hose\npullover rock bluse hemd bh bikini badehose pyjama weste leggings\njogginghose bademantel handmixer bogenschie\xdfen bogenschiessen axtwerfen\nwasserskifahren wakeboarden lampe nachttischlampe spiegel decke bettw\xe4sche\nvorh\xe4nge gardinen l\xe4ufer schuhregal gartenstuhl liegestuhl badmintonschl\xe4ger\nhantel kettlebell boxhandschuhe trikot tischtennisschl\xe4ger dartscheibe\nfaszienrolle klimmzugstange proteinpulver eiwei\xdfpulver schlafsack\ncampingkocher wanderst\xf6cke k\xfchlbox campingstuhl kletterseil fahrradsattel\nz\xfcndkerzen cardigan strickjacke poncho overall kimono sari umstandshose\nstill-bh kreditkartenetui clutch shopper planschbecken gerte medizinball\nstoppuhr weihnachtsbaum tannenbaum wandbild tapete weinregal zeitungsst\xe4nder\nschirmst\xe4nder garderobenst\xe4nder diffuser autofu\xdfmatten keilriemen\nsterilisator stillkissen treppengitter antenne radio radiowecker kameraakku\nwalkie-talkie induktionsladeger\xe4t handyakku arduino notebooktasche\ncomputertasche kameragurt k\xfchltasche picknickdecke picknickkorb gaskocher\nballerinas b\xfcstenhalter sweatpants tunika nachtw\xe4sche morgenmantel polohemd\ntragetasche uhrenarmband uhrarmband fu\xdfkettchen kartenleser cardreader\nr\xfccklicht aufbewahrung schemel sitzpolster wandhalterung bongos panfl\xf6te\nmelodica spielzeugroboter badminton gewichte pedale pedal dreirad st\xfctzr\xe4der\nkinderhelm fahrradtasche einkaufstrolley silberring leuchte pullunder\nsd-karten-leser sweater kapuzenpulli poloshirt polo geldbeutel-neu\nportemonnaie-neu secondhand flohmarktkleid latschen hosen sweatshirt primark\nr\xf6cke kik takko schneider schneiderin \xe4nderungsschneiderei vinted uniform\ndessous kittel stoffhose schuster schuhmacher trikots ladekarte starthilfe\nladestecker ladestation-handy zahnb\xfcrste-elektrisch ersatzakku ladeger\xe4te\ngeschenk geschenke geschenkt abschiedsgeschenk mitgebracht-geschenk\nsammelgeschenk geburtstag butlers beet globus-baumarkt raiffeisen baumarkt\nhagebau hellweg gartencenter dehner bettenlager jysk k\xfcbel bettzeug rollos\njalousien keramik porzellan tischlampe gartenger\xe4te kinderkleidung"],B.a4("cX<k,j>"))
-D.dSB={yen:0,yens:1,yuan:2,renminbi:3,forint:4,forints:5,rupiah:6,shekel:7,ringgit:8,reais:9,peso:10,pesos:11,lei:12,baht:13,lira:14,real:15,rand:16,won:17,zloty:18,"z\u0142oty":19,zlotys:20,dollar:21,dollars:22}
-D.dL9=new B.X(D.dSB,["JPY","JPY","CNY","CNY","HUF","HUF","IDR","ILS","MYR","BRL","peso","peso","RON","THB","TRY","BRL","ZAR","KRW","PLN","PLN","PLN","dollar","dollar"],x.w)
-D.dSJ={car:0,food:1,eating:2,care:3,clothes:4,travel:5,fun:6,sport:7,tech:8,health:9,gifts:10,subs:11,home:12,furniture:13,pets:14,kids:15,sickfund:16}
-D.dLa=new B.X(D.dSJ,["1a autoservice|A.T.U|Agrola|Air Liquide|Alfa Romeo|Amic|Aral|Aral pulse|Aral SuperWash|AS 24|Aston Martin|Atlante|Audi|AUTOFIT|Avia|Avia XPress|BEBECO|Bentley|bft|bike-energy|BMW|BMW Motorrad|Bosch Car Service|Bugatti|Cadillac|ChargeOne|Chevrolet|Chevron|Chrysler|Circle K|Coop Tankstelle|Dacia|Dekra|Derendinger|Driver Center|Ducati|Dunlop|E-WALD|E.ON Drive|Energie S\xfcdbayern|Eni|Eni Wash|Enilive|Enilive Wash|Esso|Esso Express|Esso TigerWash|Euromaster|Eurowag|Everfuel|Fastned|Ferrari|Fiat|Fiat Professional|Ford|Forstinger|Freie Tankstelle|Genol|GT\xdc|HEM|Hofer Diskont|Honda|Hyundai|IMO Car Wash|Innogy|junited Autoglas|Kawasaki|Kia|Koenigsegg|KTM|K\xe4rcher|Lada|Lamborghini|Lancia|Land Rover|Lexus|Louis Motorrad|mac OIL|Maserati|Mazda|McLaren|Migrol|Migrol Car Wash|Milence|Mitsubishi|Mr. Wash|NAPA Auto Parts|Nissan|Nordoel|NOVUS Glass|OMV|OMV Top Wash|Opel|Orlen|Orlen express|Peugeot|pitstop|Pneuhage|Point S|Polestar|Polo Motorrad|Porsche|PV Automotive|Quick Reifendiscount|Raiffeisen|Range Rover|reifen.com|Renault|Rimac|Ruedi R\xfcssel|SB Tank|Shell|Shell Express|SOCAR|Subaru|Suzuki|Tamoil|Tesla|TinQ|Toyota|Turm\xf6l|T\xdcV Hanse|T\xdcV Hessen|T\xdcV Nord|T\xdcV Rheinland|T\xdcV Saarland|T\xdcV S\xfcd|T\xdcV Th\xfcringen|ubitricity|Vauxhall|Verg\xf6lst|Vespa|Volkswagen|Volvo|Wash World|Wintec Autoglas|WM Fahrzeugteile|Yamaha|ZG Raiffeisen Energie|\xc9l\xe9phant Bleu","ADEG|Aldi Nord|Aldi Suisse|alldrink|Amazon Fresh|arko|Armbruster|Bachmeier|Back-Factory|Backhaus Hackner|Backhaus Hennig|Backhaus Nahrstedt|Backstube W\xfcnsche|Backwerk|Bahlsen Outlet|Bakery Bakery|Barbarossa B\xe4ckerei|Bears & Friends|bilgro|Billa|Billa Now|Billa Plus|Billa Unterwegs|Bio Company|Body Attack|BP Shop|BrotHaus|B\xe4cker Andresen|B\xe4cker G\xf6rtz|B\xe4ckerei Behrens-Meyer|B\xe4ckerei Fuchs|B\xe4ckerei Grimminger|B\xe4ckerei G\xf6ing|B\xe4ckerei Happ|B\xe4ckerei Wahl|B\xe4ren-Treff|B\xe4renland|B\xfcsch|Cadera|CAP-Markt|Cigo|City Kiosk|Coop|Coop Pronto|Dallmeyers Backhus|Dat Backhus|DeBeukelaer Factory Outlet|Denner|Denner Express|Denns BioMarkt|Der Beck|Der B\xe4cker Eifler|Der B\xe4cker Ruetz|Deutsche See|Dia Market|Die Lohner's|diska|Ditsch|Dornseifers Frischemarkt|D\xf6bbe|E-Center|ebl-Naturkost|Edeka|Edeka aktiv markt|EDEKA C+C Gro\xdfmarkt|EDEKA Foodservice|EDEKA Getr\xe4nkemarkt|Edeka xpress|Eilles|Emil Reimann|Eni Shop|Enilive Shop|Erster Wiener|ETSAN|fakta|famila|Feneberg|Finkbeiner|Fleischerei Richter|Fristo|Fr\xe4nky Getr\xe4nkemarkt|Geco|Getr\xe4nke Arena|Getr\xe4nke City|Getr\xe4nke Hoffmann|Getr\xe4nke Quelle|Getr\xe4nkeland|Getr\xe4nkewelt|Gilgen's|Glocken B\xe4ckerei|Go Asia|Goeken backen|Gutkauf|Handelshof|Haubis|Heide B\xe4ckerei Meyer|Heideb\xe4ckerei Rehbock|Helbing|HERKULES Ecenter|Hinnerb\xe4cker|Hofer|Hofpfisterei|Hol'ab|Hosselmann|Hussel|Hussel Confiserie|H\xf6rl|Ihle|Ihr Landb\xe4cker|Interspar|Jacques' Wein-Depot|Jeff de Bruges|k kiosk|K+K|Kaisers Gute Backstube|Kamps|Kaufland|Klein's Backstube|Kolls|Lagler|Lawson|Le Crobag|Leifert|Lidl|Lila B\xe4cker|Lindt|logo Getr\xe4nke-Fachmarkt|LPG BioMarkt|L\xf6wenb\xe4cker Schaper|Makro|Malzers|Market Basket|Markgrafen Getr\xe4nkemarkt|Markt-B\xe4ckerei|MARKTKAUF|Martin Auer|Maximarkt|Merzenich|Metro Gastro|Migrolino|Migros|Milkau|Millie's Cookies|Mini Mix|miniM|Mix Markt|MM Migros|Mobil Mart|MPREIS|M\xfcller & Egerer|Nah & Frisch|nah und gut|Nahkauf|Natur House|Nespresso|Netto|Netto City|Netto Getr\xe4nke-Discount|Netto Marken-Discount|Neuhaus|Norma|Oebel|Oil & Vinegar|Orterer Getr\xe4nkemarkt|Pappert|Penny|Peters gute Backstube|Petit Casino|Press & Books|Proxi Super|Reformhaus Bacher|Reformhaus Engelhardt|reformstark Martin|Rewe|Rewe City|REWE Getr\xe4nkemarkt|REWE To Go|Richter Erzgebirge|Richters Altstadt-B\xe4ckerei|Rindchen's Weinkontor|Rischart|R\xfcedu|Sagasser|sander's backstube|Scheck-In Center|Schwerdtner|Schw\xe4lmer Brotladen|Sch\xe4fer's|Selgros|ServiceStore DB|Shell Select|Shell Shop|Sipl|Sonnentor|Spar|Spar Express|Spar Gourmet|Stadtb\xe4ckerei Kamp|Star Mart|Starke B\xe4cker|Steinecke|Steiskal|Sternenb\xe4ck|Stinges|Stop Cafe|Storck Welt Outlet|Str\xf6ck|SuperBioMarkt|Sutterl\xfcty|Tabaktrafik|Tante Enso|Taumberger|Tchibo|TeeGschwendner|tegut|Tiger Mart|Transgourmet|Trink & Spare|trinkgut|U-Store|Unimarkt|V-MARKT|Valero|Viba|Vinzenzmurr|VITALIA Reformhaus|Viva Billa|Volg|vomFASS|von Allw\xf6rden|Wajos|Wasgau|Wiener Feinb\xe4cker Heberer|Wienerroither|Wolsdorff|Yorma's|Zeit f\xfcr Brot|Zeppitz","Amorino|Aposto|Asiahung|Autogrill|Bageterie Boulevard|Beets & Roots|Belchicken|Belushi's|BigChefs|Billa Marktk\xfcche|BLOCK HOUSE|BrewDog|Brezelk\xf6nig|Burger King|Burgerheart|burgerme|Burgermeister|Burrito Company|Cafe Coffee Day|Cafe Del Sol|Cafe Extrablatt|Cafe Frei|Caff\xe8 Spettacolo|Caf\xe9 Amazon|Caf\xe9 Cappuccino|Call a Pizza|Campus Suite|Chuck E. Cheese|Coffee Fellows|Coffee Lab|Coffee Republic|Coop Restaurant|Copenhagen Coffee Lab|Coyote Ugly|dean&david|Ding Tea|Dodo Pizza|Doughnut Time|Eat Happy|Einstein Kaffee|Enchilada|Enilive Caf\xe9|Espresso House|Espressolab|Extreme Pizza|Five Guys|Freddy Fresh|Frittenwerk|Fruitisimo|Gelateria di Berna|Giovanni L.|GOSCH Sylt|Haferkater|Hallo Pizza|Hans im Gl\xfcck|Hard Rock Cafe|Haus des D\xf6ners|IKEA Bistro|IKEA Caf\xe9|IKEA Restaurant|Interspar Restaurant|Janny's Eis|Johnny Rockets|Juan Valdez Caf\xe9|Julius Meinl|KFC|King Kebab|Kochl\xf6ffel|Kung Fu Tea|L'Osteria|La Place|La Romana|Little Caesars|Llaollao|Loving Hut|Ma'loa|Maredo|McDonald's|Migros Restaurant|Migros Take Away|Mikel|Mission BBQ|Mister Donut|New York Pizza|Noodle King|O'Tacos|Olive Garden|Panda Express|Pepper Lunch|Peter Pane|Pizza Hut|Pizza Hut Delivery|Pizza Hut Express|Pizza Max|Pizza Nova|Pokawa|Pommesfreunde|Pret A Manger|Risa Chicken|Royal Donuts|Royal Kebab|Ruby Tuesday|Santa Lucia|Sausalitos|Schweinske|Shiso Burger|Shoo Loong Kan|Simon's Burger|Smiley's|Spizzico|Starbucks|Sticks'n'Sushi|STK|Subway|Sunset Boulevard|Sushi Daily|Sushi Shop|Swing Kitchen|T4 Tea House|Taco Bell|Teeamo|The Barn|Tiger Sugar|tinyfish|Tom N Toms|Tommi's Burger Joint|TOMORO Coffee|Veganista|Wahlburgers|Wild Bean Cafe|Wilma Wunder|WonderWaffel|XiaoLongKan|Xing Fu Tang|Yi Fang Tea","Avon|AYK Sonnenstudio|beautyhairshop|Bipa|Budni|Coiff&Co|Douglas|Dropa|Equivalenza|essanelle|Esthetic Center|Gidor|Hair Express|Hairkiller|House of Hair|Import Parfumerie|Jo Malone|Klier|Klier Hair World|Klipp|Marionnaud|Nature Republic|No+vello|Parf\xfcmerie Becker|Parf\xfcmerie Pieper|Rituals|ROMA Friseurbedarf|Rossmann|Rossmann Express|Sally Beauty|Sassoon Salon|Schuback|Soeder|Styleboxx|Sunpoint|The Body Shop|Ziaja","A3 SPORT|ABC Schuh-Center|Abercrombie & Fitch|Abercrombie Kids|Adidas|Adidas Originals|Agn\xe8s B.|Alexander McQueen|America Today|American Vintage|anika schuh|Anson's|Antoine et Lili|Armani Exchange|AW LAB|AWG-Modecenter|Banana Republic|Bayard|Beldona|Ben Sherman|Betty Barclay|Birkenstock|Bleufor\xeat|Blue Tomato|Bogner|BONITA|BONITA men|Brandy Melville|Breuninger|Brooks Brothers|bruno banani|Calida|Calvin Klein|Camel Active|Camp David|Canada Goose|Caroll|Cartier|CCC|Cecil|Chanel|Charles V\xf6gele|Chicor\xe9e|Church's|Clarks|Coccinelle|Coccodrillo|Cole Haan|Colloseum|Cosmoparis|Cotton On|Cotton On Body|Cotton On Kids|das macht SiNN|De Fursac|Deichmann|Dorotheum Juwelier|Dosenbach|Dune London|Eco-Express|emilio adani|engbers|EQUIVA|Ernsting's family|Esotiq|Essentiel Antwerp|ETERNA|FALKE|Fashion Market|Fitshop|Fj\xe4llr\xe4ven|Foot Locker|Foot Solutions|Fossil|French Connection|Fritz Berger|Fussl|Gap|Gap Body|Gap Kids|Gerry Weber|Gigasport|Gina Laura|Giordano|Giorgio Armani|Globetrotter|Golden Goose|Graff|Gucci|Guess|G\xe9mo|G\xf6rtz|G\xf6rtz 17|H&M Kids|Hackett London|Hallhuber|Hervis|Herzog & Br\xe4uer|Hoka|Huber Shop|Hugo Boss|Humanic|Hunkem\xf6ller|Intersport|Jack Wolfskin|JD Sports|Jeans Fritz|Jimmy Choo|Juwelier Kraemer|K&\xd6|K+K Schuh-Center|Karl Lagerfeld|Kids Foot Locker|KiK|Kleider Bauer|Kr\xe4mer Pferdesport|La Halle|La Martina|Lacoste|Lager 157|Le Slip Fran\xe7ais|Lee Cooper|Leguano|LEOS|liberty woman|LIEBESKIND Berlin|Liu Jo|Louis Vuitton|Lululemon|Manfield|Marc Cain|Marc Jacobs|Max et Moi|Max Mara|Mayer's Markenschuhe|McTREK|Mephisto|Modepark R\xf6ther|Moreboards|Moser Trachtenwelt|Mountain Warehouse|MS Mode|Mulberry|Musette|My Jewellery|MyShoes|NAF NAF|NAME IT|Nature & D\xe9couvertes|New Balance|New Yorker|Nike|Nike Factory Store|NKD|Nudie Jeans|Nuna Lie|O'Neill|Ochnik|Ochsner Sport|Old Navy|Oliver Grant|Olymp & Hades|Omoda|OROVIVO|orsay|Palmers|Pandora|Patagonia|Paul Smith|Peek & Cloppenburg|Pepco|Pepe Jeans|Peter Hahn|Petit Bateau|Phase Eight|Picard|Pimkie|Pittarello|Pletzsch|Polo Ralph Lauren|Porsche Design|Prada|Primark|Puma Outlet|Quick Schuh|Rapha|Red Wing|Reebok|Reno|Richard Mille|Rolex|s.Oliver|Saint Laurent|Salamander|Salomon|Schiesser|Schuh-Mann|Schuhkay|Schuhpark|Seidensticker|SELECTED|Sergent Major|shoe4you|SIDESTEP|Siemes Schuhcenter|sigikid|Sisley|Sizeer|Skiset|Snipes|Speed Queen|Sport 2000|Sports Authority|Sports Direct|SportScheck|Stefanel|Stella McCartney|Street One|street shoes|Stuart Weitzman|Swarovski|Swatch|Sweaty Betty|S\xe9zane|TAG Heuer|Takko Fashion|Tamaris|Tara Jarmon|Ted Baker|Textile house|The Kooples|The North Face|The Walking Company|Tom Ford|Tom Tailor|Tommy Hilfiger|Tommy Hilfiger Kids|Tous|tredy|Trigema|Ulla Popken|Undiz|Valmano|Van Graaf|van Laack|Vanessa Bruno|Vans|Vaude|Versace|VILA|V\xf6gele Shoes|Walbusch|Wash Me|Weekend Max Mara|Wellensteyn|Wempe|White Stuff|Witt Weiden|Wolford|W\xf6hrl|Yours Clothing|Zadig & Voltaire|Zara|Zeeman|Zillertaler Trachtenwelt|\xc9ric Bompard","Avis|B.O.C.|Buchbinder|Call a Bike|carvelo2go|City Bike Linz|DB Reisezentrum|Donkey Republic|Enterprise GO|Fahrrad XXL|go.Center|Green Motion|Hertz|Lime|Little John Bikes|m-way|metropolradruhr|MVG Rad|MVGmeinRad|nextbike Berlin|nextbike Nieder\xf6sterreich|Opel Rent|RegioJet|RegioRad Stuttgart|sigo E-Lastenrad Sharing|Sixt|SprottenFlotte|StadtRAD Hamburg|STARCAR|Swapfiets|teilAuto|Ticketmaster|tokyobike|twsRad|UsedomRad|Velocity Aachen|Velospot|WienMobil Rad|Zweirad-Center Stadler","A&O|AC Hotel|ADAC Gesch\xe4ftsstelle|Adina Hotels|Admiral Sportwetten|AKZENT Hotels|Alltours|Alpha Buchhandlung|Appart'City|Art'otel|Barcel\xf3|Best Western|Best Western Plus|Best Western Premier|Boesner|Buchhandlung Walther K\xf6nig|BW Premier Collection|BW Signature Collection|B\xfccher Pustet|Centro Hotels|Cinemaxx|Cinemotion|Cineplex|Cineplexx|CineStar|citizenM|Clayton Hotels|Club Med|Club Wyndham|Days Inn|Delta Hotels|Derpart Reiseb\xfcro|Dertour Reiseb\xfcro|Destination by Hyatt|Diamond Resorts|Dorint|Eurostars|Exe Hotels|First Reiseb\xfcro|Flair Hotel|Flight Centre|Four Seasons|Garner Hotels|Grand Hyatt|gut-Gebucht|H-Hotels|Hapik|Hard Rock Hotel|Hilton|Hilton Garden Inn|Holiday Inn|Holiday Inn Express|Hotel Indigo|Hotelplan|Howard Johnson|Hugendubel|Hyatt|Hyatt House|Hyatt Place|Ibis|Ibis Budget|Ibis Styles|IntercityHotel|Intertoys|JUFA Hotel|JW Marriott|Kinepolis|King Jouet|Kyriad|Laser Game Evolution|Lego|LEGOLAND|LEGOLAND Discovery Centre|Leonardo Boutique|Leonardo Hotels|Leonardo Royal Hotel|Logis Hotels|ltur|Lumas|L\xfcthy|Mama Shelter|Mandarin Oriental Hotel|Marriott|Mayersche|McPaper|Meininger|Mercure|Monkey Town|Morawa|Motel One|NH Collection Hotels|NH Hotels|nhow|Office Depot|Orell F\xfcssli|Osiander|Pagro|Pan Pacific|Park Hyatt|Park Inn|Park Plaza|Path\xe9|Premier Inn|Premi\xe8re Classe|Reiseland|Residence Inn|Ringhotels|ROFU Kinderland|Ruefa|Rupprecht|Scandic Hotels|Smiggle|Smyths|Spark by Hilton|Spiele Max|St Christopher's Inn|STA Travel|Staycity|Studio 6|Super 8|Sure Hotel|Sure Hotel Collection|Taj|Thalia|The Little Gym|The Luxury Collection|the niu|The Social Hub|Thomas Cook|Tipico|Topgolf|Toyoko Inn|Tribute Portfolio|TUI ReiseCenter|Turkish Airlines|UCI Kinowelt|Urban Air|Vienna House|W Hotels|Waldorf Astoria|Warhammer|Weltbild|Wolle R\xf6del|Wyndham|Wyndham Garden|Wyndham Grand|YOTEL|Zleep Hotel","Activ Fitness|Barry's|Basic-Fit|Beat81|clever fit|CrossFit|EasyFitness|FitActive|Fitbox|Fitness First|Fitness First Ladies|FITSEVENELEVEN|FitX|High5|Holmes Place|INJOY|JOHN REED Fitness|Kieser|K\xf6rperformen|Let's Go Fitness|McFit|Mrs. Sporty|PureGym Swiss|update Fitness|wellyou|World Gym","Apple Store|ARLT Computer|AY YILDIZ|Bosch|Bose|Capi Electronics|Conrad|Coolblue|cyberport|Euronics|Fnac|Hartlauer|HiFi Klubben|Holzleitner|Huawei|InMotion|Interdiscount|JBL|K&M Elektronik|Kamera Express|Kodak Express|MediaMarkt|Medimax|Miele|Mobilezone|notebooksbilliger.de|Red Zac|Rexel|Samsung|Saturn|Sonepar|Sony|Sony Centre|Xiaomi|Yesss Elektro|yourfone","abele optik|Ace & Tate|aktivoptik|Alain Afflelou|Alphega Pharmacy|Amavita|Apollo-Optik|Audika|Becker + Fl\xf6ge|Binder Optik|Brillen Rottler|brillen.de|Coop Vitality|easyApotheke|eyes + more|Fielmann|Geers|Hansaton|H\xf6rger\xe4te Seifert|KIND H\xf6rger\xe4te|KRASS Optik|MATT optik|McOptic|Medbase|MEINDENTIST|Mister Spex|Neuroth|Optic 2000|Optical Center|Optiker Bode|Pearle|Pharmacie Populaire|Pharmacie Principale|pro optik|Ray-Ban|Sun Store|TopPharm|Visilab|Vision Express|Vitakustik|Viu","Blume 2000|Blumen B&B|Blumen Risse|Elbenwald|Henry Laden|Holland Blumen Mark|Magasin du Monde|Nanu-Nana|Oxfam|Pylones","freenet|Swisscom|Telekom Shop|Vodafone","Allianz|ARAG|AXA|Barmenia|BGV|Debeka|DEVK|Ergo|Generali|Gothaer|Grawe|HanseMerkur|HDI|Helvetia|HUK-Coburg|Lagerbox|LVM|Mecklenburgische|MyPlace-SelfStorage|N\xfcrnberger Versicherung|Provinzial|R+V Versicherung|Shurgard Self-Storage|Signal Iduna|Storebox|SV SparkassenVersicherung|Swiss Life|Uniqa|VGH|W\xfcrttembergische|W\xfcstenrot|\xd6VB","Ace Hardware|ADLO|Bauhaus|BAUKING|BauSpezi|BayWa|BayWa Baustoffe|Bellaflora|Boels|Braun M\xf6bel Center|Brillux|Butlers|Centershop|Chateau d'Ax|Conforama|Coop Bau+Hobby|Dehner|Dille & Kamille|English Home|EuroShop|Farrow & Ball|Felbermayr|Fissler|Flying Tiger Copenhagen|Gaggenau|GiFi|Globus Baumarkt|Grand Line|Hagebaumarkt|Hardeck|Hellweg|HERKULES Bau&Garten|Herman Miller|Heytens|home24|Hornbach|HTI Gruppe|H\xf6ffner|Iittala|IKEA|IKEA Planning Studio|Intratuin|JalouCity|Kibek|Kiloutou|KODi|KR\xdcMET|K\xfcchen Aktuell|K\xfcchen Schaffrath|K\xfcchenTreff|Leroy Merlin|Livique|Loxam|Lumimart|Madame Coco|Maisons du Monde|Marquardt K\xfcchen|Matratzen Concord|MEDA K\xfcchenfachmarkt|MFO Matratzen|Multipolster|M\xe4c-Geiz|M\xf6bel Boss|M\xf6bel Kraft|M\xf6bel Martin|M\xf6belix|Ostermann|Otto's|Pfennigpfeiffer|PLANA K\xfcchenland|Poltronesof\xe0|porta K\xfcchenwelt|Postenb\xf6rse|Raab Karcher|Raiffeisen Baucenter|Raiffeisen-Markt|REDDY K\xfcchen|RHG Baustoffe|Richter+Frenzel|Rolf Benz|Rusta|Rutar|Sabag|Schaffrath|Sconto M\xf6bel Sofort|Screwfix|Seats and Sofas|Segm\xfcller|Sonderpreis Baumarkt|Swiss Sense|TEDi|tedox|toom Baumarkt|V-BAUMARKT|west elm|WMF|Wreesmann|Xenos|Yves Delorme|Zara Home|ZG Raiffeisen Baustoffe|ZG Raiffeisen Markt|zurbr\xfcggen","AniCura|Das Futterhaus|Fressnapf|K\xf6lle Zoo|Maxi Zoo|MEGAZOO|Qualipet|Zoo & Co.","Arbeiter-Samariter-Bund|Arbeiterwohlfahrt|Babilou|baby-walz|BabyOne|Deutscher Kinderschutzbund|Guidepost Montessori|Lebenshilfe|Suavinex|Volkssolidarit\xe4t","AOK Baden-W\xfcrttemberg|AOK Bayern|AOK Hessen|AOK Niedersachsen|AOK Nordost|AOK Nordwest|AOK Plus|AOK Sachsen-Anhalt|Bahn-BKK|Barmer|BIG Gesundheit|BKK-VBU|DAK Gesundheit|DKV|hkk Krankenkasse|IKK classic|IKK Die Innovationskasse|IKK gesund plus|IKK S\xfcdwest|KKH|Knappschaft|Techniker Krankenkasse"],x.w)
-D.dNt={"rock\\s+am\\s+ring|rock\\s+im\\s+park":0,"sim\\s+karte":1,"center\\s+parcs?":2,"[48]\\s?k(?=\\s)":3,"(?:7|seven)[\\s-]?up":4,"after\\s+eight":5,"(?:2\\.|zweite)\\s*hand":6,"(?:4|vier)\\s+gewinnt":7,"formel\\s+(?:1|eins)":8,"(?:kohle|asche|knete|moneten)(?=\\s+f\xfcr\\s+(?!(?:den|die|das)\\s+(?:grill|feuer|kamin)))":9,"(?:f\xfcr\\s+lau|umsonst|gratis|kostenlos)\\s+rein(?:gekommen|gegangen)?,?":10,"wd[\\s-]?40":11,"3[\\s-]?d[\\s-]?drucker":12,"(?<=(?:bankomat|geld|euro|bar|\\d)\\s(?:\\S+\\s){0,3})behoben":13,"handy(?=(?:\\s+[a-z0-9]+)?\\s+rechnung)":14,"(?<=(?:linien|bvg|mvv|mvg|hvv|vbb|vrr|kvb|vvs|rmv|\xf6bb|bahn|bus|sbb)\\s)jahreskarte":15,"bar(?=\\s+mit\\s+(?:freund|kolleg|kumpel|den\\s+(?:jungs|m\xe4dels|kolleg|kumpel)))":16,"essen(?=\\s+(?:f\xfcr\\s+\\S+\\s+)?(?:eingekauft|einkaufen|gekauft|kaufen)(?![a-z\xe4\xf6\xfc\xdf])|\\s+(?:von|bei|beim|aus|vom|im)\\s+(?:dem\\s+)?(?:rewe|edeka|aldi|lidl|penny|netto|kaufland|norma|tegut|globus|supermarkt|discounter))":17,"(zugesteckt|geschenkt|gegeben|\xfcberwiesen|geschickt|zur\xfcckgegeben|gepaypalt|bekommen|gekriegt|ausgegeben|bezahlt|gezahlt|gekauft|geholt)\\s+und\\s+(?:dann\\s+)?ich(?=\\s+(?:hab|habe|war)\\s)":18,"\xf6l(?=\\s+\\d{1,2}w)":19,"(shisha|cocktail|sushi|tapas|salat|wein|saft|snack|sport|hotel|milch|strand)\\s+bar(?!\\s+(?:be|ge)zahlt)":20,"\xf6ffi(?:s|[\\s-]*karte|[\\s-]*ticket)?":21,"sub\\s+way":22,"(?:he)?reingekommen(?:\\s+(?:sind|ist))?":23,"(?:he)?raus\\s?(?:gegangen|gingen|ging)(?:\\s+(?:sind|ist))?":24,"(?:et)?was\\s+(?:(?:sch\xf6nes|neues)\\s+)?zum\\s+anziehen":25,"(?:et)?was\\s+(?:(?:sch\xf6nes|neues)\\s+)?zum?\\s+lesen":26,"(?:et)?was\\s+zum\\s+(?:putzen|saubermachen|sauber\\s+machen)":27,"(?:et)?was\\s+zum\\s+(?:schreiben|malen)":28,"(?:et)?was\\s+(?:s\xfc\xdfes|zum\\s+naschen|zum\\s+knabbern)":29,"(?:et)?was\\s+zwischen\\s+die\\s+z\xe4hne":30,"(?:et)?was\\s+gegen\\s+(?:(?:die|den|das|meine|meinen)\\s+)?(?:kopfschmerzen|kopfweh|halsschmerzen|bauchschmerzen|r\xfcckenschmerzen|zahnschmerzen|schmerzen|husten|schnupfen|erk\xe4ltung|grippe|fieber|allergie|heuschnupfen|sodbrennen|durchfall|\xfcbelkeit|pickel)":31,"(?:karre|kiste|auto|wagen)\\s+(?:voll\\s?gemacht|voll\\s?getankt)":32,"(?:karre|kiste|auto|wagen)\\s+(?:gewaschen|waschen(?:\\s+lassen)?)":33,"bude(?=\\s+\\d{3,4}(?:\\s*\u20ac|\\s+euro)?\\s*$)":34,"lappen\\s+weg":35,"google\\s+ads?":36,warens:37,"h\\s*(?:und|&|\\+|u\\.?)\\s*m":38,"c\\s*(?:und|&|\\+|u\\.?)\\s*a":39,"d\\s*\\.?\\s*m\\.?":40,"de\\s?em":41,"d-m":42,"kauf\\s+land":43,"rewe\\s?(?:city|center|to go)":44,"(?:reve|rehwe|revue|rebe|r\xe4we|rewel|revi|rewo|re we|r\xe4v\xe9)":45,"aldi\\s+(?:s\xfcd|nord)":46,"(?:alldi|aldie|haldi)(?=\\s+\\d|$)":47,"(?:lidel|liedel|liedl|lidle|little(?!\\s+(?:john|caesar|gym))|lidll|litl)":48,"(?:edekar|ede\\s?k(?:a)?|e\\s?deka|edeca|\xe4deka|edika)":49,"(?:pennie|penni|pennymarkt|penny\\s+markt)":50,"(?:netto\\s+markt|netto\\s+marken-discount)":51,"(?:ro\xdfmann|rosmann|ross\\s?mann|rossman|ro\xdf\\s+mann)":52,"(?:mc|mac|m\xe4c|meck)[\\s-]?(?:donald'?s?|donalds|doof)":53,"(?:m\xe4cces|mecces|mecca|m\xe4cs|meces|m\xe4ckes|mcces|m\xe4ces|m\xe4ckis|meckes|macces|mekkes)":54,"(?:burger\\s+king|burger\\s+kings)":55,"(?:media\\s*[- ]?\\s*markt|mediamarkt)":56,"(?:tk|tj|t\\.k\\.)\\s*(?:maxx|max|mags)":57,"(?:kaffee|kaffe|caf\xe9)\\s+to\\s+go":58,"(?:kaffe|kaff\xe4|kaffeh)":59,"(?:t\xf6ner|d\xf6\xf6ner|d\xf6nner|d\xf6nar|d\xf6na)":60,"(?:kebap|kebab|kepab|k\xe4bab)":61,"(?:speti|sp\xe4tti|sp\xe4hti|sp\xe4ty|spety)":62,"(?:pay\\s+pal|pai\\s*pal|pay\\s*pel|peipal|pepal|peypal)":63,"(?:deutsche|die)\\s+bahn":64,"(?:db)":65,"(?:u|s)[\\s-]bahn":66,"fitness\\s+studio":67,"mc\\s*fit":68,"(?:net\\s+flix|netflicks|netz\\s*flix)":69,"(?:spotifei|spottify|spotifei|spoti\\s*fy)":70,"disney\\s*(?:plus|\\+)":71,"(?:amazon|amazone)\\s+prime":72,"(?:amazone|amason|\xe4mazon)":73,"(?:friseuse|fris\xf6hr|frisur|friseurin|fris\xf6r|fris\xf6rin)":74,"(?<!parf\xfcmerie\\s)(?:bekker|becker(?!\\s*(?:\\+|&|und)?\\s*fl\xf6ge)|b\xe4gger|b\xe4cka)":75,"(?:lieferandoo|liefer\\s+ando)":76,"hello\\s*fresh":77,"kfz[\\s-]steuer":78,"kfz[\\s-]versicherung":79,"escape\\s+(?:room|raum|game)":80,"(?:free\\s*now|frie\\s*nau)":81,"trade\\s+republic":82,"play\\s?station\\s+plus":83,"burger\\s+laden":84,"d\xf6ner\\s+(?:mann|laden|bude)":85,"fitness\\s+center":86,"versicherung\\s+(?:f\xfcrs\\s+|vom\\s+|f\xfcr\\s+das\\s+)?auto":87,"strom\\s?guthaben":88,"gas\\s?guthaben":89,"dm(?:\\s+|-)(?:drogerie(?:\\s?markt)?|markt|filiale)":90,"bau\\s+haus":91,"kentucky(?:\\s+fried\\s+chicken|\\s+freid\\s+chicken)?":92,"(?:juber|uba)(?=\\s+(?:\\d|nach|zum|zur|f\xfcr|fahrt))":93,"taks(?:i|y)":94,"fries\xf6r(?:in)?":95,"jee?n[zs]e?":96,"(?:free|fri|fre)\\s?(?:seur|s\xf6r|s\xf6hr)":97,"medi(?:a|en)\\s?mark(?:t|et)?|media\\s+macht":98,"prim(?:a|ar|er)?\\s?m?a?rkt|prei\\s?mark":99,"rest[aoe]r(?:o|a|au|on)nt?s?|restoran[dt]?":100,"(?:tschibo|chibo|schibo|tchi\\s?bo)":101,"(?:ne|eine|die)\\s+halbe(?=\\s+(?:geg\xf6nnt|getrunken|bier|beim|im|\\d))":102,"(?:weihnachts|geburtstags)geld(?=\\s+(?:f\xfcr|an)\\s+(?!mich|uns))":103,"(?:ps|play\\s?station)\\s?[345](?=\\s)":104,"galaxy\\s+[saz]\\s?\\d{1,2}(?=\\s)":105,"v[\\s-]power":106,"levi\\W?s\\s+\\d{3}(?=\\s+\\d)":107,"fast[\\s-]food":108,"lego[\\s-]techni[ck]":109,"fahrrad\\s+reparatur":110,"handy\\s+reparatur":111,"auto\\s+reparatur":112,"sitzplatz\\s+reservierung":113,"go[\\s-]kart(?:fahren|bahn)?":114,"(?:tages|abend|jahres|zehner)karte\\s+(?:f\xfcr\\s+(?:die|den|das)\\s+)?(?=(?:therme|sauna|zoo|schwimmbad|freibad|kletterhalle|boulderhalle|skilift|freizeitpark|messe))":115,"(?<!nummer\\s)(?<!nr\\.?\\s)4711(?=\\s+(?:f\xfcr\\s+)?\\d)":116,"studio\\s+\\d{1,3}(?=\\s+[a-z\xe4\xf6\xfc\xdf])":117,"pier\\s+\\d{1,2}(?=\\s+[a-z\xe4\xf6\xfc\xdf])":118,"bus\\s+\\d{2,3}(?=\\s+(?:ticket|fahrkarte|fahrschein|nach|zum|zur|bis))":119,"(?:microsoft\\s+)?office\\s+365|microsoft\\s+365":120,"apple\\s+music":121,"apple\\s+tv(?=\\s+(?:plus|abo|\\+)|\\s+\\d{1,2}(?:[.,]\\d\\d)?(?:\\s*\u20ac|\\s+euro|\\s*$))(?:\\s*(?:plus|\\+))?":122,"google\\s+one":123,"share\\s+now":124,"coca\\s?cola":125,"mezzo\\s?mix":126,"club\\s?mate":127,"red\\s?bull":128,"monster\\s+energy":129,"capri\\s?sonne|capri\\s?sun":130,"fritz\\s?[ck]ola":131,"kinder\\s+bueno":132,"ritter\\s+sport":133,"funny\\s+frisch":134,"ben\\s*(?:und|and|&|&)\\s*jerr?y\\W?s":135,"(?:doktor|dr\\.?)\\s*oetker":136,"dolce\\s+gusto":137,"ferrero\\s+rocher":138,"tic\\s?tac":139,"hohes\\s+c":140,"pom\\s?b\xe4r(?:en)?":141,"head\\s*(?:and|und|&)\\s*shoulders":142,"oral\\s+b":143,"blend\\s?a\\s?med":144,"old\\s+spice":145,"meister\\s+proper":146,"lucky\\s+strikes?":147,"wick\\s+medinait":148,"frozen\\s+yog(?:h)?urt":149,"dim\\s+sum":150,"pull\\s*(?:and|und|&|&)\\s*be?ar":151,"yves\\s+rocher":152,"media\\s+world":153,"cinema\\s+(?:max|maxx)|cine\\s?max":154,"super\\s+plus(?=\\s|,|$)":155,"n\xe4gel\\s+(?:machen|gemacht|lackieren|lackiert)(?:\\s+(?:lassen|gelassen))?":156,"bart\\s+(?:stutzen|schneiden|trimmen|rasieren)(?:\\s+(?:lassen|gelassen))?":157,"blut\\s+(?:abnehmen|abgenommen)":158,"(?:spa\\s*ti|spatti)":159,"(?:tik|tick)\\s+et":160,"(?:bau\\s+markt)":161,"(?:super\\s+markt)":162,"(?:tank\\s+stelle)":163,"(?:wochen\\s+(?:einkauf|markt))":164,"(?:vollgetankt|vertankt|voll\\s+getankt|gedankt|gethankt|betankt|aufgetankt|jetankt|tankt)":165,"(?:e|i)\\s*-?\\s*kea":166,"flix\\s+bus":167,"windows\\s+(?:10|11|12)(?!\\s*(?:\u20ac|euro))":168,"noch\\s+(?:eine|ne)\\s+(?:neue\\s+)?kategorie":169,"hin(?=(?:\\s+(?:und|auch|dann|war\\w*|kost\\w*)|\\s*,|\\s+\\d+(?:[.,]\\d+)?|\\s*\u20ac|\\s+euro)*\\s+zur\xfcck(?!\\s*(?:ge|be)))":170,"(?<=(?<![a-z\xe4\xf6\xfc\xdf])(?:hin|hinfahrt)(?![a-z\xe4\xf6\xfc\xdf])[^a-z\xe4\xf6\xfc\xdf]*(?:(?:und|euro|auch|dann|war\\w*|kost\\w*)[^a-z\xe4\xf6\xfc\xdf]*)*)zur\xfcck(?!\\s*(?:ge|be))":171,"hinfahrt\\s+und\\s+r\xfcckfahrt":172,"eins(?=\\s+(?:f\xfcr|von|mit)\\s+[a-z\xe4\xf6\xfc\xdf])|(?<=noch\\s)eins(?=\\s|$|,)":173,"(?:kiste|kasten|tr\xe4ger)\\s+(bier|weizen|pils|radler)":174,"(?:halt|eben|so|also|\xe4hm?|dann)(?=\\s+(?:hei\xdft|heisst)\\s)":175,"(?<=liter\\s)super(?:\\s+(?:plus|e10|e5|bleifrei))?":176,"reparatur\\s+(?:vom|von|am|des|f\xfcr)(?=\\s+[a-z\xe4\xf6\xfc])":177,"raclette[\\s-]zutaten":178,"\xf6l(?=\\s+(?:nachgef\xfcllt|nachf\xfcllen|gewechselt))":179,"schwarz(?=\\s+gefahren)":180,"(?<=(?:\\d\\s?cent|(?<![\\d.,])1\\s?(?:\u20ac|euro))\\s)(?:f\xfcr\\s+)?(?:die\\s+)?toilette|toilette(?=\\s+(?:1|einen)\\s?(?:\u20ac|euro)|\\s+\\d\\d\\s+cent)":181,"coiffeu(?:r|se)":182,"zn\xfcni|zvieri":183,"usb[\\s-]?[23c](?:\\.[0-2])?\\s+kabel":184,"(?:fifa|ea\\s+fc|fc)\\s+2\\d(?!\\s*(?:\u20ac|euro))":185,"birne(?=\\s+f\xfcr\\s+(?:die|eine|meine)\\s+[a-z\xe4\xf6\xfc\xdf]*lampe)":186,"kiwi(?=\\s+tickets?)":187,"rote\\s+bee?te?":188,"cr[e\xe8\xe9]me\\s+fra[i\xee]che":189,"tonic\\s+water":190,"flat\\s+white":191,"pho(?:\\s+(?:bo|suppe))?":192,"all\\s+you\\s+can\\s+eat":193,"handy(?=\\s+[1-4]?\\d(?:[.,]\\d\\d)?(?:\\s*(?:\u20ac|euro)|\\s*(?:,|\\.|$)))":194,"(?:49|58|63)[\\s-]?(?:euro|\u20ac)[\\s-]?ticket":195,"deutschland\\s+ticket":196,"(?:tages\\s+geld)":197,"essen\\s+(?:gegangen|gehen|gewesen|(?:waren|war)(?!\\s+(?:(?:nur|doch|eher|es|blo\xdf|aber)\\s+)*\\d))":198,"(?:war|waren|bin|sind)\\s+(?:heute\\s+|gestern\\s+|lecker\\s+|sch\xf6n\\s+|zu\\s+zweit\\s+)?essen(?=\\s+(?:und|f\xfcr|mit|beim|in)|\\s*[,.])":199,"geld\\s*automat(?:en)?":200,"(?:frisea|fris\xf6a|fris\xf6r(?:salon)?|frisiersalon)":201,"(?:koffie|koffi|kafe|kaf\xe9|kaffi)":202,"(?:(?:ich|wir)\\s+)?(?:(?:will|m\xf6chte|brauche|mag|bitte|aber|daf\xfcr|da)\\s+)*kein(?:e|er)?\\s+neue\\s+kategorie(?:\\s+(?:anlegen|erstellen|machen|daf\xfcr|bitte))*":203,"(?:(?:das|es|der|die)\\s+)?(?:passt|geh\xf6rt)\\s+(?:in|zu)\\s+keine[r]?\\s+(?:meiner\\s+)?kategorien?":204,"(?:ohne|keine)\\s+(?:eine\\s+)?kategorie|ohne\\s+zuordnung|nicht\\s+zugeordnet":205,"(?:mach|leg|erstell)\\w*\\s+(?:(?:mir|da|daf\xfcr|bitte|mal|doch|einfach)\\s+)*eine\\s+neue(?:\\s+an)?(?=\\s*(?:bitte|danke|daf\xfcr|[,.]|$))":206,"kategorie[\\s,.]+(?:wie\\s+(?:w\xe4re?|w\xe4rs|w\xe4r)(?:\\s+es)?\\s+mit|vielleicht|sowas\\s+wie|so\\s+was\\s+wie|zum\\s+beispiel)":207,"(?<=(?:beim|bei|im|zum|vom)\\s)spar(?=\\s|$)":208,"(?:g(?:e)?schdern|gescht?ern|jestern|gestan|gestrn)":209,"(?:heid|heit|hoid|h\xfct)":210,"(?:leberkas|leberkass|l\xe4berk\xe4s)":211,"bubble\\s*(?:tea|tee|ti)":212,"(?:bezahlt|gezahlt)\\s+bekommen":213,"lass\\s+(?:mal|es|das|stecken)(?=\\s*(?:$|[,.]|sein|gut|bitte))":214,"vergiss\\s+(?:es|das)(?=\\s*(?:$|[,.]|wieder|bitte)|\\s+[a-z\xe4\xf6\xfc]+\\s+\\d)":215,"waschen\\s+und\\s+(?:schneiden|f\xf6hnen|legen)":216,"guthaben\\s+(?:auf(?:s|\\s+das|\\s+mein)|f\xfcrs|f\xfcr\\s+mein)\\s+handy":217,"star\\s+bucks":218,"(?:ikeja|ikja|ikeia|ikiea|i\\s?kea)":219,"(?:mc|mac|meck)\\s?(?:donald|donalds|donals|donalds)":220,"(?:z\\s?mittag|zmittag|znacht|zvieri|zmorge)":221,"(?<=beim\\s)beck":222,"doch\\s+keine\\s+neue(?=\\W*$)":223,"(?:erh\xf6he?|reduziere?|korrigiere?)\\s+(?:es\\s+|das\\s+|den\\s+betrag\\s+)?auf":224,"datum(?=\\s+(?:gestern|vorgestern|heute|am\\s|letzte))":225,"(ibu(?:profen)?|paracetamol|aspirin)\\s+\\d{3,4}(?!\\s*(?:\u20ac|euro|,))":226,"ferngesteuertes?\\s+(?:auto|boot|flugzeug)":227,"sd-?\\s?karten-?\\s?leser":228,"uber\\s?-?eats":229,"1\\s?a\\s+auto\\s?service":230,"a\\.?\\s?t\\.?\\s?u\\.?":231,"s\\.?\\s?oliver":232,"(?:1|eins)\\s*(?:&|und)\\s*(?:1|eins)(?!\\s*(?:\u20ac|euro|,|\\.\\d))":233,"mr\\.":234,"mrs\\.":235,"aus\\s+versehen":236,"im\\s+wert\\s+von":237,"(?:kein|keine)\\s+(?:plan|ahnung)":238}
-D.dLc=new B.X(D.dNt,["Festival","Simkarte","Ferienpark","","Limo","Pralinen","Secondhand","Viergewinnt","Formel-Eins","Geld","","WD-40","Drucker","abgehoben","Handyvertrag","Monatskarte","Kneipe","Lebensmittel","$1, ich","Motor\xf6l","$1bar","\xd6ffis","Subway","bekommen",", ausgegeben","Kleidung","Buch","Putzmittel","Stifte","S\xfc\xdfigkeiten","Imbiss","Medikamente","getankt","Autow\xe4sche","Miete","Bu\xdfgeld","Google-Ads","waren","H&M","C&A","dm","dm","dm","Kaufland","Rewe","Rewe","Aldi","Aldi","Lidl","Edeka","Penny","Netto","Rossmann","McDonald's","McDonald's","Burger King","MediaMarkt","TK Maxx","Kaffee","Kaffee","D\xf6ner","Kebab","Sp\xe4ti","PayPal","Bahn","Bahn","Bahn","Fitnessstudio","McFit","Netflix","Spotify","Disney","Prime","Amazon","Friseur","B\xe4cker","Lieferando","HelloFresh","Kfz-Steuer","Kfz-Versicherung","Escape-Room","FreeNow","Trade-Republic","PlayStation-Plus","Burgerladen","D\xf6nerladen","Fitnesscenter","Autoversicherung","Guthaben Strom","Guthaben Gas","dm","Bauhaus","KFC","Uber","Taxi","Friseur","Jeans","Friseur","MediaMarkt","Primark","Restaurant","Tchibo","Bier","Geschenk","PlayStation","Galaxy","V-Power","Levis","Fastfood","Lego","Fahrradreparatur","Handyreparatur","Autoreparatur","Sitzplatzreservierung","Gokart","","Parf\xfcm","Studio","Pier","Bus","Microsoft-Office","Apple-Music","AppleTV","Google-One","ShareNow","Coca-Cola","Mezzo-Mix","Club-Mate","Red-Bull","Monster-Energy","Capri-Sun","Fritz-Kola","Kinder-Bueno","Ritter-Sport","Funny-Frisch","Ben-Jerrys","Dr-Oetker","Dolce-Gusto","Ferrero-Rocher","Tic-Tac","Hohes-C","Pom-B\xe4r","Head-and-Shoulders","Oral-B","Blend-a-med","Old-Spice","Meister-Proper","Lucky-Strike","Wick-MediNait","Frozen-Yogurt","Dimsum","Pull&Bear","Yves-Rocher","MediaMarkt","Cinemaxx","Benzin","Nagelstudio","Friseur","Blutabnahme","Sp\xe4ti","Ticket","Baumarkt","Supermarkt","Tankstelle","Wocheneinkauf","getankt","IKEA","Flixbus","Windows","eine neue Kategorie","Hinfahrt","R\xfcckfahrt","R\xfcckfahrt","einer","Bierkasten","","Benzin","f\xfcr","Lebensmittel","Motor\xf6l","schwarzfahren","WC-Besuch","Friseur","Imbiss","USB-Kabel","Videospiel","Gl\xfchbirne","Flug","Rotebete","Cremefraiche","Tonicwater","Flatwhite","Phosuppe","Buffet","Handyvertrag","Deutschlandticket","Deutschlandticket","Tagesgeld","Essen","Essen","Automaten","Friseur","Kaffee","keineneue","passt","ohnekategorie","neue Kategorie anlegen","Kategorie namens","Spar-Markt","gestern","heute","Leberk\xe4s","BubbleTea","eingegangen","vergiss es",". vergiss es. ","Friseur","Handyguthaben","Starbucks","IKEA","McDonalds","Mittagessen","B\xe4cker","keineneue","\xe4ndere auf","das war","Ibuprofen","Spielzeugauto","Kartenleser","Lieferando","Autoservice","ATU","sOliver","EinsUndEins","mr","mrs","","",""],x.w)
-D.dNy={drei:0,vier:1,"f\xfcnf":2}
-D.dLg=new B.X(D.dNy,[3,4,5],x.I)
-D.dQ2={"ben+[iy]e?":0,normal:1,"hobb[iy]s?|ob|opi|opa\\s?i|oppa":2,"mill?er|m\xfchler":3,"kick|kicks|keks":4,"aktion|auktion":5,"italia|dalia|talia":6,ca:7,"wecker|becher":8,"teddy|teddi|tedy":9}
-D.dLq=new B.X(D.dQ2,["Penny","Norma","Obi","M\xfcller","KiK","Action","Thalia","C&A","B\xe4cker","TEDi"],x.w)
-D.dOW={g:0,gramm:1,pfund:2,kilo:3,kilos:4,kg:5,kilogramm:6,ml:7,milliliter:8,liter:9,l:10,cm:11,zentimeter:12,meter:13,kilometer:14,km:15,quadratmeter:16,qm:17,dutzend:18,kwh:19,kilowattstunde:20,kilowattstunden:21,stunde:22,stunden:23,tag:24,tage:25}
+D.dKY=new B.X(D.dQR,[D.drO,D.cvl,D.dye,D.d0Z,D.dwe,D.dk6,D.dl6,D.dfi,D.dA4,D.cMU],x.O)
+D.dRh={$:0,"\xa3":1,"\xa5":2,"\u20a9":3,"\u20ba":4,"\u20b9":5,"\u20aa":6,"\u20b1":7,a$:8,c$:9,r$:10,hk$:11,nz$:12,s$:13,mx$:14}
+D.dKZ=new B.X(D.dRh,["dollar","GBP","JPY","KRW","TRY","INR","ILS","PHP","AUD","CAD","BRL","HKD","NZD","SGD","MXN"],x.w)
+D.dRF={null:0,ein:1,eins:2,eine:3,einen:4,zwei:5,"zw\xf6i":6,"dr\xfc":7,"f\xfcf":8,"s\xe4chs":9,"n\xfcn":10,"z\xe4h":11,zwo:12,zwoa:13,zwee:14,drei:15,vier:16,"f\xfcnf":17,"f\xfcnfe":18,"f\xfcmf":19,fuenf:20,sechs:21,sieben:22,siem:23,siebn:24,siebe:25,acht:26,neun:27,zehn:28,zehne:29,elf:30,elfe:31,"zw\xf6lf":32,zwoelf:33,"zw\xf6lfe":34,dreizehn:35,vierzehn:36,"f\xfcnfzehn":37,fuffzehn:38,fuchzehn:39,sechzehn:40,siebzehn:41,siebenzehn:42,achtzehn:43,neunzehn:44}
+D.WV=new B.X(D.dRF,[0,1,1,1,1,2,2,3,5,6,9,10,2,2,2,3,4,5,5,5,5,6,7,7,7,7,8,9,10,10,11,11,12,12,12,13,14,15,15,15,16,17,17,18,19],x.I)
+D.dOq={zweit:0,dritt:1,viert:2,"f\xfcnft":3,sechst:4,siebt:5,acht:6}
+D.X_=new B.X(D.dOq,[2,3,4,5,6,7,8],x.I)
+D.dL9=new B.cX([4,"kakao smoothie smoothies frappuccino americano flat-white kaltgetr\xe4nk spezi\nsofteis kugeln gelato apfelstrudel kaffeeklatsch radler aperol prosecco pils\nhefeweizen k\xf6lsch helles ma\xdf hoibe schoppen stange-bier melange verl\xe4ngerter\neinsp\xe4nner gspritzter latte-macchiato milchkaffee kinderpunsch punsch flatwhite\ntankstellenkaffee koffee strudel macchiato caf\xe9 cafe chai matcha bierchen eisbecher\neiskugel w\xfcrstchen drink drinks shots schnaps bagel wrap torte waffel cr\xeape\ncrepe donut bubbletea bubble-tea leberk\xe4se leberk\xe4s leberkas w\xfcrstel k\xe4sekrainer krainer bosna\nstulle langos cervelat fleischk\xe4seweckle fleischk\xe4sweckle leberkasweckle\nspiegelei r\xfchrei omelett omelette zn\xfcni zvieri znacht sprite nimm2 proteinshake\nproteinshakes absacker sixpack briefumschlag radierer\ngeschirrtuch topflappen teller tasse tassen gabel gabeln l\xf6ffel sieb\nk\xfcchenrolle kaffeefilter kochl\xf6ffel dosen\xf6ffner flaschen\xf6ffner sparsch\xe4ler\nsp\xfcllappen putzschwamm schwamm strohhalme trinkhalme streichh\xf6lzer z\xfcndh\xf6lzer\nzahnstocher grillanz\xfcnder haken n\xe4gel muttern d\xfcbel unterlegscheiben schrauben\nschraube kabelbinder zewa sp\xfcli watte magnet gru\xdfkarte gl\xfcckwunschkarte\nweihnachtskarte gru\xdfkarten luftballons luftschlangen konfetti pappbecher\npappteller girlande w\xe4scheklammern knopfzelle knopfzellen batterien batterie\ntaschent\xfccher rosen tulpen comic magazin korrekturroller tintenroller\nmangold bismarckhering brathering chicor\xe9e kausnack kauknochen seife duschseife\nbrief briefe slipeinlagen slipeinlage",3,"plektrum parkscheibe trillerpfeife wunderbaum triangel kapodaster osterei\nschl\xfcssel-kopie nagel",6,"haarband duftkerze raumduft tennisball z\xfcndkerze spucktuch flicken\ng\xfcrtelschnalle jutebeutel federb\xe4lle magnesia weihnachtskugel kerzenhalter\nwindlicht scheibenklar steckdosenschutz badethermometer l\xf6tzinn sanduhr\nsim-karte sim poolnudel schwimmnudel sprite penaten meister-proper osternest\nosterhase kondolenzkarte trauerkarte gips",10,"kurzparken kurzparker audioguide erdbeerhof schleifen spielkarten\nkartenspiel w\xfcrfel murmeln jojo yoyo flummi knete badeente quietscheente\nm\xfctze knallerbsen slime fidget-spinner wasserbomben wasserpistole spielgeld\nluftballon windel k\xfchlpack w\xe4rmepflaster schnelltest coronatest globuli\nelektrolyte ohrst\xf6psel ohrenst\xf6psel verband masken h\xf6rger\xe4tebatterien\nmagnesium zink vitamine kaktus sukkulente blumenerde blumentopf \xfcbertopf\nsaatgut setzlinge d\xfcnger rasensamen schneckenkorn holzkohle rindenmulch\ntulpenzwiebeln blumenzwiebeln tomatenpflanze tomatenpflanzen kr\xe4utertopf\ngartenhandschuhe fahrscheine fahrschein einzelfahrt fahrausweis busfahrt\nbusfahrkarte pastellkreide kopierkosten briefumschlag radierer schreibwaren\nlesezeichen plakate opferkerze klebeband feuerzeug zigarillos bahnhofsparken\nbastelmaterial teelichter tippschein lottoschein losbude schie\xdfbude\ngeisterbahn riesenrad karussellfahrt karussellfahrten skat\n\nmousepad hdmi displayschutz handyhalterung popsocket kerzenst\xe4nder\nkissenbezug handtuch fu\xdfmatte aufbewahrungsbox k\xf6rbchen korb deko ball\ngymnastikmatte fitnessband theraband schienbeinschoner golfball golfb\xe4lle\ndartpfeile thermobecher wasserflasche shaker fahrradlicht luftpumpe klingel\nschraubenset scheibenfrostschutz flickzeug frostschutzmittel warndreieck adblue babynahrung fl\xe4schchen baby\xf6l\nschuhl\xf6ffel n\xe4hset stulpen ohrensch\xfctzer stirnband unterhemd tanga str\xfcmpfe\nkniestr\xfcmpfe kartenetui kartenhalter zehentrenner schwimmfl\xfcgel puck frisbee\nfederball bumerang knieschoner ellbogenschoner weihnachtskugeln\nchristbaumkugeln kunstblumen trockenblumen laterne duftlampe traumf\xe4nger felgenreiniger\nfelgenb\xfcrste autoshampoo k\xfchlerfrostschutz slipeinlagen t\xf6pfchen dvd\neingabestift touchpen sch\xe4rpe f\xe4cher etui bremsfl\xfcssigkeit \xf6lfilter\nluftfilter innenraumfilter pollenfilter tankdeckel radkappen einmachgl\xe4ser\nmarmeladengl\xe4ser schneekugel wd-40 drumsticks trommelst\xf6cke notenbl\xe4tter\ngerudert alete hipp slip sch\xfcrze h\xf6schen slips tiefgarage parkgarage\nparkschein-automat parkscheinautomat strafzettel-parken autow\xe4scherei\nautowaschen wagenw\xe4sche feiern apps gastgeschenk wichteln wichtelgeschenk\nflyingtiger sostrene hema dekoartikel kiste-deko regalbrett matte nachtlicht\ngem\xfcsepflanzen dekoration action",15,"eisl\xf6ffel kuscheltier stofftier pl\xfcschtier teddy teddyb\xe4r puzzle uno kniffel\njenga spielfigur spielfiguren matchbox tonie tonies barbie duplo\nfieberthermometer thermometer w\xe4rmflasche salbe bandage paracetamol voltaren\naspirin iberogast dolormin nasendusche kamerafilm sofortbild plektren bluray\ncd cds poster bilderrahmen gie\xdfkanne harke spaten schaufel orchidee lavendel\ngeranien petunien begonien vogelhaus pflanzk\xfcbel blumenkasten blumenk\xfcbel\nbuchladen buchhandlung thalia hugendubel action tageskarte waschstra\xdfe\nskibrille lesung schlittschuhverleih schuhverleih eisbahn bowlen badesee\nschwimmhalle\n\nmaus m\xe4use computermaus funkmaus druckerpatrone druckerpatronen tinte\nsd-karte steckdosenleiste mehrfachsteckdose filmrolle gitarrensaiten fl\xf6te\nblockfl\xf6te noten notenst\xe4nder schallplatte schallplatten vinyl mundharmonika\nhandschuhe schirm regenschirm hut kappe cap krawatte fliege reiseadapter\nnackenkissen kulturbeutel kofferanh\xe4nger reisekissen armband brosche\nflipflops hausschuhe unterw\xe4sche weingl\xe4ser kegelbahn rodelbahn\nsommerrodelbahn wolldecke kuscheldecke kissen bettlaken spannbettlaken\nbadvorleger duschvorhang vorhang rollo wanduhr wecker sitzkissen fu\xdfball\nbasketball volleyball yogamatte schnorchel sporttasche thermoskanne isomatte\nkompass taschenmesser stirnlampe karabiner fahrradschloss fahrradkette\nsatteltasche fahrradst\xe4nder fahrradkorb fahrradpumpe scheibenwischer motor\xf6l\nautopolitur gew\xfcrzregal sektgl\xe4ser biergl\xe4ser whiskygl\xe4ser dreieckstuch\nhalstuch tuch tanktop top boxershorts hosentr\xe4ger einkaufstasche sportbeutel\ngymnastikball skiwachs christbaumst\xe4nder adventskranz lichterbogen\nbilderleiste bild schl\xfcsselbrett wischerbl\xe4tter wischerblatt autowachs\nwarnblinklampe kennzeichenhalter reifendruckpr\xfcfer babydecke krabbeldecke\nwickelunterlage dvds blu-ray blurays wanderkarte regencape regenponcho\ncampinggeschirr zeltheringe beanie beanies sturmhaube benzinkanister kreatin\nkollagen figur fotoalbum fotoalben buchst\xfctzen metronom schwimmflossen\nflossen baseball rugbyball handball fahrradhandschuhe strohhut cowboyhut\nh\xfcte winterm\xfctze strickm\xfctze stick strampler babybody bodys tauchmaske\npampers aptamil milupa oberteil tops shorts basecap boxershort body tshirt\nsonnenhut badeschuhe kravatte tintenpatrone ostern nikolaus valentinstag\nmuttertag vatertag gespendet rotes unicef almosen bilder rahmen laken\nbadematte lasur zement lampenschirm xbox-gamepass",25,"weihnachtsdeko osterdeko herbstdeko halloweendeko\ntoner headset hub netzteil l\xfcfter laptoptasche laptopst\xe4nder ladeger\xe4t\npowerbank gamepad ohrh\xf6rer fernbedienung smarthome kameratasche joystick\ngeldbeutel geldb\xf6rse portemonnaie portmonee brieftasche tasche umh\xe4ngetasche\nbauchtasche halskette ohrringe manschettenkn\xf6pfe sandalen gummistiefel hose\npullover rock bluse hemd bh bikini badehose pyjama weste leggings\njogginghose bademantel handmixer bogenschie\xdfen bogenschiessen axtwerfen\nwasserskifahren wakeboarden lampe nachttischlampe spiegel decke bettw\xe4sche\nvorh\xe4nge gardinen l\xe4ufer schuhregal gartenstuhl liegestuhl badmintonschl\xe4ger\nhantel kettlebell boxhandschuhe trikot tischtennisschl\xe4ger dartscheibe\nfaszienrolle klimmzugstange proteinpulver eiwei\xdfpulver schlafsack\ncampingkocher wanderst\xf6cke k\xfchlbox campingstuhl kletterseil fahrradsattel\nz\xfcndkerzen cardigan strickjacke poncho overall kimono sari umstandshose\nstill-bh kreditkartenetui clutch shopper planschbecken gerte medizinball\nstoppuhr weihnachtsbaum tannenbaum wandbild tapete weinregal zeitungsst\xe4nder\nschirmst\xe4nder garderobenst\xe4nder diffuser autofu\xdfmatten keilriemen\nsterilisator stillkissen treppengitter antenne radio radiowecker kameraakku\nwalkie-talkie induktionsladeger\xe4t handyakku arduino notebooktasche\ncomputertasche kameragurt k\xfchltasche picknickdecke picknickkorb gaskocher\nballerinas b\xfcstenhalter sweatpants tunika nachtw\xe4sche morgenmantel polohemd\ntragetasche uhrenarmband uhrarmband fu\xdfkettchen kartenleser cardreader\nr\xfccklicht aufbewahrung schemel sitzpolster wandhalterung bongos panfl\xf6te\nmelodica spielzeugroboter badminton gewichte pedale pedal dreirad st\xfctzr\xe4der\nkinderhelm fahrradtasche einkaufstrolley silberring leuchte pullunder\nsd-karten-leser sweater kapuzenpulli poloshirt polo geldbeutel-neu\nportemonnaie-neu secondhand flohmarktkleid latschen hosen sweatshirt primark\nr\xf6cke kik takko schneider schneiderin \xe4nderungsschneiderei vinted uniform\ndessous kittel stoffhose schuster schuhmacher trikots ladekarte starthilfe\nladestecker ladestation-handy zahnb\xfcrste-elektrisch ersatzakku ladeger\xe4te\ngeschenk geschenke geschenkt abschiedsgeschenk mitgebracht-geschenk\nsammelgeschenk geburtstag butlers beet globus-baumarkt raiffeisen baumarkt\nhagebau hellweg gartencenter dehner bettenlager jysk k\xfcbel bettzeug rollos\njalousien keramik porzellan tischlampe gartenger\xe4te kinderkleidung"],B.a4("cX<k,j>"))
+D.dSC={yen:0,yens:1,yuan:2,renminbi:3,forint:4,forints:5,rupiah:6,shekel:7,ringgit:8,reais:9,peso:10,pesos:11,lei:12,baht:13,lira:14,real:15,rand:16,won:17,zloty:18,"z\u0142oty":19,zlotys:20,dollar:21,dollars:22}
+D.dLa=new B.X(D.dSC,["JPY","JPY","CNY","CNY","HUF","HUF","IDR","ILS","MYR","BRL","peso","peso","RON","THB","TRY","BRL","ZAR","KRW","PLN","PLN","PLN","dollar","dollar"],x.w)
+D.dSK={car:0,food:1,eating:2,care:3,clothes:4,travel:5,fun:6,sport:7,tech:8,health:9,gifts:10,subs:11,home:12,furniture:13,pets:14,kids:15,sickfund:16}
+D.dLb=new B.X(D.dSK,["1a autoservice|A.T.U|Agrola|Air Liquide|Alfa Romeo|Amic|Aral|Aral pulse|Aral SuperWash|AS 24|Aston Martin|Atlante|Audi|AUTOFIT|Avia|Avia XPress|BEBECO|Bentley|bft|bike-energy|BMW|BMW Motorrad|Bosch Car Service|Bugatti|Cadillac|ChargeOne|Chevrolet|Chevron|Chrysler|Circle K|Coop Tankstelle|Dacia|Dekra|Derendinger|Driver Center|Ducati|Dunlop|E-WALD|E.ON Drive|Energie S\xfcdbayern|Eni|Eni Wash|Enilive|Enilive Wash|Esso|Esso Express|Esso TigerWash|Euromaster|Eurowag|Everfuel|Fastned|Ferrari|Fiat|Fiat Professional|Ford|Forstinger|Freie Tankstelle|Genol|GT\xdc|HEM|Hofer Diskont|Honda|Hyundai|IMO Car Wash|Innogy|junited Autoglas|Kawasaki|Kia|Koenigsegg|KTM|K\xe4rcher|Lada|Lamborghini|Lancia|Land Rover|Lexus|Louis Motorrad|mac OIL|Maserati|Mazda|McLaren|Migrol|Migrol Car Wash|Milence|Mitsubishi|Mr. Wash|NAPA Auto Parts|Nissan|Nordoel|NOVUS Glass|OMV|OMV Top Wash|Opel|Orlen|Orlen express|Peugeot|pitstop|Pneuhage|Point S|Polestar|Polo Motorrad|Porsche|PV Automotive|Quick Reifendiscount|Raiffeisen|Range Rover|reifen.com|Renault|Rimac|Ruedi R\xfcssel|SB Tank|Shell|Shell Express|SOCAR|Subaru|Suzuki|Tamoil|Tesla|TinQ|Toyota|Turm\xf6l|T\xdcV Hanse|T\xdcV Hessen|T\xdcV Nord|T\xdcV Rheinland|T\xdcV Saarland|T\xdcV S\xfcd|T\xdcV Th\xfcringen|ubitricity|Vauxhall|Verg\xf6lst|Vespa|Volkswagen|Volvo|Wash World|Wintec Autoglas|WM Fahrzeugteile|Yamaha|ZG Raiffeisen Energie|\xc9l\xe9phant Bleu","ADEG|Aldi Nord|Aldi Suisse|alldrink|Amazon Fresh|arko|Armbruster|Bachmeier|Back-Factory|Backhaus Hackner|Backhaus Hennig|Backhaus Nahrstedt|Backstube W\xfcnsche|Backwerk|Bahlsen Outlet|Bakery Bakery|Barbarossa B\xe4ckerei|Bears & Friends|bilgro|Billa|Billa Now|Billa Plus|Billa Unterwegs|Bio Company|Body Attack|BP Shop|BrotHaus|B\xe4cker Andresen|B\xe4cker G\xf6rtz|B\xe4ckerei Behrens-Meyer|B\xe4ckerei Fuchs|B\xe4ckerei Grimminger|B\xe4ckerei G\xf6ing|B\xe4ckerei Happ|B\xe4ckerei Wahl|B\xe4ren-Treff|B\xe4renland|B\xfcsch|Cadera|CAP-Markt|Cigo|City Kiosk|Coop|Coop Pronto|Dallmeyers Backhus|Dat Backhus|DeBeukelaer Factory Outlet|Denner|Denner Express|Denns BioMarkt|Der Beck|Der B\xe4cker Eifler|Der B\xe4cker Ruetz|Deutsche See|Dia Market|Die Lohner's|diska|Ditsch|Dornseifers Frischemarkt|D\xf6bbe|E-Center|ebl-Naturkost|Edeka|Edeka aktiv markt|EDEKA C+C Gro\xdfmarkt|EDEKA Foodservice|EDEKA Getr\xe4nkemarkt|Edeka xpress|Eilles|Emil Reimann|Eni Shop|Enilive Shop|Erster Wiener|ETSAN|fakta|famila|Feneberg|Finkbeiner|Fleischerei Richter|Fristo|Fr\xe4nky Getr\xe4nkemarkt|Geco|Getr\xe4nke Arena|Getr\xe4nke City|Getr\xe4nke Hoffmann|Getr\xe4nke Quelle|Getr\xe4nkeland|Getr\xe4nkewelt|Gilgen's|Glocken B\xe4ckerei|Go Asia|Goeken backen|Gutkauf|Handelshof|Haubis|Heide B\xe4ckerei Meyer|Heideb\xe4ckerei Rehbock|Helbing|HERKULES Ecenter|Hinnerb\xe4cker|Hofer|Hofpfisterei|Hol'ab|Hosselmann|Hussel|Hussel Confiserie|H\xf6rl|Ihle|Ihr Landb\xe4cker|Interspar|Jacques' Wein-Depot|Jeff de Bruges|k kiosk|K+K|Kaisers Gute Backstube|Kamps|Kaufland|Klein's Backstube|Kolls|Lagler|Lawson|Le Crobag|Leifert|Lidl|Lila B\xe4cker|Lindt|logo Getr\xe4nke-Fachmarkt|LPG BioMarkt|L\xf6wenb\xe4cker Schaper|Makro|Malzers|Market Basket|Markgrafen Getr\xe4nkemarkt|Markt-B\xe4ckerei|MARKTKAUF|Martin Auer|Maximarkt|Merzenich|Metro Gastro|Migrolino|Migros|Milkau|Millie's Cookies|Mini Mix|miniM|Mix Markt|MM Migros|Mobil Mart|MPREIS|M\xfcller & Egerer|Nah & Frisch|nah und gut|Nahkauf|Natur House|Nespresso|Netto|Netto City|Netto Getr\xe4nke-Discount|Netto Marken-Discount|Neuhaus|Norma|Oebel|Oil & Vinegar|Orterer Getr\xe4nkemarkt|Pappert|Penny|Peters gute Backstube|Petit Casino|Press & Books|Proxi Super|Reformhaus Bacher|Reformhaus Engelhardt|reformstark Martin|Rewe|Rewe City|REWE Getr\xe4nkemarkt|REWE To Go|Richter Erzgebirge|Richters Altstadt-B\xe4ckerei|Rindchen's Weinkontor|Rischart|R\xfcedu|Sagasser|sander's backstube|Scheck-In Center|Schwerdtner|Schw\xe4lmer Brotladen|Sch\xe4fer's|Selgros|ServiceStore DB|Shell Select|Shell Shop|Sipl|Sonnentor|Spar|Spar Express|Spar Gourmet|Stadtb\xe4ckerei Kamp|Star Mart|Starke B\xe4cker|Steinecke|Steiskal|Sternenb\xe4ck|Stinges|Stop Cafe|Storck Welt Outlet|Str\xf6ck|SuperBioMarkt|Sutterl\xfcty|Tabaktrafik|Tante Enso|Taumberger|Tchibo|TeeGschwendner|tegut|Tiger Mart|Transgourmet|Trink & Spare|trinkgut|U-Store|Unimarkt|V-MARKT|Valero|Viba|Vinzenzmurr|VITALIA Reformhaus|Viva Billa|Volg|vomFASS|von Allw\xf6rden|Wajos|Wasgau|Wiener Feinb\xe4cker Heberer|Wienerroither|Wolsdorff|Yorma's|Zeit f\xfcr Brot|Zeppitz","Amorino|Aposto|Asiahung|Autogrill|Bageterie Boulevard|Beets & Roots|Belchicken|Belushi's|BigChefs|Billa Marktk\xfcche|BLOCK HOUSE|BrewDog|Brezelk\xf6nig|Burger King|Burgerheart|burgerme|Burgermeister|Burrito Company|Cafe Coffee Day|Cafe Del Sol|Cafe Extrablatt|Cafe Frei|Caff\xe8 Spettacolo|Caf\xe9 Amazon|Caf\xe9 Cappuccino|Call a Pizza|Campus Suite|Chuck E. Cheese|Coffee Fellows|Coffee Lab|Coffee Republic|Coop Restaurant|Copenhagen Coffee Lab|Coyote Ugly|dean&david|Ding Tea|Dodo Pizza|Doughnut Time|Eat Happy|Einstein Kaffee|Enchilada|Enilive Caf\xe9|Espresso House|Espressolab|Extreme Pizza|Five Guys|Freddy Fresh|Frittenwerk|Fruitisimo|Gelateria di Berna|Giovanni L.|GOSCH Sylt|Haferkater|Hallo Pizza|Hans im Gl\xfcck|Hard Rock Cafe|Haus des D\xf6ners|IKEA Bistro|IKEA Caf\xe9|IKEA Restaurant|Interspar Restaurant|Janny's Eis|Johnny Rockets|Juan Valdez Caf\xe9|Julius Meinl|KFC|King Kebab|Kochl\xf6ffel|Kung Fu Tea|L'Osteria|La Place|La Romana|Little Caesars|Llaollao|Loving Hut|Ma'loa|Maredo|McDonald's|Migros Restaurant|Migros Take Away|Mikel|Mission BBQ|Mister Donut|New York Pizza|Noodle King|O'Tacos|Olive Garden|Panda Express|Pepper Lunch|Peter Pane|Pizza Hut|Pizza Hut Delivery|Pizza Hut Express|Pizza Max|Pizza Nova|Pokawa|Pommesfreunde|Pret A Manger|Risa Chicken|Royal Donuts|Royal Kebab|Ruby Tuesday|Santa Lucia|Sausalitos|Schweinske|Shiso Burger|Shoo Loong Kan|Simon's Burger|Smiley's|Spizzico|Starbucks|Sticks'n'Sushi|STK|Subway|Sunset Boulevard|Sushi Daily|Sushi Shop|Swing Kitchen|T4 Tea House|Taco Bell|Teeamo|The Barn|Tiger Sugar|tinyfish|Tom N Toms|Tommi's Burger Joint|TOMORO Coffee|Veganista|Wahlburgers|Wild Bean Cafe|Wilma Wunder|WonderWaffel|XiaoLongKan|Xing Fu Tang|Yi Fang Tea","Avon|AYK Sonnenstudio|beautyhairshop|Bipa|Budni|Coiff&Co|Douglas|Dropa|Equivalenza|essanelle|Esthetic Center|Gidor|Hair Express|Hairkiller|House of Hair|Import Parfumerie|Jo Malone|Klier|Klier Hair World|Klipp|Marionnaud|Nature Republic|No+vello|Parf\xfcmerie Becker|Parf\xfcmerie Pieper|Rituals|ROMA Friseurbedarf|Rossmann|Rossmann Express|Sally Beauty|Sassoon Salon|Schuback|Soeder|Styleboxx|Sunpoint|The Body Shop|Ziaja","A3 SPORT|ABC Schuh-Center|Abercrombie & Fitch|Abercrombie Kids|Adidas|Adidas Originals|Agn\xe8s B.|Alexander McQueen|America Today|American Vintage|anika schuh|Anson's|Antoine et Lili|Armani Exchange|AW LAB|AWG-Modecenter|Banana Republic|Bayard|Beldona|Ben Sherman|Betty Barclay|Birkenstock|Bleufor\xeat|Blue Tomato|Bogner|BONITA|BONITA men|Brandy Melville|Breuninger|Brooks Brothers|bruno banani|Calida|Calvin Klein|Camel Active|Camp David|Canada Goose|Caroll|Cartier|CCC|Cecil|Chanel|Charles V\xf6gele|Chicor\xe9e|Church's|Clarks|Coccinelle|Coccodrillo|Cole Haan|Colloseum|Cosmoparis|Cotton On|Cotton On Body|Cotton On Kids|das macht SiNN|De Fursac|Deichmann|Dorotheum Juwelier|Dosenbach|Dune London|Eco-Express|emilio adani|engbers|EQUIVA|Ernsting's family|Esotiq|Essentiel Antwerp|ETERNA|FALKE|Fashion Market|Fitshop|Fj\xe4llr\xe4ven|Foot Locker|Foot Solutions|Fossil|French Connection|Fritz Berger|Fussl|Gap|Gap Body|Gap Kids|Gerry Weber|Gigasport|Gina Laura|Giordano|Giorgio Armani|Globetrotter|Golden Goose|Graff|Gucci|Guess|G\xe9mo|G\xf6rtz|G\xf6rtz 17|H&M Kids|Hackett London|Hallhuber|Hervis|Herzog & Br\xe4uer|Hoka|Huber Shop|Hugo Boss|Humanic|Hunkem\xf6ller|Intersport|Jack Wolfskin|JD Sports|Jeans Fritz|Jimmy Choo|Juwelier Kraemer|K&\xd6|K+K Schuh-Center|Karl Lagerfeld|Kids Foot Locker|KiK|Kleider Bauer|Kr\xe4mer Pferdesport|La Halle|La Martina|Lacoste|Lager 157|Le Slip Fran\xe7ais|Lee Cooper|Leguano|LEOS|liberty woman|LIEBESKIND Berlin|Liu Jo|Louis Vuitton|Lululemon|Manfield|Marc Cain|Marc Jacobs|Max et Moi|Max Mara|Mayer's Markenschuhe|McTREK|Mephisto|Modepark R\xf6ther|Moreboards|Moser Trachtenwelt|Mountain Warehouse|MS Mode|Mulberry|Musette|My Jewellery|MyShoes|NAF NAF|NAME IT|Nature & D\xe9couvertes|New Balance|New Yorker|Nike|Nike Factory Store|NKD|Nudie Jeans|Nuna Lie|O'Neill|Ochnik|Ochsner Sport|Old Navy|Oliver Grant|Olymp & Hades|Omoda|OROVIVO|orsay|Palmers|Pandora|Patagonia|Paul Smith|Peek & Cloppenburg|Pepco|Pepe Jeans|Peter Hahn|Petit Bateau|Phase Eight|Picard|Pimkie|Pittarello|Pletzsch|Polo Ralph Lauren|Porsche Design|Prada|Primark|Puma Outlet|Quick Schuh|Rapha|Red Wing|Reebok|Reno|Richard Mille|Rolex|s.Oliver|Saint Laurent|Salamander|Salomon|Schiesser|Schuh-Mann|Schuhkay|Schuhpark|Seidensticker|SELECTED|Sergent Major|shoe4you|SIDESTEP|Siemes Schuhcenter|sigikid|Sisley|Sizeer|Skiset|Snipes|Speed Queen|Sport 2000|Sports Authority|Sports Direct|SportScheck|Stefanel|Stella McCartney|Street One|street shoes|Stuart Weitzman|Swarovski|Swatch|Sweaty Betty|S\xe9zane|TAG Heuer|Takko Fashion|Tamaris|Tara Jarmon|Ted Baker|Textile house|The Kooples|The North Face|The Walking Company|Tom Ford|Tom Tailor|Tommy Hilfiger|Tommy Hilfiger Kids|Tous|tredy|Trigema|Ulla Popken|Undiz|Valmano|Van Graaf|van Laack|Vanessa Bruno|Vans|Vaude|Versace|VILA|V\xf6gele Shoes|Walbusch|Wash Me|Weekend Max Mara|Wellensteyn|Wempe|White Stuff|Witt Weiden|Wolford|W\xf6hrl|Yours Clothing|Zadig & Voltaire|Zara|Zeeman|Zillertaler Trachtenwelt|\xc9ric Bompard","Avis|B.O.C.|Buchbinder|Call a Bike|carvelo2go|City Bike Linz|DB Reisezentrum|Donkey Republic|Enterprise GO|Fahrrad XXL|go.Center|Green Motion|Hertz|Lime|Little John Bikes|m-way|metropolradruhr|MVG Rad|MVGmeinRad|nextbike Berlin|nextbike Nieder\xf6sterreich|Opel Rent|RegioJet|RegioRad Stuttgart|sigo E-Lastenrad Sharing|Sixt|SprottenFlotte|StadtRAD Hamburg|STARCAR|Swapfiets|teilAuto|Ticketmaster|tokyobike|twsRad|UsedomRad|Velocity Aachen|Velospot|WienMobil Rad|Zweirad-Center Stadler","A&O|AC Hotel|ADAC Gesch\xe4ftsstelle|Adina Hotels|Admiral Sportwetten|AKZENT Hotels|Alltours|Alpha Buchhandlung|Appart'City|Art'otel|Barcel\xf3|Best Western|Best Western Plus|Best Western Premier|Boesner|Buchhandlung Walther K\xf6nig|BW Premier Collection|BW Signature Collection|B\xfccher Pustet|Centro Hotels|Cinemaxx|Cinemotion|Cineplex|Cineplexx|CineStar|citizenM|Clayton Hotels|Club Med|Club Wyndham|Days Inn|Delta Hotels|Derpart Reiseb\xfcro|Dertour Reiseb\xfcro|Destination by Hyatt|Diamond Resorts|Dorint|Eurostars|Exe Hotels|First Reiseb\xfcro|Flair Hotel|Flight Centre|Four Seasons|Garner Hotels|Grand Hyatt|gut-Gebucht|H-Hotels|Hapik|Hard Rock Hotel|Hilton|Hilton Garden Inn|Holiday Inn|Holiday Inn Express|Hotel Indigo|Hotelplan|Howard Johnson|Hugendubel|Hyatt|Hyatt House|Hyatt Place|Ibis|Ibis Budget|Ibis Styles|IntercityHotel|Intertoys|JUFA Hotel|JW Marriott|Kinepolis|King Jouet|Kyriad|Laser Game Evolution|Lego|LEGOLAND|LEGOLAND Discovery Centre|Leonardo Boutique|Leonardo Hotels|Leonardo Royal Hotel|Logis Hotels|ltur|Lumas|L\xfcthy|Mama Shelter|Mandarin Oriental Hotel|Marriott|Mayersche|McPaper|Meininger|Mercure|Monkey Town|Morawa|Motel One|NH Collection Hotels|NH Hotels|nhow|Office Depot|Orell F\xfcssli|Osiander|Pagro|Pan Pacific|Park Hyatt|Park Inn|Park Plaza|Path\xe9|Premier Inn|Premi\xe8re Classe|Reiseland|Residence Inn|Ringhotels|ROFU Kinderland|Ruefa|Rupprecht|Scandic Hotels|Smiggle|Smyths|Spark by Hilton|Spiele Max|St Christopher's Inn|STA Travel|Staycity|Studio 6|Super 8|Sure Hotel|Sure Hotel Collection|Taj|Thalia|The Little Gym|The Luxury Collection|the niu|The Social Hub|Thomas Cook|Tipico|Topgolf|Toyoko Inn|Tribute Portfolio|TUI ReiseCenter|Turkish Airlines|UCI Kinowelt|Urban Air|Vienna House|W Hotels|Waldorf Astoria|Warhammer|Weltbild|Wolle R\xf6del|Wyndham|Wyndham Garden|Wyndham Grand|YOTEL|Zleep Hotel","Activ Fitness|Barry's|Basic-Fit|Beat81|clever fit|CrossFit|EasyFitness|FitActive|Fitbox|Fitness First|Fitness First Ladies|FITSEVENELEVEN|FitX|High5|Holmes Place|INJOY|JOHN REED Fitness|Kieser|K\xf6rperformen|Let's Go Fitness|McFit|Mrs. Sporty|PureGym Swiss|update Fitness|wellyou|World Gym","Apple Store|ARLT Computer|AY YILDIZ|Bosch|Bose|Capi Electronics|Conrad|Coolblue|cyberport|Euronics|Fnac|Hartlauer|HiFi Klubben|Holzleitner|Huawei|InMotion|Interdiscount|JBL|K&M Elektronik|Kamera Express|Kodak Express|MediaMarkt|Medimax|Miele|Mobilezone|notebooksbilliger.de|Red Zac|Rexel|Samsung|Saturn|Sonepar|Sony|Sony Centre|Xiaomi|Yesss Elektro|yourfone","abele optik|Ace & Tate|aktivoptik|Alain Afflelou|Alphega Pharmacy|Amavita|Apollo-Optik|Audika|Becker + Fl\xf6ge|Binder Optik|Brillen Rottler|brillen.de|Coop Vitality|easyApotheke|eyes + more|Fielmann|Geers|Hansaton|H\xf6rger\xe4te Seifert|KIND H\xf6rger\xe4te|KRASS Optik|MATT optik|McOptic|Medbase|MEINDENTIST|Mister Spex|Neuroth|Optic 2000|Optical Center|Optiker Bode|Pearle|Pharmacie Populaire|Pharmacie Principale|pro optik|Ray-Ban|Sun Store|TopPharm|Visilab|Vision Express|Vitakustik|Viu","Blume 2000|Blumen B&B|Blumen Risse|Elbenwald|Henry Laden|Holland Blumen Mark|Magasin du Monde|Nanu-Nana|Oxfam|Pylones","freenet|Swisscom|Telekom Shop|Vodafone","Allianz|ARAG|AXA|Barmenia|BGV|Debeka|DEVK|Ergo|Generali|Gothaer|Grawe|HanseMerkur|HDI|Helvetia|HUK-Coburg|Lagerbox|LVM|Mecklenburgische|MyPlace-SelfStorage|N\xfcrnberger Versicherung|Provinzial|R+V Versicherung|Shurgard Self-Storage|Signal Iduna|Storebox|SV SparkassenVersicherung|Swiss Life|Uniqa|VGH|W\xfcrttembergische|W\xfcstenrot|\xd6VB","Ace Hardware|ADLO|Bauhaus|BAUKING|BauSpezi|BayWa|BayWa Baustoffe|Bellaflora|Boels|Braun M\xf6bel Center|Brillux|Butlers|Centershop|Chateau d'Ax|Conforama|Coop Bau+Hobby|Dehner|Dille & Kamille|English Home|EuroShop|Farrow & Ball|Felbermayr|Fissler|Flying Tiger Copenhagen|Gaggenau|GiFi|Globus Baumarkt|Grand Line|Hagebaumarkt|Hardeck|Hellweg|HERKULES Bau&Garten|Herman Miller|Heytens|home24|Hornbach|HTI Gruppe|H\xf6ffner|Iittala|IKEA|IKEA Planning Studio|Intratuin|JalouCity|Kibek|Kiloutou|KODi|KR\xdcMET|K\xfcchen Aktuell|K\xfcchen Schaffrath|K\xfcchenTreff|Leroy Merlin|Livique|Loxam|Lumimart|Madame Coco|Maisons du Monde|Marquardt K\xfcchen|Matratzen Concord|MEDA K\xfcchenfachmarkt|MFO Matratzen|Multipolster|M\xe4c-Geiz|M\xf6bel Boss|M\xf6bel Kraft|M\xf6bel Martin|M\xf6belix|Ostermann|Otto's|Pfennigpfeiffer|PLANA K\xfcchenland|Poltronesof\xe0|porta K\xfcchenwelt|Postenb\xf6rse|Raab Karcher|Raiffeisen Baucenter|Raiffeisen-Markt|REDDY K\xfcchen|RHG Baustoffe|Richter+Frenzel|Rolf Benz|Rusta|Rutar|Sabag|Schaffrath|Sconto M\xf6bel Sofort|Screwfix|Seats and Sofas|Segm\xfcller|Sonderpreis Baumarkt|Swiss Sense|TEDi|tedox|toom Baumarkt|V-BAUMARKT|west elm|WMF|Wreesmann|Xenos|Yves Delorme|Zara Home|ZG Raiffeisen Baustoffe|ZG Raiffeisen Markt|zurbr\xfcggen","AniCura|Das Futterhaus|Fressnapf|K\xf6lle Zoo|Maxi Zoo|MEGAZOO|Qualipet|Zoo & Co.","Arbeiter-Samariter-Bund|Arbeiterwohlfahrt|Babilou|baby-walz|BabyOne|Deutscher Kinderschutzbund|Guidepost Montessori|Lebenshilfe|Suavinex|Volkssolidarit\xe4t","AOK Baden-W\xfcrttemberg|AOK Bayern|AOK Hessen|AOK Niedersachsen|AOK Nordost|AOK Nordwest|AOK Plus|AOK Sachsen-Anhalt|Bahn-BKK|Barmer|BIG Gesundheit|BKK-VBU|DAK Gesundheit|DKV|hkk Krankenkasse|IKK classic|IKK Die Innovationskasse|IKK gesund plus|IKK S\xfcdwest|KKH|Knappschaft|Techniker Krankenkasse"],x.w)
+D.dNu={"rock\\s+am\\s+ring|rock\\s+im\\s+park":0,"sim\\s+karte":1,"center\\s+parcs?":2,"[48]\\s?k(?=\\s)":3,"(?:7|seven)[\\s-]?up":4,"after\\s+eight":5,"(?:2\\.|zweite)\\s*hand":6,"(?:4|vier)\\s+gewinnt":7,"formel\\s+(?:1|eins)":8,"(?:kohle|asche|knete|moneten)(?=\\s+f\xfcr\\s+(?!(?:den|die|das)\\s+(?:grill|feuer|kamin)))":9,"(?:f\xfcr\\s+lau|umsonst|gratis|kostenlos)\\s+rein(?:gekommen|gegangen)?,?":10,"wd[\\s-]?40":11,"3[\\s-]?d[\\s-]?drucker":12,"(?<=(?:bankomat|geld|euro|bar|\\d)\\s(?:\\S+\\s){0,3})behoben":13,"handy(?=(?:\\s+[a-z0-9]+)?\\s+rechnung)":14,"(?<=(?:linien|bvg|mvv|mvg|hvv|vbb|vrr|kvb|vvs|rmv|\xf6bb|bahn|bus|sbb)\\s)jahreskarte":15,"bar(?=\\s+mit\\s+(?:freund|kolleg|kumpel|den\\s+(?:jungs|m\xe4dels|kolleg|kumpel)))":16,"essen(?=\\s+(?:f\xfcr\\s+\\S+\\s+)?(?:eingekauft|einkaufen|gekauft|kaufen)(?![a-z\xe4\xf6\xfc\xdf])|\\s+(?:von|bei|beim|aus|vom|im)\\s+(?:dem\\s+)?(?:rewe|edeka|aldi|lidl|penny|netto|kaufland|norma|tegut|globus|supermarkt|discounter))":17,"(zugesteckt|geschenkt|gegeben|\xfcberwiesen|geschickt|zur\xfcckgegeben|gepaypalt|bekommen|gekriegt|ausgegeben|bezahlt|gezahlt|gekauft|geholt)\\s+und\\s+(?:dann\\s+)?ich(?=\\s+(?:hab|habe|war)\\s)":18,"\xf6l(?=\\s+\\d{1,2}w)":19,"(shisha|cocktail|sushi|tapas|salat|wein|saft|snack|sport|hotel|milch|strand)\\s+bar(?!\\s+(?:be|ge)zahlt)":20,"\xf6ffi(?:s|[\\s-]*karte|[\\s-]*ticket)?":21,"sub\\s+way":22,"(?:he)?reingekommen(?:\\s+(?:sind|ist))?":23,"(?:he)?raus\\s?(?:gegangen|gingen|ging)(?:\\s+(?:sind|ist))?":24,"(?:et)?was\\s+(?:(?:sch\xf6nes|neues)\\s+)?zum\\s+anziehen":25,"(?:et)?was\\s+(?:(?:sch\xf6nes|neues)\\s+)?zum?\\s+lesen":26,"(?:et)?was\\s+zum\\s+(?:putzen|saubermachen|sauber\\s+machen)":27,"(?:et)?was\\s+zum\\s+(?:schreiben|malen)":28,"(?:et)?was\\s+(?:s\xfc\xdfes|zum\\s+naschen|zum\\s+knabbern)":29,"(?:et)?was\\s+zwischen\\s+die\\s+z\xe4hne":30,"(?:et)?was\\s+gegen\\s+(?:(?:die|den|das|meine|meinen)\\s+)?(?:kopfschmerzen|kopfweh|halsschmerzen|bauchschmerzen|r\xfcckenschmerzen|zahnschmerzen|schmerzen|husten|schnupfen|erk\xe4ltung|grippe|fieber|allergie|heuschnupfen|sodbrennen|durchfall|\xfcbelkeit|pickel)":31,"(?:karre|kiste|auto|wagen)\\s+(?:voll\\s?gemacht|voll\\s?getankt)":32,"(?:karre|kiste|auto|wagen)\\s+(?:gewaschen|waschen(?:\\s+lassen)?)":33,"bude(?=\\s+\\d{3,4}(?:\\s*\u20ac|\\s+euro)?\\s*$)":34,"lappen\\s+weg":35,"google\\s+ads?":36,warens:37,"h\\s*(?:und|&|\\+|u\\.?)\\s*m":38,"c\\s*(?:und|&|\\+|u\\.?)\\s*a":39,"d\\s*\\.?\\s*m\\.?":40,"de\\s?em":41,"d-m":42,"kauf\\s+land":43,"rewe\\s?(?:city|center|to go)":44,"(?:reve|rehwe|revue|rebe|r\xe4we|rewel|revi|rewo|re we|r\xe4v\xe9)":45,"aldi\\s+(?:s\xfcd|nord)":46,"(?:alldi|aldie|haldi)(?=\\s+\\d|$)":47,"(?:lidel|liedel|liedl|lidle|little(?!\\s+(?:john|caesar|gym))|lidll|litl)":48,"(?:edekar|ede\\s?k(?:a)?|e\\s?deka|edeca|\xe4deka|edika)":49,"(?:pennie|penni|pennymarkt|penny\\s+markt)":50,"(?:netto\\s+markt|netto\\s+marken-discount)":51,"(?:ro\xdfmann|rosmann|ross\\s?mann|rossman|ro\xdf\\s+mann)":52,"(?:mc|mac|m\xe4c|meck)[\\s-]?(?:donald'?s?|donalds|doof)":53,"(?:m\xe4cces|mecces|mecca|m\xe4cs|meces|m\xe4ckes|mcces|m\xe4ces|m\xe4ckis|meckes|macces|mekkes)":54,"(?:burger\\s+king|burger\\s+kings)":55,"(?:media\\s*[- ]?\\s*markt|mediamarkt)":56,"(?:tk|tj|t\\.k\\.)\\s*(?:maxx|max|mags)":57,"(?:kaffee|kaffe|caf\xe9)\\s+to\\s+go":58,"(?:kaffe|kaff\xe4|kaffeh)":59,"(?:t\xf6ner|d\xf6\xf6ner|d\xf6nner|d\xf6nar|d\xf6na)":60,"(?:kebap|kebab|kepab|k\xe4bab)":61,"(?:speti|sp\xe4tti|sp\xe4hti|sp\xe4ty|spety)":62,"(?:pay\\s+pal|pai\\s*pal|pay\\s*pel|peipal|pepal|peypal)":63,"(?:deutsche|die)\\s+bahn":64,"(?:db)":65,"(?:u|s)[\\s-]bahn":66,"fitness\\s+studio":67,"mc\\s*fit":68,"(?:net\\s+flix|netflicks|netz\\s*flix)":69,"(?:spotifei|spottify|spotifei|spoti\\s*fy)":70,"disney\\s*(?:plus|\\+)":71,"(?:amazon|amazone)\\s+prime":72,"(?:amazone|amason|\xe4mazon)":73,"(?:friseuse|fris\xf6hr|frisur|friseurin|fris\xf6r|fris\xf6rin)":74,"(?<!parf\xfcmerie\\s)(?:bekker|becker(?!\\s*(?:\\+|&|und)?\\s*fl\xf6ge)|b\xe4gger|b\xe4cka)":75,"(?:lieferandoo|liefer\\s+ando)":76,"hello\\s*fresh":77,"kfz[\\s-]steuer":78,"kfz[\\s-]versicherung":79,"escape\\s+(?:room|raum|game)":80,"(?:free\\s*now|frie\\s*nau)":81,"trade\\s+republic":82,"play\\s?station\\s+plus":83,"burger\\s+laden":84,"d\xf6ner\\s+(?:mann|laden|bude)":85,"fitness\\s+center":86,"versicherung\\s+(?:f\xfcrs\\s+|vom\\s+|f\xfcr\\s+das\\s+)?auto":87,"strom\\s?guthaben":88,"gas\\s?guthaben":89,"dm(?:\\s+|-)(?:drogerie(?:\\s?markt)?|markt|filiale)":90,"bau\\s+haus":91,"kentucky(?:\\s+fried\\s+chicken|\\s+freid\\s+chicken)?":92,"(?:juber|uba)(?=\\s+(?:\\d|nach|zum|zur|f\xfcr|fahrt))":93,"taks(?:i|y)":94,"fries\xf6r(?:in)?":95,"jee?n[zs]e?":96,"(?:free|fri|fre)\\s?(?:seur|s\xf6r|s\xf6hr)":97,"medi(?:a|en)\\s?mark(?:t|et)?|media\\s+macht":98,"prim(?:a|ar|er)?\\s?m?a?rkt|prei\\s?mark":99,"rest[aoe]r(?:o|a|au|on)nt?s?|restoran[dt]?":100,"(?:tschibo|chibo|schibo|tchi\\s?bo)":101,"(?:ne|eine|die)\\s+halbe(?=\\s+(?:geg\xf6nnt|getrunken|bier|beim|im|\\d))":102,"(?:weihnachts|geburtstags)geld(?=\\s+(?:f\xfcr|an)\\s+(?!mich|uns))":103,"(?:ps|play\\s?station)\\s?[345](?=\\s)":104,"galaxy\\s+[saz]\\s?\\d{1,2}(?=\\s)":105,"v[\\s-]power":106,"levi\\W?s\\s+\\d{3}(?=\\s+\\d)":107,"fast[\\s-]food":108,"lego[\\s-]techni[ck]":109,"fahrrad\\s+reparatur":110,"handy\\s+reparatur":111,"auto\\s+reparatur":112,"sitzplatz\\s+reservierung":113,"go[\\s-]kart(?:fahren|bahn)?":114,"(?:tages|abend|jahres|zehner)karte\\s+(?:f\xfcr\\s+(?:die|den|das)\\s+)?(?=(?:therme|sauna|zoo|schwimmbad|freibad|kletterhalle|boulderhalle|skilift|freizeitpark|messe))":115,"(?<!nummer\\s)(?<!nr\\.?\\s)4711(?=\\s+(?:f\xfcr\\s+)?\\d)":116,"studio\\s+\\d{1,3}(?=\\s+[a-z\xe4\xf6\xfc\xdf])":117,"pier\\s+\\d{1,2}(?=\\s+[a-z\xe4\xf6\xfc\xdf])":118,"bus\\s+\\d{2,3}(?=\\s+(?:ticket|fahrkarte|fahrschein|nach|zum|zur|bis))":119,"(?:microsoft\\s+)?office\\s+365|microsoft\\s+365":120,"apple\\s+music":121,"apple\\s+tv(?=\\s+(?:plus|abo|\\+)|\\s+\\d{1,2}(?:[.,]\\d\\d)?(?:\\s*\u20ac|\\s+euro|\\s*$))(?:\\s*(?:plus|\\+))?":122,"google\\s+one":123,"share\\s+now":124,"coca\\s?cola":125,"mezzo\\s?mix":126,"club\\s?mate":127,"red\\s?bull":128,"monster\\s+energy":129,"capri\\s?sonne|capri\\s?sun":130,"fritz\\s?[ck]ola":131,"kinder\\s+bueno":132,"ritter\\s+sport":133,"funny\\s+frisch":134,"ben\\s*(?:und|and|&|&)\\s*jerr?y\\W?s":135,"(?:doktor|dr\\.?)\\s*oetker":136,"dolce\\s+gusto":137,"ferrero\\s+rocher":138,"tic\\s?tac":139,"hohes\\s+c":140,"pom\\s?b\xe4r(?:en)?":141,"head\\s*(?:and|und|&)\\s*shoulders":142,"oral\\s+b":143,"blend\\s?a\\s?med":144,"old\\s+spice":145,"meister\\s+proper":146,"lucky\\s+strikes?":147,"wick\\s+medinait":148,"frozen\\s+yog(?:h)?urt":149,"dim\\s+sum":150,"pull\\s*(?:and|und|&|&)\\s*be?ar":151,"yves\\s+rocher":152,"media\\s+world":153,"cinema\\s+(?:max|maxx)|cine\\s?max":154,"super\\s+plus(?=\\s|,|$)":155,"n\xe4gel\\s+(?:machen|gemacht|lackieren|lackiert)(?:\\s+(?:lassen|gelassen))?":156,"bart\\s+(?:stutzen|schneiden|trimmen|rasieren)(?:\\s+(?:lassen|gelassen))?":157,"blut\\s+(?:abnehmen|abgenommen)":158,"(?:spa\\s*ti|spatti)":159,"(?:tik|tick)\\s+et":160,"(?:bau\\s+markt)":161,"(?:super\\s+markt)":162,"(?:tank\\s+stelle)":163,"(?:wochen\\s+(?:einkauf|markt))":164,"(?:vollgetankt|vertankt|voll\\s+getankt|gedankt|gethankt|betankt|aufgetankt|jetankt|tankt)":165,"(?:e|i)\\s*-?\\s*kea":166,"flix\\s+bus":167,"windows\\s+(?:10|11|12)(?!\\s*(?:\u20ac|euro))":168,"noch\\s+(?:eine|ne)\\s+(?:neue\\s+)?kategorie":169,"hin(?=(?:\\s+(?:und|auch|dann|war\\w*|kost\\w*)|\\s*,|\\s+\\d+(?:[.,]\\d+)?|\\s*\u20ac|\\s+euro)*\\s+zur\xfcck(?!\\s*(?:ge|be)))":170,"(?<=(?<![a-z\xe4\xf6\xfc\xdf])(?:hin|hinfahrt)(?![a-z\xe4\xf6\xfc\xdf])[^a-z\xe4\xf6\xfc\xdf]*(?:(?:und|euro|auch|dann|war\\w*|kost\\w*)[^a-z\xe4\xf6\xfc\xdf]*)*)zur\xfcck(?!\\s*(?:ge|be))":171,"hinfahrt\\s+und\\s+r\xfcckfahrt":172,"eins(?=\\s+(?:f\xfcr|von|mit)\\s+[a-z\xe4\xf6\xfc\xdf])|(?<=noch\\s)eins(?=\\s|$|,)":173,"(?:kiste|kasten|tr\xe4ger)\\s+(bier|weizen|pils|radler)":174,"(?:halt|eben|so|also|\xe4hm?|dann)(?=\\s+(?:hei\xdft|heisst)\\s)":175,"(?<=liter\\s)super(?:\\s+(?:plus|e10|e5|bleifrei))?":176,"reparatur\\s+(?:vom|von|am|des|f\xfcr)(?=\\s+[a-z\xe4\xf6\xfc])":177,"raclette[\\s-]zutaten":178,"\xf6l(?=\\s+(?:nachgef\xfcllt|nachf\xfcllen|gewechselt))":179,"schwarz(?=\\s+gefahren)":180,"(?<=(?:\\d\\s?cent|(?<![\\d.,])1\\s?(?:\u20ac|euro))\\s)(?:f\xfcr\\s+)?(?:die\\s+)?toilette|toilette(?=\\s+(?:1|einen)\\s?(?:\u20ac|euro)|\\s+\\d\\d\\s+cent)":181,"coiffeu(?:r|se)":182,"zn\xfcni|zvieri":183,"usb[\\s-]?[23c](?:\\.[0-2])?\\s+kabel":184,"(?:fifa|ea\\s+fc|fc)\\s+2\\d(?!\\s*(?:\u20ac|euro))":185,"birne(?=\\s+f\xfcr\\s+(?:die|eine|meine)\\s+[a-z\xe4\xf6\xfc\xdf]*lampe)":186,"kiwi(?=\\s+tickets?)":187,"rote\\s+bee?te?":188,"cr[e\xe8\xe9]me\\s+fra[i\xee]che":189,"tonic\\s+water":190,"flat\\s+white":191,"pho(?:\\s+(?:bo|suppe))?":192,"all\\s+you\\s+can\\s+eat":193,"handy(?=\\s+[1-4]?\\d(?:[.,]\\d\\d)?(?:\\s*(?:\u20ac|euro)|\\s*(?:,|\\.|$)))":194,"(?:49|58|63)[\\s-]?(?:euro|\u20ac)[\\s-]?ticket":195,"deutschland\\s+ticket":196,"(?:tages\\s+geld)":197,"essen\\s+(?:gegangen|gehen|gewesen|(?:waren|war)(?!\\s+(?:(?:nur|doch|eher|es|blo\xdf|aber)\\s+)*\\d))":198,"(?:war|waren|bin|sind)\\s+(?:heute\\s+|gestern\\s+|lecker\\s+|sch\xf6n\\s+|zu\\s+zweit\\s+)?essen(?=\\s+(?:und|f\xfcr|mit|beim|in)|\\s*[,.])":199,"geld\\s*automat(?:en)?":200,"(?:frisea|fris\xf6a|fris\xf6r(?:salon)?|frisiersalon)":201,"(?:koffie|koffi|kafe|kaf\xe9|kaffi)":202,"(?:(?:ich|wir)\\s+)?(?:(?:will|m\xf6chte|brauche|mag|bitte|aber|daf\xfcr|da)\\s+)*kein(?:e|er)?\\s+neue\\s+kategorie(?:\\s+(?:anlegen|erstellen|machen|daf\xfcr|bitte))*":203,"(?:(?:das|es|der|die)\\s+)?(?:passt|geh\xf6rt)\\s+(?:in|zu)\\s+keine[r]?\\s+(?:meiner\\s+)?kategorien?":204,"(?:ohne|keine)\\s+(?:eine\\s+)?kategorie|ohne\\s+zuordnung|nicht\\s+zugeordnet":205,"(?:mach|leg|erstell)\\w*\\s+(?:(?:mir|da|daf\xfcr|bitte|mal|doch|einfach)\\s+)*eine\\s+neue(?:\\s+an)?(?=\\s*(?:bitte|danke|daf\xfcr|[,.]|$))":206,"kategorie[\\s,.]+(?:wie\\s+(?:w\xe4re?|w\xe4rs|w\xe4r)(?:\\s+es)?\\s+mit|vielleicht|sowas\\s+wie|so\\s+was\\s+wie|zum\\s+beispiel)":207,"(?<=(?:beim|bei|im|zum|vom)\\s)spar(?=\\s|$)":208,"(?:g(?:e)?schdern|gescht?ern|jestern|gestan|gestrn)":209,"(?:heid|heit|hoid|h\xfct)":210,"(?:leberkas|leberkass|l\xe4berk\xe4s)":211,"bubble\\s*(?:tea|tee|ti)":212,"(?:bezahlt|gezahlt)\\s+bekommen":213,"lass\\s+(?:mal|es|das|stecken)(?=\\s*(?:$|[,.]|sein|gut|bitte))":214,"vergiss\\s+(?:es|das)(?=\\s*(?:$|[,.]|wieder|bitte)|\\s+[a-z\xe4\xf6\xfc]+\\s+\\d)":215,"waschen\\s+und\\s+(?:schneiden|f\xf6hnen|legen)":216,"guthaben\\s+(?:auf(?:s|\\s+das|\\s+mein)|f\xfcrs|f\xfcr\\s+mein)\\s+handy":217,"star\\s+bucks":218,"(?:ikeja|ikja|ikeia|ikiea|i\\s?kea)":219,"(?:mc|mac|meck)\\s?(?:donald|donalds|donals|donalds)":220,"(?:z\\s?mittag|zmittag|znacht|zvieri|zmorge)":221,"(?<=beim\\s)beck":222,"doch\\s+keine\\s+neue(?=\\W*$)":223,"(?:erh\xf6he?|reduziere?|korrigiere?)\\s+(?:es\\s+|das\\s+|den\\s+betrag\\s+)?auf":224,"datum(?=\\s+(?:gestern|vorgestern|heute|am\\s|letzte))":225,"(ibu(?:profen)?|paracetamol|aspirin)\\s+\\d{3,4}(?!\\s*(?:\u20ac|euro|,))":226,"ferngesteuertes?\\s+(?:auto|boot|flugzeug)":227,"sd-?\\s?karten-?\\s?leser":228,"uber\\s?-?eats":229,"1\\s?a\\s+auto\\s?service":230,"a\\.?\\s?t\\.?\\s?u\\.?":231,"s\\.?\\s?oliver":232,"(?:1|eins)\\s*(?:&|und)\\s*(?:1|eins)(?!\\s*(?:\u20ac|euro|,|\\.\\d))":233,"mr\\.":234,"mrs\\.":235,"aus\\s+versehen":236,"im\\s+wert\\s+von":237,"(?:kein|keine)\\s+(?:plan|ahnung)":238}
+D.dLd=new B.X(D.dNu,["Festival","Simkarte","Ferienpark","","Limo","Pralinen","Secondhand","Viergewinnt","Formel-Eins","Geld","","WD-40","Drucker","abgehoben","Handyvertrag","Monatskarte","Kneipe","Lebensmittel","$1, ich","Motor\xf6l","$1bar","\xd6ffis","Subway","bekommen",", ausgegeben","Kleidung","Buch","Putzmittel","Stifte","S\xfc\xdfigkeiten","Imbiss","Medikamente","getankt","Autow\xe4sche","Miete","Bu\xdfgeld","Google-Ads","waren","H&M","C&A","dm","dm","dm","Kaufland","Rewe","Rewe","Aldi","Aldi","Lidl","Edeka","Penny","Netto","Rossmann","McDonald's","McDonald's","Burger King","MediaMarkt","TK Maxx","Kaffee","Kaffee","D\xf6ner","Kebab","Sp\xe4ti","PayPal","Bahn","Bahn","Bahn","Fitnessstudio","McFit","Netflix","Spotify","Disney","Prime","Amazon","Friseur","B\xe4cker","Lieferando","HelloFresh","Kfz-Steuer","Kfz-Versicherung","Escape-Room","FreeNow","Trade-Republic","PlayStation-Plus","Burgerladen","D\xf6nerladen","Fitnesscenter","Autoversicherung","Guthaben Strom","Guthaben Gas","dm","Bauhaus","KFC","Uber","Taxi","Friseur","Jeans","Friseur","MediaMarkt","Primark","Restaurant","Tchibo","Bier","Geschenk","PlayStation","Galaxy","V-Power","Levis","Fastfood","Lego","Fahrradreparatur","Handyreparatur","Autoreparatur","Sitzplatzreservierung","Gokart","","Parf\xfcm","Studio","Pier","Bus","Microsoft-Office","Apple-Music","AppleTV","Google-One","ShareNow","Coca-Cola","Mezzo-Mix","Club-Mate","Red-Bull","Monster-Energy","Capri-Sun","Fritz-Kola","Kinder-Bueno","Ritter-Sport","Funny-Frisch","Ben-Jerrys","Dr-Oetker","Dolce-Gusto","Ferrero-Rocher","Tic-Tac","Hohes-C","Pom-B\xe4r","Head-and-Shoulders","Oral-B","Blend-a-med","Old-Spice","Meister-Proper","Lucky-Strike","Wick-MediNait","Frozen-Yogurt","Dimsum","Pull&Bear","Yves-Rocher","MediaMarkt","Cinemaxx","Benzin","Nagelstudio","Friseur","Blutabnahme","Sp\xe4ti","Ticket","Baumarkt","Supermarkt","Tankstelle","Wocheneinkauf","getankt","IKEA","Flixbus","Windows","eine neue Kategorie","Hinfahrt","R\xfcckfahrt","R\xfcckfahrt","einer","Bierkasten","","Benzin","f\xfcr","Lebensmittel","Motor\xf6l","schwarzfahren","WC-Besuch","Friseur","Imbiss","USB-Kabel","Videospiel","Gl\xfchbirne","Flug","Rotebete","Cremefraiche","Tonicwater","Flatwhite","Phosuppe","Buffet","Handyvertrag","Deutschlandticket","Deutschlandticket","Tagesgeld","Essen","Essen","Automaten","Friseur","Kaffee","keineneue","passt","ohnekategorie","neue Kategorie anlegen","Kategorie namens","Spar-Markt","gestern","heute","Leberk\xe4s","BubbleTea","eingegangen","vergiss es",". vergiss es. ","Friseur","Handyguthaben","Starbucks","IKEA","McDonalds","Mittagessen","B\xe4cker","keineneue","\xe4ndere auf","das war","Ibuprofen","Spielzeugauto","Kartenleser","Lieferando","Autoservice","ATU","sOliver","EinsUndEins","mr","mrs","","",""],x.w)
+D.dNz={drei:0,vier:1,"f\xfcnf":2}
+D.dLh=new B.X(D.dNz,[3,4,5],x.I)
+D.dQ3={"ben+[iy]e?":0,normal:1,"hobb[iy]s?|ob|opi|opa\\s?i|oppa":2,"mill?er|m\xfchler":3,"kick|kicks|keks":4,"aktion|auktion":5,"italia|dalia|talia":6,ca:7,"wecker|becher":8,"teddy|teddi|tedy":9}
+D.dLr=new B.X(D.dQ3,["Penny","Norma","Obi","M\xfcller","KiK","Action","Thalia","C&A","B\xe4cker","TEDi"],x.w)
+D.dOX={g:0,gramm:1,pfund:2,kilo:3,kilos:4,kg:5,kilogramm:6,ml:7,milliliter:8,liter:9,l:10,cm:11,zentimeter:12,meter:13,kilometer:14,km:15,quadratmeter:16,qm:17,dutzend:18,kwh:19,kilowattstunde:20,kilowattstunden:21,stunde:22,stunden:23,tag:24,tage:25}
 D.a0R=new B.d("g",1)
-D.erV=new B.d("g",500)
+D.erW=new B.d("g",500)
 D.r4=new B.d("g",1000)
 D.a0U=new B.d("l",1)
 D.a0V=new B.d("l",1000)
 D.a0W=new B.d("m",1)
-D.evb=new B.d("m",100)
+D.evc=new B.d("m",100)
 D.a0X=new B.d("m",1e5)
 D.a0Z=new B.d("q",1)
-D.epU=new B.d("d",1)
+D.epV=new B.d("d",1)
 D.Al=new B.d("k",1)
 D.a0T=new B.d("h",1)
 D.a11=new B.d("t",1)
-D.zM=new B.X(D.dOW,[D.a0R,D.a0R,D.erV,D.r4,D.r4,D.r4,D.r4,D.a0U,D.a0U,D.a0V,D.a0V,D.a0W,D.a0W,D.evb,D.a0X,D.a0X,D.a0Z,D.a0Z,D.epU,D.Al,D.Al,D.Al,D.a0T,D.a0T,D.a11,D.a11],B.a4("X<j,+(j,u)>"))
-D.dSC={lebensmittel:0,essen:1,drogerie:2,kleidung:3,tanken:4,"mobilit\xe4t":5,freizeit:6,sport:7,reise:8,technik:9,geschenk:10,gesundheit:11,abo:12,wohnen:13,versicherung:14,einrichtung:15,sparen:16}
-D.dLs=new B.X(D.dSC,["konsum real kochbox marley-spoon biokiste gem\xfcsekiste fr\xfcchte markthalle teilchen naschen naschzeug salziges n\xfcsschen knabberkram cupcakes sauerteig zigarillos tabakwaren weinhandlung weingut milchprodukte trockenfr\xfcchte studentenfutter\n","wirt \xe4bbelwoi ebbelwoi \xe4ppler apfelwein kellner kellnerin bar fr\xfchst\xfccksbuffet lieferessen asiatisch chinesisch thail\xe4ndisch vietnamesisch mexikanisch indisch koreanisch smoker weinabend weinchen aperitif hugo eisessen kaffeetrinken afterwork feierabendbierchen ente\n","sephora entferner nagellackentferner duft d\xfcfte skincare hautpflege gesichtspflege haarpflege pflegeprodukte zahnpflege bartpflege k\xf6rperpflege enthaarung t\xe4towierung tattoostudio str\xe4hnchen locken haarstylist extensions barbershop hygieneartikel periodenunterw\xe4sche monatshygiene hygiene\n","botten latschen treter anziehsachen sommerkleid abendgarderobe schl\xfcpfer reizw\xe4sche bademode badesachen schwimmsachen wintersachen highheels high-heels accessoires armreif goldschmied uhrmacher laborkittel arbeitssachen wintermode sommermode altkleider\n","karre autozubeh\xf6r autopflege autokosten autokauf autoreinigung firmenwagen pkw abschleppen abschleppkosten blechschaden familienauto oldtimer\n","bimkarte radl radtour fahrgeld pendeln arbeitsweg nachhauseweg heimfahrt drahtesel flieger fliegen schwebebahn\n","k\xe4rwa kirwa kerwa kerb kurztrip roadtrip wochenendtrip trip ferien ferienpark reisen unterkunft ostsee urlaubstag wildpark tierwelt streichelzoo zoobesuch tiergarten skins doppelkopf puzzeln techno nachtleben weggehen kinobesuch kinoabend filmabend stadtfest sommerfest sch\xfctzenfest stra\xdfenfest themenpark sightseeing galerie rubbellose lotterie eurojackpot fallschirmspringen fallschirmsprung bungee turnier jagdschein musikgarten hubschrauberflug rundflug segelflug ballonfahrt ballonfahren geocaching schatzsuche krimidinner rave kanutour wiesn briefmarkensammlung videos meditation handlettering t\xf6pferkurs\n","workout krafttraining muckibude training turnen gymnastik marathon halbmarathon triathlon volkslauf startgeld wassergymnastik kickboxen thaiboxen fechten cheerleading hyrox joggen\n","kurztrip roadtrip wochenendtrip trip ferien ferienpark reisen unterkunft sightseeing\n","hifi patronen druckerpatronen bluetoothbox hardware nas datensicherung wischroboter saugroboter roboter datenrettung handyreparatur\n","pr\xe4sent aufmerksamkeit donation patenschaft patenschaften greenpeace wwf obdachlose obdachloser bettler kollekte seenotrettung \xfcberraschung\n","doktor doc erk\xe4ltung grippe schnupfen husten heuschnupfen allergie allergien migr\xe4ne kopfschmerzen diabetes asthma verh\xfctung gyn\xe4kologe gyn\xe4kologin dermatologe hom\xf6opathie blutdruck blutzucker blutwerte sanit\xe4tshaus vorsorge vorsorgeuntersuchung ern\xe4hrungsberatung krankenwagen rettungswagen krankentransport arztkosten narkose\n","podcast podcasts soundcloud storytel bookbeat musikabo copilot midjourney openai gemini passwortmanager virenschutz antivirus webhosting homepage webseite website wordpress onlinedienste mediathek onlyfans\n","betriebskosten energie installateur badsanierung renovierung sanierung maurer trockenbau ger\xfcstbau winterdienst entsorgung selfstorage lagerraum g\xe4rtner hausreinigung fensterreinigung glasreinigung ofenreinigung gastherme thermenwartung w\xe4rmepumpe instandhaltung wasserschaden hochwasser spedition schl\xfcssel\xfcbergabe untermieter\n","rechtsschutz berufsunf\xe4higkeit insassenversicherung reiser\xfccktritt\n","haushaltswaren bodenbelag rollladen rolll\xe4den plissee babyzimmer bad flur esszimmer g\xe4stezimmer arbeitszimmer kinderzimmer jugendzimmer schlafzimmer wohnzimmer kakteen eisenwaren\n","fonds investieren investment wertpapiere trading b\xf6rse ersparnisse notgroschen notreserve ethereum silberbarren goldbarren\n"],x.w)
-D.dQL={zehn:0,elf:1,"zw\xf6lf":2,dreizehn:3,vierzehn:4,"f\xfcnfzehn":5,fuffzehn:6,sechzehn:7,siebzehn:8,achtzehn:9,neunzehn:10}
-D.dLu=new B.X(D.dQL,[10,11,12,13,14,15,15,16,17,18,19],x.I)
-D.dRU={"\xe4":0,"\xf6":1,"\xfc":2,y:3,j:4,"\xe9":5,"\xe8":6,"\xea":7,"\xe0":8,"\xe1":9,"\xf4":10,"\xf3":11,"\xe7":12,v:13,w:14,g:15,c:16,q:17,d:18,b:19,z:20,"\xdf":21,h:22}
-D.dLz=new B.X(D.dRU,["e","e","i","i","i","e","e","e","a","a","o","o","s","f","f","k","k","k","t","p","s","s",""],x.w)
-D.dTX={zweit:0,dritt:1,viert:2,"f\xfcnft":3}
-D.qG=new B.X(D.dTX,["zwei","drei","vier","f\xfcnf"],x.w)
-D.dOD={mo:0,di:1,mi:2,do:3,fr:4,sa:5,so:6}
-D.dLA=new B.X(D.dOD,["Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag","Sonntag"],x.w)
-D.dQv={ein:0,zwei:1,drei:2,vier:3}
-D.dLB=new B.X(D.dQv,[1,2,3,4],x.I)
-D.dQo={"review|rege|reh\\s*wie|reh\\s*we":0,"dee\\s+(?:em+|m)":1,"die\\s+k|deka|e\\s?k":2,"lido|lied(?:er)?|middle|litt?le|lead":3,"a[ld]+\\s+die|al+e\\s+die|alti":4,"tm|d[\\s-]mark":5,"gro\xdfmann":6,"nett|nettes":7,"dona|donner|d\xfcnner|d\xf6nen":8,"sch\xe4l|shelly":9,"anal|aal":10,"eso|esel":11,"jett|jets":12,hm:13,"satan|satten":14,"dens|denn\\W?s":15,"bold|bolz":16,"tank|danken|tankten":17,"bekka|b\xe4gga|p\xe4cker":18,"spargel?t":19}
-D.dLC=new B.X(D.dQo,["Rewe","dm","Edeka","Lidl","Aldi","dm","Rossmann","Netto","D\xf6ner","Shell","Aral","Esso","Jet","H&M","Saturn","Denns","Bolt","Tanken","B\xe4cker","Spar-Markt"],x.w)
-D.dTT={erste:0,ersten:1,zweite:2,zweiten:3,dritte:4,dritten:5,vierte:6}
-D.X7=new B.X(D.dTT,[0,0,1,1,2,2,3],x.I)
-D.dQD={dreizig:0,dreisig:1,sechzen:2,siebzen:3,vierzen:4,fierzig:5,"f\xfcnzig":6,zwanzik:7,neunzen:8,achzig:9,achzehn:10,sechsig:11}
-D.Xa=new B.X(D.dQD,["drei\xdfig","drei\xdfig","sechzehn","siebzehn","vierzehn","vierzig","f\xfcnfzig","zwanzig","neunzehn","achtzig","achtzehn","sechzig"],x.w)
-D.dUi={ein:0,einen:1,zwei:2,drei:3,vier:4,"f\xfcnf":5,sechs:6,sieben:7,acht:8,neun:9,zehn:10,zwanzig:11}
-D.dLX=new B.X(D.dUi,[1,1,2,3,4,5,6,7,8,9,10,20],x.I)
-D.dSc={dritt:0,viert:1,"f\xfcnft":2}
-D.dLY=new B.X(D.dSc,["drei","vier","f\xfcnf"],x.w)
-D.dPL={zwei:0,drei:1,vier:2,"f\xfcnf":3,sechs:4}
-D.zR=new B.X(D.dPL,[2,3,4,5,6],x.I)
-D.dP6={null:0,ein:1,eins:2,zwei:3,zwo:4,drei:5,vier:6,"f\xfcnf":7,sechs:8,sieben:9,acht:10,neun:11}
-D.Xb=new B.X(D.dP6,["0","1","1","2","2","3","4","5","6","7","8","9"],x.w)
-D.dMH={flughafen:0,rewe:1,aldi:2,lidl:3,edeka:4,penny:5,netto:6,norma:7,dm:8,rossmann:9,"m\xfcller":10,tegut:11,supermarkt:12,lebensmittel:13,drogerie:14,einkauf:15,einkaufen:16,markt:17,metzger:18,"getr\xe4nkemarkt":19,metro:20,abendessen:21,restaurant:22,essen:23,pizza:24,burger:25,sushi:26,stammtisch:27,hundesteuer:28,campingtisch:29,klapptisch:30,haftpflichtversicherung:31,hausratversicherung:32,reiseversicherung:33,zahnversicherung:34,zahnzusatzversicherung:35,rechtsschutzversicherung:36,glasversicherung:37,unfallversicherung:38,versicherungen:39,silberring:40,spielzeugroboter:41,"ladestation-handy":42,"mitbringsel-urlaub":43,garagenmiete:44,bollerwagen:45,mcdonalds:46,subway:47,kino:48,apotheke:49,friseur:50,friseurtermin:51,trinkgeld:52,taxi:53,mittagessen:54,"fr\xfchst\xfcck":55,ikea:56,mediamarkt:57,media:58,saturn:59,"h\xf6ffner":60,poco:61,xxxlutz:62,"segm\xfcller":63,roller:64,apple:65,amazon:66,otto:67,zalando:68,bauhaus:69,hornbach:70,obi:71,toom:72,kaufland:73,tanken:74,getankt:75,aral:76,shell:77,esso:78,benzin:79,diesel:80,tankstelle:81,sprit:82,jet:83,wocheneinkauf:84,"gro\xdfeinkauf":85,steakhaus:86}
-D.zS=new B.X(D.dMH,[60,25,25,25,25,20,20,20,20,20,25,25,25,25,20,30,30,15,15,20,80,35,40,25,11,12,25,20,90,40,40,60,60,40,30,30,90,40,60,90,40,40,30,20,70,80,11,9,13,15,35,35,4,20,12,10,80,90,150,90,400,100,400,400,200,300,40,60,60,50,50,45,45,35,60,60,60,60,60,60,65,50,60,60,60,90,45],x.I)
-D.dOK={zwanzig:0,"zw\xe4nzg":1,"zw\xe4nzig":2,drissg:3,drissig:4,vierzg:5,"f\xfcfzg":6,"f\xfcfzig":7,"s\xe4chzg":8,sibezg:9,achzg:10,"n\xfcnzg":11,zwanzich:12,zwanzsch:13,zwanzg:14,"drei\xdfig":15,dreissig:16,"drei\xdfich":17,"drei\xdfg":18,vierzig:19,vierzich:20,"f\xfcnfzig":21,fuffzig:22,fuffzich:23,fuchzig:24,fuchzg:25,sechzig:26,sechzich:27,siebzig:28,siebzich:29,siebenzig:30,achtzig:31,achtzich:32,neunzig:33,neunzich:34}
-D.Xc=new B.X(D.dOK,[20,20,20,30,30,40,50,50,60,70,80,90,20,20,20,30,30,30,30,40,40,50,50,50,50,50,60,60,70,70,70,80,80,90,90],x.I)
-D.e0Z=new B.d("laden","")
-D.e1h=new B.d(10,31)
-D.e1k=new B.d(12,24)
-D.e1l=new B.d(12,25)
-D.e1m=new B.d(12,31)
-D.e1n=new B.d(12,6)
+D.zM=new B.X(D.dOX,[D.a0R,D.a0R,D.erW,D.r4,D.r4,D.r4,D.r4,D.a0U,D.a0U,D.a0V,D.a0V,D.a0W,D.a0W,D.evc,D.a0X,D.a0X,D.a0Z,D.a0Z,D.epV,D.Al,D.Al,D.Al,D.a0T,D.a0T,D.a11,D.a11],B.a4("X<j,+(j,u)>"))
+D.dSD={lebensmittel:0,essen:1,drogerie:2,kleidung:3,tanken:4,"mobilit\xe4t":5,freizeit:6,sport:7,reise:8,technik:9,geschenk:10,gesundheit:11,abo:12,wohnen:13,versicherung:14,einrichtung:15,sparen:16}
+D.dLt=new B.X(D.dSD,["konsum real kochbox marley-spoon biokiste gem\xfcsekiste fr\xfcchte markthalle teilchen naschen naschzeug salziges n\xfcsschen knabberkram cupcakes sauerteig zigarillos tabakwaren weinhandlung weingut milchprodukte trockenfr\xfcchte studentenfutter\n","wirt \xe4bbelwoi ebbelwoi \xe4ppler apfelwein kellner kellnerin bar fr\xfchst\xfccksbuffet lieferessen asiatisch chinesisch thail\xe4ndisch vietnamesisch mexikanisch indisch koreanisch smoker weinabend weinchen aperitif hugo eisessen kaffeetrinken afterwork feierabendbierchen ente\n","sephora entferner nagellackentferner duft d\xfcfte skincare hautpflege gesichtspflege haarpflege pflegeprodukte zahnpflege bartpflege k\xf6rperpflege enthaarung t\xe4towierung tattoostudio str\xe4hnchen locken haarstylist extensions barbershop hygieneartikel periodenunterw\xe4sche monatshygiene hygiene\n","botten latschen treter anziehsachen sommerkleid abendgarderobe schl\xfcpfer reizw\xe4sche bademode badesachen schwimmsachen wintersachen highheels high-heels accessoires armreif goldschmied uhrmacher laborkittel arbeitssachen wintermode sommermode altkleider\n","karre autozubeh\xf6r autopflege autokosten autokauf autoreinigung firmenwagen pkw abschleppen abschleppkosten blechschaden familienauto oldtimer\n","bimkarte radl radtour fahrgeld pendeln arbeitsweg nachhauseweg heimfahrt drahtesel flieger fliegen schwebebahn\n","k\xe4rwa kirwa kerwa kerb kurztrip roadtrip wochenendtrip trip ferien ferienpark reisen unterkunft ostsee urlaubstag wildpark tierwelt streichelzoo zoobesuch tiergarten skins doppelkopf puzzeln techno nachtleben weggehen kinobesuch kinoabend filmabend stadtfest sommerfest sch\xfctzenfest stra\xdfenfest themenpark sightseeing galerie rubbellose lotterie eurojackpot fallschirmspringen fallschirmsprung bungee turnier jagdschein musikgarten hubschrauberflug rundflug segelflug ballonfahrt ballonfahren geocaching schatzsuche krimidinner rave kanutour wiesn briefmarkensammlung videos meditation handlettering t\xf6pferkurs\n","workout krafttraining muckibude training turnen gymnastik marathon halbmarathon triathlon volkslauf startgeld wassergymnastik kickboxen thaiboxen fechten cheerleading hyrox joggen\n","kurztrip roadtrip wochenendtrip trip ferien ferienpark reisen unterkunft sightseeing\n","hifi patronen druckerpatronen bluetoothbox hardware nas datensicherung wischroboter saugroboter roboter datenrettung handyreparatur\n","pr\xe4sent aufmerksamkeit donation patenschaft patenschaften greenpeace wwf obdachlose obdachloser bettler kollekte seenotrettung \xfcberraschung\n","doktor doc erk\xe4ltung grippe schnupfen husten heuschnupfen allergie allergien migr\xe4ne kopfschmerzen diabetes asthma verh\xfctung gyn\xe4kologe gyn\xe4kologin dermatologe hom\xf6opathie blutdruck blutzucker blutwerte sanit\xe4tshaus vorsorge vorsorgeuntersuchung ern\xe4hrungsberatung krankenwagen rettungswagen krankentransport arztkosten narkose\n","podcast podcasts soundcloud storytel bookbeat musikabo copilot midjourney openai gemini passwortmanager virenschutz antivirus webhosting homepage webseite website wordpress onlinedienste mediathek onlyfans\n","betriebskosten energie installateur badsanierung renovierung sanierung maurer trockenbau ger\xfcstbau winterdienst entsorgung selfstorage lagerraum g\xe4rtner hausreinigung fensterreinigung glasreinigung ofenreinigung gastherme thermenwartung w\xe4rmepumpe instandhaltung wasserschaden hochwasser spedition schl\xfcssel\xfcbergabe untermieter\n","rechtsschutz berufsunf\xe4higkeit insassenversicherung reiser\xfccktritt\n","haushaltswaren bodenbelag rollladen rolll\xe4den plissee babyzimmer bad flur esszimmer g\xe4stezimmer arbeitszimmer kinderzimmer jugendzimmer schlafzimmer wohnzimmer kakteen eisenwaren\n","fonds investieren investment wertpapiere trading b\xf6rse ersparnisse notgroschen notreserve ethereum silberbarren goldbarren\n"],x.w)
+D.dQM={zehn:0,elf:1,"zw\xf6lf":2,dreizehn:3,vierzehn:4,"f\xfcnfzehn":5,fuffzehn:6,sechzehn:7,siebzehn:8,achtzehn:9,neunzehn:10}
+D.dLv=new B.X(D.dQM,[10,11,12,13,14,15,15,16,17,18,19],x.I)
+D.dRV={"\xe4":0,"\xf6":1,"\xfc":2,y:3,j:4,"\xe9":5,"\xe8":6,"\xea":7,"\xe0":8,"\xe1":9,"\xf4":10,"\xf3":11,"\xe7":12,v:13,w:14,g:15,c:16,q:17,d:18,b:19,z:20,"\xdf":21,h:22}
+D.dLA=new B.X(D.dRV,["e","e","i","i","i","e","e","e","a","a","o","o","s","f","f","k","k","k","t","p","s","s",""],x.w)
+D.dTY={zweit:0,dritt:1,viert:2,"f\xfcnft":3}
+D.qG=new B.X(D.dTY,["zwei","drei","vier","f\xfcnf"],x.w)
+D.dOE={mo:0,di:1,mi:2,do:3,fr:4,sa:5,so:6}
+D.dLB=new B.X(D.dOE,["Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag","Sonntag"],x.w)
+D.dQw={ein:0,zwei:1,drei:2,vier:3}
+D.dLC=new B.X(D.dQw,[1,2,3,4],x.I)
+D.dQp={"review|rege|reh\\s*wie|reh\\s*we":0,"dee\\s+(?:em+|m)":1,"die\\s+k|deka|e\\s?k":2,"lido|lied(?:er)?|middle|litt?le|lead":3,"a[ld]+\\s+die|al+e\\s+die|alti":4,"tm|d[\\s-]mark":5,"gro\xdfmann":6,"nett|nettes":7,"dona|donner|d\xfcnner|d\xf6nen":8,"sch\xe4l|shelly":9,"anal|aal":10,"eso|esel":11,"jett|jets":12,hm:13,"satan|satten":14,"dens|denn\\W?s":15,"bold|bolz":16,"tank|danken|tankten":17,"bekka|b\xe4gga|p\xe4cker":18,"spargel?t":19}
+D.dLD=new B.X(D.dQp,["Rewe","dm","Edeka","Lidl","Aldi","dm","Rossmann","Netto","D\xf6ner","Shell","Aral","Esso","Jet","H&M","Saturn","Denns","Bolt","Tanken","B\xe4cker","Spar-Markt"],x.w)
+D.dTU={erste:0,ersten:1,zweite:2,zweiten:3,dritte:4,dritten:5,vierte:6}
+D.X7=new B.X(D.dTU,[0,0,1,1,2,2,3],x.I)
+D.dQE={dreizig:0,dreisig:1,sechzen:2,siebzen:3,vierzen:4,fierzig:5,"f\xfcnzig":6,zwanzik:7,neunzen:8,achzig:9,achzehn:10,sechsig:11}
+D.Xa=new B.X(D.dQE,["drei\xdfig","drei\xdfig","sechzehn","siebzehn","vierzehn","vierzig","f\xfcnfzig","zwanzig","neunzehn","achtzig","achtzehn","sechzig"],x.w)
+D.dUj={ein:0,einen:1,zwei:2,drei:3,vier:4,"f\xfcnf":5,sechs:6,sieben:7,acht:8,neun:9,zehn:10,zwanzig:11}
+D.dLY=new B.X(D.dUj,[1,1,2,3,4,5,6,7,8,9,10,20],x.I)
+D.dSd={dritt:0,viert:1,"f\xfcnft":2}
+D.dLZ=new B.X(D.dSd,["drei","vier","f\xfcnf"],x.w)
+D.dPM={zwei:0,drei:1,vier:2,"f\xfcnf":3,sechs:4}
+D.zR=new B.X(D.dPM,[2,3,4,5,6],x.I)
+D.dP7={null:0,ein:1,eins:2,zwei:3,zwo:4,drei:5,vier:6,"f\xfcnf":7,sechs:8,sieben:9,acht:10,neun:11}
+D.Xb=new B.X(D.dP7,["0","1","1","2","2","3","4","5","6","7","8","9"],x.w)
+D.dMI={flughafen:0,rewe:1,aldi:2,lidl:3,edeka:4,penny:5,netto:6,norma:7,dm:8,rossmann:9,"m\xfcller":10,tegut:11,supermarkt:12,lebensmittel:13,drogerie:14,einkauf:15,einkaufen:16,markt:17,metzger:18,"getr\xe4nkemarkt":19,metro:20,abendessen:21,restaurant:22,essen:23,pizza:24,burger:25,sushi:26,stammtisch:27,hundesteuer:28,campingtisch:29,klapptisch:30,haftpflichtversicherung:31,hausratversicherung:32,reiseversicherung:33,zahnversicherung:34,zahnzusatzversicherung:35,rechtsschutzversicherung:36,glasversicherung:37,unfallversicherung:38,versicherungen:39,silberring:40,spielzeugroboter:41,"ladestation-handy":42,"mitbringsel-urlaub":43,garagenmiete:44,bollerwagen:45,mcdonalds:46,subway:47,kino:48,apotheke:49,friseur:50,friseurtermin:51,trinkgeld:52,taxi:53,mittagessen:54,"fr\xfchst\xfcck":55,ikea:56,mediamarkt:57,media:58,saturn:59,"h\xf6ffner":60,poco:61,xxxlutz:62,"segm\xfcller":63,roller:64,apple:65,amazon:66,otto:67,zalando:68,bauhaus:69,hornbach:70,obi:71,toom:72,kaufland:73,tanken:74,getankt:75,aral:76,shell:77,esso:78,benzin:79,diesel:80,tankstelle:81,sprit:82,jet:83,wocheneinkauf:84,"gro\xdfeinkauf":85,steakhaus:86}
+D.zS=new B.X(D.dMI,[60,25,25,25,25,20,20,20,20,20,25,25,25,25,20,30,30,15,15,20,80,35,40,25,11,12,25,20,90,40,40,60,60,40,30,30,90,40,60,90,40,40,30,20,70,80,11,9,13,15,35,35,4,20,12,10,80,90,150,90,400,100,400,400,200,300,40,60,60,50,50,45,45,35,60,60,60,60,60,60,65,50,60,60,60,90,45],x.I)
+D.dOL={zwanzig:0,"zw\xe4nzg":1,"zw\xe4nzig":2,drissg:3,drissig:4,vierzg:5,"f\xfcfzg":6,"f\xfcfzig":7,"s\xe4chzg":8,sibezg:9,achzg:10,"n\xfcnzg":11,zwanzich:12,zwanzsch:13,zwanzg:14,"drei\xdfig":15,dreissig:16,"drei\xdfich":17,"drei\xdfg":18,vierzig:19,vierzich:20,"f\xfcnfzig":21,fuffzig:22,fuffzich:23,fuchzig:24,fuchzg:25,sechzig:26,sechzich:27,siebzig:28,siebzich:29,siebenzig:30,achtzig:31,achtzich:32,neunzig:33,neunzich:34}
+D.Xc=new B.X(D.dOL,[20,20,20,30,30,40,50,50,60,70,80,90,20,20,20,30,30,30,30,40,40,50,50,50,50,50,60,60,70,70,70,80,80,90,90],x.I)
+D.e1_=new B.d("laden","")
+D.e1i=new B.d(10,31)
+D.e1l=new B.d(12,24)
+D.e1m=new B.d(12,25)
+D.e1n=new B.d(12,31)
+D.e1o=new B.d(12,6)
 D.Ag=new B.d(1,!1)
 D.a0E=new B.d(1,!0)
 D.a0F=new B.d(2,!1)
 D.l2=new B.d(2,!0)
-D.e9O=new B.d("versprochen","")
-D.efp=new B.d("","")
-D.epf=new B.Lu(null,!1)
-D.epo=new B.zZ("MXN",!1)
-D.epp=new B.zZ("USD",!0)
-D.epq=new B.zZ(null,!1)
+D.e9P=new B.d("versprochen","")
+D.efq=new B.d("","")
+D.epg=new B.Lu(null,!1)
+D.epp=new B.zZ("MXN",!1)
+D.epq=new B.zZ("USD",!0)
+D.epr=new B.zZ(null,!1)
 D.Am=new B.d(null,0)
 D.r6=new B.d(null,null)
-D.eA6=new B.d("betrag","")
-D.dTl={firma:0,chef:1,chefin:2,arbeit:3}
-D.a1K=new B.a2(D.dTl,4,x.M)
-D.dTr={sind:0,ist:1}
-D.eIu=new B.a2(D.dTr,2,x.M)
-D.dOa={mir:0,uns:1,mich:2,von:3,bekommen:4}
-D.a1L=new B.a2(D.dOa,5,x.M)
-D.dS9={ihren:0,seinen:1}
-D.eIy=new B.a2(D.dS9,2,x.M)
-D.dQ3={lieber:0,besser:1,oder:2,ah:3,um:4,korrigiere:5,nimm:6}
-D.a1M=new B.a2(D.dQ3,7,x.M)
-D.dQU={oder:0,bis:1,"-":2}
-D.eIB=new B.a2(D.dQU,3,x.M)
-D.dSE={mehr:0,teurer:1}
-D.eIC=new B.a2(D.dSE,2,x.M)
-D.dT0={essen:0,einkauf:1,rechnung:2,ticket:3,karte:4,karten:5,"getr\xe4nk":6,"getr\xe4nke":7,anteil:8,portion:9,laden:10,markt:11,sachen:12}
-D.eID=new B.a2(D.dT0,13,x.M)
-D.dNs={noch:0,dazu:1,"au\xdferdem":2}
-D.eIG=new B.a2(D.dNs,3,x.M)
-D.dSj={"zur\xfcck\xfcberwiesen":0,"r\xfcck\xfcberwiesen":1,rausbekommen:2,rausgekriegt:3}
-D.eII=new B.a2(D.dSj,4,x.M)
-D.dU5={aus:0,bitte:1,mach:2,machen:3,"\xe4nder":4,"\xe4ndern":5,"\xe4ndere":6,auf:7,draus:8,statt:9,nicht:10,sondern:11,falsch:12,eigentlich:13,aber:14,gesagt:15,doch:16,nee:17,nein:18,vertan:19,richtig:20,dachte:21,korrigier:22,korrigiere:23,korrektur:24,sorry:25,quatsch:26,lieber:27,versprochen:28,verlesen:29,"m\xfcssten":30,"m\xfcsste":31}
-D.AI=new B.a2(D.dU5,32,x.M)
-D.dQJ={an:0}
-D.eIJ=new B.a2(D.dQJ,1,x.M)
-D.dRq={circa:0,etwa:1,"ungef\xe4hr":2,ca:3}
-D.eIK=new B.a2(D.dRq,4,x.M)
-D.dNB={an:0,in:1,am:2,im:3,ein:4,aus:5,auf:6,ab:7,bei:8,zu:9,um:10,es:11,er:12,da:13,ist:14,war:15,hat:16,so:17,mit:18,von:19,vor:20,"f\xfcr":21,und:22,der:23,die:24,das:25,den:26,dem:27,des:28,bar:29,eis:30,tee:31,bier:32,brot:33,auto:34,bus:35,bahn:36,haus:37,hund:38,katze:39,kind:40,kinder:41,eine:42,einen:43,eins:44,alle:45,alles:46,oma:47,opa:48,mama:49,papa:50,uhr:51,cent:52,euro:53,kino:54,post:55,was:56,wo:57,nach:58,"\xfcber":59,unter:60,neu:61,neue:62,alt:63,alte:64,bio:65,dm:66,ich:67,wir:68,sie:69,man:70,mal:71,nur:72,noch:73,nicht:74,vier:75,pro:76,per:77,je:78,pc:79,tv:80}
-D.eIN=new B.a2(D.dNB,81,x.M)
-D.dRf={tisch:0,rechen:1,reifen:2,reiten:3,samen:4,malen:5,binden:6,angel:7,wachs:8,gerte:9,gehalt:10,verein:11,ford:12,estrich:13,ton:14,fische:15,feder:16,federn:17,eimer:18,strass:19,schloss:20,hunde:21,skier:22,maler:23,matte:24,mate:25,sand:26,wand:27,leine:28,kleid:29,kamin:30,runde:31,reibe:32,beton:33,wirtschaft:34,medizin:35,druck:36,schnur:37,wecken:38,rutsche:39,bretter:40,knete:41,fett:42,heu:43,"\xf6l":44,teig:45,dill:46,lauch:47,hecke:48,rasen:49,klammern:50,panzer:51,pokal:52,folien:53,planer:54,register:55,harke:56,karton:57,tonie:58,sieb:59,topper:60,bits:61,decken:62,seide:63,leder:64,draht:65,reis:66,erde:67,noten:68,rock:69,topf:70,kett:71,kette:72,total:73,kino:74,bett:75,kurs:76,hose:77,lime:78,tier:79,shell:80,mini:81,kind:82,film:83,oper:84,wein:85,weck:86,mango:87,action:88,butter:89,block:90,kinder:91,karten:92,spiel:93,markt:94,blumen:95,laden:96,strom:97,inder:98,uber:99,king:100,ring:101,eier:102,latte:103,teller:104,ente:105,burg:106,hort:107,spezi:108,norma:109,toner:110,riester:111,barber:112,schal:113,weste:114,bild:115,hofer:116,chai:117,kamm:118,tram:119,yoga:120,prim:121,kunst:122,stoff:123,papier:124,salz:125,nagel:126,kohl:127,hefe:128,anlage:129,"super":130,parka:131,lift:132,zaun:133,pool:134,perlen:135,cloud:136,huhn:137,pute:138,labor:139,klavier:140}
-D.a1O=new B.a2(D.dRf,141,x.M)
-D.dS3={post:0,seid:1,wach:2,mess:3,gert:4,miet:5,spat:6,"f\xfchl":7,tell:8,kell:9}
-D.a1P=new B.a2(D.dS3,10,x.M)
-D.dN3={portemonnaie:0,portmonee:1,geldbeutel:2}
-D.eIO=new B.a2(D.dN3,3,x.M)
-D.dQy={daraus:0,davon:1,dabei:2,drin:3,drinnen:4,enthalten:5,rausrechnen:6,rausnehmen:7,abziehen:8,abtrennen:9,trennen:10,darunter:11,raus:12,herausrechnen:13,rausziehen:14,darin:15,getrennt:16,separat:17,einzeln:18,gehen:19,entfallen:20,aufteilen:21,extra:22,inklusive:23}
-D.lc=new B.a2(D.dQy,24,x.M)
-D.dO3={reinkommt:0,reinkommen:1,reingekommen:2}
-D.a1Q=new B.a2(D.dO3,3,x.M)
-D.dN4={bankomat:0,geld:1,bank:2,sparkasse:3}
-D.eIP=new B.a2(D.dN4,4,x.M)
-D.dRa={rein:0,drauf:1,plus:2,kriegt:3,bekommt:4,bekam:5,kriegte:6,mehr:7,hinein:8,aufgeladen:9,aufladen:10,auflade:11,lade:12,draufgepackt:13,draufgemacht:14,draufgelegt:15,draufgetan:16,draufgezahlt:17,"gef\xfcllt":18,"erh\xe4lt":19,bekommen:20,gekriegt:21,eingezahlt:22,reingepackt:23,reingetan:24,reingelegt:25,reingesteckt:26,"aufgef\xfcllt":27,"auff\xfcllen":28,aufgestockt:29,aufstocken:30,voller:31}
-D.AJ=new B.a2(D.dRa,32,x.M)
-D.dT1={"d\xf6ner":0,eis:1,pizza:2,kaffee:3,bier:4,kebab:5,burger:6,kuchen:7,wein:8,cola:9,tee:10,wasser:11,brot:12,fleisch:13,"k\xe4se":14,wurst:15}
-D.eIQ=new B.a2(D.dT1,16,x.M)
-D.dRv={"r\xfccksendung":0,retoure:1}
-D.eIR=new B.a2(D.dRv,2,x.M)
-D.dRI={gekauft:0,bestellt:1,getankt:2,geholt:3,"geg\xf6nnt":4,geshoppt:5,gegessen:6,besorgt:7,ausgegeben:8}
-D.eIS=new B.a2(D.dRI,9,x.M)
-D.dRG={bar:0,bargeld:1,paypal:2,karte:3,konto:4}
-D.AK=new B.a2(D.dRG,5,x.M)
-D.dPw={habe:0,hab:1,haben:2,war:3,waren:4,bin:5,musste:6,mussten:7}
-D.eIU=new B.a2(D.dPw,8,x.M)
-D.dN5={ach:0,oh:1,och:2,ah:3,ja:4,naja:5,oder:6,also:7}
-D.eIV=new B.a2(D.dN5,8,x.M)
-D.dN7={auch:0,ebenfalls:1,genauso:2}
-D.eIZ=new B.a2(D.dN7,3,x.M)
-D.dTA={will:0,"w\xfcrde":1,"m\xf6chte":2,"h\xe4tte":3,"daf\xfcr":4,gern:5,gerne:6,bitte:7,brauche:8,brauch:9}
-D.eJ_=new B.a2(D.dTA,10,x.M)
-D.dTW={von:0,vom:1}
-D.rj=new B.a2(D.dTW,2,x.M)
-D.dRo={zu:0,zum:1,zur:2}
-D.a1S=new B.a2(D.dRo,3,x.M)
-D.dQP={umbuchen:0,umbuche:1,verschieb:2,verschiebe:3,verschieben:4,nach:5,sortier:6,sortiere:7,einsortieren:8,sortieren:9,"geh\xf6rt":10,eher:11,besser:12,"w\xe4re":13,lieber:14,nimm:15,nehme:16,"w\xfcrde":17,"h\xe4tte":18,rein:19,packen:20,zuordnen:21,ordne:22,ordnen:23,zur:24,zum:25,passender:26,passend:27,gerne:28,gern:29,unter:30,tu:31,kommt:32,soll:33,wechsel:34,wechsle:35,"\xe4ndern":36,"k\xf6nnte":37,kannst:38,finde:39,doch:40,bei:41,"f\xe4nde":42,umsortieren:43,verbuchen:44,verbuche:45,buch:46,buche:47,einordnen:48}
-D.AL=new B.a2(D.dQP,49,x.M)
-D.dPc={leg:0,lege:1,legen:2,gelegt:3,getan:4}
-D.a1T=new B.a2(D.dPc,5,x.M)
-D.dRF={bargeld:0,bar:1,cash:2,portemonnaie:3,geldbeutel:4,"geldb\xf6rse":5}
-D.AM=new B.a2(D.dRF,6,x.M)
-D.dP2={"zur\xfcckgelegt":0,"zur\xfcckgestellt":1}
-D.a1U=new B.a2(D.dP2,2,x.M)
-D.dOR={noch:0,dazu:1,nochmal:2,mehr:3,weniger:4,extra:5,"f\xfcr":6,plus:7,minus:8,davon:9,"zur\xfcck":10,bekommen:11,und:12,auch:13,nicht:14,von:15,erste:16,ersten:17,zweite:18,zweiten:19,dritte:20,dritten:21,letzte:22,letzten:23}
-D.a1V=new B.a2(D.dOR,24,x.M)
-D.dRY={hab:0,habe:1}
-D.eJ3=new B.a2(D.dRY,2,x.M)
-D.dSA={war:0,waren:1,bei:2,beim:3,"f\xfcr":4,mit:5,ohne:6,und:7,oder:8,nein:9,nee:10,statt:11,nicht:12,ich:13,hab:14,habe:15,dann:16,noch:17,zwei:18,drei:19,vier:20,"f\xfcnf":21,von:22,vom:23,auf:24,aufs:25,gestern:26,heute:27,das:28,die:29,der:30,den:31,dem:32,ein:33,eine:34,mal:35,doch:36,plus:37,minus:38,sondern:39,ach:40,quatsch:41,moment:42,warte:43,zusammen:44,je:45,jeweils:46,erst:47,zuerst:48,komma:49,euro:50,cent:51,auch:52,nur:53,also:54,glaube:55,glaub:56,circa:57,etwa:58,"ungef\xe4hr":59,uhr:60,liter:61,kilo:62,gramm:63,"st\xfcck":64,monatlich:65,neue:66,neuer:67,neues:68,alte:69,alter:70}
-D.eJ4=new B.a2(D.dSA,71,x.M)
-D.dQT={bitte:0,danke:1}
-D.eJ5=new B.a2(D.dQT,2,x.M)
-D.dRX={"gl\xfchwein":0,bier:1,langos:2,"cr\xeape":3,crepe:4,"cr\xeapes":5,steak:6,popcorn:7,zuckerwatte:8,waffeln:9,wurst:10,cola:11,"fischbr\xf6tchen":12,hotdog:13,hotdogs:14,pizza:15,burger:16,pommes:17,bratwurst:18,kaffee:19,currywurst:20,"k\xf6ttbullar":21,softeis:22,eis:23,kuchen:24,mittagessen:25,"fr\xfchst\xfcck":26,snack:27,"d\xf6ner":28,cappuccino:29,latte:30,waffel:31,sandwich:32,wasser:33,brezel:34,sushi:35,nachos:36,wein:37,sekt:38}
-D.a1W=new B.a2(D.dRX,39,x.M)
-D.dOe={taxi:0,fahrt:1,bus:2,bahn:3,zug:4,uber:5,flug:6,ticket:7,tram:8,sbahn:9,ubahn:10,fahrkarte:11,hin:12}
-D.eJ6=new B.a2(D.dOe,13,x.M)
-D.dUd={bekommen:0,gekriegt:1,bekam:2,kriegt:3}
-D.a1X=new B.a2(D.dUd,4,x.M)
-D.dPB={mir:0,uns:1,ich:2,von:3}
-D.a1Y=new B.a2(D.dPB,4,x.M)
-D.dOd={"pr\xe4mie":0,zuschlag:1,zulage:2,sonderzahlung:3}
-D.eJ7=new B.a2(D.dOd,4,x.M)
-D.dTx={teil:0,anteil:1}
-D.eJ8=new B.a2(D.dTx,2,x.M)
-D.dP7={von:0,vom:1,aus:2,auf:3,aufs:4}
-D.eJ9=new B.a2(D.dP7,5,x.M)
-D.dQG={hat:0,haben:1,wurde:2,bekommen:3}
-D.eJa=new B.a2(D.dQG,4,x.M)
-D.dTJ={falsch:0,falscher:1,falsche:2,falsches:3,korrektur:4,vertauscht:5,verdreht:6,zahlendreher:7,verrutscht:8,gesagt:9,sagte:10,meinte:11,meine:12,gemeint:13,korrigiere:14,korrigier:15,korrigieren:16,nicht:17,sondern:18,statt:19,nein:20,nee:21,draus:22,daraus:23,passt:24,stimmt:25,richtig:26,verstanden:27,"verh\xf6rt":28,"\xe4nder":29,"\xe4ndere":30,"\xe4ndern":31,drauf:32}
-D.a1Z=new B.a2(D.dTJ,33,x.M)
-D.dNW={"f\xfcr":0,an:1,"f\xfcrs":2}
-D.rk=new B.a2(D.dNW,3,x.M)
-D.dR1={der:0,einer:1,ner:2,die:3,ne:4,eine:5}
-D.eJc=new B.a2(D.dR1,6,x.M)
-D.dPk={karte:0,kreditkarte:1,ec:2,visa:3}
-D.eJd=new B.a2(D.dPk,4,x.M)
-D.dTq={zinsen:0,provision:1,"pr\xe4mie":2}
-D.eJe=new B.a2(D.dTq,3,x.M)
-D.dOI={haushalt:0,"k\xfcche":1,"m\xf6bel":2,werkzeug:3,garten:4}
-D.eJf=new B.a2(D.dOI,5,x.M)
-D.dQm={"zur\xfcckerhalten":0,untervermietet:1,vermietet:2,vertickt:3,"verh\xf6kert":4}
-D.eJg=new B.a2(D.dQm,5,x.M)
-D.dTv={"f\xfcr":0,"f\xfcrs":1,vom:2}
-D.eJh=new B.a2(D.dTv,3,x.M)
-D.dOk={sorry:0,entschuldigung:1,tschuldigung:2,pardon:3,mist:4,ups:5,hoppla:6,huch:7}
-D.eJi=new B.a2(D.dOk,8,x.M)
-D.dNE={"\xfcbernommen":0,"\xfcbernimmt":1,zahlt:2,zahlte:3,erstattet:4}
-D.eJj=new B.a2(D.dNE,5,x.M)
-D.dSz={ach:0,oh:1,oder:2,"\xe4h":3,"\xe4hm":4}
-D.eJk=new B.a2(D.dSz,5,x.M)
-D.dPu={"f\xfcr":0,bei:1,beim:2,von:3,vom:4,aus:5,mit:6}
-D.eJm=new B.a2(D.dPu,7,x.M)
-D.dQt={mama:0,papa:1,mutter:2,vater:3,oma:4,opa:5,schwester:6,bruder:7,freund:8,freundin:9,frau:10,mann:11,kumpel:12,kollege:13,kollegin:14,mitbewohner:15,mitbewohnerin:16,nachbar:17,nachbarin:18,eltern:19,tante:20,onkel:21,sohn:22,tochter:23,partner:24,partnerin:25}
-D.a2_=new B.a2(D.dQt,26,x.M)
-D.dNU={geld:0,steuer:1,steuern:2}
-D.eJp=new B.a2(D.dNU,3,x.M)
-D.dS8={und:0,der:1,die:2,das:3,den:4,dem:5}
-D.eJt=new B.a2(D.dS8,6,x.M)
-D.dRT={beide:0,beides:1,alle:2,alles:3,jeweils:4}
-D.rl=new B.a2(D.dRT,5,x.M)
-D.dPW={besser:0,genauer:1,richtiger:2,falsch:3}
-D.eJu=new B.a2(D.dPW,4,x.M)
-D.dPt={freibad:0,hallenbad:1,schwimmbad:2,weihnachtsmarkt:3,jahrmarkt:4,kirmes:5,stadion:6,flohmarkt:7,volksfest:8,museum:9,zoo:10,christkindlmarkt:11,tierpark:12,freizeitpark:13,flughafen:14,bahnhof:15,krankenhaus:16,urlaub:17,festival:18}
-D.a20=new B.a2(D.dPt,19,x.M)
-D.dSq={housing:0,insurance:1,income:2,savings:3,health:4,gov:5,transit:6,travel:7,fuel:8,car:9,subs:10,eat:11}
-D.a21=new B.a2(D.dSq,12,x.M)
-D.dNe={gekauft:0,gegen:1,neue:2,neuen:3}
-D.eJz=new B.a2(D.dNe,4,x.M)
-D.dS0={honorar:0,gage:1}
-D.eJA=new B.a2(D.dS0,2,x.M)
-D.dTY={in:0,als:1,mit:2,unter:3}
-D.eJB=new B.a2(D.dTY,4,x.M)
-D.dQu={aldi:0,lidl:1,rewe:2,edeka:3,penny:4,netto:5,dm:6,rossmann:7,"m\xfcller":8,kaufland:9,norma:10,ikea:11,obi:12,"b\xe4cker":13,metzger:14,tedi:15,action:16,apotheke:17,tanken:18,supermarkt:19,drogerie:20,baumarkt:21}
-D.eJC=new B.a2(D.dQu,22,x.M)
-D.dMR={"super":0,konto:1,disney:2,paramount:3,depot:4}
-D.eJE=new B.a2(D.dMR,5,x.M)
-D.dOV={"f\xfcr":0,"f\xfcrs":1,vom:2,beim:3}
-D.a22=new B.a2(D.dOV,4,x.M)
-D.dPs={karte:0,ec:1,girokarte:2,kreditkarte:3}
-D.eJG=new B.a2(D.dPs,4,x.M)
-D.dTZ={gab:0,kam:1,gibt:2}
-D.eJH=new B.a2(D.dTZ,3,x.M)
-D.dNF={"\xe4h":0,"\xe4hm":1,"\xf6h":2,"\xf6hm":3,hm:4,hmm:5,also:6,halt:7,so:8,glaub:9,glaube:10,ich:11,mal:12,eben:13}
-D.eJJ=new B.a2(D.dNF,14,x.M)
-D.dMX={umbuchung:0,umbuchen:1,umgebucht:2,umbuche:3,"\xfcbertrag":4,"\xfcbertragen":5,"\xfcbertrage":6,"\xfcberweisung":7,"\xfcberweise":8,"\xfcberwiesen":9,"\xfcberweisen":10,transfer:11,transferiere:12,transferiert:13,verschiebe:14,verschieb:15,verschieben:16,verschoben:17,schieb:18,schiebe:19,schieben:20,geschoben:21,"r\xfcbergeschoben":22,pack:23,packe:24,packen:25,gepackt:26,draufgepackt:27,draufgemacht:28,draufgelegt:29,draufgetan:30,draufgezahlt:31,gelegt:32,leg:33,lege:34,legen:35,gesteckt:36,steck:37,stecke:38,getan:39,tu:40,tue:41,aufgeladen:42,aufladen:43,auflade:44,lade:45,lad:46,geladen:47,eingezahlt:48,einzahlen:49,einzahlung:50,"zur\xfcckgelegt":51,gespart:52,"r\xfcber":53,gewandert:54,"r\xfcbergemacht":55,"r\xfcbergepackt":56,reingepackt:57,reingetan:58,reingelegt:59,reingesteckt:60,verlagert:61,umgeschichtet:62,umschichten:63,geschichtet:64,rausgenommen:65,runtergenommen:66,entnommen:67,umverteilt:68,auszahlen:69,ausgezahlt:70,auszahlung:71,"aufl\xf6sen":72,"aufgel\xf6st":73,"aufgef\xfcllt":74,"auff\xfcllen":75,aufgestockt:76,aufstocken:77,draufgeladen:78,nachgeladen:79,runtergeholt:80,draufgeschoben:81}
-D.rm=new B.a2(D.dMX,82,x.M)
-D.dMG={"r\xfcckgabe":0,retour:1}
-D.eJL=new B.a2(D.dMG,2,x.M)
-D.dMI={konto:0,girokonto:1,giro:2,hauptkonto:3,bankkonto:4,gehaltskonto:5}
-D.eJN=new B.a2(D.dMI,6,x.M)
-D.dTG={sagte:0,gesagt:1,meinte:2,gemeint:3,verstanden:4,"m\xfcsste":5,"m\xfcssten":6,sollte:7,sollten:8,soll:9,muss:10,"m\xfcssen":11,"hei\xdfen":12,"hei\xdft":13,"w\xe4re":14,"w\xe4ren":15,richtig:16,stimmt:17,stimmen:18,gewesen:19,"\xe4ndern":20,"geh\xf6rt":21,vertan:22,versprochen:23,"verh\xf6rt":24,lauten:25,lautet:26,korrekt:27,falsch:28,kostet:29,kostete:30,gekostet:31,geworden:32,"erh\xf6ht":33,gestiegen:34,meint:35,korrigieren:36,verbessern:37,vertippt:38,geirrt:39,verrechnet:40,verguckt:41}
-D.n5=new B.a2(D.dTG,42,x.M)
-D.dNx={guthaben:0,kaution:1,mietkaution:2}
-D.a23=new B.a2(D.dNx,3,x.M)
-D.dQi={halb:0,viertel:1,dreiviertel:2}
-D.eJU=new B.a2(D.dQi,3,x.M)
-D.dQO={"f\xfcr":0,"f\xfcrs":1,vom:2,praktisch:3}
-D.eJV=new B.a2(D.dQO,4,x.M)
-D.dP0={kino:0,wein:1,hose:2,kurs:3,spiel:4,markt:5,rock:6,topf:7,bett:8,karten:9,strom:10,tee:11}
-D.a24=new B.a2(D.dP0,12,x.M)
-D.dQr={konto:0,girokonto:1,bankkonto:2,"ec-karte":3,girokarte:4,bankkarte:5}
-D.hs=new B.a2(D.dQr,6,x.M)
+D.eA7=new B.d("betrag","")
+D.dTm={firma:0,chef:1,chefin:2,arbeit:3}
+D.a1K=new B.a2(D.dTm,4,x.M)
+D.dTs={sind:0,ist:1}
+D.eIv=new B.a2(D.dTs,2,x.M)
+D.dOb={mir:0,uns:1,mich:2,von:3,bekommen:4}
+D.a1L=new B.a2(D.dOb,5,x.M)
+D.dSa={ihren:0,seinen:1}
+D.eIz=new B.a2(D.dSa,2,x.M)
+D.dQ4={lieber:0,besser:1,oder:2,ah:3,um:4,korrigiere:5,nimm:6}
+D.a1M=new B.a2(D.dQ4,7,x.M)
+D.dQV={oder:0,bis:1,"-":2}
+D.eIC=new B.a2(D.dQV,3,x.M)
+D.dSF={mehr:0,teurer:1}
+D.eID=new B.a2(D.dSF,2,x.M)
+D.dT1={essen:0,einkauf:1,rechnung:2,ticket:3,karte:4,karten:5,"getr\xe4nk":6,"getr\xe4nke":7,anteil:8,portion:9,laden:10,markt:11,sachen:12}
+D.eIE=new B.a2(D.dT1,13,x.M)
+D.dNt={noch:0,dazu:1,"au\xdferdem":2}
+D.eIH=new B.a2(D.dNt,3,x.M)
+D.dSk={"zur\xfcck\xfcberwiesen":0,"r\xfcck\xfcberwiesen":1,rausbekommen:2,rausgekriegt:3}
+D.eIJ=new B.a2(D.dSk,4,x.M)
+D.dU6={aus:0,bitte:1,mach:2,machen:3,"\xe4nder":4,"\xe4ndern":5,"\xe4ndere":6,auf:7,draus:8,statt:9,nicht:10,sondern:11,falsch:12,eigentlich:13,aber:14,gesagt:15,doch:16,nee:17,nein:18,vertan:19,richtig:20,dachte:21,korrigier:22,korrigiere:23,korrektur:24,sorry:25,quatsch:26,lieber:27,versprochen:28,verlesen:29,"m\xfcssten":30,"m\xfcsste":31}
+D.AI=new B.a2(D.dU6,32,x.M)
+D.dQK={an:0}
+D.eIK=new B.a2(D.dQK,1,x.M)
+D.dRr={circa:0,etwa:1,"ungef\xe4hr":2,ca:3}
+D.eIL=new B.a2(D.dRr,4,x.M)
+D.dNC={an:0,in:1,am:2,im:3,ein:4,aus:5,auf:6,ab:7,bei:8,zu:9,um:10,es:11,er:12,da:13,ist:14,war:15,hat:16,so:17,mit:18,von:19,vor:20,"f\xfcr":21,und:22,der:23,die:24,das:25,den:26,dem:27,des:28,bar:29,eis:30,tee:31,bier:32,brot:33,auto:34,bus:35,bahn:36,haus:37,hund:38,katze:39,kind:40,kinder:41,eine:42,einen:43,eins:44,alle:45,alles:46,oma:47,opa:48,mama:49,papa:50,uhr:51,cent:52,euro:53,kino:54,post:55,was:56,wo:57,nach:58,"\xfcber":59,unter:60,neu:61,neue:62,alt:63,alte:64,bio:65,dm:66,ich:67,wir:68,sie:69,man:70,mal:71,nur:72,noch:73,nicht:74,vier:75,pro:76,per:77,je:78,pc:79,tv:80}
+D.eIO=new B.a2(D.dNC,81,x.M)
+D.dRg={tisch:0,rechen:1,reifen:2,reiten:3,samen:4,malen:5,binden:6,angel:7,wachs:8,gerte:9,gehalt:10,verein:11,ford:12,estrich:13,ton:14,fische:15,feder:16,federn:17,eimer:18,strass:19,schloss:20,hunde:21,skier:22,maler:23,matte:24,mate:25,sand:26,wand:27,leine:28,kleid:29,kamin:30,runde:31,reibe:32,beton:33,wirtschaft:34,medizin:35,druck:36,schnur:37,wecken:38,rutsche:39,bretter:40,knete:41,fett:42,heu:43,"\xf6l":44,teig:45,dill:46,lauch:47,hecke:48,rasen:49,klammern:50,panzer:51,pokal:52,folien:53,planer:54,register:55,harke:56,karton:57,tonie:58,sieb:59,topper:60,bits:61,decken:62,seide:63,leder:64,draht:65,reis:66,erde:67,noten:68,rock:69,topf:70,kett:71,kette:72,total:73,kino:74,bett:75,kurs:76,hose:77,lime:78,tier:79,shell:80,mini:81,kind:82,film:83,oper:84,wein:85,weck:86,mango:87,action:88,butter:89,block:90,kinder:91,karten:92,spiel:93,markt:94,blumen:95,laden:96,strom:97,inder:98,uber:99,king:100,ring:101,eier:102,latte:103,teller:104,ente:105,burg:106,hort:107,spezi:108,norma:109,toner:110,riester:111,barber:112,schal:113,weste:114,bild:115,hofer:116,chai:117,kamm:118,tram:119,yoga:120,prim:121,kunst:122,stoff:123,papier:124,salz:125,nagel:126,kohl:127,hefe:128,anlage:129,"super":130,parka:131,lift:132,zaun:133,pool:134,perlen:135,cloud:136,huhn:137,pute:138,labor:139,klavier:140}
+D.a1O=new B.a2(D.dRg,141,x.M)
+D.dS4={post:0,seid:1,wach:2,mess:3,gert:4,miet:5,spat:6,"f\xfchl":7,tell:8,kell:9}
+D.a1P=new B.a2(D.dS4,10,x.M)
+D.dN4={portemonnaie:0,portmonee:1,geldbeutel:2}
+D.eIP=new B.a2(D.dN4,3,x.M)
+D.dQz={daraus:0,davon:1,dabei:2,drin:3,drinnen:4,enthalten:5,rausrechnen:6,rausnehmen:7,abziehen:8,abtrennen:9,trennen:10,darunter:11,raus:12,herausrechnen:13,rausziehen:14,darin:15,getrennt:16,separat:17,einzeln:18,gehen:19,entfallen:20,aufteilen:21,extra:22,inklusive:23}
+D.lc=new B.a2(D.dQz,24,x.M)
+D.dO4={reinkommt:0,reinkommen:1,reingekommen:2}
+D.a1Q=new B.a2(D.dO4,3,x.M)
+D.dN5={bankomat:0,geld:1,bank:2,sparkasse:3}
+D.eIQ=new B.a2(D.dN5,4,x.M)
+D.dRb={rein:0,drauf:1,plus:2,kriegt:3,bekommt:4,bekam:5,kriegte:6,mehr:7,hinein:8,aufgeladen:9,aufladen:10,auflade:11,lade:12,draufgepackt:13,draufgemacht:14,draufgelegt:15,draufgetan:16,draufgezahlt:17,"gef\xfcllt":18,"erh\xe4lt":19,bekommen:20,gekriegt:21,eingezahlt:22,reingepackt:23,reingetan:24,reingelegt:25,reingesteckt:26,"aufgef\xfcllt":27,"auff\xfcllen":28,aufgestockt:29,aufstocken:30,voller:31}
+D.AJ=new B.a2(D.dRb,32,x.M)
+D.dT2={"d\xf6ner":0,eis:1,pizza:2,kaffee:3,bier:4,kebab:5,burger:6,kuchen:7,wein:8,cola:9,tee:10,wasser:11,brot:12,fleisch:13,"k\xe4se":14,wurst:15}
+D.eIR=new B.a2(D.dT2,16,x.M)
+D.dRw={"r\xfccksendung":0,retoure:1}
+D.eIS=new B.a2(D.dRw,2,x.M)
+D.dRJ={gekauft:0,bestellt:1,getankt:2,geholt:3,"geg\xf6nnt":4,geshoppt:5,gegessen:6,besorgt:7,ausgegeben:8}
+D.eIT=new B.a2(D.dRJ,9,x.M)
+D.dRH={bar:0,bargeld:1,paypal:2,karte:3,konto:4}
+D.AK=new B.a2(D.dRH,5,x.M)
+D.dPx={habe:0,hab:1,haben:2,war:3,waren:4,bin:5,musste:6,mussten:7}
+D.eIV=new B.a2(D.dPx,8,x.M)
+D.dN6={ach:0,oh:1,och:2,ah:3,ja:4,naja:5,oder:6,also:7}
+D.eIW=new B.a2(D.dN6,8,x.M)
+D.dN8={auch:0,ebenfalls:1,genauso:2}
+D.eJ_=new B.a2(D.dN8,3,x.M)
+D.dTB={will:0,"w\xfcrde":1,"m\xf6chte":2,"h\xe4tte":3,"daf\xfcr":4,gern:5,gerne:6,bitte:7,brauche:8,brauch:9}
+D.eJ0=new B.a2(D.dTB,10,x.M)
+D.dTX={von:0,vom:1}
+D.rj=new B.a2(D.dTX,2,x.M)
+D.dRp={zu:0,zum:1,zur:2}
+D.a1S=new B.a2(D.dRp,3,x.M)
+D.dQQ={umbuchen:0,umbuche:1,verschieb:2,verschiebe:3,verschieben:4,nach:5,sortier:6,sortiere:7,einsortieren:8,sortieren:9,"geh\xf6rt":10,eher:11,besser:12,"w\xe4re":13,lieber:14,nimm:15,nehme:16,"w\xfcrde":17,"h\xe4tte":18,rein:19,packen:20,zuordnen:21,ordne:22,ordnen:23,zur:24,zum:25,passender:26,passend:27,gerne:28,gern:29,unter:30,tu:31,kommt:32,soll:33,wechsel:34,wechsle:35,"\xe4ndern":36,"k\xf6nnte":37,kannst:38,finde:39,doch:40,bei:41,"f\xe4nde":42,umsortieren:43,verbuchen:44,verbuche:45,buch:46,buche:47,einordnen:48}
+D.AL=new B.a2(D.dQQ,49,x.M)
+D.dPd={leg:0,lege:1,legen:2,gelegt:3,getan:4}
+D.a1T=new B.a2(D.dPd,5,x.M)
+D.dRG={bargeld:0,bar:1,cash:2,portemonnaie:3,geldbeutel:4,"geldb\xf6rse":5}
+D.AM=new B.a2(D.dRG,6,x.M)
+D.dP3={"zur\xfcckgelegt":0,"zur\xfcckgestellt":1}
+D.a1U=new B.a2(D.dP3,2,x.M)
+D.dOS={noch:0,dazu:1,nochmal:2,mehr:3,weniger:4,extra:5,"f\xfcr":6,plus:7,minus:8,davon:9,"zur\xfcck":10,bekommen:11,und:12,auch:13,nicht:14,von:15,erste:16,ersten:17,zweite:18,zweiten:19,dritte:20,dritten:21,letzte:22,letzten:23}
+D.a1V=new B.a2(D.dOS,24,x.M)
+D.dRZ={hab:0,habe:1}
+D.eJ4=new B.a2(D.dRZ,2,x.M)
+D.dSB={war:0,waren:1,bei:2,beim:3,"f\xfcr":4,mit:5,ohne:6,und:7,oder:8,nein:9,nee:10,statt:11,nicht:12,ich:13,hab:14,habe:15,dann:16,noch:17,zwei:18,drei:19,vier:20,"f\xfcnf":21,von:22,vom:23,auf:24,aufs:25,gestern:26,heute:27,das:28,die:29,der:30,den:31,dem:32,ein:33,eine:34,mal:35,doch:36,plus:37,minus:38,sondern:39,ach:40,quatsch:41,moment:42,warte:43,zusammen:44,je:45,jeweils:46,erst:47,zuerst:48,komma:49,euro:50,cent:51,auch:52,nur:53,also:54,glaube:55,glaub:56,circa:57,etwa:58,"ungef\xe4hr":59,uhr:60,liter:61,kilo:62,gramm:63,"st\xfcck":64,monatlich:65,neue:66,neuer:67,neues:68,alte:69,alter:70}
+D.eJ5=new B.a2(D.dSB,71,x.M)
+D.dQU={bitte:0,danke:1}
+D.eJ6=new B.a2(D.dQU,2,x.M)
+D.dRY={"gl\xfchwein":0,bier:1,langos:2,"cr\xeape":3,crepe:4,"cr\xeapes":5,steak:6,popcorn:7,zuckerwatte:8,waffeln:9,wurst:10,cola:11,"fischbr\xf6tchen":12,hotdog:13,hotdogs:14,pizza:15,burger:16,pommes:17,bratwurst:18,kaffee:19,currywurst:20,"k\xf6ttbullar":21,softeis:22,eis:23,kuchen:24,mittagessen:25,"fr\xfchst\xfcck":26,snack:27,"d\xf6ner":28,cappuccino:29,latte:30,waffel:31,sandwich:32,wasser:33,brezel:34,sushi:35,nachos:36,wein:37,sekt:38}
+D.a1W=new B.a2(D.dRY,39,x.M)
+D.dOf={taxi:0,fahrt:1,bus:2,bahn:3,zug:4,uber:5,flug:6,ticket:7,tram:8,sbahn:9,ubahn:10,fahrkarte:11,hin:12}
+D.eJ7=new B.a2(D.dOf,13,x.M)
+D.dUe={bekommen:0,gekriegt:1,bekam:2,kriegt:3}
+D.a1X=new B.a2(D.dUe,4,x.M)
+D.dPC={mir:0,uns:1,ich:2,von:3}
+D.a1Y=new B.a2(D.dPC,4,x.M)
+D.dOe={"pr\xe4mie":0,zuschlag:1,zulage:2,sonderzahlung:3}
+D.eJ8=new B.a2(D.dOe,4,x.M)
+D.dTy={teil:0,anteil:1}
+D.eJ9=new B.a2(D.dTy,2,x.M)
+D.dP8={von:0,vom:1,aus:2,auf:3,aufs:4}
+D.eJa=new B.a2(D.dP8,5,x.M)
+D.dQH={hat:0,haben:1,wurde:2,bekommen:3}
+D.eJb=new B.a2(D.dQH,4,x.M)
+D.dTK={falsch:0,falscher:1,falsche:2,falsches:3,korrektur:4,vertauscht:5,verdreht:6,zahlendreher:7,verrutscht:8,gesagt:9,sagte:10,meinte:11,meine:12,gemeint:13,korrigiere:14,korrigier:15,korrigieren:16,nicht:17,sondern:18,statt:19,nein:20,nee:21,draus:22,daraus:23,passt:24,stimmt:25,richtig:26,verstanden:27,"verh\xf6rt":28,"\xe4nder":29,"\xe4ndere":30,"\xe4ndern":31,drauf:32}
+D.a1Z=new B.a2(D.dTK,33,x.M)
+D.dNX={"f\xfcr":0,an:1,"f\xfcrs":2}
+D.rk=new B.a2(D.dNX,3,x.M)
+D.dR2={der:0,einer:1,ner:2,die:3,ne:4,eine:5}
+D.eJd=new B.a2(D.dR2,6,x.M)
+D.dPl={karte:0,kreditkarte:1,ec:2,visa:3}
+D.eJe=new B.a2(D.dPl,4,x.M)
+D.dTr={zinsen:0,provision:1,"pr\xe4mie":2}
+D.eJf=new B.a2(D.dTr,3,x.M)
+D.dOJ={haushalt:0,"k\xfcche":1,"m\xf6bel":2,werkzeug:3,garten:4}
+D.eJg=new B.a2(D.dOJ,5,x.M)
+D.dQn={"zur\xfcckerhalten":0,untervermietet:1,vermietet:2,vertickt:3,"verh\xf6kert":4}
+D.eJh=new B.a2(D.dQn,5,x.M)
+D.dTw={"f\xfcr":0,"f\xfcrs":1,vom:2}
+D.eJi=new B.a2(D.dTw,3,x.M)
+D.dOl={sorry:0,entschuldigung:1,tschuldigung:2,pardon:3,mist:4,ups:5,hoppla:6,huch:7}
+D.eJj=new B.a2(D.dOl,8,x.M)
+D.dNF={"\xfcbernommen":0,"\xfcbernimmt":1,zahlt:2,zahlte:3,erstattet:4}
+D.eJk=new B.a2(D.dNF,5,x.M)
+D.dSA={ach:0,oh:1,oder:2,"\xe4h":3,"\xe4hm":4}
+D.eJl=new B.a2(D.dSA,5,x.M)
+D.dPv={"f\xfcr":0,bei:1,beim:2,von:3,vom:4,aus:5,mit:6}
+D.eJn=new B.a2(D.dPv,7,x.M)
+D.dQu={mama:0,papa:1,mutter:2,vater:3,oma:4,opa:5,schwester:6,bruder:7,freund:8,freundin:9,frau:10,mann:11,kumpel:12,kollege:13,kollegin:14,mitbewohner:15,mitbewohnerin:16,nachbar:17,nachbarin:18,eltern:19,tante:20,onkel:21,sohn:22,tochter:23,partner:24,partnerin:25}
+D.a2_=new B.a2(D.dQu,26,x.M)
+D.dNV={geld:0,steuer:1,steuern:2}
+D.eJq=new B.a2(D.dNV,3,x.M)
+D.dS9={und:0,der:1,die:2,das:3,den:4,dem:5}
+D.eJu=new B.a2(D.dS9,6,x.M)
+D.dRU={beide:0,beides:1,alle:2,alles:3,jeweils:4}
+D.rl=new B.a2(D.dRU,5,x.M)
+D.dPX={besser:0,genauer:1,richtiger:2,falsch:3}
+D.eJv=new B.a2(D.dPX,4,x.M)
+D.dPu={freibad:0,hallenbad:1,schwimmbad:2,weihnachtsmarkt:3,jahrmarkt:4,kirmes:5,stadion:6,flohmarkt:7,volksfest:8,museum:9,zoo:10,christkindlmarkt:11,tierpark:12,freizeitpark:13,flughafen:14,bahnhof:15,krankenhaus:16,urlaub:17,festival:18}
+D.a20=new B.a2(D.dPu,19,x.M)
+D.dSr={housing:0,insurance:1,income:2,savings:3,health:4,gov:5,transit:6,travel:7,fuel:8,car:9,subs:10,eat:11}
+D.a21=new B.a2(D.dSr,12,x.M)
+D.dNf={gekauft:0,gegen:1,neue:2,neuen:3}
+D.eJA=new B.a2(D.dNf,4,x.M)
+D.dS1={honorar:0,gage:1}
+D.eJB=new B.a2(D.dS1,2,x.M)
+D.dTZ={in:0,als:1,mit:2,unter:3}
+D.eJC=new B.a2(D.dTZ,4,x.M)
+D.dQv={aldi:0,lidl:1,rewe:2,edeka:3,penny:4,netto:5,dm:6,rossmann:7,"m\xfcller":8,kaufland:9,norma:10,ikea:11,obi:12,"b\xe4cker":13,metzger:14,tedi:15,action:16,apotheke:17,tanken:18,supermarkt:19,drogerie:20,baumarkt:21}
+D.eJD=new B.a2(D.dQv,22,x.M)
+D.dMS={"super":0,konto:1,disney:2,paramount:3,depot:4}
+D.eJF=new B.a2(D.dMS,5,x.M)
+D.dOW={"f\xfcr":0,"f\xfcrs":1,vom:2,beim:3}
+D.a22=new B.a2(D.dOW,4,x.M)
+D.dPt={karte:0,ec:1,girokarte:2,kreditkarte:3}
+D.eJH=new B.a2(D.dPt,4,x.M)
+D.dU_={gab:0,kam:1,gibt:2}
+D.eJI=new B.a2(D.dU_,3,x.M)
+D.dNG={"\xe4h":0,"\xe4hm":1,"\xf6h":2,"\xf6hm":3,hm:4,hmm:5,also:6,halt:7,so:8,glaub:9,glaube:10,ich:11,mal:12,eben:13}
+D.eJK=new B.a2(D.dNG,14,x.M)
+D.dMY={umbuchung:0,umbuchen:1,umgebucht:2,umbuche:3,"\xfcbertrag":4,"\xfcbertragen":5,"\xfcbertrage":6,"\xfcberweisung":7,"\xfcberweise":8,"\xfcberwiesen":9,"\xfcberweisen":10,transfer:11,transferiere:12,transferiert:13,verschiebe:14,verschieb:15,verschieben:16,verschoben:17,schieb:18,schiebe:19,schieben:20,geschoben:21,"r\xfcbergeschoben":22,pack:23,packe:24,packen:25,gepackt:26,draufgepackt:27,draufgemacht:28,draufgelegt:29,draufgetan:30,draufgezahlt:31,gelegt:32,leg:33,lege:34,legen:35,gesteckt:36,steck:37,stecke:38,getan:39,tu:40,tue:41,aufgeladen:42,aufladen:43,auflade:44,lade:45,lad:46,geladen:47,eingezahlt:48,einzahlen:49,einzahlung:50,"zur\xfcckgelegt":51,gespart:52,"r\xfcber":53,gewandert:54,"r\xfcbergemacht":55,"r\xfcbergepackt":56,reingepackt:57,reingetan:58,reingelegt:59,reingesteckt:60,verlagert:61,umgeschichtet:62,umschichten:63,geschichtet:64,rausgenommen:65,runtergenommen:66,entnommen:67,umverteilt:68,auszahlen:69,ausgezahlt:70,auszahlung:71,"aufl\xf6sen":72,"aufgel\xf6st":73,"aufgef\xfcllt":74,"auff\xfcllen":75,aufgestockt:76,aufstocken:77,draufgeladen:78,nachgeladen:79,runtergeholt:80,draufgeschoben:81}
+D.rm=new B.a2(D.dMY,82,x.M)
+D.dMH={"r\xfcckgabe":0,retour:1}
+D.eJM=new B.a2(D.dMH,2,x.M)
+D.dMJ={konto:0,girokonto:1,giro:2,hauptkonto:3,bankkonto:4,gehaltskonto:5}
+D.eJO=new B.a2(D.dMJ,6,x.M)
+D.dTH={sagte:0,gesagt:1,meinte:2,gemeint:3,verstanden:4,"m\xfcsste":5,"m\xfcssten":6,sollte:7,sollten:8,soll:9,muss:10,"m\xfcssen":11,"hei\xdfen":12,"hei\xdft":13,"w\xe4re":14,"w\xe4ren":15,richtig:16,stimmt:17,stimmen:18,gewesen:19,"\xe4ndern":20,"geh\xf6rt":21,vertan:22,versprochen:23,"verh\xf6rt":24,lauten:25,lautet:26,korrekt:27,falsch:28,kostet:29,kostete:30,gekostet:31,geworden:32,"erh\xf6ht":33,gestiegen:34,meint:35,korrigieren:36,verbessern:37,vertippt:38,geirrt:39,verrechnet:40,verguckt:41}
+D.n5=new B.a2(D.dTH,42,x.M)
+D.dNy={guthaben:0,kaution:1,mietkaution:2}
+D.a23=new B.a2(D.dNy,3,x.M)
+D.dQj={halb:0,viertel:1,dreiviertel:2}
+D.eJV=new B.a2(D.dQj,3,x.M)
+D.dQP={"f\xfcr":0,"f\xfcrs":1,vom:2,praktisch:3}
+D.eJW=new B.a2(D.dQP,4,x.M)
+D.dP1={kino:0,wein:1,hose:2,kurs:3,spiel:4,markt:5,rock:6,topf:7,bett:8,karten:9,strom:10,tee:11}
+D.a24=new B.a2(D.dP1,12,x.M)
+D.dQs={konto:0,girokonto:1,bankkonto:2,"ec-karte":3,girokarte:4,bankkarte:5}
+D.hs=new B.a2(D.dQs,6,x.M)
 D.a25=new B.eM([500,1000,2000,5000,1e4,2e4],x.U)
-D.dS7={ich:0,wir:1}
-D.AO=new B.a2(D.dS7,2,x.M)
-D.dPl={am:0,vom:1,den:2}
-D.eJZ=new B.a2(D.dPl,3,x.M)
-D.dQS={bekommen:0,gekriegt:1}
-D.eK0=new B.a2(D.dQS,2,x.M)
-D.dR8={"zur\xfcck":0,abgegeben:1,"eingel\xf6st":2,weggebracht:3}
-D.eK1=new B.a2(D.dR8,4,x.M)
-D.dU_={leg:0,lege:1,legen:2}
-D.a26=new B.a2(D.dU_,3,x.M)
-D.dPV={einem:0,einer:1,ein:2,einen:3}
-D.eK5=new B.a2(D.dPV,4,x.M)
-D.dSF={mir:0,uns:1}
-D.eK6=new B.a2(D.dSF,2,x.M)
-D.dOG={euro:0,cent:1,ich:2,und:3}
-D.eK7=new B.a2(D.dOG,4,x.M)
-D.dNN={bekommen:0,gekriegt:1,erhalten:2}
-D.eK8=new B.a2(D.dNN,3,x.M)
-D.dSY={essen:0,trinken:1,tanken:2,parken:3,kino:4,miete:5,strom:6,sprit:7,benzin:8,diesel:9,einkaufen:10,shoppen:11,bus:12,bahn:13,taxi:14,friseur:15,drogerie:16,apotheke:17,restaurant:18,werkstatt:19,kneipe:20,"b\xe4cker":21,metzger:22,museum:23,zoo:24,schwimmbad:25,sauna:26,theater:27,urlaub:28,hotel:29,internet:30,"fr\xfchst\xfcck":31,mittagessen:32,abendessen:33,spenden:34,reisen:35,schwimmen:36,reiten:37,klettern:38,bouldern:39,bowlen:40,kegeln:41}
-D.eK9=new B.a2(D.dSY,42,x.M)
-D.dTg={Also:0,Heute:1,Und:2,So:3,Ich:4,Gestern:5,Okay:6}
-D.eKa=new B.a2(D.dTg,7,x.M)
-D.dTp={seine:0,ihre:1}
-D.a27=new B.a2(D.dTp,2,x.M)
-D.dND={beihilfe:0,schadenersatz:1,schadensersatz:2,schmerzensgeld:3,"entsch\xe4digung":4,"r\xfcckbuchung":5,kulanz:6,rausgeld:7}
-D.eKb=new B.a2(D.dND,8,x.M)
-D.dNH={"f\xfcr":0,an:1}
-D.AP=new B.a2(D.dNH,2,x.M)
-D.dSw={doch:0,sorry:1,moment:2,warte:3,ne:4,mist:5}
-D.eKc=new B.a2(D.dSw,6,x.M)
-D.dSK={am:0,letztes:1,letzten:2,vergangenes:3,vergangenen:4,voriges:5}
-D.eKd=new B.a2(D.dSK,6,x.M)
-D.dMJ={erstattet:0,"zur\xfcckerstattet":1,"zur\xfcckbekommen":2,erstattung:3,wiederbekommen:4,"zur\xfcck":5}
-D.eKe=new B.a2(D.dMJ,6,x.M)
-D.dTf={mir:0,noch:1,bitte:2,mal:3,dir:4}
-D.eKf=new B.a2(D.dTf,5,x.M)
-D.dQI={service:0,schicht:1,kellnern:2,eingenommen:3,verdient:4}
-D.eKg=new B.a2(D.dQI,5,x.M)
-D.dQl={bar:0,bargeld:1,paypal:2}
-D.a28=new B.a2(D.dQl,3,x.M)
-D.dTO={gabs:0,gab:1,kam:2,kommt:3}
-D.a29=new B.a2(D.dTO,4,x.M)
-D.dTD={gibt:0,gab:1,geben:2,schenkt:3,schenkte:4,"\xfcberweist":5,"\xfcberwies":6,schickt:7,schickte:8,steckt:9}
-D.eKk=new B.a2(D.dTD,10,x.M)
-D.dNc={kategorie:0,draus:1,daraus:2,sondern:3,stimmt:4,falscher:5,falsches:6,falsche:7,falsch:8}
-D.a2a=new B.a2(D.dNc,9,x.M)
-D.dSp={um:0,gegen:1,ab:2,nach:3,vor:4}
-D.eKl=new B.a2(D.dSp,5,x.M)
-D.dQZ={bar:0,bargeld:1,cash:2,geldbeutel:3,portemonnaie:4,portmonee:5}
-D.n6=new B.a2(D.dQZ,6,x.M)
-D.dST={bei:0,beim:1,im:2,vom:3,aus:4}
-D.eKm=new B.a2(D.dST,5,x.M)
-D.dO1={kommt:0,kommen:1,kam:2,kamen:3}
-D.a2c=new B.a2(D.dO1,4,x.M)
-D.dNa={nee:0,nein:1,ne:2,nicht:3,doch:4,falsch:5,gesagt:6,stimmt:7,statt:8,sondern:9,vertan:10,geirrt:11,verlesen:12,versprochen:13,verguckt:14,"m\xfcsste":15,"m\xfcssten":16,aber:17,quatsch:18,dachte:19,eigentlich:20,eingegeben:21}
-D.a2d=new B.a2(D.dNa,22,x.M)
-D.dSx={war:0,waren:1,warn:2}
-D.eKn=new B.a2(D.dSx,3,x.M)
-D.dMM={ne:0,nee:1,"n\xf6":2,nein:3,eine:4,"\xe4h":5,"\xe4hm":6,"\xf6h":7,hm:8,halt:9,stopp:10,stop:11,warte:12,wart:13,moment:14,mal:15,oh:16,ups:17,hoppla:18,sorry:19,mist:20,vertan:21,falsch:22,quatsch:23,ach:24,doch:25,so:26,also:27}
-D.eKo=new B.a2(D.dMM,28,x.M)
-D.dR7={ich:0,hab:1,habe:2,wir:3}
-D.eKp=new B.a2(D.dR7,4,x.M)
-D.dNL={"f\xfcr":0,an:1,"zur\xfcckgezahlt":2}
-D.eKq=new B.a2(D.dNL,3,x.M)
-D.dO0={"\xf6cken":0,tacken:1,ocken:2,"kr\xf6ten":3,taler:4}
-D.eKr=new B.a2(D.dO0,5,x.M)
-D.dMK={",":0,d:1,n:2}
-D.eKs=new B.a2(D.dMK,3,x.M)
-D.dTs={am:0,vom:1,den:2,dem:3,seit:4}
-D.eKt=new B.a2(D.dTs,5,x.M)
-D.dS1={nein:0,nee:1,"n\xf6":2,"n\xf6\xf6":3,neee:4,naa:5,"n\xe4\xe4":6,quatsch:7,"bl\xf6dsinn":8,unsinn:9,schwachsinn:10,korrektur:11,korrigiere:12,korrigier:13,verbessere:14,vertan:15,versprochen:16,verguckt:17,verlesen:18,vielmehr:19,beziehungsweise:20,bzw:21,falsch:22,tippfehler:23,vertippt:24,verrechnet:25,versehentlich:26}
-D.n7=new B.a2(D.dS1,27,x.M)
-D.dRP={geschenke:0,essen:1}
-D.eKv=new B.a2(D.dRP,2,x.M)
-D.dOm={bekommen:0,erhalten:1,gekriegt:2}
-D.eKw=new B.a2(D.dOm,3,x.M)
-D.dQ6={mit:0,der:1,als:2,die:3,einer:4}
-D.eKx=new B.a2(D.dQ6,5,x.M)
-D.dTj={mama:0,papa:1,mutter:2,vater:3,oma:4,opa:5,eltern:6}
-D.eKE=new B.a2(D.dTj,7,x.M)
-D.dR3={paket:0,geht:1,gebracht:2,kommen:3,kommt:4,kamen:5}
-D.eKG=new B.a2(D.dR3,6,x.M)
-D.dSP={was:0,wo:1,quatsch:2}
-D.eKH=new B.a2(D.dSP,3,x.M)
-D.dQE={um:0,wird:1,wurde:2,geworden:3,von:4,aus:5,mit:6,nach:7,vor:8,seit:9,ab:10,bis:11,gegen:12,ist:13,sind:14,waren:15,wir:16,bin:17,zu:18}
-D.eKJ=new B.a2(D.dQE,19,x.M)
-D.dT_={gezockt:0,gewettet:1,gewandert:2,gefeiert:3,getanzt:4,gekegelt:5,gestreamt:6,gebadet:7,gerudert:8,gesurft:9,gegolft:10,gebouldert:11,geritten:12,gejoggt:13,trainiert:14,"\xfcbernachtet":15,gezeltet:16,gecampt:17,geflogen:18,geraucht:19,massiert:20,operiert:21,gegrillt:22,gekocht:23,gebacken:24,renoviert:25,gestrichen:26,tapeziert:27,telefoniert:28,kopiert:29,ausgedruckt:30,impfen:31,geimpft:32,"gefr\xfchst\xfcckt":33}
-D.rn=new B.a2(D.dT_,34,x.M)
-D.dUe={chef:0,chefin:1,arbeit:2,firma:3,job:4,arbeitgeber:5,nachtschicht:6,schicht:7,sonntagsarbeit:8,feiertag:9}
-D.eKL=new B.a2(D.dUe,10,x.M)
-D.dQH={"n\xe4chsten":0,"n\xe4chster":1,"n\xe4chste":2,kommenden:3,kommender:4,kommende:5}
-D.ro=new B.a2(D.dQH,6,x.M)
-D.dMW={bekommen:0,kriegen:1,gebrauchen:2}
-D.a2f=new B.a2(D.dMW,3,x.M)
-D.dSs={letzte:0,letzten:1,letztes:2,erste:3,ersten:4,alles:5,alle:6,mach:7,nimm:8,raus:9,weg:10}
-D.eKM=new B.a2(D.dSs,11,x.M)
-D.dRK={bekam:0,bekommen:1,kriegt:2,gekriegt:3}
-D.a2g=new B.a2(D.dRK,4,x.M)
-D.eKP=new B.eM([1,100],x.U)
-D.dRN={geliehen:0,geborgt:1}
-D.eKQ=new B.a2(D.dRN,2,x.M)
-D.dSU={auf:0,aufs:1,nach:2,zu:3,zum:4,zur:5,in:6,ins:7,an:8}
-D.eKR=new B.a2(D.dSU,9,x.M)
-D.dQd={mehr:0,drauf:1,dazu:2}
-D.a2h=new B.a2(D.dQd,3,x.M)
-D.dUh={"zur\xfcck":0,"zur\xfcckbekommen":1}
-D.eKS=new B.a2(D.dUh,2,x.M)
-D.dPp={spesen:0,fahrgeld:1,fahrtgeld:2}
-D.a2i=new B.a2(D.dPp,3,x.M)
-D.dPN={auszahlen:0,ausgezahlt:1,auszahlt:2}
-D.a2j=new B.a2(D.dPN,3,x.M)
+D.dS8={ich:0,wir:1}
+D.AO=new B.a2(D.dS8,2,x.M)
+D.dPm={am:0,vom:1,den:2}
+D.eK_=new B.a2(D.dPm,3,x.M)
+D.dQT={bekommen:0,gekriegt:1}
+D.eK1=new B.a2(D.dQT,2,x.M)
+D.dR9={"zur\xfcck":0,abgegeben:1,"eingel\xf6st":2,weggebracht:3}
+D.eK2=new B.a2(D.dR9,4,x.M)
+D.dU0={leg:0,lege:1,legen:2}
+D.a26=new B.a2(D.dU0,3,x.M)
+D.dPW={einem:0,einer:1,ein:2,einen:3}
+D.eK6=new B.a2(D.dPW,4,x.M)
+D.dSG={mir:0,uns:1}
+D.eK7=new B.a2(D.dSG,2,x.M)
+D.dOH={euro:0,cent:1,ich:2,und:3}
+D.eK8=new B.a2(D.dOH,4,x.M)
+D.dNO={bekommen:0,gekriegt:1,erhalten:2}
+D.eK9=new B.a2(D.dNO,3,x.M)
+D.dSZ={essen:0,trinken:1,tanken:2,parken:3,kino:4,miete:5,strom:6,sprit:7,benzin:8,diesel:9,einkaufen:10,shoppen:11,bus:12,bahn:13,taxi:14,friseur:15,drogerie:16,apotheke:17,restaurant:18,werkstatt:19,kneipe:20,"b\xe4cker":21,metzger:22,museum:23,zoo:24,schwimmbad:25,sauna:26,theater:27,urlaub:28,hotel:29,internet:30,"fr\xfchst\xfcck":31,mittagessen:32,abendessen:33,spenden:34,reisen:35,schwimmen:36,reiten:37,klettern:38,bouldern:39,bowlen:40,kegeln:41}
+D.eKa=new B.a2(D.dSZ,42,x.M)
+D.dTh={Also:0,Heute:1,Und:2,So:3,Ich:4,Gestern:5,Okay:6}
+D.eKb=new B.a2(D.dTh,7,x.M)
+D.dTq={seine:0,ihre:1}
+D.a27=new B.a2(D.dTq,2,x.M)
+D.dNE={beihilfe:0,schadenersatz:1,schadensersatz:2,schmerzensgeld:3,"entsch\xe4digung":4,"r\xfcckbuchung":5,kulanz:6,rausgeld:7}
+D.eKc=new B.a2(D.dNE,8,x.M)
+D.dNI={"f\xfcr":0,an:1}
+D.AP=new B.a2(D.dNI,2,x.M)
+D.dSx={doch:0,sorry:1,moment:2,warte:3,ne:4,mist:5}
+D.eKd=new B.a2(D.dSx,6,x.M)
+D.dSL={am:0,letztes:1,letzten:2,vergangenes:3,vergangenen:4,voriges:5}
+D.eKe=new B.a2(D.dSL,6,x.M)
+D.dMK={erstattet:0,"zur\xfcckerstattet":1,"zur\xfcckbekommen":2,erstattung:3,wiederbekommen:4,"zur\xfcck":5}
+D.eKf=new B.a2(D.dMK,6,x.M)
+D.dTg={mir:0,noch:1,bitte:2,mal:3,dir:4}
+D.eKg=new B.a2(D.dTg,5,x.M)
+D.dQJ={service:0,schicht:1,kellnern:2,eingenommen:3,verdient:4}
+D.eKh=new B.a2(D.dQJ,5,x.M)
+D.dQm={bar:0,bargeld:1,paypal:2}
+D.a28=new B.a2(D.dQm,3,x.M)
+D.dTP={gabs:0,gab:1,kam:2,kommt:3}
+D.a29=new B.a2(D.dTP,4,x.M)
+D.dTE={gibt:0,gab:1,geben:2,schenkt:3,schenkte:4,"\xfcberweist":5,"\xfcberwies":6,schickt:7,schickte:8,steckt:9}
+D.eKl=new B.a2(D.dTE,10,x.M)
+D.dNd={kategorie:0,draus:1,daraus:2,sondern:3,stimmt:4,falscher:5,falsches:6,falsche:7,falsch:8}
+D.a2a=new B.a2(D.dNd,9,x.M)
+D.dSq={um:0,gegen:1,ab:2,nach:3,vor:4}
+D.eKm=new B.a2(D.dSq,5,x.M)
+D.dR_={bar:0,bargeld:1,cash:2,geldbeutel:3,portemonnaie:4,portmonee:5}
+D.n6=new B.a2(D.dR_,6,x.M)
+D.dSU={bei:0,beim:1,im:2,vom:3,aus:4}
+D.eKn=new B.a2(D.dSU,5,x.M)
+D.dO2={kommt:0,kommen:1,kam:2,kamen:3}
+D.a2c=new B.a2(D.dO2,4,x.M)
+D.dNb={nee:0,nein:1,ne:2,nicht:3,doch:4,falsch:5,gesagt:6,stimmt:7,statt:8,sondern:9,vertan:10,geirrt:11,verlesen:12,versprochen:13,verguckt:14,"m\xfcsste":15,"m\xfcssten":16,aber:17,quatsch:18,dachte:19,eigentlich:20,eingegeben:21}
+D.a2d=new B.a2(D.dNb,22,x.M)
+D.dSy={war:0,waren:1,warn:2}
+D.eKo=new B.a2(D.dSy,3,x.M)
+D.dMN={ne:0,nee:1,"n\xf6":2,nein:3,eine:4,"\xe4h":5,"\xe4hm":6,"\xf6h":7,hm:8,halt:9,stopp:10,stop:11,warte:12,wart:13,moment:14,mal:15,oh:16,ups:17,hoppla:18,sorry:19,mist:20,vertan:21,falsch:22,quatsch:23,ach:24,doch:25,so:26,also:27}
+D.eKp=new B.a2(D.dMN,28,x.M)
+D.dR8={ich:0,hab:1,habe:2,wir:3}
+D.eKq=new B.a2(D.dR8,4,x.M)
+D.dNM={"f\xfcr":0,an:1,"zur\xfcckgezahlt":2}
+D.eKr=new B.a2(D.dNM,3,x.M)
+D.dO1={"\xf6cken":0,tacken:1,ocken:2,"kr\xf6ten":3,taler:4}
+D.eKs=new B.a2(D.dO1,5,x.M)
+D.dML={",":0,d:1,n:2}
+D.eKt=new B.a2(D.dML,3,x.M)
+D.dTt={am:0,vom:1,den:2,dem:3,seit:4}
+D.eKu=new B.a2(D.dTt,5,x.M)
+D.dS2={nein:0,nee:1,"n\xf6":2,"n\xf6\xf6":3,neee:4,naa:5,"n\xe4\xe4":6,quatsch:7,"bl\xf6dsinn":8,unsinn:9,schwachsinn:10,korrektur:11,korrigiere:12,korrigier:13,verbessere:14,vertan:15,versprochen:16,verguckt:17,verlesen:18,vielmehr:19,beziehungsweise:20,bzw:21,falsch:22,tippfehler:23,vertippt:24,verrechnet:25,versehentlich:26}
+D.n7=new B.a2(D.dS2,27,x.M)
+D.dRQ={geschenke:0,essen:1}
+D.eKw=new B.a2(D.dRQ,2,x.M)
+D.dOn={bekommen:0,erhalten:1,gekriegt:2}
+D.eKx=new B.a2(D.dOn,3,x.M)
+D.dQ7={mit:0,der:1,als:2,die:3,einer:4}
+D.eKy=new B.a2(D.dQ7,5,x.M)
+D.dTk={mama:0,papa:1,mutter:2,vater:3,oma:4,opa:5,eltern:6}
+D.eKF=new B.a2(D.dTk,7,x.M)
+D.dR4={paket:0,geht:1,gebracht:2,kommen:3,kommt:4,kamen:5}
+D.eKH=new B.a2(D.dR4,6,x.M)
+D.dSQ={was:0,wo:1,quatsch:2}
+D.eKI=new B.a2(D.dSQ,3,x.M)
+D.dQF={um:0,wird:1,wurde:2,geworden:3,von:4,aus:5,mit:6,nach:7,vor:8,seit:9,ab:10,bis:11,gegen:12,ist:13,sind:14,waren:15,wir:16,bin:17,zu:18}
+D.eKK=new B.a2(D.dQF,19,x.M)
+D.dT0={gezockt:0,gewettet:1,gewandert:2,gefeiert:3,getanzt:4,gekegelt:5,gestreamt:6,gebadet:7,gerudert:8,gesurft:9,gegolft:10,gebouldert:11,geritten:12,gejoggt:13,trainiert:14,"\xfcbernachtet":15,gezeltet:16,gecampt:17,geflogen:18,geraucht:19,massiert:20,operiert:21,gegrillt:22,gekocht:23,gebacken:24,renoviert:25,gestrichen:26,tapeziert:27,telefoniert:28,kopiert:29,ausgedruckt:30,impfen:31,geimpft:32,"gefr\xfchst\xfcckt":33}
+D.rn=new B.a2(D.dT0,34,x.M)
+D.dUf={chef:0,chefin:1,arbeit:2,firma:3,job:4,arbeitgeber:5,nachtschicht:6,schicht:7,sonntagsarbeit:8,feiertag:9}
+D.eKM=new B.a2(D.dUf,10,x.M)
+D.dQI={"n\xe4chsten":0,"n\xe4chster":1,"n\xe4chste":2,kommenden:3,kommender:4,kommende:5}
+D.ro=new B.a2(D.dQI,6,x.M)
+D.dMX={bekommen:0,kriegen:1,gebrauchen:2}
+D.a2f=new B.a2(D.dMX,3,x.M)
+D.dSt={letzte:0,letzten:1,letztes:2,erste:3,ersten:4,alles:5,alle:6,mach:7,nimm:8,raus:9,weg:10}
+D.eKN=new B.a2(D.dSt,11,x.M)
+D.dRL={bekam:0,bekommen:1,kriegt:2,gekriegt:3}
+D.a2g=new B.a2(D.dRL,4,x.M)
+D.eKQ=new B.eM([1,100],x.U)
+D.dRO={geliehen:0,geborgt:1}
+D.eKR=new B.a2(D.dRO,2,x.M)
+D.dSV={auf:0,aufs:1,nach:2,zu:3,zum:4,zur:5,in:6,ins:7,an:8}
+D.eKS=new B.a2(D.dSV,9,x.M)
+D.dQe={mehr:0,drauf:1,dazu:2}
+D.a2h=new B.a2(D.dQe,3,x.M)
+D.dUi={"zur\xfcck":0,"zur\xfcckbekommen":1}
+D.eKT=new B.a2(D.dUi,2,x.M)
+D.dPq={spesen:0,fahrgeld:1,fahrtgeld:2}
+D.a2i=new B.a2(D.dPq,3,x.M)
+D.dPO={auszahlen:0,ausgezahlt:1,auszahlt:2}
+D.a2j=new B.a2(D.dPO,3,x.M)
 D.aO=new B.a2(C.ct,0,B.a4("a2<aO>"))
-D.f2U=new B.a2(C.ct,0,B.a4("a2<k>"))
-D.dPv={seins:0,ihres:1,ihrs:2,noch:3}
-D.a2k=new B.a2(D.dPv,4,x.M)
-D.dUj={zusammen:0,insgesamt:1}
-D.eL_=new B.a2(D.dUj,2,x.M)
-D.dRS={selbst:0,selber:1,bezahlt:2,gezahlt:3,zahlen:4}
-D.eL0=new B.a2(D.dRS,5,x.M)
-D.dTF={bekomme:0,kriege:1,krieg:2}
-D.a2l=new B.a2(D.dTF,3,x.M)
-D.dTh={notiz:0,bemerkung:1,kommentar:2}
-D.eL1=new B.a2(D.dTh,3,x.M)
-D.dNX={"\xe4h":0,"\xe4hm":1,hm:2,hmm:3,ach:4,ah:5,oh:6,ja:7,euro:8,cent:9,moment:10,warte:11,wart:12,sekunde:13,okay:14,ok:15,gut:16,genau:17,so:18,also:19,"f\xfcr":20,mit:21,von:22,das:23,die:24,der:25,war:26,waren:27,ich:28,hab:29,habe:30,um:31,zu:32,pro:33,ist:34,sind:35,es:36}
-D.eL2=new B.a2(D.dNX,37,x.M)
-D.dRi={das:0,es:1}
-D.eL3=new B.a2(D.dRi,2,x.M)
-D.dSm={nicht:0,nix:1,kein:2,keine:3,nur:4}
-D.eL4=new B.a2(D.dSm,5,x.M)
-D.dSb={ich:0,wir:1,"f\xfcr":2,von:3,vom:4,"zur\xfcck":5}
-D.a2n=new B.a2(D.dSb,6,x.M)
-D.dOU={untermieter:0,untermietern:1,untermieterin:2}
-D.eL6=new B.a2(D.dOU,3,x.M)
-D.dPS={moment:0,warte:1,sorry:2,stopp:3}
-D.eL8=new B.a2(D.dPS,4,x.M)
-D.dTV={vom:0,von:1}
-D.rp=new B.a2(D.dTV,2,x.M)
-D.dMT={das:0,die:1,der:2,den:3,dem:4,ich:5,du:6,wir:7,was:8,da:9,war:10,waren:11,ist:12,sind:13,hat:14,hab:15,und:16,nicht:17,nee:18,nein:19,ach:20,auch:21,noch:22,dann:23,so:24,ja:25,alles:26,beides:27,beide:28,wie:29,euro:30,mit:31,bei:32,"f\xfcr":33,von:34,zu:35,zum:36,eine:37,ein:38,einen:39,einmal:40,doch:41,sondern:42,gestern:43,heute:44,vorgestern:45,bar:46,aber:47,paypal:48,karte:49,zusammen:50,insgesamt:51,jeweils:52,davon:53,mal:54,um:55,auf:56,aus:57,nur:58,kategorie:59,konto:60,bargeld:61,oder:62,er:63,sie:64,statt:65,also:66,komma:67,hin:68,weniger:69,mehr:70,erste:71,ersten:72,zweite:73,zweiten:74,dritte:75,dritten:76,letzte:77,letzten:78,vorletzte:79,vorletzten:80,buchung:81,zwar:82,bezahlt:83,es:84,vergessen:85,geteilt:86,gezahlt:87,angeht:88,gesagt:89,steht:90,am:91,monat:92,jeden:93,tag:94,uhr:95,monatlich:96,"j\xe4hrlich":97,vom:98,ihr:99,hier:100,man:101,mich:102,falsch:103,stimmt:104,gekostet:105,moment:106}
-D.AR=new B.a2(D.dMT,107,x.M)
-D.dOg={losgeworden:0,weg:1,abgeholt:2}
-D.eLa=new B.a2(D.dOg,3,x.M)
-D.dPd={cola:0,fanta:1,sprite:2,wasser:3,limo:4,spezi:5,saft:6,ayran:7,eistee:8,apfelschorle:9,schorle:10,bier:11,wein:12,nachtisch:13}
-D.eLb=new B.a2(D.dPd,14,x.M)
-D.dSX={"f\xfcr":0,bei:1,beim:2,im:3,am:4,an:5,in:6,vom:7,von:8,aus:9,auf:10,aufs:11,mit:12,zum:13,zur:14,ins:15}
-D.rq=new B.a2(D.dSX,16,x.M)
-D.dN0={war:0,waren:1,kostet:2,kostete:3,kosten:4,sind:5,ist:6,hat:7,hatte:8,warn:9,wars:10}
-D.le=new B.a2(D.dN0,11,x.M)
-D.dOo={"":0,",":1,".":2}
-D.eLd=new B.a2(D.dOo,3,x.M)
-D.dP1={aus:0,vom:1,von:2,im:3}
-D.eLe=new B.a2(D.dP1,4,x.M)
-D.dSH={beteiligt:0,beteiligen:1,zahlt:2,gibt:3,"\xfcbernimmt":4,anteil:5,schuldet:6,"zur\xfcck":7,wieder:8,gegeben:9,steuert:10,gab:11,"\xfcbernommen":12,"\xfcberwiesen":13,"\xfcberweist":14,schickt:15,erstattet:16,beigesteuert:17,zuschuss:18,dazugegeben:19,teil:20,spendiert:21}
-D.a2p=new B.a2(D.dSH,22,x.M)
-D.dMP={geliehen:0,geborgt:1,ausgeliehen:2}
-D.a2q=new B.a2(D.dMP,3,x.M)
-D.dTa={gutschein:0,rabatt:1,pfand:2}
-D.eLh=new B.a2(D.dTa,3,x.M)
-D.dSg={warte:0,wart:1,moment:2,stopp:3,stop:4,sorry:5,entschuldigung:6,tschuldigung:7,pardon:8,"\xe4h":9,"\xe4hm":10,"\xf6h":11,"\xf6hm":12,eh:13,"\xe4hh":14,hm:15,hmm:16,doch:17,ne:18,oder:19,bis:20,lieber:21,also:22,mist:23,ups:24,hoppla:25,huch:26,mein:27,"spa\xdf":28}
-D.eLl=new B.a2(D.dSg,29,x.M)
-D.dP4={ja:0,genau:1,jo:2,richtig:3}
-D.eLn=new B.a2(D.dP4,4,x.M)
-D.dO_={ihr:0,ihm:1,dem:2,der:3,ihnen:4}
-D.a2r=new B.a2(D.dO_,5,x.M)
-D.dNq={besuch:0,lust:1,hunger:2,appetit:3,durst:4,"kn\xf6llchen":5,strafzettel:6,mahnung:7,"zur\xfcckgelassen":8}
-D.eLx=new B.a2(D.dNq,9,x.M)
-D.dOf={betrag:0,preis:1,summe:2,euro:3,nein:4,nee:5,doch:6,sondern:7,eigentlich:8,genau:9,wohl:10,eher:11,bitte:12,glaub:13,glaube:14,aber:15,jetzt:16,insgesamt:17,teurer:18,billiger:19,"g\xfcnstiger":20,sorry:21,die:22,auf:23,zu:24,da:25,hast:26,mich:27,sein:28,ganz:29,"nat\xfcrlich":30}
-D.eLy=new B.a2(D.dOf,31,x.M)
-D.dP8={bezahlt:0,gezahlt:1,ausgegeben:2}
-D.a2s=new B.a2(D.dP8,3,x.M)
-D.dOh={dazu:0,mir:1,noch:2,bitte:3,mal:4,dir:5,dass:6}
-D.eLB=new B.a2(D.dOh,7,x.M)
-D.dRl={"eingel\xf6st":0,abziehen:1,ab:2,abgezogen:3,bezahlt:4,gezahlt:5,verrechnet:6,runter:7,weg:8,eingesetzt:9,genutzt:10,benutzt:11,verwendet:12,angerechnet:13,hatte:14,hatten:15,gab:16,gabs:17,bekommen:18,"einl\xf6sen":19}
-D.rr=new B.a2(D.dRl,20,x.M)
-D.dRb={von:0,vom:1,aus:2,ausm:3,ab:4}
-D.n8=new B.a2(D.dRb,5,x.M)
-D.dMY={nee:0,nein:1,ne:2,"n\xf6":3,ach:4,oh:5,ups:6,hoppla:7,warte:8,moment:9,mal:10,halt:11,stopp:12,quatsch:13,sorry:14,vorhin:15,eben:16,gerade:17,grad:18,grade:19,das:20,die:21,der:22,den:23,dem:24,es:25,s:26,war:27,waren:28,warn:29,sind:30,ist:31,doch:32,nicht:33,keine:34,sondern:35,aber:36,euro:37,cent:38,statt:39,falsch:40,gesagt:41,hab:42,habe:43,hatte:44,ich:45,mich:46,vertan:47,geirrt:48,verlesen:49,versprochen:50,verguckt:51,"verh\xf6rt":52,stimmt:53,stimmen:54,gar:55,richtig:56,ja:57,eigentlich:58,nur:59,bitte:60,und:61,noch:62,bon:63,zettel:64,kassenzettel:65,kassenbon:66,rechnung:67,steht:68,stehen:69,da:70,seh:71,sehe:72,sehs:73,hier:74,auf:75,im:76,in:77,glaub:78,glaube:79,wohl:80,zuerst:81,anfangs:82,vorher:83,davor:84,buchung:85,betrag:86,"\xfcbrigens":87,wirklich:88,genau:89,also:90,so:91,laut:92,app:93,sehen:94,mein:95,meine:96,meinte:97,mit:98,bei:99,beim:100,dabei:101,eingegeben:102,schon:103,jetzt:104,gewesen:105,sollen:106,muss:107,"m\xfcssen":108,sein:109,"hei\xdfen":110,von:111,gesehen:112,dachte:113,"war\u2019s":114,"\xe4h":115,"\xe4hm":116,okay:117,ok:118,tut:119,mir:120,leid:121,zu:122,was:123,dass:124,"f\xe4llt":125,guck:126,"m\xfcssten":127,"m\xfcsste":128,hin:129,"geh\xf6rt":130,"geh\xf6ren":131,sag:132,zahl:133,ein:134,einen:135,einkauf:136,mehr:137,weniger:138,bisschen:139}
-D.fJ=new B.a2(D.dMY,140,x.M)
-D.dU0={weihnachtsgeld:0,geburtstagsgeld:1}
-D.a2t=new B.a2(D.dU0,2,x.M)
-D.dQ5={Musik:0,Basteln:1,Modellbau:2,Sammeln:3,Outdoor:4,Spielzeug:5,Gaming:6,Sport:7,"B\xfccher":8}
-D.eLD=new B.a2(D.dQ5,9,x.M)
-D.dMS={und:0,der:1,die:2,das:3,den:4}
-D.a2u=new B.a2(D.dMS,5,x.M)
-D.dTu={italiener:0,grieche:1,griechen:2,chinese:3,chinesen:4,asiate:5,asiaten:6,inder:7,"thail\xe4nder":8,vietnamese:9,vietnamesen:10,mexikaner:11,spanier:12,japaner:13,restaurant:14,pizzeria:15,imbiss:16,biergarten:17,kantine:18,mensa:19,gasthaus:20,wirtshaus:21}
-D.a2v=new B.a2(D.dTu,22,x.M)
-D.dTd={rein:0,herein:1}
-D.a2w=new B.a2(D.dTd,2,x.M)
-D.dRO={genommen:0,geholt:1}
-D.a2x=new B.a2(D.dRO,2,x.M)
-D.dUa={nein:0,nee:1,"n\xf6":2,nicht:3,weg:4}
-D.eLI=new B.a2(D.dUa,5,x.M)
-D.dRA={euro:0,cent:1}
-D.eLJ=new B.a2(D.dRA,2,x.M)
-D.dQh={gezahlt:0,bezahlt:1,gegeben:2,"\xfcberwiesen":3}
-D.eLN=new B.a2(D.dQh,4,x.M)
-D.dPy={ich:0,hab:1,habe:2,hatte:3,haben:4,wir:5,hat:6,und:7,die:8,das:9,der:10,den:11,dem:12,es:13,sie:14,kam:15,kamen:16,kommt:17,kommen:18,ging:19,gingen:20,geht:21,gehen:22,sind:23,ist:24,war:25,waren:26,genommen:27,nimm:28,nehme:29,nehmen:30,mach:31,mache:32,machen:33,gemacht:34,mal:35,bitte:36,was:37,etwas:38,geld:39,euro:40,"\u20ac":41,mein:42,meine:43,meinem:44,meinen:45,meiner:46,topf:47,"t\xf6pfe":48,hier:49,da:50,dort:51,dann:52,noch:53,jetzt:54,heute:55,gerade:56,grad:57,halt:58,also:59,"\xe4h":60,"\xe4hm":61,buch:62,buche:63,buchen:64,gebucht:65,um:66,mir:67,so:68,einfach:69,davon:70,"daf\xfcr":71,wo:72,werden:73,wurde:74,wurden:75,wird:76,soll:77,sollen:78,sollte:79,muss:80,"m\xf6chte":81,will:82,wollte:83,"w\xfcrde":84,kannst:85,du:86,"k\xf6nntest":87,schick:88,schicke:89,geschickt:90,geschoben:91,hole:92,hol:93,geholt:94,her:95,mit:96,"zur\xfcck":97,nochmal:98,abgezogen:99,ziehe:100,zieh:101,gestellt:102,okay:103,ja:104,abgehoben:105,abheben:106,normale:107,normales:108,normalen:109,bank:110,hoch:111,herkommen:112,stammen:113,stammt:114,daher:115,dorthin:116,dahin:117,leer:118,wieder:119,von:120}
-D.AS=new B.a2(D.dPy,121,x.M)
-D.dQs={gehen:0,"au\xdfer":1,"ausw\xe4rts":2}
-D.a2A=new B.a2(D.dQs,3,x.M)
-D.dPo={auf:0,aufs:1,aufm:2,in:3,ins:4,im:5,nach:6,zu:7,zum:8,zur:9,an:10,ans:11,richtung:12,bei:13,beim:14,"f\xfcr":15,"f\xfcrs":16,"r\xfcber":17,hin:18}
-D.rs=new B.a2(D.dPo,19,x.M)
-D.dPj={kohle:0,geld:1,asche:2,schotter:3}
-D.a2B=new B.a2(D.dPj,4,x.M)
-D.dPx={das:0,die:1,der:2,den:3,bei:4,beim:5,ach:6,bitte:7}
-D.a2C=new B.a2(D.dPx,8,x.M)
-D.dQc={bei:0,beim:1,im:2}
-D.eLP=new B.a2(D.dQc,3,x.M)
-D.dQq={Strom:0,Gas:1,Heizung:2,Nebenkosten:3,Abwasser:4,"M\xfcll":5}
-D.eLQ=new B.a2(D.dQq,6,x.M)
-D.dON={mir:0,uns:1,ich:2}
-D.a2D=new B.a2(D.dON,3,x.M)
-D.dNd={ich:0,wir:1,von:2,vom:3,mir:4,uns:5}
-D.a2E=new B.a2(D.dNd,6,x.M)
-D.dRC={"zur\xfcckgegeben":0,wiedergegeben:1,"zur\xfcckgezahlt":2}
-D.eLT=new B.a2(D.dRC,3,x.M)
-D.dS5={gabs:0,"gab's":1}
-D.a2F=new B.a2(D.dS5,2,x.M)
-D.dRJ={weiterverkauft:0,inzahlung:1,kellnern:2,gekellnert:3}
-D.eLU=new B.a2(D.dRJ,4,x.M)
-D.dQa={geholt:0,abgehoben:1,hol:2,hole:3}
-D.a2G=new B.a2(D.dQa,4,x.M)
-D.dPY={mein:0,meine:1,meinte:2}
-D.eLW=new B.a2(D.dPY,3,x.M)
-D.dQY={namens:0,"hei\xdft":1,heisst:2,"hei\xdfen":3,heissen:4,nennen:5,nenn:6,nenne:7,nennt:8,genannt:9,name:10,namen:11,an:12,als:13,eigene:14,weitere:15,extra:16,okay:17,lautet:18,lauten:19,bezeichnung:20,titel:21,aufmachen:22,einrichten:23,reinmachen:24,einsortieren:25,reinpacken:26,"\xfcberlegen":27,"\xfcberlege":28,"wei\xdf":29,neu:30,"daf\xfcr":31,zuordnen:32,app:33,verschieben:34,"geh\xf6rt":35,kommt:36,nicht:37,gibts:38,existiert:39,fehlt:40,wenns:41,wenn:42,falls:43,"w\xe4r":44,"sch\xf6n":45,nett:46,system:47,anfangen:48,generieren:49,benennen:50,umbenennen:51,"erg\xe4nzen":52,dazutun:53,reintun:54,besser:55,"bittesch\xf6n":56,sozusagen:57,sowas:58,"ungef\xe4hr":59,extern:60,draus:61,daraus:62,davon:63,rein:64,drin:65,dort:66,da:67,hin:68,dahin:69,irgendwas:70,irgendwie:71,etwas:72,passende:73,passend:74,sinnvoll:75,geben:76,haben:77,gerne:78,gern:79,selbst:80,automatisch:81,ausdenken:82,vorschlagen:83,"w\xe4hlen":84,"ausw\xe4hlen":85,benutzen:86,nutzen:87,nehmen:88,packen:89,stecken:90,speichern:91,buchen:92,eintragen:93,ablegen:94,vergeben:95,definieren:96,festlegen:97,starten:98,beginnen:99,"n\xf6tig":100,"m\xf6glich":101,geht:102,schnell:103,sofort:104,gleich:105,"sp\xe4ter":106,nachher:107,"w\xe4re":108,gut:109,"super":110,toll:111,hilfreich:112,praktisch:113,"w\xfcnschen":114,"w\xfcnsche":115,"h\xe4tte":116,"h\xe4tten":117,wollen:118,"m\xf6chten":119}
-D.eLZ=new B.a2(D.dQY,120,x.M)
-D.dRc={minus:0,"abz\xfcglich":1}
-D.eM_=new B.a2(D.dRc,2,x.M)
-D.dOP={gibt:0,gab:1,"\xfcberweist":2,zahlt:3}
-D.a2H=new B.a2(D.dOP,4,x.M)
-D.dOt={nicht:0,nich:1,kein:2,keine:3,keinen:4}
-D.eM0=new B.a2(D.dOt,5,x.M)
-D.dOz={anwalt:0,notar:1,steuerberater:2,makler:3,architekt:4,gutachter:5,arzt:6,berater:7,bezahlt:8,gezahlt:9}
-D.eM1=new B.a2(D.dOz,10,x.M)
-D.dSV={pflege:0,haushalt:1}
-D.eM3=new B.a2(D.dSV,2,x.M)
-D.dSr={mir:0,uns:1,von:2}
-D.a2I=new B.a2(D.dSr,3,x.M)
-D.dT4={betrag:0,preis:1,summe:2,wert:3,buchung:4,buchungen:5,eintrag:6,"eintr\xe4ge":7,posten:8,ausgabe:9,ausgaben:10,kategorie:11,datum:12,tag:13,muss:14,"m\xfcssen":15,soll:16,sollen:17,sollte:18,sollten:19,stehen:20,steht:21,sein:22,werden:23,statt:24,anstatt:25,sondern:26,falsch:27,verkehrt:28,vertan:29,geirrt:30,vertippt:31,versprochen:32,stimmt:33,stimmen:34,richtig:35,korrekt:36,passt:37,nicht:38,gar:39,ohne:40,gekauft:41,gebraucht:42,brauch:43,brauche:44,weg:45,raus:46,ganz:47,beiden:48,beide:49,zwei:50,drei:51,alle:52,alles:53,allen:54,"au\xdfer":55,ausser:56,ersten:57,letzten:58,erste:59,letzte:60,zweite:61,zweiten:62,dritte:63,dritten:64,von:65,auf:66,unter:67,eigentlich:68,waren:69,neu:70,da:71,inzwischen:72,mittlerweile:73,jetzt:74,nun:75,hey:76,umsonst:77,gratis:78,kostenlos:79,"geh\xf6rt":80,rein:81,dazu:82,eher:83,hatte:84,hatten:85,war:86,kostet:87,kostete:88,gekostet:89,nimm:90,nehm:91,streiche:92}
-D.a2J=new B.a2(D.dT4,93,x.M)
-D.eM5=new B.eM([90,95,98,99],x.U)
-D.dQN={kategorie:0,unterkategorie:1,notiz:2,hause:3,firma:4,party:5,montag:6,dienstag:7,mittwoch:8,donnerstag:9,freitag:10,samstag:11,sonntag:12,taxi:13,weihnachtsfeier:14,geburtstagsgeld:15}
-D.eM6=new B.a2(D.dQN,16,x.M)
-D.dUb={ich:0,hab:1,habe:2}
-D.a2K=new B.a2(D.dUb,3,x.M)
-D.dNO={raus:0,runter:1,weg:2,minus:3,gibt:4,gab:5,heraus:6,herunter:7,rausgenommen:8,runtergenommen:9,abgebucht:10,weniger:11,leer:12,leichter:13,auszahlen:14,ausgezahlt:15,auszahlung:16,"aufl\xf6sen":17,"aufgel\xf6st":18}
-D.AU=new B.a2(D.dNO,19,x.M)
-D.dSO={morgen:0,"fr\xfch":1,vormittag:2,mittag:3,nachmittag:4,abend:5,nacht:6}
-D.eM8=new B.a2(D.dSO,7,x.M)
-D.dTk={betrag:0,laden:1,"gesch\xe4ft":2,topf:3,datum:4,kategorie:5,zahl:6,zahlen:7,kleine:8,kleiner:9,ich:10,hab:11,habe:12,war:13,waren:14,wars:15,es:16,das:17,und:18,auch:19,aber:20,bitte:21,mach:22,mache:23,setz:24,setze:25,stell:26,auf:27,in:28,zu:29,muss:30,"m\xfcssen":31,gewesen:32,sein:33,bezahlt:34,gezahlt:35,mit:36,du:37,hast:38,mich:39,ist:40,der:41,die:42,den:43,dem:44,leg:45,noch:46,im:47,am:48,komma:49,nur:50,dann:51,also:52,doch:53,sorry:54,warte:55,moment:56,eigentlich:57,bei:58,beim:59,euro:60,cent:61,mehr:62,weniger:63,dazu:64,vom:65,von:66,per:67,"\xfcber":68,preis:69,name:70,tag:71,so:72,genau:73,ach:74,ups:75,oh:76,zwar:77,pack:78,schreib:79,trag:80,ein:81,ne:82,eine:83,halt:84,mal:85,da:86,dort:87,gar:88,jetzt:89}
-D.eMb=new B.a2(D.dTk,90,x.M)})();(function staticFields(){$.bqT=0
-$.VM=!1
+D.f2V=new B.a2(C.ct,0,B.a4("a2<k>"))
+D.dPw={seins:0,ihres:1,ihrs:2,noch:3}
+D.a2k=new B.a2(D.dPw,4,x.M)
+D.dUk={zusammen:0,insgesamt:1}
+D.eL0=new B.a2(D.dUk,2,x.M)
+D.dRT={selbst:0,selber:1,bezahlt:2,gezahlt:3,zahlen:4}
+D.eL1=new B.a2(D.dRT,5,x.M)
+D.dTG={bekomme:0,kriege:1,krieg:2}
+D.a2l=new B.a2(D.dTG,3,x.M)
+D.dTi={notiz:0,bemerkung:1,kommentar:2}
+D.eL2=new B.a2(D.dTi,3,x.M)
+D.dNY={"\xe4h":0,"\xe4hm":1,hm:2,hmm:3,ach:4,ah:5,oh:6,ja:7,euro:8,cent:9,moment:10,warte:11,wart:12,sekunde:13,okay:14,ok:15,gut:16,genau:17,so:18,also:19,"f\xfcr":20,mit:21,von:22,das:23,die:24,der:25,war:26,waren:27,ich:28,hab:29,habe:30,um:31,zu:32,pro:33,ist:34,sind:35,es:36}
+D.eL3=new B.a2(D.dNY,37,x.M)
+D.dRj={das:0,es:1}
+D.eL4=new B.a2(D.dRj,2,x.M)
+D.dSn={nicht:0,nix:1,kein:2,keine:3,nur:4}
+D.eL5=new B.a2(D.dSn,5,x.M)
+D.dSc={ich:0,wir:1,"f\xfcr":2,von:3,vom:4,"zur\xfcck":5}
+D.a2n=new B.a2(D.dSc,6,x.M)
+D.dOV={untermieter:0,untermietern:1,untermieterin:2}
+D.eL7=new B.a2(D.dOV,3,x.M)
+D.dPT={moment:0,warte:1,sorry:2,stopp:3}
+D.eL9=new B.a2(D.dPT,4,x.M)
+D.dTW={vom:0,von:1}
+D.rp=new B.a2(D.dTW,2,x.M)
+D.dMU={das:0,die:1,der:2,den:3,dem:4,ich:5,du:6,wir:7,was:8,da:9,war:10,waren:11,ist:12,sind:13,hat:14,hab:15,und:16,nicht:17,nee:18,nein:19,ach:20,auch:21,noch:22,dann:23,so:24,ja:25,alles:26,beides:27,beide:28,wie:29,euro:30,mit:31,bei:32,"f\xfcr":33,von:34,zu:35,zum:36,eine:37,ein:38,einen:39,einmal:40,doch:41,sondern:42,gestern:43,heute:44,vorgestern:45,bar:46,aber:47,paypal:48,karte:49,zusammen:50,insgesamt:51,jeweils:52,davon:53,mal:54,um:55,auf:56,aus:57,nur:58,kategorie:59,konto:60,bargeld:61,oder:62,er:63,sie:64,statt:65,also:66,komma:67,hin:68,weniger:69,mehr:70,erste:71,ersten:72,zweite:73,zweiten:74,dritte:75,dritten:76,letzte:77,letzten:78,vorletzte:79,vorletzten:80,buchung:81,zwar:82,bezahlt:83,es:84,vergessen:85,geteilt:86,gezahlt:87,angeht:88,gesagt:89,steht:90,am:91,monat:92,jeden:93,tag:94,uhr:95,monatlich:96,"j\xe4hrlich":97,vom:98,ihr:99,hier:100,man:101,mich:102,falsch:103,stimmt:104,gekostet:105,moment:106}
+D.AR=new B.a2(D.dMU,107,x.M)
+D.dOh={losgeworden:0,weg:1,abgeholt:2}
+D.eLb=new B.a2(D.dOh,3,x.M)
+D.dPe={cola:0,fanta:1,sprite:2,wasser:3,limo:4,spezi:5,saft:6,ayran:7,eistee:8,apfelschorle:9,schorle:10,bier:11,wein:12,nachtisch:13}
+D.eLc=new B.a2(D.dPe,14,x.M)
+D.dSY={"f\xfcr":0,bei:1,beim:2,im:3,am:4,an:5,in:6,vom:7,von:8,aus:9,auf:10,aufs:11,mit:12,zum:13,zur:14,ins:15}
+D.rq=new B.a2(D.dSY,16,x.M)
+D.dN1={war:0,waren:1,kostet:2,kostete:3,kosten:4,sind:5,ist:6,hat:7,hatte:8,warn:9,wars:10}
+D.le=new B.a2(D.dN1,11,x.M)
+D.dOp={"":0,",":1,".":2}
+D.eLe=new B.a2(D.dOp,3,x.M)
+D.dP2={aus:0,vom:1,von:2,im:3}
+D.eLf=new B.a2(D.dP2,4,x.M)
+D.dSI={beteiligt:0,beteiligen:1,zahlt:2,gibt:3,"\xfcbernimmt":4,anteil:5,schuldet:6,"zur\xfcck":7,wieder:8,gegeben:9,steuert:10,gab:11,"\xfcbernommen":12,"\xfcberwiesen":13,"\xfcberweist":14,schickt:15,erstattet:16,beigesteuert:17,zuschuss:18,dazugegeben:19,teil:20,spendiert:21}
+D.a2p=new B.a2(D.dSI,22,x.M)
+D.dMQ={geliehen:0,geborgt:1,ausgeliehen:2}
+D.a2q=new B.a2(D.dMQ,3,x.M)
+D.dTb={gutschein:0,rabatt:1,pfand:2}
+D.eLi=new B.a2(D.dTb,3,x.M)
+D.dSh={warte:0,wart:1,moment:2,stopp:3,stop:4,sorry:5,entschuldigung:6,tschuldigung:7,pardon:8,"\xe4h":9,"\xe4hm":10,"\xf6h":11,"\xf6hm":12,eh:13,"\xe4hh":14,hm:15,hmm:16,doch:17,ne:18,oder:19,bis:20,lieber:21,also:22,mist:23,ups:24,hoppla:25,huch:26,mein:27,"spa\xdf":28}
+D.eLm=new B.a2(D.dSh,29,x.M)
+D.dP5={ja:0,genau:1,jo:2,richtig:3}
+D.eLo=new B.a2(D.dP5,4,x.M)
+D.dO0={ihr:0,ihm:1,dem:2,der:3,ihnen:4}
+D.a2r=new B.a2(D.dO0,5,x.M)
+D.dNr={besuch:0,lust:1,hunger:2,appetit:3,durst:4,"kn\xf6llchen":5,strafzettel:6,mahnung:7,"zur\xfcckgelassen":8}
+D.eLy=new B.a2(D.dNr,9,x.M)
+D.dOg={betrag:0,preis:1,summe:2,euro:3,nein:4,nee:5,doch:6,sondern:7,eigentlich:8,genau:9,wohl:10,eher:11,bitte:12,glaub:13,glaube:14,aber:15,jetzt:16,insgesamt:17,teurer:18,billiger:19,"g\xfcnstiger":20,sorry:21,die:22,auf:23,zu:24,da:25,hast:26,mich:27,sein:28,ganz:29,"nat\xfcrlich":30}
+D.eLz=new B.a2(D.dOg,31,x.M)
+D.dP9={bezahlt:0,gezahlt:1,ausgegeben:2}
+D.a2s=new B.a2(D.dP9,3,x.M)
+D.dOi={dazu:0,mir:1,noch:2,bitte:3,mal:4,dir:5,dass:6}
+D.eLC=new B.a2(D.dOi,7,x.M)
+D.dRm={"eingel\xf6st":0,abziehen:1,ab:2,abgezogen:3,bezahlt:4,gezahlt:5,verrechnet:6,runter:7,weg:8,eingesetzt:9,genutzt:10,benutzt:11,verwendet:12,angerechnet:13,hatte:14,hatten:15,gab:16,gabs:17,bekommen:18,"einl\xf6sen":19}
+D.rr=new B.a2(D.dRm,20,x.M)
+D.dRc={von:0,vom:1,aus:2,ausm:3,ab:4}
+D.n8=new B.a2(D.dRc,5,x.M)
+D.dMZ={nee:0,nein:1,ne:2,"n\xf6":3,ach:4,oh:5,ups:6,hoppla:7,warte:8,moment:9,mal:10,halt:11,stopp:12,quatsch:13,sorry:14,vorhin:15,eben:16,gerade:17,grad:18,grade:19,das:20,die:21,der:22,den:23,dem:24,es:25,s:26,war:27,waren:28,warn:29,sind:30,ist:31,doch:32,nicht:33,keine:34,sondern:35,aber:36,euro:37,cent:38,statt:39,falsch:40,gesagt:41,hab:42,habe:43,hatte:44,ich:45,mich:46,vertan:47,geirrt:48,verlesen:49,versprochen:50,verguckt:51,"verh\xf6rt":52,stimmt:53,stimmen:54,gar:55,richtig:56,ja:57,eigentlich:58,nur:59,bitte:60,und:61,noch:62,bon:63,zettel:64,kassenzettel:65,kassenbon:66,rechnung:67,steht:68,stehen:69,da:70,seh:71,sehe:72,sehs:73,hier:74,auf:75,im:76,in:77,glaub:78,glaube:79,wohl:80,zuerst:81,anfangs:82,vorher:83,davor:84,buchung:85,betrag:86,"\xfcbrigens":87,wirklich:88,genau:89,also:90,so:91,laut:92,app:93,sehen:94,mein:95,meine:96,meinte:97,mit:98,bei:99,beim:100,dabei:101,eingegeben:102,schon:103,jetzt:104,gewesen:105,sollen:106,muss:107,"m\xfcssen":108,sein:109,"hei\xdfen":110,von:111,gesehen:112,dachte:113,"war\u2019s":114,"\xe4h":115,"\xe4hm":116,okay:117,ok:118,tut:119,mir:120,leid:121,zu:122,was:123,dass:124,"f\xe4llt":125,guck:126,"m\xfcssten":127,"m\xfcsste":128,hin:129,"geh\xf6rt":130,"geh\xf6ren":131,sag:132,zahl:133,ein:134,einen:135,einkauf:136,mehr:137,weniger:138,bisschen:139}
+D.fJ=new B.a2(D.dMZ,140,x.M)
+D.dU1={weihnachtsgeld:0,geburtstagsgeld:1}
+D.a2t=new B.a2(D.dU1,2,x.M)
+D.dQ6={Musik:0,Basteln:1,Modellbau:2,Sammeln:3,Outdoor:4,Spielzeug:5,Gaming:6,Sport:7,"B\xfccher":8}
+D.eLE=new B.a2(D.dQ6,9,x.M)
+D.dMT={und:0,der:1,die:2,das:3,den:4}
+D.a2u=new B.a2(D.dMT,5,x.M)
+D.dTv={italiener:0,grieche:1,griechen:2,chinese:3,chinesen:4,asiate:5,asiaten:6,inder:7,"thail\xe4nder":8,vietnamese:9,vietnamesen:10,mexikaner:11,spanier:12,japaner:13,restaurant:14,pizzeria:15,imbiss:16,biergarten:17,kantine:18,mensa:19,gasthaus:20,wirtshaus:21}
+D.a2v=new B.a2(D.dTv,22,x.M)
+D.dTe={rein:0,herein:1}
+D.a2w=new B.a2(D.dTe,2,x.M)
+D.dRP={genommen:0,geholt:1}
+D.a2x=new B.a2(D.dRP,2,x.M)
+D.dUb={nein:0,nee:1,"n\xf6":2,nicht:3,weg:4}
+D.eLJ=new B.a2(D.dUb,5,x.M)
+D.dRB={euro:0,cent:1}
+D.eLK=new B.a2(D.dRB,2,x.M)
+D.dQi={gezahlt:0,bezahlt:1,gegeben:2,"\xfcberwiesen":3}
+D.eLO=new B.a2(D.dQi,4,x.M)
+D.dPz={ich:0,hab:1,habe:2,hatte:3,haben:4,wir:5,hat:6,und:7,die:8,das:9,der:10,den:11,dem:12,es:13,sie:14,kam:15,kamen:16,kommt:17,kommen:18,ging:19,gingen:20,geht:21,gehen:22,sind:23,ist:24,war:25,waren:26,genommen:27,nimm:28,nehme:29,nehmen:30,mach:31,mache:32,machen:33,gemacht:34,mal:35,bitte:36,was:37,etwas:38,geld:39,euro:40,"\u20ac":41,mein:42,meine:43,meinem:44,meinen:45,meiner:46,topf:47,"t\xf6pfe":48,hier:49,da:50,dort:51,dann:52,noch:53,jetzt:54,heute:55,gerade:56,grad:57,halt:58,also:59,"\xe4h":60,"\xe4hm":61,buch:62,buche:63,buchen:64,gebucht:65,um:66,mir:67,so:68,einfach:69,davon:70,"daf\xfcr":71,wo:72,werden:73,wurde:74,wurden:75,wird:76,soll:77,sollen:78,sollte:79,muss:80,"m\xf6chte":81,will:82,wollte:83,"w\xfcrde":84,kannst:85,du:86,"k\xf6nntest":87,schick:88,schicke:89,geschickt:90,geschoben:91,hole:92,hol:93,geholt:94,her:95,mit:96,"zur\xfcck":97,nochmal:98,abgezogen:99,ziehe:100,zieh:101,gestellt:102,okay:103,ja:104,abgehoben:105,abheben:106,normale:107,normales:108,normalen:109,bank:110,hoch:111,herkommen:112,stammen:113,stammt:114,daher:115,dorthin:116,dahin:117,leer:118,wieder:119,von:120}
+D.AS=new B.a2(D.dPz,121,x.M)
+D.dQt={gehen:0,"au\xdfer":1,"ausw\xe4rts":2}
+D.a2A=new B.a2(D.dQt,3,x.M)
+D.dPp={auf:0,aufs:1,aufm:2,in:3,ins:4,im:5,nach:6,zu:7,zum:8,zur:9,an:10,ans:11,richtung:12,bei:13,beim:14,"f\xfcr":15,"f\xfcrs":16,"r\xfcber":17,hin:18}
+D.rs=new B.a2(D.dPp,19,x.M)
+D.dPk={kohle:0,geld:1,asche:2,schotter:3}
+D.a2B=new B.a2(D.dPk,4,x.M)
+D.dPy={das:0,die:1,der:2,den:3,bei:4,beim:5,ach:6,bitte:7}
+D.a2C=new B.a2(D.dPy,8,x.M)
+D.dQd={bei:0,beim:1,im:2}
+D.eLQ=new B.a2(D.dQd,3,x.M)
+D.dQr={Strom:0,Gas:1,Heizung:2,Nebenkosten:3,Abwasser:4,"M\xfcll":5}
+D.eLR=new B.a2(D.dQr,6,x.M)
+D.dOO={mir:0,uns:1,ich:2}
+D.a2D=new B.a2(D.dOO,3,x.M)
+D.dNe={ich:0,wir:1,von:2,vom:3,mir:4,uns:5}
+D.a2E=new B.a2(D.dNe,6,x.M)
+D.dRD={"zur\xfcckgegeben":0,wiedergegeben:1,"zur\xfcckgezahlt":2}
+D.eLU=new B.a2(D.dRD,3,x.M)
+D.dS6={gabs:0,"gab's":1}
+D.a2F=new B.a2(D.dS6,2,x.M)
+D.dRK={weiterverkauft:0,inzahlung:1,kellnern:2,gekellnert:3}
+D.eLV=new B.a2(D.dRK,4,x.M)
+D.dQb={geholt:0,abgehoben:1,hol:2,hole:3}
+D.a2G=new B.a2(D.dQb,4,x.M)
+D.dPZ={mein:0,meine:1,meinte:2}
+D.eLX=new B.a2(D.dPZ,3,x.M)
+D.dQZ={namens:0,"hei\xdft":1,heisst:2,"hei\xdfen":3,heissen:4,nennen:5,nenn:6,nenne:7,nennt:8,genannt:9,name:10,namen:11,an:12,als:13,eigene:14,weitere:15,extra:16,okay:17,lautet:18,lauten:19,bezeichnung:20,titel:21,aufmachen:22,einrichten:23,reinmachen:24,einsortieren:25,reinpacken:26,"\xfcberlegen":27,"\xfcberlege":28,"wei\xdf":29,neu:30,"daf\xfcr":31,zuordnen:32,app:33,verschieben:34,"geh\xf6rt":35,kommt:36,nicht:37,gibts:38,existiert:39,fehlt:40,wenns:41,wenn:42,falls:43,"w\xe4r":44,"sch\xf6n":45,nett:46,system:47,anfangen:48,generieren:49,benennen:50,umbenennen:51,"erg\xe4nzen":52,dazutun:53,reintun:54,besser:55,"bittesch\xf6n":56,sozusagen:57,sowas:58,"ungef\xe4hr":59,extern:60,draus:61,daraus:62,davon:63,rein:64,drin:65,dort:66,da:67,hin:68,dahin:69,irgendwas:70,irgendwie:71,etwas:72,passende:73,passend:74,sinnvoll:75,geben:76,haben:77,gerne:78,gern:79,selbst:80,automatisch:81,ausdenken:82,vorschlagen:83,"w\xe4hlen":84,"ausw\xe4hlen":85,benutzen:86,nutzen:87,nehmen:88,packen:89,stecken:90,speichern:91,buchen:92,eintragen:93,ablegen:94,vergeben:95,definieren:96,festlegen:97,starten:98,beginnen:99,"n\xf6tig":100,"m\xf6glich":101,geht:102,schnell:103,sofort:104,gleich:105,"sp\xe4ter":106,nachher:107,"w\xe4re":108,gut:109,"super":110,toll:111,hilfreich:112,praktisch:113,"w\xfcnschen":114,"w\xfcnsche":115,"h\xe4tte":116,"h\xe4tten":117,wollen:118,"m\xf6chten":119}
+D.eM_=new B.a2(D.dQZ,120,x.M)
+D.dRd={minus:0,"abz\xfcglich":1}
+D.eM0=new B.a2(D.dRd,2,x.M)
+D.dOQ={gibt:0,gab:1,"\xfcberweist":2,zahlt:3}
+D.a2H=new B.a2(D.dOQ,4,x.M)
+D.dOu={nicht:0,nich:1,kein:2,keine:3,keinen:4}
+D.eM1=new B.a2(D.dOu,5,x.M)
+D.dOA={anwalt:0,notar:1,steuerberater:2,makler:3,architekt:4,gutachter:5,arzt:6,berater:7,bezahlt:8,gezahlt:9}
+D.eM2=new B.a2(D.dOA,10,x.M)
+D.dSW={pflege:0,haushalt:1}
+D.eM4=new B.a2(D.dSW,2,x.M)
+D.dSs={mir:0,uns:1,von:2}
+D.a2I=new B.a2(D.dSs,3,x.M)
+D.dT5={betrag:0,preis:1,summe:2,wert:3,buchung:4,buchungen:5,eintrag:6,"eintr\xe4ge":7,posten:8,ausgabe:9,ausgaben:10,kategorie:11,datum:12,tag:13,muss:14,"m\xfcssen":15,soll:16,sollen:17,sollte:18,sollten:19,stehen:20,steht:21,sein:22,werden:23,statt:24,anstatt:25,sondern:26,falsch:27,verkehrt:28,vertan:29,geirrt:30,vertippt:31,versprochen:32,stimmt:33,stimmen:34,richtig:35,korrekt:36,passt:37,nicht:38,gar:39,ohne:40,gekauft:41,gebraucht:42,brauch:43,brauche:44,weg:45,raus:46,ganz:47,beiden:48,beide:49,zwei:50,drei:51,alle:52,alles:53,allen:54,"au\xdfer":55,ausser:56,ersten:57,letzten:58,erste:59,letzte:60,zweite:61,zweiten:62,dritte:63,dritten:64,von:65,auf:66,unter:67,eigentlich:68,waren:69,neu:70,da:71,inzwischen:72,mittlerweile:73,jetzt:74,nun:75,hey:76,umsonst:77,gratis:78,kostenlos:79,"geh\xf6rt":80,rein:81,dazu:82,eher:83,hatte:84,hatten:85,war:86,kostet:87,kostete:88,gekostet:89,nimm:90,nehm:91,streiche:92}
+D.a2J=new B.a2(D.dT5,93,x.M)
+D.eM6=new B.eM([90,95,98,99],x.U)
+D.dQO={kategorie:0,unterkategorie:1,notiz:2,hause:3,firma:4,party:5,montag:6,dienstag:7,mittwoch:8,donnerstag:9,freitag:10,samstag:11,sonntag:12,taxi:13,weihnachtsfeier:14,geburtstagsgeld:15}
+D.eM7=new B.a2(D.dQO,16,x.M)
+D.dUc={ich:0,hab:1,habe:2}
+D.a2K=new B.a2(D.dUc,3,x.M)
+D.dNP={raus:0,runter:1,weg:2,minus:3,gibt:4,gab:5,heraus:6,herunter:7,rausgenommen:8,runtergenommen:9,abgebucht:10,weniger:11,leer:12,leichter:13,auszahlen:14,ausgezahlt:15,auszahlung:16,"aufl\xf6sen":17,"aufgel\xf6st":18}
+D.AU=new B.a2(D.dNP,19,x.M)
+D.dSP={morgen:0,"fr\xfch":1,vormittag:2,mittag:3,nachmittag:4,abend:5,nacht:6}
+D.eM9=new B.a2(D.dSP,7,x.M)
+D.dTl={betrag:0,laden:1,"gesch\xe4ft":2,topf:3,datum:4,kategorie:5,zahl:6,zahlen:7,kleine:8,kleiner:9,ich:10,hab:11,habe:12,war:13,waren:14,wars:15,es:16,das:17,und:18,auch:19,aber:20,bitte:21,mach:22,mache:23,setz:24,setze:25,stell:26,auf:27,in:28,zu:29,muss:30,"m\xfcssen":31,gewesen:32,sein:33,bezahlt:34,gezahlt:35,mit:36,du:37,hast:38,mich:39,ist:40,der:41,die:42,den:43,dem:44,leg:45,noch:46,im:47,am:48,komma:49,nur:50,dann:51,also:52,doch:53,sorry:54,warte:55,moment:56,eigentlich:57,bei:58,beim:59,euro:60,cent:61,mehr:62,weniger:63,dazu:64,vom:65,von:66,per:67,"\xfcber":68,preis:69,name:70,tag:71,so:72,genau:73,ach:74,ups:75,oh:76,zwar:77,pack:78,schreib:79,trag:80,ein:81,ne:82,eine:83,halt:84,mal:85,da:86,dort:87,gar:88,jetzt:89}
+D.eMc=new B.a2(D.dTl,90,x.M)})();(function staticFields(){$.bqT=0
+$.VL=!1
 $.d1T=!1
 $.d1V=!1
-$.VL=B.D(x.N,B.a4("r"))
+$.VK=B.D(x.N,B.a4("r"))
 $.K0=!1
 $.aak=!1
 $.aai=0})();(function lazyInitializers(){var w=a.lazyFinal
@@ -29568,7 +29568,7 @@ w($,"fbC","e_V",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf\\d])(?:zwei|drei|vier|\\d)\\s+
 w($,"f9L","dZd",()=>B.b("(?:bade|schlaf|schnee|schwimm|judo|karate|strampel|trainings|kampfsport)anzug$|(?:klo|schwimm|taucher|ski|lese|sonnen|vr-)brille$|(?:farb|korrektur|tinten)roller$|(?:haar|schwimm)reifen$|streifen$|hering$|bei\xdfring|mangold|(?:modell|spielzeug|rc-)auto$|luftmatratze|(?:weihnachts|christbaum)schmuck|wandtattoo|haartrockner|fahrradcomputer|insektenhotel|(?:controller|puppenwagen|spielk\xfcche|hundebett)$",!0,!1,!1))
 w($,"f9K","dZc",()=>B.b("[a-z\xe4\xf6\xfc\xdf]{3}(?:br\xf6tchen|semmel|saft|schokolade|shake|kuchen|brot|wasser|riegel|tee|milch|wurst|keks|kekse|heft|karten?spiel|wecken|schorle|limo|bier|geb\xfchr|tabletten|tropfen|salbe|creme|st\xe4bchen|bonbons?|papier|folie|kleber|gummi|gummis|t\xfccher|(?:m\xfcll|gefrier|fr\xfchst\xfccks|tee|eisw\xfcrfel)beutel)$",!0,!1,!1))
 w($,"fbZ","d9S",()=>{var v,u,t,s,r,q=B.D(x.N,x.V)
-for(v=D.dL8.gdt(),v=v.gI(v);v.k();){u=v.gu()
+for(v=D.dL9.gdt(),v=v.gI(v);v.k();){u=v.gu()
 t=u.a
 for(u=C.c.bY(u.b,B.b("\\s+",!0,!1,!1)),s=u.length,r=0;r<u.length;u.length===s||(0,B.o)(u),++r)q.n(0,u[r],t)}return q})
 w($,"f70","dWL",()=>B.b("(?:karten?|buch|automat(?:en)?)$",!0,!1,!1))
@@ -29598,9 +29598,9 @@ w($,"f_o","dQj",()=>B.b("\\b(?:strom|internet|netflix|spotify|versicherung|gas)\
 w($,"f5s","dVk",()=>B.b("^\\s*(?:\u20ac|euro)?\\s*(?:(?:pfand|rabatt|trinkgeld|kurtaxe|versand|porto|geb\xfchr|zu viel|zu wenig|mehr als)\\b|(?:ab|dazu|drauf|billiger|teurer|mehr|weniger|zu wenig|zu viel)(?:\\s+(?:und|bitte)\\b|\\W*$))",!1,!1,!1))
 w($,"f99","dYL",()=>B.b("\\b(?:teil|anteil|pro (?:person|kopf|nase)|jeder|f\xfcr mich)\\b",!1,!1,!1))
 w($,"f98","dYK",()=>B.b("\\b(?:teil|anteil|davon|nur|h\xe4lfte|statt)\\b",!1,!1,!1))
-w($,"fcO","N6",()=>B.b("[A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf][A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf&-]*",!0,!1,!1))
+w($,"fcO","N5",()=>B.b("[A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf][A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf&-]*",!0,!1,!1))
 w($,"fae","dZH",()=>B.b("(?<![A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf\\d.,-])([a-z\xe4\xf6\xfc\xdf]{3,}|\\d{1,3})\\s+(null\\s+)?([a-z\xe4\xf6\xfc\xdf]{3,}|\\d{1,2})(?![A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf\\d-])",!1,!1,!1))
-w($,"esd","a3k",()=>A.dmy($.N8().gce()))
+w($,"esd","a3k",()=>A.dmy($.N7().gce()))
 w($,"esh","doi",()=>B.b("(?<![\\d.,])(\\d[\\d.]*(?:,\\d\\d?)?(?:\\s\\d\\d)?)\\s*("+$.a3k()+")(?![a-z\xe4\xf6\xfc\xdf])(?:\\s+(\\d\\d)(?![\\d.,]|\\s*(?:\u20ac|euro|prozent|%|st\xfcck|uhr)))?",!1,!1,!1))
 w($,"esg","doh",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])([a-z]{0,2}[$\xa5\u20a9\u20ba\u20b9\u20aa\u20b1])\\s?(\\d[\\d.]*(?:,\\d\\d?)?)",!1,!1,!1))
 w($,"esj","dok",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])([a-z\xe4\xf6\xfc\xdf]+)\\s+("+$.a3k()+")(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
@@ -29618,7 +29618,7 @@ w($,"esb","dod",()=>B.b("(\\d)\\s*franken(?=essen(?![a-z\xe4\xf6\xfc\xdf]))",!1,
 w($,"es8","doa",()=>B.b("^\\W*(?:(?:ach|nee|nein|ne|das|es|waren?|sind)\\s+)*(?:[Ss]?[Ff][Rr]\\.?(?=\\W*$|\\s+[a-z\xe4\xf6\xfc])|S?FR(?=\\s))",!0,!1,!1))
 w($,"es1","do3",()=>B.b("^\\W*(?:(?:ach|nee|nein|ne|sorry|quatsch|moment|falsch|das|es|war|waren|sind|also|ich|meine?|doch|nat\xfcrlich|f\xfcr|sondern|nicht\\s+euro|bezahlt)[\\s,.]+)*(\\d[\\d.]*(?:,\\d\\d?)?)\\s*("+$.a3k()+")(?:\\s+(\\d\\d))?(?:[\\s,.]+(?:ach|nee|nein|ne|sorry|quatsch|moment|falsch|das|es|war|waren|sind|also|ich|meine?|doch|nat\xfcrlich|f\xfcr|sondern|nicht\\s+euro|bezahlt))*\\W*$",!1,!1,!1))
 w($,"esc","doe",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:und|noch|dann|plus|nochmal|auch|au\xdferdem|danach|dazu)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
-w($,"es5","do7",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:"+A.dmy($.N8().gce().aX(0,new A.aF4()))+"|rappen|r\xe4ppli|pence|\xf6re)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
+w($,"es5","do7",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:"+A.dmy($.N7().gce().aX(0,new A.aF4()))+"|rappen|r\xe4ppli|pence|\xf6re)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
 w($,"es4","do6",()=>B.b("\u20ac|(?<![a-z\xe4\xf6\xfc\xdf])euros?(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
 w($,"f8L","dYo",()=>{var v="mach eine Buchung draus"
 return B.bq([A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:schmei\xdf|schmeiss|wirf|hau|kick|tu|tue|mach|nehm|nimm)\\s+(?:das|den|die|es|diese|diesen|dies|das\\s+ding)(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz))*\\s+(?:raus|weg)(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*"),"l\xf6sch das",A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:das|den|die|es|diese|diesen|dies|das\\s+ding)\\s+(?:kann|soll|darf)(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*\\s+(?:weg|raus|gel\xf6scht\\s+werden)(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*"),"l\xf6sch das",A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:das|den|die|es|diese|diesen|dies|das\\s+ding)\\s+(?:brauch|brauche|will|wollte)\\s+ich(?:\\s+doch|\\s+gar)*\\s+nicht(?:\\s+mehr)?"),"l\xf6sch das",A.oF("[^\\d]*[\\s,]*(?:also|dann|deshalb)\\s+(?:raus|weg)\\s+damit(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*"),"l\xf6sch das",A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:(?:fass|fasse|leg|lege|nimm|pack|packe|mach|mache|buch|buche)\\s+)?(?:(?:die\\s+)?(?:letzten\\s+)?(?:beide|beiden|beides|zwei))\\s+(?:bitte\\s+)?zusammen(?:\\s+als\\s+(?:eins|eine|ein|einen)(?:\\s+(?:buchung|betrag|eintrag))?|fassen|legen)?(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*"),"die letzten beiden zusammen",A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:(?:fass|fasse|leg|lege|nimm|pack|packe|mach|mache|buch|buche)\\s+)?(?:(?:das|die|alles)\\s+)?(?:bitte\\s+)?zusammen\\s+als\\s+(?:eins|eine|ein|einen)(?:\\s+(?:buchung|betrag|eintrag))?(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*"),v,A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:(?:fass|fasse|leg|lege|nimm|pack|packe|mach|mache|buch|buche)\\s+)(?:das|die|alles)\\s+(?:bitte\\s+)?zusammen(?:\\s+als\\s+(?:eins|eine|ein|einen)(?:\\s+(?:buchung|betrag|eintrag))?|fassen|legen)?(?:\\s+(?:bitte|wieder|mal|doch|einfach|ganz|komplett))*"),v,A.oF("(?:(?:ach|\xe4hm?|also|ok|okay|nee|nein|ne|und|achso|ups|oh|sorry|moment|warte|quatsch|bitte|dann|aber|eigentlich)[\\s,.]+)*(?:gleich|sogar|das|zwar|genau)?\\s*zwei\\s*mal(?:\\s+sogar)?"),"mal zwei"],x.g,x.N)})
@@ -29695,16 +29695,16 @@ return B.c([A.ov(B.c([A.dY("Hund","hund|welpe","maulkorb|gassi",!1,""),A.dY("Kat
 w($,"f1O","dSp",()=>{var v="Haushalt"
 return B.c([new B.aQ(B.b("^schuhe",!0,!1,!1),B.b("handschuh",!0,!1,!1),"Kleidung"),new B.aQ(B.b("^schuhe",!0,!1,!1),B.b("^schuhregal",!0,!1,!1),"M\xf6bel"),new B.aQ(B.b("^blumen",!0,!1,!1),B.b("^blumenkohl",!0,!1,!1),"Lebensmittel"),new B.aQ(B.b("^kaffee",!0,!1,!1),B.b("^kaffee(?:maschine|m\xfchle|vollautomat)",!0,!1,!1),v),new B.aQ(B.b("^rauchen",!0,!1,!1),B.b("^rauch(?:melder|fang)",!0,!1,!1),v),new B.aQ(B.b("^parken",!0,!1,!1),B.b("^park(?:ett|a$)",!0,!1,!1),v)],B.a4("F<+(cY,cY,j)>"))})
 w($,"f8M","dYn",()=>{var v,u,t="(?=\\s+(?:(?:f\xfcr|war|waren|warens|wars|hat|kostet|hab|habe|ich|mit|gestern|heute|nochmal|noch|auch|dann|so|etwa|ungef\xe4hr|und|zwar)\\s+){0,3}\\d)",s=B.c([],B.a4("F<+(cY,j)>"))
-for(v=D.dHX.gdt(),v=v.gI(v);v.k();){u=v.gu()
-s.push(new B.d(A.Mv(u.a,"",""),u.b))}for(v=D.dLC.gdt(),v=v.gI(v);v.k();){u=v.gu()
-s.push(new B.d(A.Mv(u.a,t,"(?<=^\\W*(?:(?:also|\xe4h|\xe4hm|ja|ok|okay|so|und|dann|heute|gestern|vorgestern|noch|ich|war|bin|einmal|erst|erstmal|zuerst|danach|au\xdferdem)[\\s,]+)*|(?:\\d|\u20ac|euro|cent)[\\s,.]+(?:(?:und|dann|noch|danach|au\xdferdem|bei|beim|einmal)[\\s,]+)*|(?<![a-z\xe4\xf6\xfc\xdf])(?:bei|beim|im)\\s+(?:dem\\s+)?)"),u.b))}for(v=D.dLq.gdt(),v=v.gI(v);v.k();){u=v.gu()
-s.push(new B.d(A.Mv(u.a,"","(?<=(?<![a-z\xe4\xf6\xfc\xdf])bei(?:m)?\\s+(?:dem\\s+)?)"),u.b))}s.push(new B.d(B.b("(?<![a-z\xe4\xf6\xfc\xdf])(ein(?:e|en)?|nen?|zwei|drei|vier|\\d)\\s+(?:donner|d\xfcnner|dona|d\xf6nen)(?=\\s+(?:f\xfcr\\s+)?\\d|\\W*$)",!1,!1,!1),"$1 D\xf6ner"))
-s.push(new B.d(A.Mv("den\\s+am",t,"(?<=(?<![a-z\xe4\xf6\xfc\xdf])bei\\s+)"),"dm"))
-s.push(new B.d(A.Mv("opi","(?=\\s+hat\\s)",""),"Opa"))
-s.push(new B.d(A.Mv("\xfcber|ober","(?=\\s+(?:fahrt|nach|zum|zur|heim)(?![a-z\xe4\xf6\xfc\xdf]))","(?<=^\\W*)"),"Uber"))
+for(v=D.dHY.gdt(),v=v.gI(v);v.k();){u=v.gu()
+s.push(new B.d(A.Mu(u.a,"",""),u.b))}for(v=D.dLD.gdt(),v=v.gI(v);v.k();){u=v.gu()
+s.push(new B.d(A.Mu(u.a,t,"(?<=^\\W*(?:(?:also|\xe4h|\xe4hm|ja|ok|okay|so|und|dann|heute|gestern|vorgestern|noch|ich|war|bin|einmal|erst|erstmal|zuerst|danach|au\xdferdem)[\\s,]+)*|(?:\\d|\u20ac|euro|cent)[\\s,.]+(?:(?:und|dann|noch|danach|au\xdferdem|bei|beim|einmal)[\\s,]+)*|(?<![a-z\xe4\xf6\xfc\xdf])(?:bei|beim|im)\\s+(?:dem\\s+)?)"),u.b))}for(v=D.dLr.gdt(),v=v.gI(v);v.k();){u=v.gu()
+s.push(new B.d(A.Mu(u.a,"","(?<=(?<![a-z\xe4\xf6\xfc\xdf])bei(?:m)?\\s+(?:dem\\s+)?)"),u.b))}s.push(new B.d(B.b("(?<![a-z\xe4\xf6\xfc\xdf])(ein(?:e|en)?|nen?|zwei|drei|vier|\\d)\\s+(?:donner|d\xfcnner|dona|d\xf6nen)(?=\\s+(?:f\xfcr\\s+)?\\d|\\W*$)",!1,!1,!1),"$1 D\xf6ner"))
+s.push(new B.d(A.Mu("den\\s+am",t,"(?<=(?<![a-z\xe4\xf6\xfc\xdf])bei\\s+)"),"dm"))
+s.push(new B.d(A.Mu("opi","(?=\\s+hat\\s)",""),"Opa"))
+s.push(new B.d(A.Mu("\xfcber|ober","(?=\\s+(?:fahrt|nach|zum|zur|heim)(?![a-z\xe4\xf6\xfc\xdf]))","(?<=^\\W*)"),"Uber"))
 return s})
 w($,"f1E","dSi",()=>B.b("(?<![\\d.,])(\\d{1,4})\\s*(?:\u20ac|euro)\\s+(\\d\\d)(?=\\s+(?:abz\xfcglich|minus|plus|weniger|inklusive|zuz\xfcglich)\\s)",!1,!1,!1))
-w($,"fa7","dZA",()=>A.Mv("(ein|zwei|drei|vier|f\xfcnf|sechs|sieben|acht|neun)\\s+und\\s+(zwanzig|drei\xdfig|dreissig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)","",""))
+w($,"fa7","dZA",()=>A.Mu("(ein|zwei|drei|vier|f\xfcnf|sechs|sieben|acht|neun)\\s+und\\s+(zwanzig|drei\xdfig|dreissig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)","",""))
 w($,"fbJ","e01",()=>B.b("(?<![A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf-])([A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf]{2,}) ([A-Z\xc4\xd6\xdc][a-z\xe4\xf6\xfc\xdf]{2,})(?![A-Za-z\xc4\xd6\xdc\xe4\xf6\xfc\xdf-])",!0,!1,!1))
 w($,"f3z","dTT",()=>B.b("(?<![\\d.,]|\\d\\s)([1-9]00)\\s+([1-9]\\d?)\\s+([0-9]\\d)(?!\\d|[.,]\\d|\\s\\d)",!0,!1,!1))
 w($,"f3A","dTU",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])hundert\\s+(ein|zwei|drei|vier|f\xfcnf|sechs|sieben|acht|neun)\\s+(?=(?:zehn|zwanzig|drei\xdfig|vierzig|f\xfcnfzig|sechzig|siebzig|achtzig|neunzig)(?![a-z\xe4\xf6\xfc\xdf]))",!1,!1,!1))
@@ -29728,11 +29728,11 @@ w($,"f4J","dUP",()=>A.kH("^\\W*(?:(?:(?:und|aber|davon|dann|noch|die|der|das|den
 w($,"f4I","dUO",()=>A.kH("^\\W*(?:(?:(?:und|aber|davon|dann|noch|die|der|das|den|dem|ein|eine|hab|habe|haben|hat|ich|wir|sie|mich|mir|musste|muss|selbst|selber|f\xfcr|mit|plus|war|waren|ging|gingen|geht|auf|kostete|gekostet|kosten|extra|eigene|leider|zahlen|gezahlt|bezahlt|abgezogen|einbehalten|behalten|ein|ab|weg|drauf|zieht|ziehen|zogen|zog|es|sind|bleiben|davon|wurden|wurde|als|vom|von)|(?:minus|abz\xfcglich|abzgl\\.?|weniger|ohne))[\\s,]+)*(\\d{1,2})\\s*(?:%|prozent)(?:[\\s,]+(?:(?:und|aber|davon|dann|noch|die|der|das|den|dem|ein|eine|hab|habe|haben|hat|ich|wir|sie|mich|mir|musste|muss|selbst|selber|f\xfcr|mit|plus|war|waren|ging|gingen|geht|auf|kostete|gekostet|kosten|extra|eigene|leider|zahlen|gezahlt|bezahlt|abgezogen|einbehalten|behalten|ein|ab|weg|drauf|zieht|ziehen|zogen|zog|es|sind|bleiben|davon|wurden|wurde|als|vom|von)|(?:(?:r\xfcck)?(?:versand|porto)(?:kosten)?|r\xfccksendekosten|r\xfccksendung|r\xfccksendegeb\xfchr|(?:storno|bearbeitungs|verkaufs|r\xfccknahme|service)?geb\xfchr(?:en)?|storno(?:kosten)?|verpackung|provision|reparatur(?:en)?|reinigung|sch\xe4den|schaden|dhl|hermes|dpd)))*\\W*$"))
 w($,"f1T","d9a",()=>A.kH("^\\W*(?:(?:und|aber|davon|dann|noch|die|der|das|den|dem|ein|eine|hab|habe|haben|hat|ich|wir|sie|mich|mir|musste|muss|selbst|selber|f\xfcr|mit|plus|war|waren|ging|gingen|geht|auf|kostete|gekostet|kosten|extra|eigene|leider|zahlen|gezahlt|bezahlt|abgezogen|einbehalten|behalten|ein|ab|weg|drauf|zieht|ziehen|zogen|zog|es|sind|bleiben|davon|wurden|wurde|als|vom|von)[\\s,]+)*(?:(?:r\xfcck)?(?:versand|porto)(?:kosten)?|r\xfccksendekosten|r\xfccksendung|r\xfccksendegeb\xfchr|(?:storno|bearbeitungs|verkaufs|r\xfccknahme|service)?geb\xfchr(?:en)?|storno(?:kosten)?|verpackung|provision|reparatur(?:en)?|reinigung|sch\xe4den|schaden|dhl|hermes|dpd)(?:[\\s,]+(?:und|aber|davon|dann|noch|die|der|das|den|dem|ein|eine|hab|habe|haben|hat|ich|wir|sie|mich|mir|musste|muss|selbst|selber|f\xfcr|mit|plus|war|waren|ging|gingen|geht|auf|kostete|gekostet|kosten|extra|eigene|leider|zahlen|gezahlt|bezahlt|abgezogen|einbehalten|behalten|ein|ab|weg|drauf|zieht|ziehen|zogen|zog|es|sind|bleiben|davon|wurden|wurde|als|vom|von))+\\W*$"))
 w($,"f9b","d9G",()=>{var v,u,t=x.N
-t=B.ip(D.dL9,t,t)
-t.C(0,D.dKY)
-for(v=0;v<23;++v){u=D.dwl[v]
+t=B.ip(D.dLa,t,t)
+t.C(0,D.dKZ)
+for(v=0;v<23;++v){u=D.dwm[v]
 t.n(0,C.c.bmO(u),u)}return t})
-w($,"fe2","N8",()=>{var v,u="CHF",t=x.N
+w($,"fe2","N7",()=>{var v,u="CHF",t=x.N
 t=B.ip($.d9G(),t,t)
 t.n(0,"franken",u)
 t.n(0,"fr\xe4nkli",u)
@@ -30683,7 +30683,7 @@ w($,"euZ","dq9",()=>B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|oh|quatsch|halt|stopp|
 w($,"ezV","du4",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:quatsch|doch|nee|nein|ach|halt)[\\s,.]+(?:(?:das|es|ja|quatsch|doch)\\s+)*war\\s+(?:(?:ja|doch|schon|vorher)\\s+)*richtig\\W*$",!1,!1,!1))
 w($,"eyt","dsU",()=>B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|oh|quatsch|halt|stopp|moment|warte|sorry|doch|falsch|war|und|aber|hm+|\xe4h+m?|so|ja|mal|also|genau)[\\s,.]+)*(?:(?:der|die|das|den)\\s+)?(?:doch|lieber|dann)\\s+(?:lieber\\s+)?nicht\\W*$",!1,!1,!1))
 w($,"ez9","dtt",()=>B.b("^\\W*(?:(?:nee|nein|ne|n\xf6|ach|oh|quatsch|halt|stopp|moment|warte|sorry|doch|falsch|war|und|aber|hm+|\xe4h+m?|so|ja|mal|also|genau)[\\s,.]+)*(?:(?:den|die|das)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:doch|bitte|soll|sollte|kann|will|ich)\\s+)*(?:wieder\\s+(?:rein|dazu)|bleiben|behalten|drin\\s+lassen|drinlassen|nicht\\s+l\xf6schen|bleibt)\\W*$",!1,!1,!1))
-w($,"ez_","MX",()=>B.b("^(?:nee|nein|ne|n\xf6|ach|oh|ups|quatsch|halt|stopp|sorry|moment|warte|falsch|ich|ja|und|aber|also|dann|meinte|meine|mein|doch|das|es|war|waren|bei|beim|der|die|den|dem|nat\xfcrlich|bitte|eher|eigentlich|galt|gilt|f\xfcr|von|vom|sondern|nicht|nur|auch|ebenfalls|genauso|genau|wie|ist|sind|gleich|\xfcbrigens|noch|au\xdfer|rede|red|spreche|sprech|mit|oder|\xe4h|\xe4hm|hm|die|da)$",!0,!1,!1))
+w($,"ez_","MW",()=>B.b("^(?:nee|nein|ne|n\xf6|ach|oh|ups|quatsch|halt|stopp|sorry|moment|warte|falsch|ich|ja|und|aber|also|dann|meinte|meine|mein|doch|das|es|war|waren|bei|beim|der|die|den|dem|nat\xfcrlich|bitte|eher|eigentlich|galt|gilt|f\xfcr|von|vom|sondern|nicht|nur|auch|ebenfalls|genauso|genau|wie|ist|sind|gleich|\xfcbrigens|noch|au\xdfer|rede|red|spreche|sprech|mit|oder|\xe4h|\xe4hm|hm|die|da)$",!0,!1,!1))
 w($,"exq","ds1",()=>B.b("^(?:nee|nein|ne|n\xf6|quatsch|halt|stopp|sorry|falsch|meinte|meine|mein|nicht|ups)$",!0,!1,!1))
 w($,"exI","cYj",()=>B.b("(\\d+(?:[.,]\\d\\d)?)(?:\\s*\u20ac|\\s+euro)?",!1,!1,!1))
 w($,"ey0","d6p",()=>B.b(y.f,!1,!1,!1))
@@ -30699,7 +30699,7 @@ w($,"eyv","dsW",()=>B.b("^\\W*(?:(?:nee|nein|ne|falsch|quatsch|ach|und)[\\s,.]+)
 w($,"euX","dq7",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:mit\\s+)?(?:der|die|das|den|dem|beim)\\s+(erste|zweite|dritte|vorletzte|letzte)[nrs]?(?:\\s+(?:buchung|eintrag|posten|betrag))?(?=\\s*$|\\s+(?:ist|wird|war|waren|hat|hab|ging|geht|kostet|stimmt|kann|soll|muss|mit|bar|auch|weg|raus|doch|bitte|sind|das|es)(?![a-z\xe4\xf6\xfc\xdf]))",!1,!1,!1))
 w($,"ew_","ayo",()=>B.b("^(?:buchung|eintrag|posten|betrag|sache|ding|einkauf|mal|nochmal|zur\xfcck|zu|zum|zur|zuerst|dem|vorhin|eben|gerade|\xfcber|was|hab|habe|hatte|stimmt?|passt|warte|mich|mir|wir|man|vertan|verguckt|verrechnet|verlesen|versprochen|vertippt|verh\xf6rt|falsch|richtig|\xe4ndern|korrigieren|berichtigen|muss|m\xfcssen|m\xfcsste|sollte|will|wie|viel|wieviel|gesagt|sagen|glaub|glaube|irgendwas|etwas|irgendwie|fehler|zahlendreher|dreher|nen|drin|gucken|guck|schauen|schau|ganz|so|unsicher|sicher|mehr|bin|ein|einen|im|ja|n\xf6|heute|gewesen|drin|steht|teurer|billiger|g\xfcnstiger|weniger|wenig|anders|bisschen|stimmen|sein|k\xf6nnten?|d\xfcrften|m\xfcssten|vielleicht|wohl|denk|denke|wahrscheinlich)$",!0,!1,!1))
 w($,"ewQ","d6j",()=>B.b("^\\W*(?:(?:ach|oh|moment|warte|halt|stopp|also|und|\xe4h|nee|nein|noch|mal|nochmal|zur\xfcck|zu)[\\s,.]+)*(?:das|der|die|den|dem|beim|bei|zum|zur|zu)\\s+(?:(?:mit|dem|der|von|vom|betrag|bei|beim)\\s+)*[a-z\xe4\xf6\xfc\xdf&-]+(?:\\s+(?:nochmal|vorhin|eben))*\\W*$",!1,!1,!1))
-w($,"exD","MV",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:falsch|stimmt?\\s(?:.*\\s)?nicht|passt\\s(?:.*\\s)?nicht|nicht\\s+(?:ganz\\s+)?richtig|vertan|verguckt|verrechnet|verlesen|versprochen|vertippt|verh\xf6rt|\xe4ndern|korrigieren|berichtigen|teurer|billiger|g\xfcnstiger|mehr|weniger|anders|zu\\s*viel|zu\\s*wenig|wie\\s*viel|was\\s+hab|was\\s+war|fehler|zahlendreher|dreher|unsicher|nicht\\s+(?:mehr\\s+)?sicher)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
+w($,"exD","MU",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:falsch|stimmt?\\s(?:.*\\s)?nicht|passt\\s(?:.*\\s)?nicht|nicht\\s+(?:ganz\\s+)?richtig|vertan|verguckt|verrechnet|verlesen|versprochen|vertippt|verh\xf6rt|\xe4ndern|korrigieren|berichtigen|teurer|billiger|g\xfcnstiger|mehr|weniger|anders|zu\\s*viel|zu\\s*wenig|wie\\s*viel|was\\s+hab|was\\s+war|fehler|zahlendreher|dreher|unsicher|nicht\\s+(?:mehr\\s+)?sicher)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
 w($,"eym","d6s",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:die|den|das\\s+mit|hab(?:e|\\s+ich)?(?:\\s+(?:ich|eben|vorhin|gerade))*)\\s+\\d+(?:[.,]\\d\\d)?",!1,!1,!1))
 w($,"euD","dpP",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:war|bin|ging|waren|sind|musste|noch)(?![a-z\xe4\xf6\xfc\xdf]).*(?<![a-z\xe4\xf6\xfc\xdf])(?:nochmal|noch\\s+mal|noch\\s+einmal|wieder|zweimal|hin)(?![a-z\xe4\xf6\xfc\xdf])",!1,!1,!1))
 w($,"exg","drT",()=>B.b("^\\W*(?:(?:und|dann|ja|aber|ach|nee|nein)[\\s,]+)*(?:(?:das|die|der|den|beim|bei|im)\\s+)?(danach|dahinter|davor|dar\xfcber|darunter)\\s+(?:(war|waren|auf|bitte)\\s+)?(.+)$",!1,!1,!1))
@@ -30754,7 +30754,7 @@ for(v=$.jc(),u=v.length,t=0;t<v.length;v.length===u||(0,B.o)(v),++t)s.C(0,v[t].a
 s.C(0,$.cZu())
 s.C(0,D.cWJ)
 s=s.aX(0,new A.aYU()).iA(0).iA(0)
-s.C(0,D.eM6)
+s.C(0,D.eM7)
 return s})
 w($,"ezP","d6B",()=>B.b("^(?:ge\\w+t|ge\\w+en|essen|\\w+gehen)$",!0,!1,!1))
 w($,"eyG","dt5",()=>B.b("^\\W*(?:nur\\s+|davon\\s+)?(?:([a-z\xe4\xf6\xfc\xdf&-]+)\\s+(?:(?:waren|sind|war|nur|davon)\\s+)*(\\d+(?:[.,]\\d\\d)?)|(\\d+(?:[.,]\\d\\d)?)(?:\\s*(?:\u20ac|euro))?\\s+(?:(?:waren|sind|war|f\xfcr|davon)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+))(?:\\s*(?:\u20ac|euro))?[\\s,]+(?:und\\s+|aber\\s+)?(?:der\\s+|den\\s+)?rest\\s+(?:(?:war|ist|f\xfcr|f\xfcrs|waren|sind|auf|in|zu)\\s+)*([a-z\xe4\xf6\xfc\xdf&-]+)\\W*$",!1,!1,!1))
@@ -30846,7 +30846,7 @@ w($,"ewR","d6k",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:behalte?n?|bleibt|bleiben|
 w($,"evQ","d6a",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:versehen|versehentlich|irrtum|irrt\xfcmlich|storn\\w*|gratis|umsonst|kostenlos|geschenkt\\s+bekommen|spendiert|eingeladen|einladung|aufs\\s+haus|zur\xfcck(?:gegeben|gebracht|geschickt)|retour\\w*|(?:z\xe4hl\\w*|rechne?)\\s.*nicht|z\xe4hlt\\s+nicht|ignorier\\w*|nicht\\s+(?:auf(?:schreiben|schreibst)|eintragen|gekauft|genommen|mitgenommen|bezahlt|gebraucht|dabei|mitz\xe4hlen|mitrechnen|ber\xfccksichtigen|gewollt|passiert|gegeben|ich|von\\s+mir)|doppelt\\s+(?:drin|eingetragen|gebucht|erfasst)|zu\\s+viel\\s+(?:drin|eingetragen)|(?:gab|gabs)\\s+(?:es\\s+)?(?:doch\\s+|gar\\s+|ja\\s+)*nicht|nie\\s+(?:gekauft|gehabt|da)|kann(?:st\\s+du)?\\s.*(?:weg|vergessen|streichen|l\xf6schen|rauswerfen|rausschmei\xdfen)|schmei\xdf\\w*|wirf\\w*|hau\\w*\\s.*\\s(?:raus|weg)|tilg\\w*|entfall\\w*|entf\xe4llt|f\xe4llt\\s+weg|ausgefallen|abgesagt|nimm\\s.*\\srunter)(?![a-z\xe4\xf6\xfc\xdf])|(?<![a-z\xe4\xf6\xfc\xdf])(?:schon|bereits)\\s+(?:eingetragen|gebucht|drin|erfasst|notiert|aufgeschrieben|eingegeben)|^\\W*(?:doch\\s+)?kein(?:e|en)?\\s+[a-z\xe4\xf6\xfc\xdf-]+\\W*$",!1,!1,!1))
 w($,"eyX","d6u",()=>B.b("(?<![a-z\xe4\xf6\xfc\xdf])(?:behalt\\w*|bleib\\w*|stattdessen|daf\xfcr|nicht|kein|keine|keinen|au\xdfer|ausser|bis\\s+auf|statt|anstatt|sondern|nur|noch|nochmal|dazu|au\xdferdem|und\\s+zwar|neue[rsn]?|eigene[rsn]?|notiz|notiere?|schreibe?|hei\xdft|umbenennen|davon|wieder|ersetz\\w*|durch|gegen|vertauscht?|tausch\\w*|umgekehrt|stimm\\w*|passt|passen|richtig|rechne?|ohne|anlegen|erstell\\w*|lege?|(?:eine|die)\\s+kategorie\\s+[a-z\xe4\xf6\xfc\xdf]+\\s+(?:anlegen|erstellen)|(?:eine|ne)\\s+kategorie)(?![a-z\xe4\xf6\xfc\xdf])|\\?",!1,!1,!1))
 w($,"ezp","dtH",()=>B.b("^([^\\d]{4,}?)[\\s,]+(?:und\\s+|dann\\s+|dazu\\s+)*(?:noch|au\xdferdem|zus\xe4tzlich)\\s+((?!mal\\s|einmal\\s|ein\\s+mal).*\\d.*)$",!1,!1,!1))
-w($,"eyW","MW",()=>B.b("^(?:weg|raus|l\xf6schen|l\xf6sche?|streichen|streiche?|entfernen?|rausnehmen|weglassen)$",!0,!1,!1))
+w($,"eyW","MV",()=>B.b("^(?:weg|raus|l\xf6schen|l\xf6sche?|streichen|streiche?|entfernen?|rausnehmen|weglassen)$",!0,!1,!1))
 w($,"evS","dqO",()=>B.b("^\\W*(?:(?:bitte|doch)\\s+)*(?:(?:l\xf6sch\\w*|streich\\w*|entfern\\w*)\\s+(?:bitte\\s+)?(?:die|das)\\s+(?:abhebung|abheben|abgehobene|umbuchung|\xfcberweisung|einzahlung)|(?:die|das)\\s+(?:abhebung|abheben|abgehobene|umbuchung|\xfcberweisung|einzahlung)\\s+(?:(?:bitte|kann|soll|wieder)\\s+)*(?:l\xf6schen|weg|raus|streichen|entfernen))\\W*$",!1,!1,!1))
 w($,"eyK","dt8",()=>B.b("(?:auch\\s+)?(?:in|zu)\\s+(?:die|der|dieselbe|derselben)\\s*(?:gleiche[n]?|selbe[n]?)?\\s*kategorie(?:\\s+wie\\s+(?:(?:der|die|das|den|dem)\\s+)?([a-z\xe4\xf6\xfc\xdf&-]+))?(?=\\W*$)",!1,!1,!1))
 w($,"evT","dqP",()=>B.b("(?<=\\S)[\\s,]+(?:mann|man|alter|digga|digger|bro|ey|junge|kollege|mensch|verdammt|du|gell|ne|oder|wei\xdft\\s+du)\\W*$",!1,!1,!1))
@@ -31224,15 +31224,15 @@ return"(\\d{1,2}\\.?(?!\\d|[.,]\\d|\\s*(?:\u20ac|euro))|"+C.b.a9(v,"|")+")"})
 w($,"f5q","a3P",()=>"("+C.b.a9(C.j4,"|")+"|j\xe4nner|feber)")
 w($,"f0x","ayR",()=>{var v=D.WN.gce()
 return"(\\d{1,2}|"+v.a9(v,"|")+")"})
-w($,"f0H","N2",()=>"("+C.b.a9(C.mq,"|")+")")
+w($,"f0H","N1",()=>"("+C.b.a9(C.mq,"|")+")")
 w($,"f6v","d9A",()=>B.c([new B.d(A.jT("alle\\s+"+$.ayR()+"\\s+(tage|wochen|monate|jahre)|jede[ns]?\\s+(zweiten?|dritten?|vierten?|sechsten?)\\s+(tag|woche|monat|jahr)"),new A.cuH()),new B.d(A.jT("viertel-?j\xe4hrlich|quartalsweise|(?:jedes|pro|im)\\s+(?:quartal|vierteljahr)"),new A.cuI()),new B.d(A.jT("halb-?j\xe4hrlich|(?:jedes|pro|alle)\\s+halbe[sn]?\\s+jahr|(?:jedes|pro|im)\\s+halbjahr|halbjahresweise"),new A.cuJ()),new B.d(A.jT("zwei-?w\xf6chentlich|14-?t\xe4gig|vierzehnt\xe4gig"),new A.cuK()),new B.d(A.jT("monatlich(?:e[rsn]?)?|mtl\\.?|(?:ein\\s?mal\\s+)?(?:jeden|jedn|pro|im)\\s+monat(?!\\s+"+$.a3P()+")"),new A.cuL()),new B.d(A.jT("w\xf6chentlich(?:e[rsn]?)?|(?:ein\\s?mal\\s+)?(?:jede|pro)\\s+woche|ein\\s?mal\\s+(?:die|in\\s+der)\\s+woche"),new A.cuM()),new B.d(A.jT("j\xe4hrlich(?:e[rsn]?)?|(?:ein\\s?mal\\s+)?(?:jedes|pro|im)\\s+jahr(?!\\s+\\d{4})"),new A.cuN()),new B.d(A.jT("t\xe4glich(?:e[rsn]?)?|jeden\\s+tag"),new A.cuO())],B.a4("F<+(cY,+(ec,k)(e1))>")))
-w($,"f1K","d99",()=>{var v=$.N2()
+w($,"f1K","d99",()=>{var v=$.N1()
 return A.jT("jeden\\s+"+v+"|immer\\s+"+v+"s|"+v+"s\\s+immer")})
 w($,"f1G","d98",()=>{var v=$.AE()
 return A.jT("(?:immer|jeweils)\\s+(?:am|zum)\\s+"+v+"|jeden\\s+"+v+"(?!\\s+(?:tag|monat))")})
 w($,"fcK","e0W",()=>A.jT("(?:(?:als|einen|ein|nen|neuen|neuer|neue|den|der|das|mach|leg|lege|erstell|erstelle|trag|trage|anlegen|bitte|mir|mal|daf\xfcr|daraus|draus|ist|wird|soll)\\s+)*(?:fix-?\\s?posten|fix-?kosten|dauer-?auftrag|dauerbuchung|regelm\xe4\xdfig(?:e[rsn]?)?(?:\\s+(?:zahlung|buchung|ausgabe|einnahme))?|wiederkehrend(?:e[rsn]?)?(?:\\s+(?:zahlung|buchung|ausgabe|einnahme))?)(?:\\s+(?:anlegen|erstellen|hinzuf\xfcgen|eintragen|machen|an|ein|draus|daraus|werden|sein|namens|f\xfcr|\xfcber|von))*"))
 w($,"f0N","d92",()=>A.jT("(?:immer\\s+|jeweils\\s+)?(?:am|zum|jeden)\\s+"+$.AE()+"(?:\\s+(?:des\\s+monats|im\\s+monat|tag))?(?:\\s+"+$.a3P()+")?"))
-w($,"fcj","d9T",()=>A.jT("(?:immer\\s+)?(?:am\\s+)?"+$.N2()+"s?"))
+w($,"fcj","d9T",()=>A.jT("(?:immer\\s+)?(?:am\\s+)?"+$.N1()+"s?"))
 w($,"f1r","cZ6",()=>A.jT("(?:(?:am|zum|zu|immer)\\s+)*(?:(monatsanfang|anfang\\s+(?:des|vom)\\s+monats?|monatsersten)|(monatsmitte|mitte\\s+(?:des|vom)\\s+monats?)|(monatsende|ende\\s+(?:des|vom)\\s+monats?|monatsletzten|letzten(?!\\s+(?!bitte)[a-z\xe4\xf6\xfc\xdf])))"))
 w($,"f2r","d9f",()=>{var v=$.AE(),u=$.a3P()
 return A.jT("ab\\s+(?:(sofort|heute|jetzt)|(morgen)|(?:dem\\s+)?"+v+"(?:\\s*(\\d{1,2})\\.?(?:\\s*(20[2-9]\\d))?|\\s+"+u+")?|(?:anfang\\s+)?"+u+"(?:\\s+(20[2-9]\\d))?|(?:dem\\s+)?(n\xe4chsten?m?)\\s+(monat|jahr|woche))")})
@@ -31240,7 +31240,7 @@ w($,"fbV","d9R",()=>A.jT("bis\\s+(?:(?:zum|ende|einschlie\xdflich)\\s+)*(?:(?:(\
 w($,"f4M","dUR",()=>A.jT("(?:f\xfcr\\s+)?"+$.ayR()+"\\s+(monate|wochen|jahre?|monat|raten)(?:\\s+lang)?"))
 w($,"f5R","dVG",()=>A.jT("(?:quatsch\\s+(?:nur\\s+)?ein\\s?mal(?=\\W*$)|(?:doch\\s+|das\\s+ist\\s+|(?:nein|nee|quatsch|ach)[\\s,.]+)*(?:(?:den\\s+)?(?:fix-?posten|dauerauftrag|rhythmus)\\s+(?:wieder\\s+)?(?:weg|raus|streichen)|kein(?:en)?\\s+(?:fix-?posten|dauerauftrag)|nur\\s+(?:dieses\\s+)?ein\\s?mal(?:ig)?|einmalig|(?:das\\s+)?(?:war|ist)\\s+nur\\s+(?:heute|jetzt)|nur\\s+heute|nicht\\s+(?:jeden\\s+monat|monatlich|jede\\s+woche|jedes\\s+jahr|regelm\xe4\xdfig)))"))
 w($,"f41","dUg",()=>A.jT("wie\\s+(?:immer|jede[nrs]?)\\b.*|wie\\s+\xfcblich"))
-w($,"f6W","dWG",()=>{var v=$.ayR(),u=$.N2()
+w($,"f6W","dWG",()=>{var v=$.ayR(),u=$.N1()
 return A.jT("(?:jede[ns]?|immer|t\xe4glich|w\xf6chentlich|monatlich)(?![a-z\xe4\xf6\xfc\xdf]).*(?<!ab )(?:heute|gestern|vorgestern|diesmal|dieses\\s+mal)|(?:diese|letzte|vorige|vergangene)[nrs]?\\s+(?:woche|monat|jahr)|(?<!alle\\s)(?<!\\d)"+v+"\\s+tage(?!\\s+sp\xe4ter)|von\\s+.*\\s+bis\\s+(?:heute|gestern|"+u+")|"+u+"\\s*(?:,|und|bis)\\s*"+u)})
 w($,"feW","e29",()=>A.jT("auch|genauso|genau\\s?so|ebenso|ebenfalls|gleichfalls|gleiche[rsn]?|dasselbe"))
 w($,"fcR","e1_",()=>B.b("\\d+(?:[.,]\\d+)?|[a-z\xe4\xf6\xfc\xdf]+|\u20ac|%",!0,!1,!1))
@@ -31534,7 +31534,7 @@ w($,"fau","dZV",()=>A.Ak("(?<=[a-z\xe4\xf6\xfc\xdf0-9\u20ac])(?:[\\s,.]+(?:und\\
 w($,"f2x","dT_",()=>A.ejx("(?<![a-z\xe4\xf6\xfc\xdf])(?:ge)?tank\\w*|diesel|benzin|super|sprit"))
 w($,"ff_","hT",()=>new A.cW7().$0())
 w($,"eZp","dPo",()=>{var v,u,t=B.c([],B.a4("F<+(cY,j)>"))
-for(v=D.dLc.gdt(),v=v.gI(v);v.k();){u=v.gu()
+for(v=D.dLd.gdt(),v=v.gI(v);v.k();){u=v.gu()
 t.push(new B.d(B.b("(?<![a-z\xe4\xf6\xfc\xdf0-9&])(?:"+u.a+")(?![a-z\xe4\xf6\xfc\xdf&])",!1,!1,!1),u.b))}return t})
 w($,"f8w","dYa",()=>B.b("\\d+(?:[.,:]\\d+)*|[a-z\xe4\xf6\xfc\xdf\xe0\xe1\xe2\xe7\xe8\xe9\xea\xeb\xf1\xf3\xf4\xfa\xfb&][a-z\xe4\xf6\xfc\xdf\xe0\xe1\xe2\xe7\xe8\xe9\xea\xeb\xf1\xf3\xf4\xfa\xfb&'\u20190-9]*(?:-[a-z\xe4\xf6\xfc\xdf\xe9\xe8\xea\xe1\xe0\xf4\xfb\xeb\xe70-9]+)*|[\u20ac$\xa3%+\\-\u2212\u2013.,;:!?\\n]",!1,!1,!1))
 w($,"fck","d9U",()=>B.b("^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonnabend|sonntag)(?:s|morgen|mittag|nachmittag|vormittag|abend|nacht)?$",!0,!1,!1))
@@ -31671,4 +31671,4 @@ w($,"ff4","jc",()=>{var v,u,t="directions_car_rounded",s="sports_esports_rounded
 for(v=0;v<44;++v){u=D.cWj[v]
 p.push(A.hJ(u.b,u.a,C.p,C.p,"",!0,3))}p.push(A.hJ("netflix spotify disney disneyplus dazn sky wow audible kino-abo joyn streaming youtube-premium crunchyroll deezer playstation-plus xbox-gamepass twitch",B.c(["streaming"],q),B.c([],q),B.c(["freizeit","unterhaltung","spa\xdf","hobby"],q),"",!1,1))
 return p})})()};
-(a=>{a["SbJyob+CUD1NplwqIHDQ5hSCRwM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["iedzo1t04PMybSaMZ2N13ncfsXw="]=a.current})($__dart_deferred_initializers__);
