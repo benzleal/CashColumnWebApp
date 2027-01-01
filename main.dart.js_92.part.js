@@ -7,163 +7,163 @@ break A}x=B.b_(B.C(d,"_",""),null)
 break A}return x!=null&&x>=1&&x<=31?x:null},
 pX(d,e,f){var x=B.ac(B.al(d,e+1,0,0,0,0,0))
 return B.al(d,e,f>x?x:f,0,0,0,0)},
-dlr(d,e){var x=A.pX(B.L(d),B.U(d),e)
-return x.dE(d)?A.pX(B.L(d),B.U(d)+1,e):x},
-dmV(d,e){var x,w,v,u=B.b("(?<![^ ])(?:"+("(?:hasta|termina en|acaba en|se acaba en) (?:el )?(?:final(?:es)? de |fin de )?(?:"+$.d_d()+"(?: (?:de |del )?(20\\d\\d))?|(20\\d\\d))")+")(?![^ ])",!0,!1,!1).q(d)
+dly(d,e){var x=A.pX(B.L(d),B.U(d),e)
+return x.dD(d)?A.pX(B.L(d),B.U(d)+1,e):x},
+dn1(d,e){var x,w,v,u=B.b("(?<![^ ])(?:"+("(?:hasta|termina en|acaba en|se acaba en) (?:el )?(?:final(?:es)? de |fin de )?(?:"+$.d_j()+"(?: (?:de |del )?(20\\d\\d))?|(20\\d\\d))")+")(?![^ ])",!0,!1,!1).q(d)
 if(u==null)return null
 x=u.b
 w=x[3]
 if(w!=null){x=w
 x.toString
-return B.al(B.ar(x,null),12,31,0,0,0,0)}w=C.kQ.h(0,x[1])
+return B.al(B.as(x,null),12,31,0,0,0,0)}w=C.kQ.h(0,x[1])
 w.toString
 x=x[2]
 v=B.b_(x==null?"":x,null)
 if(v==null)v=w<B.U(e)?B.L(e)+1:B.L(e)
 return B.al(v,w+1,0,0,0,0,0)},
-eog(d,e){var x,w,v,u,t=B.al(B.L(e),B.U(e),B.ac(e),0,0,0,0)
-A.ekZ(d,t)
-x=new A.cH2(t)
-w=new A.cHp()
-v=new A.cHo(d)
-v.$2("hasta (?:manana|luego|ahora)",new A.cH3())
-v.$2("(?:de |desde )?(?:antes de ayer|antier|anteayer|antes_de_ayer)(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cH4(w))
-v.$2("(?:de |del |desde )?ayer(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?|(?:de )?anoche",new A.cH5(w))
-v.$2("pasado manana(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cHg(w))
-v.$2("(?:de |desde )?hoy(?: mismo)?(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?|(?:de )?esta (?:misma )?(?:manana|tarde|noche|madrugada)|ahora mismo|hace (?:un )?(?:poco|rato|momento)",new A.cHh(w))
-v.$2("(?:por|de|en|a) la (?:manana|tarde|noche|madrugada)|a mediodia|al mediodia",new A.cHi())
-v.$2("(?:para )?manana(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cHj(w))
-v.$2("hace (?:como |unos |unas )?(un|una|\\d{1,3}) (dias?|semanas?|mes|meses)",new A.cHk(w,x,t))
-v.$2("hace (?:unos|varios|algunos) dias",new A.cHl(w))
-v.$2("(?:el )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo) de la semana pasada|(?:la )?semana pasada (?:el )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo)",new A.cHm(w,t))
-v.$2("(?:de |en )?la semana pasada",new A.cHn(w))
-v.$2("(?:el )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo) (?:que viene|de la semana que viene|proximo)|(?:el )?proximo (lunes|martes|miercoles|jueves|viernes|sabado|domingo)",new A.cH6(t,w))
-v.$2("(?:para )?la (?:semana que viene|proxima semana)",new A.cH7(w))
-v.$2("(?:para )?(?:el (?:mes que viene|proximo mes))",new A.cH8(w))
-u=$.d_d()
-v.$2("(?:el |del |de el )?(?:(lunes|martes|miercoles|jueves|viernes|sabado|domingo) )?(?:dia )?(\\d{1,2}_?|primero|uno|ultimo) de "+u+"(?: (?:de |del )?(20\\d\\d))?",new A.cH9(t,w,x))
-if(!E.b.B(d.a,new A.cHa())){v.$2("(?:en |de )?el mes pasado|del mes pasado",new A.cHb(w,x,t))
-v.$2("(?<!desde |hasta )(?:a |en )?(?:(principios?|mediados|finales|final|fin) de |(?<=en )|en |de )"+u+"(?! de)",new A.cHc(t,x,w))}v.$2("(?:dentro de|en) (un|una|\\d{1,2}) (dias?|semanas?)",new A.cHd(w))
-v.$2("(?:(?:el|del|este|desde el) )?(?:pasado )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo)(?: pasado| este)?(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cHe(t,w))
-v.$2("(?<!(?:menu|plato) (?:del )?)(?:(?:el|del|de el) (?:dia )?|dia )(\\d{1,2}_?|(?<=dia )primero|uno)(?! (?:de (?!mercadona)|percent|por ciento|que|es|fue|era|no|mas|menos|esta|x)|$ )",new A.cHf(d,t,w,x))},
-ekZ(d,e){var x,w=new A.cAH(e),v=new A.cAC(d),u=new A.cAy(w,e)
-v.$2("no (?:es|era|son|sea) (?:un |una )?(?:(?:gasto|pago) )?(?:fijo|recurrente|mensual|suscripcion|periodico)|(?:solo|solamente) (?:por )?(?:una vez|esta vez|este mes|hoy)|(?:una sola|por una|una unica) vez|(?:no )?(?:es |fue )?algo puntual|(?:un )?(?:gasto|pago) (?:puntual|unico)|no (?:se repite|cada mes|todos los meses)",new A.cza())
-v.$2("(?:(?:de |en )?cada mes|(?:de )?todos los meses|mensual(?:mente|es)?|(?:al|del|por) mes|de mes)(?: ,)?(?: (?:siempre|a partir del?|desde))? (?:el |los |a |al |en el )(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo)(?! (?:euros|de(?! cada)))",new A.czb(u))
-v.$2("(?:cobran |pagan |siempre )?(?:(?:el |los |siempre el |a dia |al |en el )?(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo) (?:de cada mes|del mes|de mes)|(?:el |los |a dia |al |en el )(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo) (?:todos los meses|cada mes|mensualmente|al mes))",new A.czc(u))
-v.$2("(?:cada|todos los) (?:dia )?(\\d{1,2}_?) (?:de|del) (?:cada )?mes",new A.czd(u))
-v.$2("(?:a |al )?(?:final|finales|fin|ultimo dia) de(?:l)? (?:cada )?mes(?: cada mes)?",new A.czf(u))
-v.$2("(?:a |al )?(?:principio|principios|inicio) de (?:cada )?mes",new A.czg(u))
-v.$2("cada (\\d{1,2}) meses (?:el )(?:dia )?(\\d{1,2}_?|primero|uno|ultimo)",new A.czh(u))
-u=new A.cAX(e,w)
-x=$.d_d()
-v.$2("(?:cada ano|todos los anos|anual(?:mente|es)?|(?:al|por) ano)(?: ,)? (?:el |en )?(?:dia )?(?:(\\d{1,2}_?|primero|uno|ultimo) de )?"+x,new A.czi(u))
-v.$2("(?:el |en )?(?:dia )?(?:(\\d{1,2}_?|primero|uno|ultimo) de )?"+x+"(?: ,)? (?:cada ano|todos los anos|anual(?:mente|es)?|(?:al|por) ano)",new A.czj(u))
-v.$2("(?:cada|todos los) (\\d{1,2}_?|primero|uno|ultimo) de "+x,new A.czk(u))
-v.$2("(?:cada (\\d{1,2}) semanas (?:el |los )|(?:cada|todas las) semanas? (?:el |los )|semanal(?:mente)? (?:el |los )|(?:todos )?los |cada )(lunes|martes|miercoles|jueves|viernes|sabados?|domingos?)",new A.czl(w,new A.cAR(e)))
-v.$2("cada (\\d{1,2}) (dias|semanas|meses|anos)",new A.czm(w))
-C.dPK.aO(0,new A.czn(v,w))
-v.$2("% (?:, )?(?:(?:siempre|desde|a partir) )*(?:el |del |los )(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo)(?! de)",new A.czo(w,e))
-v.$2("%(?: (?:, |y |es )*%)+",new A.czq())
-v.$2("%(?: [^ %]+){0,4}? ((?:a partir|desde)(?: del?)?(?: el)? (?:(manana)|(?:(?:dia )?(\\d{1,2}_?|primero|uno|ultimo) de |(?:proximo|principios de|inicios de) )?"+x+"(?: del? (20\\d\\d))?|(?:el )?(proximo mes|mes que viene)))",new A.czr(e,w))
-w=new A.cAt()
-v.$2("% (?:, )?hasta (?:el )?(?:final(?:es)? de |fin de )?(?:"+E.c.F(x,"(","(?:")+"(?: (?:de |del )?20\\d\\d)?|20\\d\\d)",new A.czs(w,e))
-v.$2("% (?:, )?(?:durante|por) (?:los proximos )?(\\d{1,2}) (meses|anos|semanas)",new A.czt(e,w))},
-cH2:function cH2(d){this.a=d},
-cHp:function cHp(){},
-cHo:function cHo(d){this.a=d},
-cH3:function cH3(){},
-cH4:function cH4(d){this.a=d},
+eon(d,e){var x,w,v,u,t=B.al(B.L(e),B.U(e),B.ac(e),0,0,0,0)
+A.el5(d,t)
+x=new A.cH5(t)
+w=new A.cHs()
+v=new A.cHr(d)
+v.$2("hasta (?:manana|luego|ahora)",new A.cH6())
+v.$2("(?:de |desde )?(?:antes de ayer|antier|anteayer|antes_de_ayer)(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cH7(w))
+v.$2("(?:de |del |desde )?ayer(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?|(?:de )?anoche",new A.cH8(w))
+v.$2("pasado manana(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cHj(w))
+v.$2("(?:de |desde )?hoy(?: mismo)?(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?|(?:de )?esta (?:misma )?(?:manana|tarde|noche|madrugada)|ahora mismo|hace (?:un )?(?:poco|rato|momento)",new A.cHk(w))
+v.$2("(?:por|de|en|a) la (?:manana|tarde|noche|madrugada)|a mediodia|al mediodia",new A.cHl())
+v.$2("(?:para )?manana(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cHm(w))
+v.$2("hace (?:como |unos |unas )?(un|una|\\d{1,3}) (dias?|semanas?|mes|meses)",new A.cHn(w,x,t))
+v.$2("hace (?:unos|varios|algunos) dias",new A.cHo(w))
+v.$2("(?:el )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo) de la semana pasada|(?:la )?semana pasada (?:el )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo)",new A.cHp(w,t))
+v.$2("(?:de |en )?la semana pasada",new A.cHq(w))
+v.$2("(?:el )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo) (?:que viene|de la semana que viene|proximo)|(?:el )?proximo (lunes|martes|miercoles|jueves|viernes|sabado|domingo)",new A.cH9(t,w))
+v.$2("(?:para )?la (?:semana que viene|proxima semana)",new A.cHa(w))
+v.$2("(?:para )?(?:el (?:mes que viene|proximo mes))",new A.cHb(w))
+u=$.d_j()
+v.$2("(?:el |del |de el )?(?:(lunes|martes|miercoles|jueves|viernes|sabado|domingo) )?(?:dia )?(\\d{1,2}_?|primero|uno|ultimo) de "+u+"(?: (?:de |del )?(20\\d\\d))?",new A.cHc(t,w,x))
+if(!E.b.B(d.a,new A.cHd())){v.$2("(?:en |de )?el mes pasado|del mes pasado",new A.cHe(w,x,t))
+v.$2("(?<!desde |hasta )(?:a |en )?(?:(principios?|mediados|finales|final|fin) de |(?<=en )|en |de )"+u+"(?! de)",new A.cHf(t,x,w))}v.$2("(?:dentro de|en) (un|una|\\d{1,2}) (dias?|semanas?)",new A.cHg(w))
+v.$2("(?:(?:el|del|este|desde el) )?(?:pasado )?(lunes|martes|miercoles|jueves|viernes|sabado|domingo)(?: pasado| este)?(?: (?:por|a|en) (?:la )?(?:manana|tarde|noche|mediodia|madrugada)| (?:noche|tarde))?",new A.cHh(t,w))
+v.$2("(?<!(?:menu|plato) (?:del )?)(?:(?:el|del|de el) (?:dia )?|dia )(\\d{1,2}_?|(?<=dia )primero|uno)(?! (?:de (?!mercadona)|percent|por ciento|que|es|fue|era|no|mas|menos|esta|x)|$ )",new A.cHi(d,t,w,x))},
+el5(d,e){var x,w=new A.cAK(e),v=new A.cAF(d),u=new A.cAB(w,e)
+v.$2("no (?:es|era|son|sea) (?:un |una )?(?:(?:gasto|pago) )?(?:fijo|recurrente|mensual|suscripcion|periodico)|(?:solo|solamente) (?:por )?(?:una vez|esta vez|este mes|hoy)|(?:una sola|por una|una unica) vez|(?:no )?(?:es |fue )?algo puntual|(?:un )?(?:gasto|pago) (?:puntual|unico)|no (?:se repite|cada mes|todos los meses)",new A.czd())
+v.$2("(?:(?:de |en )?cada mes|(?:de )?todos los meses|mensual(?:mente|es)?|(?:al|del|por) mes|de mes)(?: ,)?(?: (?:siempre|a partir del?|desde))? (?:el |los |a |al |en el )(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo)(?! (?:euros|de(?! cada)))",new A.cze(u))
+v.$2("(?:cobran |pagan |siempre )?(?:(?:el |los |siempre el |a dia |al |en el )?(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo) (?:de cada mes|del mes|de mes)|(?:el |los |a dia |al |en el )(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo) (?:todos los meses|cada mes|mensualmente|al mes))",new A.czf(u))
+v.$2("(?:cada|todos los) (?:dia )?(\\d{1,2}_?) (?:de|del) (?:cada )?mes",new A.czg(u))
+v.$2("(?:a |al )?(?:final|finales|fin|ultimo dia) de(?:l)? (?:cada )?mes(?: cada mes)?",new A.czi(u))
+v.$2("(?:a |al )?(?:principio|principios|inicio) de (?:cada )?mes",new A.czj(u))
+v.$2("cada (\\d{1,2}) meses (?:el )(?:dia )?(\\d{1,2}_?|primero|uno|ultimo)",new A.czk(u))
+u=new A.cB_(e,w)
+x=$.d_j()
+v.$2("(?:cada ano|todos los anos|anual(?:mente|es)?|(?:al|por) ano)(?: ,)? (?:el |en )?(?:dia )?(?:(\\d{1,2}_?|primero|uno|ultimo) de )?"+x,new A.czl(u))
+v.$2("(?:el |en )?(?:dia )?(?:(\\d{1,2}_?|primero|uno|ultimo) de )?"+x+"(?: ,)? (?:cada ano|todos los anos|anual(?:mente|es)?|(?:al|por) ano)",new A.czm(u))
+v.$2("(?:cada|todos los) (\\d{1,2}_?|primero|uno|ultimo) de "+x,new A.czn(u))
+v.$2("(?:cada (\\d{1,2}) semanas (?:el |los )|(?:cada|todas las) semanas? (?:el |los )|semanal(?:mente)? (?:el |los )|(?:todos )?los |cada )(lunes|martes|miercoles|jueves|viernes|sabados?|domingos?)",new A.czo(w,new A.cAU(e)))
+v.$2("cada (\\d{1,2}) (dias|semanas|meses|anos)",new A.czp(w))
+C.dPK.aO(0,new A.czq(v,w))
+v.$2("% (?:, )?(?:(?:siempre|desde|a partir) )*(?:el |del |los )(?:dia |dias )?(\\d{1,2}_?|primero|uno|ultimo)(?! de)",new A.czr(w,e))
+v.$2("%(?: (?:, |y |es )*%)+",new A.czt())
+v.$2("%(?: [^ %]+){0,4}? ((?:a partir|desde)(?: del?)?(?: el)? (?:(manana)|(?:(?:dia )?(\\d{1,2}_?|primero|uno|ultimo) de |(?:proximo|principios de|inicios de) )?"+x+"(?: del? (20\\d\\d))?|(?:el )?(proximo mes|mes que viene)))",new A.czu(e,w))
+w=new A.cAw()
+v.$2("% (?:, )?hasta (?:el )?(?:final(?:es)? de |fin de )?(?:"+E.c.F(x,"(","(?:")+"(?: (?:de |del )?20\\d\\d)?|20\\d\\d)",new A.czv(w,e))
+v.$2("% (?:, )?(?:durante|por) (?:los proximos )?(\\d{1,2}) (meses|anos|semanas)",new A.czw(e,w))},
 cH5:function cH5(d){this.a=d},
-cHg:function cHg(d){this.a=d},
-cHh:function cHh(d){this.a=d},
-cHi:function cHi(){},
-cHj:function cHj(d){this.a=d},
-cHk:function cHk(d,e,f){this.a=d
-this.b=e
-this.c=f},
-cHl:function cHl(d){this.a=d},
-cHm:function cHm(d,e){this.a=d
-this.b=e},
-cHn:function cHn(d){this.a=d},
-cH6:function cH6(d,e){this.a=d
-this.b=e},
+cHs:function cHs(){},
+cHr:function cHr(d){this.a=d},
+cH6:function cH6(){},
 cH7:function cH7(d){this.a=d},
 cH8:function cH8(d){this.a=d},
-cH9:function cH9(d,e,f){this.a=d
+cHj:function cHj(d){this.a=d},
+cHk:function cHk(d){this.a=d},
+cHl:function cHl(){},
+cHm:function cHm(d){this.a=d},
+cHn:function cHn(d,e,f){this.a=d
 this.b=e
 this.c=f},
-cHa:function cHa(){},
-cHb:function cHb(d,e,f){this.a=d
-this.b=e
-this.c=f},
+cHo:function cHo(d){this.a=d},
+cHp:function cHp(d,e){this.a=d
+this.b=e},
+cHq:function cHq(d){this.a=d},
+cH9:function cH9(d,e){this.a=d
+this.b=e},
+cHa:function cHa(d){this.a=d},
+cHb:function cHb(d){this.a=d},
 cHc:function cHc(d,e,f){this.a=d
 this.b=e
 this.c=f},
-cHd:function cHd(d){this.a=d},
-cHe:function cHe(d,e){this.a=d
+cHd:function cHd(){},
+cHe:function cHe(d,e,f){this.a=d
+this.b=e
+this.c=f},
+cHf:function cHf(d,e,f){this.a=d
+this.b=e
+this.c=f},
+cHg:function cHg(d){this.a=d},
+cHh:function cHh(d,e){this.a=d
 this.b=e},
-cHf:function cHf(d,e,f,g){var _=this
+cHi:function cHi(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-cAH:function cAH(d){this.a=d},
-cAC:function cAC(d){this.a=d},
-cAy:function cAy(d,e){this.a=d
+cAK:function cAK(d){this.a=d},
+cAF:function cAF(d){this.a=d},
+cAB:function cAB(d,e){this.a=d
 this.b=e},
-cza:function cza(){},
-czb:function czb(d){this.a=d},
-czc:function czc(d){this.a=d},
-czd:function czd(d){this.a=d},
+czd:function czd(){},
+cze:function cze(d){this.a=d},
 czf:function czf(d){this.a=d},
 czg:function czg(d){this.a=d},
-czh:function czh(d){this.a=d},
-cAX:function cAX(d,e){this.a=d
-this.b=e},
 czi:function czi(d){this.a=d},
 czj:function czj(d){this.a=d},
 czk:function czk(d){this.a=d},
-cAR:function cAR(d){this.a=d},
-czl:function czl(d,e){this.a=d
+cB_:function cB_(d,e){this.a=d
 this.b=e},
+czl:function czl(d){this.a=d},
 czm:function czm(d){this.a=d},
-czn:function czn(d,e){this.a=d
-this.b=e},
-cyW:function cyW(d,e){this.a=d
-this.b=e},
+czn:function czn(d){this.a=d},
+cAU:function cAU(d){this.a=d},
 czo:function czo(d,e){this.a=d
 this.b=e},
-czq:function czq(){},
-cyU:function cyU(){},
-cyV:function cyV(){},
+czp:function czp(d){this.a=d},
+czq:function czq(d,e){this.a=d
+this.b=e},
+cyZ:function cyZ(d,e){this.a=d
+this.b=e},
 czr:function czr(d,e){this.a=d
 this.b=e},
-cAt:function cAt(){},
-czs:function czs(d,e){this.a=d
+czt:function czt(){},
+cyX:function cyX(){},
+cyY:function cyY(){},
+czu:function czu(d,e){this.a=d
 this.b=e},
-czt:function czt(d,e){this.a=d
+cAw:function cAw(){},
+czv:function czv(d,e){this.a=d
 this.b=e},
-e6S(){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0=D.dN("y e luego despues ademas tambien pero"),c1=D.dN("en de para por con a del al desde sin"),c2=D.dN("por a son era eran fue fueron costo costado cuesta cuestan costaron costaba de han ha total salio vale valen total: unos unas casi solo sobre pagado pague gastado gaste"),c3=D.dN("el la los las un una unos unas mi mis lo"),c4=D.dN("he hemos pague gaste compre me fui luego otro otra"),c5=B.b("(?:hasta|termina|acaba|se acaba)(?: .*)?$",!0,!1,!1),c6=$.e2A(),c7=B.x($.e2y(),y.a)
-E.b.C(c7,$.e2F())
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])a\\s+partir\\s+de(l)?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKK()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])((?:borra|quita|elimina)\\s+(?:eso|esto|lo\\s+\xfaltimo))\\s+(?!(?:y|de|del|por|en|que)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?=[a-z\xe1\xe9\xed\xf3\xfa\xf1].*\\d)",!1,!1,!1),new A.aKL()))
-c7.push(new B.c(B.b("^\\W*o\\s+sea,?\\s+(?=\\d)",!1,!1,!1),new A.aKM()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:un\\s+)?(?:m\xf3vil|celular|tel\xe9fono)(?=\\s+(?:nuevo\\s+)?(?:por\\s+|de\\s+)?(?:[1-9]\\d{2,3}(?!\\d)))",!1,!1,!1),new A.aKV()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(desde\\s+(?:el\\s+)?(?:\\d{1,2}\\s+de\\s+)?(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|pr\xf3ximo mes|mes que viene)(?:\\s+del?\\s+20\\d\\d)?)[\\s,]+((?:cada|todos\\s+los|todas\\s+las)\\s+(?:mes|meses|a\xf1o|a\xf1os|semana|semanas)|al\\s+mes|al\\s+a\xf1o|mensual(?:es|mente)?|anual(?:es|mente)?)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKW()))
-c7.push(new B.c(B.b("(?:(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:y\\s+)?(?:mi\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\s+)?(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])me\\s+(?:devuelven?|pagan?|dan?|deben?|devolver[\xe1a]n?)\\s+(?:luego\\s+)?la\\s+mitad(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?!.*\\d)",!1,!1,!1),new A.aKX()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:cambia|cambie|corrige)\\s+(?:el\\s+|la\\s+)?([a-z\xe1\xe9\xed\xf3\xfa\xf1&]+)\\s+por\\s+(?:el\\s+|la\\s+)?([a-z\xe1\xe9\xed\xf3\xfa\xf1&_]+)\\W*$",!1,!1,!1),new A.aKY()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])mi\\s+parte[\\s,:]+(?=\\d)",!1,!1,!1),new A.aKZ()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])de\\s+(?:esos|los)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?=\\d)",!1,!1,!1),new A.aL_()))
-c7.push(new B.c(B.b("^(?:no\\s+)?([a-z\xe1\xe9\xed\xf3\xfa\xf1&]+)[\\s,]+no[\\s,]+(?:eso\\s+|esa\\s+)?(?:lo|la)\\s+(?:pag\xf3|ha\\s+pagado|paga)\\s+(?!yo)[^\\d]+$",!1,!1,!1),new A.aL0()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:\xe9ramos|eramos|somos)\\s+[a-z\\d]+[\\s,]+as\xed\\s+que\\s+(?=\\d)",!1,!1,!1),new A.aL1()))
-c7.push(new B.c(B.b("^\\W*(?:eso\\s+|ponlo\\s+)?en\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1]+[\\s,]+no[\\s,]+(?:sino\\s+)?(?=en\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\W*$)",!1,!1,!1),new A.aKN()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:borra|quita|elimina)\\s+(?:el|la|los|las|lo\\s+del?)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1&]+(?=\\s+(?!(?:y|de|del|en|por|que|con|al|m\xe1s|menos|fue)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))[a-z\xe1\xe9\xed\xf3\xfa\xf1]{3,}\\s+\\d)",!1,!1,!1),new A.aKO()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:ponlo|ponla|ap\xfantalo|ap\xfantala|pon)\\s+(?:eso\\s+)?(?:2|dos)\\s+veces(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKP()))
-c7.push(new B.c(B.b("[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\s+me\\s+(?:debe|devuelve|paga|da)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+de\\s+(?:eso|ah\xed|esos)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKQ()))
-c7.push(new B.c(B.b("([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+o\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?:pon|digamos|mejor|pongamos|vamos a poner)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?",!1,!1,!1),new A.aKR()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])entre\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+y\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?:pon|digamos|pongamos)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?",!1,!1,!1),new A.aKS()))
-c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:antes|(?:que\\s+)?costaban?|(?:que\\s+)?val\xedan?)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?:y\\s+)?(?:ahora|por|me\\s+(?:cost\xf3|costaron|sali\xf3|salieron|ha\\s+costado|han\\s+costado|ha\\s+salido|han\\s+salido)(?:\\s+por)?)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?",!1,!1,!1),new A.aKT()))
-c7.push(new B.c(B.b("^((?:.*?\\s)?(?:en|al?)\\s+(?:el\\s+)?|\\W*)([a-z\xe0-\xff&]+)\\s+y\\s+(?:en\\s+|al?\\s+)?(?:el\\s+)?([a-z\xe0-\xff&]+)[\\s,]+(?:y\\s+)?(?:fueron\\s+|por\\s+|he\\s+gastado\\s+|gast\xe9\\s+)?([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+y\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\W*$",!1,!1,!1),new A.aKU()))
+czw:function czw(d,e){this.a=d
+this.b=e},
+e6Z(){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0=D.dN("y e luego despues ademas tambien pero"),c1=D.dN("en de para por con a del al desde sin"),c2=D.dN("por a son era eran fue fueron costo costado cuesta cuestan costaron costaba de han ha total salio vale valen total: unos unas casi solo sobre pagado pague gastado gaste"),c3=D.dN("el la los las un una unos unas mi mis lo"),c4=D.dN("he hemos pague gaste compre me fui luego otro otra"),c5=B.b("(?:hasta|termina|acaba|se acaba)(?: .*)?$",!0,!1,!1),c6=$.e2H(),c7=B.x($.e2F(),y.a)
+E.b.C(c7,$.e2M())
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])a\\s+partir\\s+de(l)?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKN()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])((?:borra|quita|elimina)\\s+(?:eso|esto|lo\\s+\xfaltimo))\\s+(?!(?:y|de|del|por|en|que)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?=[a-z\xe1\xe9\xed\xf3\xfa\xf1].*\\d)",!1,!1,!1),new A.aKO()))
+c7.push(new B.c(B.b("^\\W*o\\s+sea,?\\s+(?=\\d)",!1,!1,!1),new A.aKP()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:un\\s+)?(?:m\xf3vil|celular|tel\xe9fono)(?=\\s+(?:nuevo\\s+)?(?:por\\s+|de\\s+)?(?:[1-9]\\d{2,3}(?!\\d)))",!1,!1,!1),new A.aKY()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(desde\\s+(?:el\\s+)?(?:\\d{1,2}\\s+de\\s+)?(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|pr\xf3ximo mes|mes que viene)(?:\\s+del?\\s+20\\d\\d)?)[\\s,]+((?:cada|todos\\s+los|todas\\s+las)\\s+(?:mes|meses|a\xf1o|a\xf1os|semana|semanas)|al\\s+mes|al\\s+a\xf1o|mensual(?:es|mente)?|anual(?:es|mente)?)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKZ()))
+c7.push(new B.c(B.b("(?:(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:y\\s+)?(?:mi\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\s+)?(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])me\\s+(?:devuelven?|pagan?|dan?|deben?|devolver[\xe1a]n?)\\s+(?:luego\\s+)?la\\s+mitad(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?!.*\\d)",!1,!1,!1),new A.aL_()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:cambia|cambie|corrige)\\s+(?:el\\s+|la\\s+)?([a-z\xe1\xe9\xed\xf3\xfa\xf1&]+)\\s+por\\s+(?:el\\s+|la\\s+)?([a-z\xe1\xe9\xed\xf3\xfa\xf1&_]+)\\W*$",!1,!1,!1),new A.aL0()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])mi\\s+parte[\\s,:]+(?=\\d)",!1,!1,!1),new A.aL1()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])de\\s+(?:esos|los)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?=\\d)",!1,!1,!1),new A.aL2()))
+c7.push(new B.c(B.b("^(?:no\\s+)?([a-z\xe1\xe9\xed\xf3\xfa\xf1&]+)[\\s,]+no[\\s,]+(?:eso\\s+|esa\\s+)?(?:lo|la)\\s+(?:pag\xf3|ha\\s+pagado|paga)\\s+(?!yo)[^\\d]+$",!1,!1,!1),new A.aL3()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:\xe9ramos|eramos|somos)\\s+[a-z\\d]+[\\s,]+as\xed\\s+que\\s+(?=\\d)",!1,!1,!1),new A.aL4()))
+c7.push(new B.c(B.b("^\\W*(?:eso\\s+|ponlo\\s+)?en\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1]+[\\s,]+no[\\s,]+(?:sino\\s+)?(?=en\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\W*$)",!1,!1,!1),new A.aKQ()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:borra|quita|elimina)\\s+(?:el|la|los|las|lo\\s+del?)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1&]+(?=\\s+(?!(?:y|de|del|en|por|que|con|al|m\xe1s|menos|fue)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))[a-z\xe1\xe9\xed\xf3\xfa\xf1]{3,}\\s+\\d)",!1,!1,!1),new A.aKR()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:ponlo|ponla|ap\xfantalo|ap\xfantala|pon)\\s+(?:eso\\s+)?(?:2|dos)\\s+veces(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKS()))
+c7.push(new B.c(B.b("[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\s+me\\s+(?:debe|devuelve|paga|da)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+de\\s+(?:eso|ah\xed|esos)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),new A.aKT()))
+c7.push(new B.c(B.b("([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+o\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?:pon|digamos|mejor|pongamos|vamos a poner)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?",!1,!1,!1),new A.aKU()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])entre\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+y\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?:pon|digamos|pongamos)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?",!1,!1,!1),new A.aKV()))
+c7.push(new B.c(B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:antes|(?:que\\s+)?costaban?|(?:que\\s+)?val\xedan?)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?[\\s,]+(?:y\\s+)?(?:ahora|por|me\\s+(?:cost\xf3|costaron|sali\xf3|salieron|ha\\s+costado|han\\s+costado|ha\\s+salido|han\\s+salido)(?:\\s+por)?)\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?",!1,!1,!1),new A.aKW()))
+c7.push(new B.c(B.b("^((?:.*?\\s)?(?:en|al?)\\s+(?:el\\s+)?|\\W*)([a-z\xe0-\xff&]+)\\s+y\\s+(?:en\\s+|al?\\s+)?(?:el\\s+)?([a-z\xe0-\xff&]+)[\\s,]+(?:y\\s+)?(?:fueron\\s+|por\\s+|he\\s+gastado\\s+|gast\xe9\\s+)?([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\s+y\\s+([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?\\W*$",!1,!1,!1),new A.aKX()))
 x=B.b("[\\s,.]*(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:y\\s+)?(?:con|a\xf1ade|pon|ponle|agrega)\\s+(?:una\\s+|la\\s+|como\\s+)?)?(?:nota|anotaci\xf3n|comentario)(?:\\s*:|\\s+(?:que\\s+(?:diga|ponga)|de|con))?\\s+(.+)$",!1,!1,!1)
 w=B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])notas?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1)
 v=B.b("(?<=\\d(?:\\s*\u20ac|\\s+euros?)?)[\\s,.]+(?:(?:y|pero|ah|ay|uy)\\s+)*(?=(?:me\\s+he\\s+equivocado|me\\s+equivoqu\xe9|corrijo|correcci\xf3n)[\\s,]+(?:eran?|son|fueron)?\\s*\\d)",!1,!1,!1)
@@ -182,13 +182,13 @@ k=B.b("(?<![^ ])(?:(?:espera|esperate|un momento|un segundo|momento|a ver|bueno|
 j=B.b("(?<![^ ])(?:(?:, )?(?:que )?no (?:(?:era|fue|es|estuve|en|de|el|la|del|al) )*([a-z][^ ]*)(?: (?:,|sino|fue|era|es|en|el|la))*)(?![^ ])",!0,!1,!1)
 i=B.aM(["efectivo","metalico","paypal","pay pal","cuenta corriente","cuenta de ahorro","cuenta de ahorros","tarjeta de credito","dinero en efectivo"],y.N)
 h=B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:de|del|desde|con|por|v\xeda|en)\\s+(?:el\\s+|la\\s+|mi\\s+)?(paypal|revolut|n26|bbva|santander|caixabank|sabadell|openbank|bankinter|imagin|wise|vivid|bunq|klarna|apple pay|google pay|nequi|daviplata|mercado pago|yape|hucha|cartera|monedero|(?:cuenta|tarjeta)\\s+(?!de|del|y|a|en|con|por|corriente)[a-z\xe1\xe9\xed\xf3\xfa\xf1]{3,})(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1)
-g=$.e2z()
-f=$.e2E()
+g=$.e2G()
+f=$.e2L()
 e=B.b("(?<![a-z])(?:\\$?\\d+ (?:de(?: parte de)? |del )(?:mi |la |el |mis |los |un |una )*(?:madre|padre|mama|papa_|abuela|abuelo|abuelos|padres|tia|tio|tios|hermana|hermano|mujer|marido|novio|novia|pareja|suegra|suegro|suegros|hijo|hija|prima|primo|jefe|jefa|amigo|amiga|vecino|vecina|companero|companera|cliente|inquilino|hacienda|empresa|trabajo)|(?:de(?: parte de)? |del )(?:mi |la |el |mis |los )*(?:madre|padre|mama|papa_|abuela|abuelo|abuelos|padres|tia|tio|tios|hermana|hermano|mujer|marido|novio|novia|pareja|suegra|suegro|suegros|hijo|hija|prima|primo|jefe|jefa|amigo|amiga|vecino|vecina|companero|companera|cliente|inquilino|hacienda|empresa|trabajo) \\$?\\d+)(?![a-z])",!0,!1,!1)
 d=B.b("(?<![a-z])(?:cobrado|cobre|cobramos|me (?:ha |han )?(?:pagado|pago|pagaron|pagan)|me ha entrado|me han ingresado|me ingresaron)(?![a-z])",!0,!1,!1)
 a0=B.b("(?<![a-z])(?:casi (?:compro|compre|me compro|gasto)|iba a (?:comprar|gastar|pagar)|no (?:he |hemos )?(?:compre|comprado|gaste|gastado|pague|pagado)|en vez de pagar|en lugar de pagar|(?:antes|normalmente|originalmente) (?:costaba|vale|valia|cuesta|eran)|rebajad[oa]s? de|costaban?|habria (?:costado|pagado))(?![a-z])",!0,!1,!1)
 a1=B.b("(?<![a-z])propinas?(?![a-z])",!0,!1,!1)
-a2=$.db7()
+a2=$.dbd()
 a3=B.b("(?<![a-z])(?:saque|sacado|sacar|saca|saco|sacamos|retire|retirado|retirar|retirada|retiro|cajero|reintegro|extraje|extraido)(?![a-z])",!0,!1,!1)
 a4=B.b("(?<![a-z])(?:ingrese|ingresado|ingresar|ingresa|ingreso|deposite|depositado|depositar|deposito|deposita)(?![a-z])",!0,!1,!1)
 a5=B.b("(?<![a-z])(?:recargue|recargado|recargar|recarga|recargo|cargue|cargado|rellenado|rellene)(?![a-z])",!0,!1,!1)
@@ -204,8 +204,8 @@ b4=B.b("(?:^| )(?:borra(?:r|lo|la|los|las|me)?|borras|fuera|quita(?:r|lo|la|los|
 b5=B.b("^(?:no )?(?:desha(?:z|zlo|cer|cerlo)|vuelve atras|atras|recuperal[oa]s?|recupera(?: eso)?|como (?:estaba|antes)|dejal[oa]s? como estaba(?: antes)?|dejal[oa]s? asi|no l[oa]s? (?:borres|quites|cambies|elimines)|vuelve a poner(?:l[oa]s?)?)$",!0,!1,!1)
 b6=B.b("^(?:empieza de nuevo|empezamos de nuevo|empezar de nuevo|desde cero|empieza desde cero|borra(?:lo)? todo|borra la lista|quita(?:lo)? todo|elimina(?:lo)? todo|olvida(?:lo)? todo)$",!0,!1,!1)
 b7=B.D(y.g,y.i)
-for(b8=C.dOF.gdv(),b8=b8.gH(b8);b8.k();){b9=b8.gu()
-b7.n(0,B.b("(?:^| )(?:el|la|lo|al|del)(?: de)?(?: (?:gasto|compra|movimiento|apunte|entrada))? (?:"+b9.a+")(?: (?:gasto|compra|movimiento|apunte|cosa|que (?:he dicho|dije)))?(?= |$)",!0,!1,!1),b9.b)}return new A.a8I(new D.Hy(c0,c1,c2,c3,c4),c5,c6,c7,x,w,v,u,t,r,q,p,o,s,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,B.b("(?:^| )(?:el|la|lo|los|las) de (?:los |las )?(\\$?\\d+)(?= |$)",!0,!1,!1),B.b("(?:^| )ref (?:(?:en realidad|realmente|tambien|solo|lo|la|los|las|me|no|!) )*(?:fue|fueron|era|eran|es|son|ha sido|han sido|costo|costaron|salio|pague|he pagado|pagado|va|van|cuesta|a \\d|a \\$|por \\d|deberia)(?= |$)|^(?:cambia|corrige|pon|mueve|mete|ponle|pasa|haz|marca|modifica) ",!0,!1,!1),B.b("(?: |^)(?:menos|excepto|salvo|a excepcion de|quitando)(?: el| la| lo| los| las| de)* ([a-z].+)$",!0,!1,!1),B.b("^(?:deja|dejame|quedate|guarda|apunta) (?:solo|solamente|unicamente|con)|^(?:solo|solamente) ",!0,!1,!1),B.b("^(?:y )?(?:ref ?)+(?:fue |fueron |va |es )?(?:tambien|igual|lo mismo|tampoco)$|^(?:tambien|igual) (?:ref ?)+$",!0,!1,!1),B.b("^(?:(?:eso|esto|esa|ese|esta|este|aquello|esos|esas) |(?:fue|fueron|era|eran|es|son|ha sido|han sido|costo|salio|seria)(?= )|(?:ponl[oa]s?|cambial[oa]s?|cambia|corrige(?:lo)?|metel[oa]s?|dejal[oa]|subel[oa]|bajal[oa]|pasal[oa]|apuntal[oa]|muevel[oa]|marcal[oa]|pon que|haz que sea|hazl[oa]|que sean?|que fueron|que eran|(?:pague |pagado |he pagado )?(?:solo )?mi parte|lo pague|la pague|los pague|lo he pagado|la he pagado|lo compre|lo he comprado)(?= )|(?:pagado|pague|he pagado|pagamos) (?:(?:en|con|por) @|\\^))",!0,!1,!1),B.b("(?<![^ ])(?:eso|esto|esa|ese|esos|esas|ponl[oa]s?|cambial[oa]s?|metel[oa]s?|dejal[oa]s?|subel[oa]s?|bajal[oa]s?|pasal[oa]s?|apuntal[oa]s?|muevel[oa]s?|marcal[oa]s?|hazl[oa]|corrigel[oa]s?|cambia|corrige)(?![^ ])",!0,!1,!1),B.b("^(?:(?:es|era|fue|eso|esta) )*(?:al reves|al contrario|en la otra direccion|viceversa)$",!0,!1,!1),B.b("(?:^| )(?:(?:divid\\w+|repart\\w+|pagad[oa]|pagamos|compartid[oa]|a repartir|a dividir|somos|eramos)(?: \\S+){0,3}? (?:entre|en|por)(?: l[oa]s)? (\\d+)|entre(?: l[oa]s)? (\\d+)|a medias|a pachas|a escote|(?:solo )?(?:la )?mitad|(?:divid\\w+|repart\\w+|compartid[oa]))(?= |$)",!0,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:seg\xfan|en|a\\s+ver|mirando|miro|veo|mirado|visto|he|dice|pone)\\s+)*(?:la|el|mi)\\s+(?:total\\s+(?:del|de\\s+la)\\s+)?(?:app|surtidor|aplicaci\xf3n|web|p\xe1gina|extracto|cuenta|banco|ticket|tique|recibo|papelito|papel|m\xf3vil|factura|cajera|dat\xe1fono|m\xe1quina|tarjeta)(?!\\s+de\\s+[a-z])(?:\\s+(?:me\\s+dijo|me\\s+ha\\s+dicho|dice|pone|marca|dec\xeda|pon\xeda|marcaba|es\\s+de|era\\s+de|me\\s+(?:cobr\xf3|sale)))?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:me\\s+)?(?:(?:se\\s+)?(?:me\\s+)?(?:sale|salen|sali\xf3|salieron|qued\xf3|quedaron|cobraron|cobr\xf3|clavaron|han?\\s+(?:cobrado|salido|quedado|clavado)))(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:me\\s+)?(?:equivoqu\xe9|he\\s+equivocado|confund\xed|he\\s+confundido)(?:\\s+(?:de|con|en)\\s+(?:el\\s+)?(?:n\xfamero|importe|precio|cantidad))?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:lo\\s+)?(?:ten\xeda|recordaba|dije|he\\s+dicho|he\\s+puesto)\\s+mal(?:\\s+(?:en\\s+la\\s+cabeza|apuntado))?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:no\\s+)?(?:me\\s+|lo\\s+)?(?:acordaba|recordaba|sab\xeda)\\s+bien(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:cre\xeda|pensaba)\\s+que\\s+(?:eran|era)(?:\\s+(?:([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?))?(?:\\s+pero)?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:acabo\\s+de\\s+(?:mirarlo|verlo)|(?:ahora\\s+)?que\\s+lo\\s+(?:miro|veo|pienso)(?:\\s+bien)?|en\\s+realidad|resulta\\s+que|(?:han\\s+subido|ha\\s+subido|subieron|han\\s+bajado)\\s+el\\s+precio|pone|pon\xeda|exactamente|con\\s+la\\s+tasa|(?:fallo|error|culpa)\\s+m\xed[oa]|ups|uy|uf|al\\s+final|m\xe1s\\s+bien|casi|^\\W*(?:y\\s+)?ahora(?:\\s+(?:son|es|cuesta|vale|pago|pagamos))?(?=\\s+\\d)|ahora\\s+cobran|(?:el\\s+)?precio(?:\\s+final)?\\s+(?:era|es|fue|son)|me\\s+he\\s+liado|me\\s+li\xe9|[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\s+dice\\s+que|(?:la\\s+)?etiqueta\\s+(?:dec\xeda|pon\xeda|dice|pone)|redond[oa]s|exact[oa]s)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:pagu?\xe9|pag\xf3|paga|pagaron|nada|invit[a-z\xf3]+|pagado|di|billete|saqu\xe9|sacado|cajero\\s+\\d|en\\s+vez|antes|cambio|vuelta|devol[a-z\xed\xf3]+|devuel[a-z]+|propina|menos|m\xe1s|descuento|cada|las|personas?|minutos?|horas?|ingres[a-z\xe9\xf3]+|cobrado\\s+(?:la|el)|n\xf3mina|sueldo)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|%",!1,!1,!1),B.b("^\\W*(?:(?:no|ah|pero|espera|eso|esa|la\\s+propina)[\\s,]+)*(?:ya\\s+)?(?:estaban?|est\xe1|est\xe1n|iban?|va|ven\xeda)\\s+(?:ya\\s+)?(?:incluid[oa]s?|dentro|metid[oa]s?)\\W*$",!1,!1,!1),$.e2C(),$.e2B(),B.b("(?:^| )(?:cambia|intercambia|invierte) (?:los (?:dos )?)?(?:importes|precios|cantidades)(?= |$)|^(?:estan? |los importes estan? )al reves$",!0,!1,!1),B.b("^(?:y )?otra vez por \\$?\\d+$",!0,!1,!1),B.b("^(?:(?:y|lo|pon|apunta|anade) )*(?:otra vez|lo mismo(?: otra vez)?|de nuevo|2 veces|dos veces|otro mas|otra mas|otro igual|otra igual|repite(?:lo)?|duplical[oa])(?: \\^)?$",!0,!1,!1),B.b("\\d (?:mas|extra|de propina|adicionales)(?= |$)|(?:^| )(?:mas|anade(?:le)?|suma(?:le)?|agrega(?:le)?|ponle) (?:otros |unos )?\\$?\\d+|propina (?:de )?\\$?\\d+",!0,!1,!1),B.b("\\d (?:menos|de descuento|de rebaja)(?= |$)|(?:^| )(?:menos|resta(?:le)?|quita(?:le)?|descuenta(?:le)?) (?:otros |unos )?\\$?\\d+|(?:descuento|vale|cupon|rebaja) (?:de )?\\$?\\d+",!0,!1,!1),B.b("^[^\\d$]*\\$?\\d+ (?:y |, )?(?:no|en vez de|en lugar de) ",!0,!1,!1),B.b("(?:^| )(?:no|en vez de|en lugar de|de) (?:son |eran |fueron |es |era )?\\$?\\d+(?: sino)?|\\d (?:a|sino) \\$?\\d+",!0,!1,!1),B.b("(?:^| )(?:exactos|justos|exactamente|en total|mejor|pon|deberian? ser|tenian? que ser)(?= |$)",!0,!1,!1),B.b("^(?:de|en) (?:eso|esos|esto|los cuales|las cuales|ahi|ellos|lo cual|esa cantidad)(?: |$)|^(?:incluid[oa]s?|incluye|incluyendo) |^\\$?\\d+ (?:de (?:eso|esos|ellos|los cuales)|(?:eran|fueron|son) (?:de|para|por|del))(?= )",!0,!1,!1),B.b("(?:^| )(?:un ingreso|ingreso|ingresos|una devolucion|un reembolso|me lo (?:dieron|pagaron|han dado))(?= |$)",!0,!1,!1),B.b("(?:^| )(?:un gasto|gasto)(?= |$)",!0,!1,!1),B.b("(?:^| )(?:redondea(?:lo|la)?|redondeado)(?= |$)",!0,!1,!1),B.b("^(?:(?:ponl[oa]s?|metel[oa]s?|pon|mete|apuntal[oa]s?|cambial[oa]s?|cambia|pasal[oa]s?|muevel[oa]s?|va|van|es|son|eso|esto|era|deberia|ser|ir|cuenta|mejor|lo|la) )*(?:en|a|como|bajo|dentro de|para)(?= )",!0,!1,!1),B.b("^(?:(?:llamal[oa]|se llama|que se llame|ponle|llamada|que sea|es|seria|mejor|con el nombre|de nombre|para|pon) )*((?:[a-z][^ ]+)(?: (?:y |de |del )?[a-z][^ ]+)?)$",!0,!1,!1),D.dN("mal incorrecto incorrecta equivocado error correcto correcta cambia cambialo cambiala corrige corrigelo ponlo ponla ponlos ponlas metelo metela apuntalo apuntala pasalo pasala dejalo dejala deja pon pasa mueve muevelo hazlo marca marcalo categoria gasto compra apunte movimiento entrada entradas_ lista debe deberia ser vez veces medias pachas escote mitad entre dividido divide dividimos dividelo repartido repartir compartido comparte pagamos descuento rebaja vale cupon propina incluido incluida incluye incluyendo iva exactos justos redondea redondealo ingreso anade anadele suma sumale resta restale quita quitale agrega agregale perfecto genial estupendo listo guay fenomenal divertido hambre calor frio lluvia hermoso cuidado problema momento seguro duda culpa broma verdad bastante lleno llena equivoque confundido confundi carisimo tarjeta tuvimos\nacuerdo recuerdo sabia parece ticket_ importe mejor llamala llamalo llama llame repite duplica duplicalo parte\n"),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc'])(?:y|e|o|de|del|en|el|la|los|las|lo|un|una|unos|unas|mi|mis|con|por|para|a|al|desde|hasta|sobre|entre|que|cada|todos|todas|m\xe1s|menos|eh|em|mmm|no|perd\xf3n|digo|espera|pero|luego|despu\xe9s|tambi\xe9n|adem\xe1s|he|hemos|me|fue|fueron|era|eran|son|es|gast\xe9|pagu\xe9|compr\xe9|borra|quita|elimina|cambia|corrige|pon|ponlo|crea|crear|a\xf1ade|agrega|nueva|nuevo|categor\xeda|llamada|casi|unos|gastado|pagado|comprado|devuelto|nota|esta|este|han|ha|nos|le|les|de eso|de esos|de los cuales)[\\s.,!?\u2026]*$",!1,!1,!1),B.b("(?:^| )(?:junta(?:lo|la|los|las|r)?|une(?:lo|los|las)?|en una sola|en un solo|agrupa(?:lo|los|las)?)(?= |$)",!0,!1,!1),B.b("^(?:no )?(?:dejal[oa]s?(?: ahi)?|mejor no|no l[oa]s? borres)$",!0,!1,!1),B.b("^\\W*(?:y|de|del|a|al|en|con|por|para|pasado|pasada|desde|hasta|que)\\s",!1,!1,!1),B.b("^\\W*(?:(?:eh|em|pues|y|eso|fueron|fue|eran|era|son|es|por|unos|creo|que|cost\xf3|ha costado|han sido|como)\\W+)*(?:\u20ac\\s*)?\\d+(?:[.,\\s]\\d{1,2})?\\s*(?:\u20ac|euros?)?(?:\\s*(?:con\\s+)?\\d{1,2}(?:\\s*c\xe9ntimos)?)?(?:\\W+(?:creo|por favor|m\xe1s o menos))*\\W*$",!1,!1,!1),B.b("^\\W*(?:a|sobre|hasta|desde|hacia)\\s+(?:las?)\\s+(?:\\d{1,2}(?:[:.]\\d\\d)?|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)(?:\\s+(?:y|menos)\\s+(?:media|cuarto))?(?:\\s+(?:de\\s+la\\s+(?:ma\xf1ana|tarde|noche)|con\\s+\\S+|en\\s+\\S+(?:\\s+\\S+)?))?\\W*$",!1,!1,!1),B.b("^\\W*(?:(?:y|pero)\\s+)?(?:para\\s+)?la\\s+pr\xf3xima(?:\\s+vez)?(?![a-z\xe0-\xff])(?!\\s+(?:semana|settimana|mes)).*$|^\\W*(?:(?:espera|esp\xe9rate|un|momento|segundo|a ver|eh+|em+|mm+|hm+|ah|pues|bueno|d\xe9jame|ver|pensar|mirar|lo miro|cu\xe1nto (?:era|fue|cost\xf3)|qu\xe9 m\xe1s|c\xf3mo era|vale|ok|gracias|ya est\xe1|eso es todo|nada m\xe1s)\\W*)+$|^\\W*(?:(?:s\xed|no|ay|oye|vale|cari\xf1o|mi amor|mam\xe1|pap\xe1|hijo|hija)\\W+)*(?:(?:ya|ahora) voy|voy ya|ahora te llamo|te llamo(?: (?:luego|despu\xe9s|m\xe1s tarde))?|cari\xf1o|mi amor|qu\xe9 dices|no te oigo|me oyes)\\W*$|^\\W*(?:(?:en|a|al)\\s+)?(?:el\\s+|la\\s+)?(?:and\xe9n|surtidor|puerta|v\xeda|fila|asiento|habitaci\xf3n|planta|pasillo|caja|salida)\\s+(?:n\xfamero\\s+)?\\d{1,3}(?:\\W+por favor)?\\W*$|^\\W*(?:(?:en|a)\\s+)?(?:(?:el\\s+|la\\s+)(?:mesa|piso)\\s+\\d{1,2}(?:\\W+por favor)?|(?:mesa|piso)\\s+\\d{1,2}\\W+por favor)\\W*$|^[^\\d]*\\b(?:tiene|tienen|tengo|cumple|cumplen|cumplo)\\s+\\d{1,2}(?:\\s+a\xf1os)?\\W*$|^[^\\d]*\\b(?:sale|salen|llega|llegan|empieza|abre|abren|cierra|cierran|quedamos)\\s+(?:a\\s+las?|en)\\s+\\d{1,2}(?:[:.]\\d\\d)?(?:\\s+(?:minutos|horas|y media|y cuarto))?\\W*$",!1,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:devuelto|devolvieron|devolvi\xf3|dieron|dio|pagaron|cobrado|gastado|gast\xe9|pagado|pagu\xe9|prestado|prest\xe9|donado|ganado|gan\xe9|perdido)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]).*\\d|[\u20ac$]\\s*\\d|\\d\\s*\u20ac|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:euros?|pavos|c\xe9ntimos)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|^\\W*(?:y|tambi\xe9n|adem\xe1s)\\s+(?:(?:por|para|de|en|el|la|un|una|los|las)\\s+)*[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]{4,}\\s+\\d[\\d.,]*\\W*$",!1,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:el\\s+)?(?:d\xeda|el)\\s+\\d{1,2}\\W*$",!1,!1,!1))},
+for(b8=C.dOC.gds(),b8=b8.gH(b8);b8.k();){b9=b8.gu()
+b7.n(0,B.b("(?:^| )(?:el|la|lo|al|del)(?: de)?(?: (?:gasto|compra|movimiento|apunte|entrada))? (?:"+b9.a+")(?: (?:gasto|compra|movimiento|apunte|cosa|que (?:he dicho|dije)))?(?= |$)",!0,!1,!1),b9.b)}return new A.a8I(new D.Hy(c0,c1,c2,c3,c4),c5,c6,c7,x,w,v,u,t,r,q,p,o,s,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,B.b("(?:^| )(?:el|la|lo|los|las) de (?:los |las )?(\\$?\\d+)(?= |$)",!0,!1,!1),B.b("(?:^| )ref (?:(?:en realidad|realmente|tambien|solo|lo|la|los|las|me|no|!) )*(?:fue|fueron|era|eran|es|son|ha sido|han sido|costo|costaron|salio|pague|he pagado|pagado|va|van|cuesta|a \\d|a \\$|por \\d|deberia)(?= |$)|^(?:cambia|corrige|pon|mueve|mete|ponle|pasa|haz|marca|modifica) ",!0,!1,!1),B.b("(?: |^)(?:menos|excepto|salvo|a excepcion de|quitando)(?: el| la| lo| los| las| de)* ([a-z].+)$",!0,!1,!1),B.b("^(?:deja|dejame|quedate|guarda|apunta) (?:solo|solamente|unicamente|con)|^(?:solo|solamente) ",!0,!1,!1),B.b("^(?:y )?(?:ref ?)+(?:fue |fueron |va |es )?(?:tambien|igual|lo mismo|tampoco)$|^(?:tambien|igual) (?:ref ?)+$",!0,!1,!1),B.b("^(?:(?:eso|esto|esa|ese|esta|este|aquello|esos|esas) |(?:fue|fueron|era|eran|es|son|ha sido|han sido|costo|salio|seria)(?= )|(?:ponl[oa]s?|cambial[oa]s?|cambia|corrige(?:lo)?|metel[oa]s?|dejal[oa]|subel[oa]|bajal[oa]|pasal[oa]|apuntal[oa]|muevel[oa]|marcal[oa]|pon que|haz que sea|hazl[oa]|que sean?|que fueron|que eran|(?:pague |pagado |he pagado )?(?:solo )?mi parte|lo pague|la pague|los pague|lo he pagado|la he pagado|lo compre|lo he comprado)(?= )|(?:pagado|pague|he pagado|pagamos) (?:(?:en|con|por) @|\\^))",!0,!1,!1),B.b("(?<![^ ])(?:eso|esto|esa|ese|esos|esas|ponl[oa]s?|cambial[oa]s?|metel[oa]s?|dejal[oa]s?|subel[oa]s?|bajal[oa]s?|pasal[oa]s?|apuntal[oa]s?|muevel[oa]s?|marcal[oa]s?|hazl[oa]|corrigel[oa]s?|cambia|corrige)(?![^ ])",!0,!1,!1),B.b("^(?:(?:es|era|fue|eso|esta) )*(?:al reves|al contrario|en la otra direccion|viceversa)$",!0,!1,!1),B.b("(?:^| )(?:(?:divid\\w+|repart\\w+|pagad[oa]|pagamos|compartid[oa]|a repartir|a dividir|somos|eramos)(?: \\S+){0,3}? (?:entre|en|por)(?: l[oa]s)? (\\d+)|entre(?: l[oa]s)? (\\d+)|a medias|a pachas|a escote|(?:solo )?(?:la )?mitad|(?:divid\\w+|repart\\w+|compartid[oa]))(?= |$)",!0,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:seg\xfan|en|a\\s+ver|mirando|miro|veo|mirado|visto|he|dice|pone)\\s+)*(?:la|el|mi)\\s+(?:total\\s+(?:del|de\\s+la)\\s+)?(?:app|surtidor|aplicaci\xf3n|web|p\xe1gina|extracto|cuenta|banco|ticket|tique|recibo|papelito|papel|m\xf3vil|factura|cajera|dat\xe1fono|m\xe1quina|tarjeta)(?!\\s+de\\s+[a-z])(?:\\s+(?:me\\s+dijo|me\\s+ha\\s+dicho|dice|pone|marca|dec\xeda|pon\xeda|marcaba|es\\s+de|era\\s+de|me\\s+(?:cobr\xf3|sale)))?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:me\\s+)?(?:(?:se\\s+)?(?:me\\s+)?(?:sale|salen|sali\xf3|salieron|qued\xf3|quedaron|cobraron|cobr\xf3|clavaron|han?\\s+(?:cobrado|salido|quedado|clavado)))(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:me\\s+)?(?:equivoqu\xe9|he\\s+equivocado|confund\xed|he\\s+confundido)(?:\\s+(?:de|con|en)\\s+(?:el\\s+)?(?:n\xfamero|importe|precio|cantidad))?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:lo\\s+)?(?:ten\xeda|recordaba|dije|he\\s+dicho|he\\s+puesto)\\s+mal(?:\\s+(?:en\\s+la\\s+cabeza|apuntado))?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:no\\s+)?(?:me\\s+|lo\\s+)?(?:acordaba|recordaba|sab\xeda)\\s+bien(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:cre\xeda|pensaba)\\s+que\\s+(?:eran|era)(?:\\s+(?:([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?))?))?(?:\\s+pero)?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:acabo\\s+de\\s+(?:mirarlo|verlo)|(?:ahora\\s+)?que\\s+lo\\s+(?:miro|veo|pienso)(?:\\s+bien)?|en\\s+realidad|resulta\\s+que|(?:han\\s+subido|ha\\s+subido|subieron|han\\s+bajado)\\s+el\\s+precio|pone|pon\xeda|exactamente|con\\s+la\\s+tasa|(?:fallo|error|culpa)\\s+m\xed[oa]|ups|uy|uf|al\\s+final|m\xe1s\\s+bien|casi|^\\W*(?:y\\s+)?ahora(?:\\s+(?:son|es|cuesta|vale|pago|pagamos))?(?=\\s+\\d)|ahora\\s+cobran|(?:el\\s+)?precio(?:\\s+final)?\\s+(?:era|es|fue|son)|me\\s+he\\s+liado|me\\s+li\xe9|[a-z\xe1\xe9\xed\xf3\xfa\xf1]+\\s+dice\\s+que|(?:la\\s+)?etiqueta\\s+(?:dec\xeda|pon\xeda|dice|pone)|redond[oa]s|exact[oa]s)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])",!1,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:pagu?\xe9|pag\xf3|paga|pagaron|nada|invit[a-z\xf3]+|pagado|di|billete|saqu\xe9|sacado|cajero\\s+\\d|en\\s+vez|antes|cambio|vuelta|devol[a-z\xed\xf3]+|devuel[a-z]+|propina|menos|m\xe1s|descuento|cada|las|personas?|minutos?|horas?|ingres[a-z\xe9\xf3]+|cobrado\\s+(?:la|el)|n\xf3mina|sueldo)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|%",!1,!1,!1),B.b("^\\W*(?:(?:no|ah|pero|espera|eso|esa|la\\s+propina)[\\s,]+)*(?:ya\\s+)?(?:estaban?|est\xe1|est\xe1n|iban?|va|ven\xeda)\\s+(?:ya\\s+)?(?:incluid[oa]s?|dentro|metid[oa]s?)\\W*$",!1,!1,!1),$.e2J(),$.e2I(),B.b("(?:^| )(?:cambia|intercambia|invierte) (?:los (?:dos )?)?(?:importes|precios|cantidades)(?= |$)|^(?:estan? |los importes estan? )al reves$",!0,!1,!1),B.b("^(?:y )?otra vez por \\$?\\d+$",!0,!1,!1),B.b("^(?:(?:y|lo|pon|apunta|anade) )*(?:otra vez|lo mismo(?: otra vez)?|de nuevo|2 veces|dos veces|otro mas|otra mas|otro igual|otra igual|repite(?:lo)?|duplical[oa])(?: \\^)?$",!0,!1,!1),B.b("\\d (?:mas|extra|de propina|adicionales)(?= |$)|(?:^| )(?:mas|anade(?:le)?|suma(?:le)?|agrega(?:le)?|ponle) (?:otros |unos )?\\$?\\d+|propina (?:de )?\\$?\\d+",!0,!1,!1),B.b("\\d (?:menos|de descuento|de rebaja)(?= |$)|(?:^| )(?:menos|resta(?:le)?|quita(?:le)?|descuenta(?:le)?) (?:otros |unos )?\\$?\\d+|(?:descuento|vale|cupon|rebaja) (?:de )?\\$?\\d+",!0,!1,!1),B.b("^[^\\d$]*\\$?\\d+ (?:y |, )?(?:no|en vez de|en lugar de) ",!0,!1,!1),B.b("(?:^| )(?:no|en vez de|en lugar de|de) (?:son |eran |fueron |es |era )?\\$?\\d+(?: sino)?|\\d (?:a|sino) \\$?\\d+",!0,!1,!1),B.b("(?:^| )(?:exactos|justos|exactamente|en total|mejor|pon|deberian? ser|tenian? que ser)(?= |$)",!0,!1,!1),B.b("^(?:de|en) (?:eso|esos|esto|los cuales|las cuales|ahi|ellos|lo cual|esa cantidad)(?: |$)|^(?:incluid[oa]s?|incluye|incluyendo) |^\\$?\\d+ (?:de (?:eso|esos|ellos|los cuales)|(?:eran|fueron|son) (?:de|para|por|del))(?= )",!0,!1,!1),B.b("(?:^| )(?:un ingreso|ingreso|ingresos|una devolucion|un reembolso|me lo (?:dieron|pagaron|han dado))(?= |$)",!0,!1,!1),B.b("(?:^| )(?:un gasto|gasto)(?= |$)",!0,!1,!1),B.b("(?:^| )(?:redondea(?:lo|la)?|redondeado)(?= |$)",!0,!1,!1),B.b("^(?:(?:ponl[oa]s?|metel[oa]s?|pon|mete|apuntal[oa]s?|cambial[oa]s?|cambia|pasal[oa]s?|muevel[oa]s?|va|van|es|son|eso|esto|era|deberia|ser|ir|cuenta|mejor|lo|la) )*(?:en|a|como|bajo|dentro de|para)(?= )",!0,!1,!1),B.b("^(?:(?:llamal[oa]|se llama|que se llame|ponle|llamada|que sea|es|seria|mejor|con el nombre|de nombre|para|pon) )*((?:[a-z][^ ]+)(?: (?:y |de |del )?[a-z][^ ]+)?)$",!0,!1,!1),D.dN("mal incorrecto incorrecta equivocado error correcto correcta cambia cambialo cambiala corrige corrigelo ponlo ponla ponlos ponlas metelo metela apuntalo apuntala pasalo pasala dejalo dejala deja pon pasa mueve muevelo hazlo marca marcalo categoria gasto compra apunte movimiento entrada entradas_ lista debe deberia ser vez veces medias pachas escote mitad entre dividido divide dividimos dividelo repartido repartir compartido comparte pagamos descuento rebaja vale cupon propina incluido incluida incluye incluyendo iva exactos justos redondea redondealo ingreso anade anadele suma sumale resta restale quita quitale agrega agregale perfecto genial estupendo listo guay fenomenal divertido hambre calor frio lluvia hermoso cuidado problema momento seguro duda culpa broma verdad bastante lleno llena equivoque confundido confundi carisimo tarjeta tuvimos\nacuerdo recuerdo sabia parece ticket_ importe mejor llamala llamalo llama llame repite duplica duplicalo parte\n"),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc'])(?:y|e|o|de|del|en|el|la|los|las|lo|un|una|unos|unas|mi|mis|con|por|para|a|al|desde|hasta|sobre|entre|que|cada|todos|todas|m\xe1s|menos|eh|em|mmm|no|perd\xf3n|digo|espera|pero|luego|despu\xe9s|tambi\xe9n|adem\xe1s|he|hemos|me|fue|fueron|era|eran|son|es|gast\xe9|pagu\xe9|compr\xe9|borra|quita|elimina|cambia|corrige|pon|ponlo|crea|crear|a\xf1ade|agrega|nueva|nuevo|categor\xeda|llamada|casi|unos|gastado|pagado|comprado|devuelto|nota|esta|este|han|ha|nos|le|les|de eso|de esos|de los cuales)[\\s.,!?\u2026]*$",!1,!1,!1),B.b("(?:^| )(?:junta(?:lo|la|los|las|r)?|une(?:lo|los|las)?|en una sola|en un solo|agrupa(?:lo|los|las)?)(?= |$)",!0,!1,!1),B.b("^(?:no )?(?:dejal[oa]s?(?: ahi)?|mejor no|no l[oa]s? borres)$",!0,!1,!1),B.b("^\\W*(?:y|de|del|a|al|en|con|por|para|pasado|pasada|desde|hasta|que)\\s",!1,!1,!1),B.b("^\\W*(?:(?:eh|em|pues|y|eso|fueron|fue|eran|era|son|es|por|unos|creo|que|cost\xf3|ha costado|han sido|como)\\W+)*(?:\u20ac\\s*)?\\d+(?:[.,\\s]\\d{1,2})?\\s*(?:\u20ac|euros?)?(?:\\s*(?:con\\s+)?\\d{1,2}(?:\\s*c\xe9ntimos)?)?(?:\\W+(?:creo|por favor|m\xe1s o menos))*\\W*$",!1,!1,!1),B.b("^\\W*(?:a|sobre|hasta|desde|hacia)\\s+(?:las?)\\s+(?:\\d{1,2}(?:[:.]\\d\\d)?|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)(?:\\s+(?:y|menos)\\s+(?:media|cuarto))?(?:\\s+(?:de\\s+la\\s+(?:ma\xf1ana|tarde|noche)|con\\s+\\S+|en\\s+\\S+(?:\\s+\\S+)?))?\\W*$",!1,!1,!1),B.b("^\\W*(?:(?:y|pero)\\s+)?(?:para\\s+)?la\\s+pr\xf3xima(?:\\s+vez)?(?![a-z\xe0-\xff])(?!\\s+(?:semana|settimana|mes)).*$|^\\W*(?:(?:espera|esp\xe9rate|un|momento|segundo|a ver|eh+|em+|mm+|hm+|ah|pues|bueno|d\xe9jame|ver|pensar|mirar|lo miro|cu\xe1nto (?:era|fue|cost\xf3)|qu\xe9 m\xe1s|c\xf3mo era|vale|ok|gracias|ya est\xe1|eso es todo|nada m\xe1s)\\W*)+$|^\\W*(?:(?:s\xed|no|ay|oye|vale|cari\xf1o|mi amor|mam\xe1|pap\xe1|hijo|hija)\\W+)*(?:(?:ya|ahora) voy|voy ya|ahora te llamo|te llamo(?: (?:luego|despu\xe9s|m\xe1s tarde))?|cari\xf1o|mi amor|qu\xe9 dices|no te oigo|me oyes)\\W*$|^\\W*(?:(?:en|a|al)\\s+)?(?:el\\s+|la\\s+)?(?:and\xe9n|surtidor|puerta|v\xeda|fila|asiento|habitaci\xf3n|planta|pasillo|caja|salida)\\s+(?:n\xfamero\\s+)?\\d{1,3}(?:\\W+por favor)?\\W*$|^\\W*(?:(?:en|a)\\s+)?(?:(?:el\\s+|la\\s+)(?:mesa|piso)\\s+\\d{1,2}(?:\\W+por favor)?|(?:mesa|piso)\\s+\\d{1,2}\\W+por favor)\\W*$|^[^\\d]*\\b(?:tiene|tienen|tengo|cumple|cumplen|cumplo)\\s+\\d{1,2}(?:\\s+a\xf1os)?\\W*$|^[^\\d]*\\b(?:sale|salen|llega|llegan|empieza|abre|abren|cierra|cierran|quedamos)\\s+(?:a\\s+las?|en)\\s+\\d{1,2}(?:[:.]\\d\\d)?(?:\\s+(?:minutos|horas|y media|y cuarto))?\\W*$",!1,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:devuelto|devolvieron|devolvi\xf3|dieron|dio|pagaron|cobrado|gastado|gast\xe9|pagado|pagu\xe9|prestado|prest\xe9|donado|ganado|gan\xe9|perdido)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]).*\\d|[\u20ac$]\\s*\\d|\\d\\s*\u20ac|(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:euros?|pavos|c\xe9ntimos)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|^\\W*(?:y|tambi\xe9n|adem\xe1s)\\s+(?:(?:por|para|de|en|el|la|un|una|los|las)\\s+)*[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]{4,}\\s+\\d[\\d.,]*\\W*$",!1,!1,!1),B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:el\\s+)?(?:d\xeda|el)\\s+\\d{1,2}\\W*$",!1,!1,!1))},
 a8I:function a8I(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3,d4,d5,d6,d7,d8,d9,e0,e1,e2,e3,e4,e5,e6,e7,e8,e9,f0,f1,f2,f3,f4,f5,f6,f7,f8,f9){var _=this
 _.a=d
 _.b=e
@@ -244,97 +244,94 @@ _.x1=b2
 _.x2=b3
 _.xr=b4
 _.y1=b5
-_.aE=b6
-_.bc=b7
+_.aF=b6
+_.bd=b7
 _.L=b8
 _.af=b9
 _.a9=c0
-_.am=c1
-_.aj=c2
+_.an=c1
+_.ak=c2
 _.aB=c3
-_.aF=c4
-_.an=c5
-_.ao=c6
+_.aD=c4
+_.ao=c5
+_.ap=c6
 _.aR=c7
-_.ba=c8
-_.cL=c9
-_.cE=d0
-_.cF=d1
-_.cJ=d2
-_.bf=d3
-_.aZ=d4
-_.cH=d5
-_.dr=d6
-_.d5=d7
-_.b_=d8
-_.dn=d9
-_.eo=e0
-_.dh=e1
-_.dU=e2
+_.bb=c8
+_.cH=c9
+_.cT=d0
+_.cC=d1
+_.cG=d2
+_.b3=d3
+_.b_=d4
+_.cR=d5
+_.dm=d6
+_.cU=d7
+_.aX=d8
+_.du=d9
+_.ep=e0
+_.dK=e1
+_.dH=e2
 _.P=e3
-_.fa=e4
+_.dP=e4
 _.O=e5
 _.ac=e6
 _.Z=e7
 _.by=e8
 _.bz=e9
-_.cQ=f0
+_.cO=f0
 _.de=f1
-_.ey=f2
+_.ez=f2
 _.fH=f3
 _.fR=f4
-_.dq=f5
-_.ei=f6
-_.es=f7
-_.eZ=f8
+_.dn=f5
+_.ej=f6
+_.eu=f7
+_.f_=f8
 _.j7=f9},
-aKK:function aKK(){},
-aKL:function aKL(){},
-aKM:function aKM(){},
-aKV:function aKV(){},
-aKW:function aKW(){},
-aKX:function aKX(){},
+aKN:function aKN(){},
+aKO:function aKO(){},
+aKP:function aKP(){},
 aKY:function aKY(){},
 aKZ:function aKZ(){},
 aL_:function aL_(){},
 aL0:function aL0(){},
 aL1:function aL1(){},
-aKN:function aKN(){},
-aKO:function aKO(){},
-aKP:function aKP(){},
+aL2:function aL2(){},
+aL3:function aL3(){},
+aL4:function aL4(){},
 aKQ:function aKQ(){},
 aKR:function aKR(){},
 aKS:function aKS(){},
 aKT:function aKT(){},
 aKU:function aKU(){},
+aKV:function aKV(){},
+aKW:function aKW(){},
+aKX:function aKX(){},
 du(d){return B.b(d,!1,!1,!1)},
-d4n(d){var x=B.b_(d,null)
+d4t(d){var x=B.b_(d,null)
 return x==null?E.b.bq(C.d1t,d.toLowerCase()):x},
 mK(d){var x=B.b("[\u20ac$]",!0,!1,!1),w=B.C(d,x,"")
 if(E.c.j(w,",")){x=B.C(w,".","")
 x=B.C(x,",",".")}else{x=B.b("\\.(?=\\d{3}(?!\\d))",!0,!1,!1)
 x=B.C(w,x,"")}return B.cI(x)},
-a2T(d,e,f,g){var x,w=A.mK(e)-A.mK(f)
+a2U(d,e,f,g){var x,w=A.mK(e)-A.mK(f)
 if(w>0){x=E.h.ar(w,2)
 x=B.C(x,".",",")+" euros"+g}else{x=d.h(0,0)
 x.toString}return x},
-ejH(d){var x=$.xl()
+ejO(d){var x=$.xl()
 return x.z.h(0,x.h6(d))!=null},
-cHr:function cHr(){},
-cHs:function cHs(){},
-cHt:function cHt(){},
-cHE:function cHE(){},
-cHP:function cHP(){},
-cI_:function cI_(){},
-cIa:function cIa(){},
-cIf:function cIf(){},
-cIg:function cIg(){},
-cHq:function cHq(){},
-cIh:function cIh(){},
-cIi:function cIi(){},
 cHu:function cHu(){},
 cHv:function cHv(){},
 cHw:function cHw(){},
+cHH:function cHH(){},
+cHS:function cHS(){},
+cI2:function cI2(){},
+cId:function cId(){},
+cIi:function cIi(){},
+cIj:function cIj(){},
+cHt:function cHt(){},
+cIk:function cIk(){},
+cIl:function cIl(){},
 cHx:function cHx(){},
 cHy:function cHy(){},
 cHz:function cHz(){},
@@ -342,9 +339,9 @@ cHA:function cHA(){},
 cHB:function cHB(){},
 cHC:function cHC(){},
 cHD:function cHD(){},
+cHE:function cHE(){},
 cHF:function cHF(){},
 cHG:function cHG(){},
-cHH:function cHH(){},
 cHI:function cHI(){},
 cHJ:function cHJ(){},
 cHK:function cHK(){},
@@ -352,9 +349,9 @@ cHL:function cHL(){},
 cHM:function cHM(){},
 cHN:function cHN(){},
 cHO:function cHO(){},
+cHP:function cHP(){},
 cHQ:function cHQ(){},
 cHR:function cHR(){},
-cHS:function cHS(){},
 cHT:function cHT(){},
 cHU:function cHU(){},
 cHV:function cHV(){},
@@ -362,9 +359,9 @@ cHW:function cHW(){},
 cHX:function cHX(){},
 cHY:function cHY(){},
 cHZ:function cHZ(){},
+cI_:function cI_(){},
 cI0:function cI0(){},
 cI1:function cI1(){},
-cI2:function cI2(){},
 cI3:function cI3(){},
 cI4:function cI4(){},
 cI5:function cI5(){},
@@ -372,14 +369,17 @@ cI6:function cI6(){},
 cI7:function cI7(){},
 cI8:function cI8(){},
 cI9:function cI9(){},
+cIa:function cIa(){},
 cIb:function cIb(){},
 cIc:function cIc(){},
-cId:function cId(){},
 cIe:function cIe(){},
-d59(d,e){var x,w,v,u,t,s,r=e<d.length?C.dMj.h(0,d[e]):null,q=r!=null
+cIf:function cIf(){},
+cIg:function cIg(){},
+cIh:function cIh(){},
+d5f(d,e){var x,w,v,u,t,s,r=e<d.length?C.dMj.h(0,d[e]):null,q=r!=null
 if(q){x=e+1
 w=r}else{x=e
-w=0}if(x<d.length){v=C.dOQ.h(0,d[x])
+w=0}if(x<d.length){v=C.dON.h(0,d[x])
 u=C.Xd.h(0,d[x])
 if(q&&d[x-1]==="cien")return new B.c(x-e,w)
 if(v!=null){w+=v;++x
@@ -389,41 +389,41 @@ if(t!=null&&t>0&&t<10){w+=t
 x+=2}}}else{if(u!=null){s=!(q&&u===0)
 q=s}else q=!1
 if(q){w+=u;++x}}}return x===e?null:new B.c(x-e,w)},
-d5e(d,e){var x,w,v
-if(e<d.length&&d[e]==="mil"){x=A.d59(d,e+1)
-return x==null?M.a1o:new B.c(1+x.a,1000+x.b)}w=A.d59(d,e)
+d5k(d,e){var x,w,v
+if(e<d.length&&d[e]==="mil"){x=A.d5f(d,e+1)
+return x==null?M.a1o:new B.c(1+x.a,1000+x.b)}w=A.d5f(d,e)
 if(w==null)return null
 v=e+w.a
 if(v<d.length&&d[v]==="mil"&&w.b>0){++v
-x=A.d59(d,v)
+x=A.d5f(d,v)
 if(x!=null)return new B.c(v+x.a-e,w.b*1000+x.b)
 return new B.c(v-e,w.b*1000)}return new B.c(v-e,w.b)},
-eoi(d){var x,w,v,u,t,s,r,q,p={},o=B.b("[\u2018\u2019\xb4`]",!0,!1,!1)
+eop(d){var x,w,v,u,t,s,r,q,p={},o=B.b("[\u2018\u2019\xb4`]",!0,!1,!1)
 o=B.C(d,o,"'")
 x=B.b('[\u201c\u201d"\xab\xbb\u2013\u2014()]',!0,!1,!1)
 w=B.C(o,x," ")
 p.a=w
-o=$.dS8()
+o=$.dSf()
 o=B.C(w,o," ")
-x=$.dVd()
+x=$.dVk()
 p.a=B.C(o,x," ")
-$.dWz().aO(0,new A.cIj(p))
+$.dWG().aO(0,new A.cIm(p))
 v=B.d([],y.t)
-for(o=$.dYC().b6(0,p.a),o=new B.dE(o.a,o.b,o.c),x=y.F;o.k();){u=o.d
+for(o=$.dYJ().b7(0,p.a),o=new B.dE(o.a,o.b,o.c),x=y.F;o.k();){u=o.d
 if(u==null)u=x.a(u)
 t=u.b
 s=t[0]
 s.toString
-r=E.c.V(s)
-if(t[2]!=null)A.ekj(v,u,r)
+r=E.c.W(s)
+if(t[2]!=null)A.ekq(v,u,r)
 else{t=B.b("^[.,;:!?\xa1\xbf]$",!0,!1,!1)
-if(t.b.test(r)){if(r!=="\xa1"&&r!=="\xbf")v.push(new G.ay(F.br,r,B.ev(",;:",r,0)?",":".",0,null,!1,!1,!1,0,null,!1,null,!1,!1))}else{q=C.dMy.h(0,r.toLowerCase())
+if(t.b.test(r)){if(r!=="\xa1"&&r!=="\xbf")v.push(new G.ay(F.br,r,B.ev(",;:",r,0)?",":".",0,null,!1,!1,!1,0,null,!1,null,!1,!1))}else{q=C.dMx.h(0,r.toLowerCase())
 if(q==null)q=G.dv(r)
 t=B.b("_(?:Shop|Super)$",!0,!1,!1)
-t=B.ha(r,t,"",0)
-t=E.c.V(B.C(t,"_"," "))
-v.push(G.hg(t,q,$.xl().b.j(0,q)||q==="&"))}}}return new G.l3(A.emq(A.emv(A.emB(v))))},
-emq(d){var x,w,v,u,t,s,r,q,p,o
+t=B.h9(r,t,"",0)
+t=E.c.W(B.C(t,"_"," "))
+v.push(G.hf(t,q,$.xl().b.j(0,q)||q==="&"))}}}return new G.l3(A.emx(A.emC(A.emI(v))))},
+emx(d){var x,w,v,u,t,s,r,q,p,o
 for(x=y.t,w=0;v=w+1,v<d.length;w=v){u=d[v]
 t=B.b("^l[ao]s$",!0,!1,!1)
 s=d[w]
@@ -437,7 +437,7 @@ q=B.b("^(?:cosas|gastos|compras)$",!0,!1,!1)
 t=w+2
 if(t<d.length){s=d[t]
 s=q.b.test(s.c)}else s=!1
-if(s)E.b.dV(d,t)
+if(s)E.b.dW(d,t)
 p=t<d.length?d[t]:null
 if(w>0&&d[w-1].c==="entre")continue
 s=p!=null
@@ -447,7 +447,7 @@ r=r.b.test(o)}else r=!1
 if(r){t=d[w]
 s=p.b
 r=p.c[0]==="p"?"first":"last"
-E.b.di(d,w,w+3,B.d([G.hg(t.b+" "+u.b+" "+s,r+"_"+B.e(u.e),!0)],x))
+E.b.dh(d,w,w+3,B.d([G.hf(t.b+" "+u.b+" "+s,r+"_"+B.e(u.e),!0)],x))
 continue}if(s){s=p.a
 r=!0
 if(s!==F.T)if(!(s===F.an&&!p.w)){s=B.b("^(?:primer|ultim|de)",!0,!1,!1)
@@ -455,13 +455,13 @@ r=p.c
 s=s.b.test(r)}else s=r
 else s=r}else s=!1
 if(s)continue
-E.b.di(d,w,t,B.d([G.hg(d[w].b+" "+u.b,"todos",!0)],x))}return d},
-ekj(d,e,f){var x,w,v,u,t,s,r,q=null,p=e.b,o=p[2]
+E.b.dh(d,w,t,B.d([G.hf(d[w].b+" "+u.b,"todos",!0)],x))}return d},
+ekq(d,e,f){var x,w,v,u,t,s,r,q=null,p=e.b,o=p[2]
 o.toString
 x=p[4]
-w=x==null?q:E.c.V(x).toLowerCase()
+w=x==null?q:E.c.W(x).toLowerCase()
 if(w==="%"){d.push(K.t9)
-return}if(w!=null&&E.c.j("\xba\xaa\xb0",w)){d.push(G.hg(f,o+"_",!0))
+return}if(w!=null&&E.c.j("\xba\xaa\xb0",w)){d.push(G.hf(f,o+"_",!0))
 return}v=p[1]!=null||p[3]!=null||w==="e"
 u=B.b("[.,:'](\\d{1,2})$",!0,!1,!1).q(o)
 p=u==null
@@ -470,14 +470,14 @@ else x=E.c.R(o,0,u.b.index)
 t=B.b("[.,]",!0,!1,!1)
 s=B.C(x,t,"")
 x=s.length
-if(x>7){d.push(G.hg(f,"long_number",!0))
-return}r=B.ar(s,q)*100
+if(x>7){d.push(G.hf(f,"long_number",!0))
+return}r=B.as(s,q)*100
 if(!p){t=u.b[1]
 t.toString
-r+=B.ar(E.c.nC(t,2,"0"),q)}if(w==="k")d.push(G.eU(F.T,f,r*1000,0,!1,"",!0,!1,!1,q,q,q,!0))
+r+=B.as(E.c.nD(t,2,"0"),q)}if(w==="k")d.push(G.eU(F.T,f,r*1000,0,!1,"",!0,!1,!1,q,q,q,!0))
 else if(!p||x!==o.length)d.push(G.eU(F.T,f,r,0,!1,"",!0,!1,!1,q,q,q,!0))
-else d.push(G.eU(F.T,f,r,0,!1,"",v,!1,!1,q,B.ar(s,q),q,!1))},
-emB(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e=B.d([],y.t)
+else d.push(G.eU(F.T,f,r,0,!1,"",v,!1,!1,q,B.as(s,q),q,!1))},
+emI(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e=B.d([],y.t)
 for(x=y.s,w=0;w<d.length;++w){v=d[w]
 if(v.a!==F.an){e.push(v)
 continue}u=B.aD(e)
@@ -495,40 +495,40 @@ w=q}e.push(new G.ay(F.T,u.b+" mil","",r*100,r,!1,!0,!1,0,f,!1,f,!1,!1))
 continue}o=B.d([],x)
 n=w
 for(;;){if(!(n<d.length&&d[n].a===F.an))break
-o.push(d[n].c);++n}m=A.d5e(o,0)
+o.push(d[n].c);++n}m=A.d5k(o,0)
 if(m==null){e.push(v)
 continue}l=m.a
 r=m.b
 s=w+l
 k=s<d.length?d[s].c:""
-if(r<2&&l===1){j=o.length>2?A.d5e(o,2):f
-i=o.length>1?A.d5e(o,1):f
-h=$.azd()
+if(r<2&&l===1){j=o.length>2?A.d5k(o,2):f
+i=o.length>1?A.d5k(o,1):f
+h=$.azg()
 g=!0
-if(!(h.b.test(k)&&k!=="e"))if(!(t!=="una"&&k==="con"&&j!=null&&j.b>=5&&t!=="un")){if(!(t==="uno"&&i!=null&&i.b>=10)){t=$.da_()
+if(!(h.b.test(k)&&k!=="e"))if(!(t!=="una"&&k==="con"&&j!=null&&j.b>=5&&t!=="un")){if(!(t==="uno"&&i!=null&&i.b>=10)){t=$.da5()
 t=t.b.test(k)}else t=g
 g=t}if(!g){e.push(v)
-continue}}e.push(new G.ay(F.T,G.fZ(E.b.b3(d,w,s)),"",r*100,r,!1,r>=100,!1,0,f,!1,f,!1,!1))
+continue}}e.push(new G.ay(F.T,G.fZ(E.b.b4(d,w,s)),"",r*100,r,!1,r>=100,!1,0,f,!1,f,!1,!1))
 w+=l-1}return e},
-emv(a9){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3=null,a4="^[a-z]",a5=B.d([],y.t),a6=new A.cDO(a9),a7=new A.cDX(a9),a8=new A.cDS()
+emC(a9){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3=null,a4="^[a-z]",a5=B.d([],y.t),a6=new A.cDR(a9),a7=new A.cE_(a9),a8=new A.cDV()
 for(x=B.A(a9),w=x.c,x=x.i("cl<1>"),v=0;v<a9.length;++v){u=a9[v]
 if(u.a!==F.T){a5.push(u)
 continue}t=u.e
 if(t==null){a5.push(u)
-t=$.azd()
+t=$.azg()
 s=v+1
 r=a6.$1(s)
 if(t.b.test(r))v=s
-continue}r=$.da_()
+continue}r=$.da5()
 q=v+1
 p=a6.$1(q)
 r=r.b
 if(r.test(p)){a5.push(a8.$2(u.b,t))
 v=q
-continue}if(!u.f){p=$.azd()
+continue}if(!u.f){p=$.azg()
 o=a6.$1(q)
 n=p.b.test(o)}else n=!0
-p=$.azd()
+p=$.azg()
 o=a6.$1(q)
 p=p.b
 if(!p.test(o))o=t===1&&J.q(a6.$1(q),"pavo")
@@ -578,8 +578,8 @@ if(o.b.test(m)){o=B.b(a4,!0,!1,!1)
 m=G.dv(j.b)
 if(o.b.test(m)){o=$.xl()
 m=new B.cl(a9,s,a3,x)
-m.eh(a9,s,a3,w)
-m=o.iZ(m.fC(0,1).dF(0)).length===0
+m.ei(a9,s,a3,w)
+m=o.iZ(m.fC(0,1).dE(0)).length===0
 o=m}else o=f}else o=f
 o=o||i}else o=!0
 break A}if("y"===d){o=i
@@ -597,11 +597,11 @@ a0=G.dv(f)
 m=m.b.test(a0)
 a0=B.b(a4,!0,!1,!1)
 a1=G.dv(j.b)
-if(m===a0.b.test(a1)){m=$.e1a()
+if(m===a0.b.test(a1)){m=$.e1h()
 a0=a6.$1(s)
 if(!m.b.test(a0)){if(!n){o=B.b(a4,!0,!1,!1)
 f=G.dv(f)
-o=!o.b.test(f)&&A.ek7(a9,v)&&A.elF(a9,s)}else o=!1
+o=!o.b.test(f)&&A.eke(a9,v)&&A.elM(a9,s)}else o=!1
 o=!o}}}}break A}if(o){a2=J.q(a6.$1(q),"coma")||J.q(a6.$1(q),"punto")
 t=j.b
 if(a2&&!h)r*=10
@@ -611,28 +611,28 @@ t=p.test(t)}else t=!0
 v=t?s:l
 continue}}a5.push(n?new G.ay(F.T,u.b,"",u.d,t,!0,u.r,!1,0,a3,!1,a3,!1,!1):u)
 v=q-1}return a5},
-ek7(d,e){var x,w,v
+eke(d,e){var x,w,v
 for(x=e-1;x>=0;--x){w=d[x]
 v=w.a
 if(v===F.T||v===F.br)return!1
 if(v===F.an&&!w.w)return!0}return!1},
-elF(d,e){var x,w,v=d.length
+elM(d,e){var x,w,v=d.length
 if(e<v){x=d[e]
 x=x.a!==F.an||x.w}else x=!0
 if(x)return!1
 w=e
 for(;;){if(!(w<v&&d[w].a!==F.br))break
 if(d[w].a===F.T)return!1;++w}return!0},
-cIj:function cIj(d){this.a=d},
-cDO:function cDO(d){this.a=d},
-cDX:function cDX(d){this.a=d},
-cDS:function cDS(){},
-egM(d,e,f,g){var x,w,v,u=B.H(y.N)
-for(x=g.split(","),w=x.length,v=0;v<w;++v)u.D(0,E.c.V(x[v]))
+cIm:function cIm(d){this.a=d},
+cDR:function cDR(d){this.a=d},
+cE_:function cE_(d){this.a=d},
+cDV:function cDV(){},
+egT(d,e,f,g){var x,w,v,u=B.H(y.N)
+for(x=g.split(","),w=x.length,v=0;v<w;++v)u.D(0,E.c.W(x[v]))
 x=$.AL()
 u.C(0,x.h(0,d).b)
 return new D.ub(e,u,x.h(0,d).c)},
-eoh(d){var x=d.length
+eoo(d){var x=d.length
 if(x>3&&E.c.bI(d,"s"))d=E.c.R(d,0,x-1)
 x=d.length
 if(x>4&&E.c.bI(d,"e"))d=E.c.R(d,0,x-1)
@@ -652,142 +652,142 @@ K=c[42]
 I=c[41]
 M=c[43]
 A.a8I.prototype={
-geG(){return $.xl()},
-f2(d){return A.eoi(d)},
-wt(d){var x=G.dv(d)
-return G.hg(d,x,$.xl().b.j(0,x)||x==="&")},
-tt(d,e){return A.eog(d,e)},
-SQ(d,e){return A.dmV(d,e)},
-Pi(d){var x,w=B.b("(?<![^ ])(?:(?:el |al )?(?:dia )?(\\d{1,2}_?|primero|uno|ultimo))(?![^ ])",!0,!1,!1).q(d)
+geH(){return $.xl()},
+f3(d){return A.eop(d)},
+ww(d){var x=G.dv(d)
+return G.hf(d,x,$.xl().b.j(0,x)||x==="&")},
+tv(d,e){return A.eon(d,e)},
+SV(d,e){return A.dn1(d,e)},
+Pm(d){var x,w=B.b("(?<![^ ])(?:(?:el |al )?(?:dia )?(\\d{1,2}_?|primero|uno|ultimo))(?![^ ])",!0,!1,!1).q(d)
 if(w==null)x=null
 else{x=w.b[1]
 x.toString
 x=A.Mk(x)}return x},
-gJp(){return $.e2D()},
+gJs(){return $.e2K()},
 gk0(d){return this.a},
-gSR(){return this.b},
-gR3(){return this.c},
-gSt(){return this.d},
-gRa(){return this.e},
-gJ4(){return this.r},
-gSF(){return this.w},
-gQY(){return this.x},
-gPG(){return this.y},
-gRd(){return this.z},
-gQ4(){return this.Q},
-gQN(){return"categoria"},
-gR4(){return this.at},
-gSX(){return this.ax},
-gHA(){return this.ay},
-gQM(){return this.ch},
-grv(){return this.CW},
-gT2(){return this.cx},
-gR9(){return this.cy},
-gRV(){return C.dlx},
-gIg(){return"con|en|de|del|desde|a|al|por|via|hacia|para|entre|y|no|todo|ambos|dos|,|\\.|!!?|@|^"},
-gCF(){return"(?:el|la|los|las|mi|mis|una|nuestra)"},
-gRW(){return this.fr},
-gGk(){return"(?:revolut|bizum|n26|bbva|santander|caixabank|la caixa|caixa|sabadell|ing|openbank|bankinter|unicaja|abanca|kutxabank|ibercaja|imagin|evo|wise|vivid|bunq|klarna|apple pay|google pay|paypal|pay pal|efectivo|ahorros?|cuenta(?: [a-z]+)?|tarjeta(?: [a-z]+)?|hucha|nequi|daviplata|mercado pago|yape|plin)"},
-gSN(){return this.fy},
-gQx(){return this.go},
-gJt(){return this.id},
-gQ6(){return this.k1},
-gJ2(){return this.k2},
-gR6(){return this.k3},
-gwl(){return this.k4},
-gID(){return"Propina"},
-gzk(){return this.p1},
-gT4(){return this.p2},
-gPp(){return this.p3},
-gSE(){return this.p4},
-gR0(){return this.R8},
-gOB(){return this.RG},
-gyA(){return"de|del|desde|desde el"},
-gwm(){return"a|al|hacia|hasta|para"},
-gyL(){return"en"},
-gxZ(){return this.x1},
-gJo(){return this.x2},
-gRE(){return this.xr},
-gI5(){return this.y1},
-gQJ(){return"(?:lo |la |los |las )?(?:fue|fueron|era|eran|es|son|ha sido|han sido|costo|costaron|salio|pague|he pagado|va|van|tambien|pon|cambia)"},
-gyR(){return this.aE},
-gjE(){return this.bc},
-gp5(){return this.L},
-gwq(){return this.af},
-gDv(){return this.a9},
-gzm(){return this.am},
-gIA(){return this.aj},
-gIp(){return"(?:(?:lo|la|el|los|las|del|de|en|al|mi|que) )*"},
-gSc(){return this.aB},
-gH3(){return this.aF},
-gRC(){return this.an},
-gOv(){return this.ao},
-gCr(){return this.aR},
-gIj(){return this.ba},
-gu4(d){return this.cL},
-gDm(){return this.cE},
-gR5(){return this.cF},
-gR7(){return this.cJ},
-gT1(){return this.bf},
-gRO(){return this.aZ},
-gRN(){return this.cH},
-gJF(){return this.dr},
-gOx(){return this.d5},
-gSM(){return this.b_},
-gHY(){return this.dn},
-gHH(){return this.eo},
-gQ0(){return this.dh},
-gJ9(){return this.dU},
-gPN(){return this.P},
-gI9(){return this.fa},
-gRc(){return this.O},
-gRb(){return this.ac},
-gSv(){return this.Z},
-gCI(){return this.by},
-gSi(){return this.bz},
-gzK(){return this.cQ},
-gw1(){return this.de},
-gQZ(){return this.ey},
-gQL(){return this.fH},
-gDe(){return this.fR},
-gCC(){return this.dq},
-gOW(){return this.ei},
-gT0(){return this.es},
-gQX(){return this.eZ},
-gPK(){return this.j7}}
+gSW(){return this.b},
+gR9(){return this.c},
+gSy(){return this.d},
+gRf(){return this.e},
+gJ7(){return this.r},
+gSK(){return this.w},
+gR2(){return this.x},
+gPK(){return this.y},
+gRi(){return this.z},
+gQ8(){return this.Q},
+gQS(){return"categoria"},
+gRa(){return this.at},
+gT1(){return this.ax},
+gHD(){return this.ay},
+gQR(){return this.ch},
+grz(){return this.CW},
+gT7(){return this.cx},
+gRe(){return this.cy},
+gS_(){return C.dlx},
+gIj(){return"con|en|de|del|desde|a|al|por|via|hacia|para|entre|y|no|todo|ambos|dos|,|\\.|!!?|@|^"},
+gCK(){return"(?:el|la|los|las|mi|mis|una|nuestra)"},
+gS0(){return this.fr},
+gGn(){return"(?:revolut|bizum|n26|bbva|santander|caixabank|la caixa|caixa|sabadell|ing|openbank|bankinter|unicaja|abanca|kutxabank|ibercaja|imagin|evo|wise|vivid|bunq|klarna|apple pay|google pay|paypal|pay pal|efectivo|ahorros?|cuenta(?: [a-z]+)?|tarjeta(?: [a-z]+)?|hucha|nequi|daviplata|mercado pago|yape|plin)"},
+gSS(){return this.fy},
+gQC(){return this.go},
+gJw(){return this.id},
+gQa(){return this.k1},
+gJ5(){return this.k2},
+gRc(){return this.k3},
+gwo(){return this.k4},
+gIG(){return"Propina"},
+gzp(){return this.p1},
+gT9(){return this.p2},
+gPt(){return this.p3},
+gSJ(){return this.p4},
+gR5(){return this.R8},
+gOF(){return this.RG},
+gyE(){return"de|del|desde|desde el"},
+gwp(){return"a|al|hacia|hasta|para"},
+gyP(){return"en"},
+gy4(){return this.x1},
+gJr(){return this.x2},
+gRK(){return this.xr},
+gI8(){return this.y1},
+gQO(){return"(?:lo |la |los |las )?(?:fue|fueron|era|eran|es|son|ha sido|han sido|costo|costaron|salio|pague|he pagado|va|van|tambien|pon|cambia)"},
+gyV(){return this.aF},
+gjD(){return this.bd},
+gp6(){return this.L},
+gwt(){return this.af},
+gDA(){return this.a9},
+gzr(){return this.an},
+gID(){return this.ak},
+gIs(){return"(?:(?:lo|la|el|los|las|del|de|en|al|mi|que) )*"},
+gSh(){return this.aB},
+gH6(){return this.aD},
+gRI(){return this.ao},
+gOz(){return this.ap},
+gCx(){return this.aR},
+gIm(){return this.bb},
+gu6(d){return this.cH},
+gDr(){return this.cT},
+gRb(){return this.cC},
+gRd(){return this.cG},
+gT6(){return this.b3},
+gRT(){return this.b_},
+gRS(){return this.cR},
+gJI(){return this.dm},
+gOB(){return this.cU},
+gSR(){return this.aX},
+gI0(){return this.du},
+gHK(){return this.ep},
+gQ4(){return this.dK},
+gJc(){return this.dH},
+gPR(){return this.P},
+gIc(){return this.dP},
+gRh(){return this.O},
+gRg(){return this.ac},
+gSA(){return this.Z},
+gCN(){return this.by},
+gSn(){return this.bz},
+gzP(){return this.cO},
+gw3(){return this.de},
+gR3(){return this.ez},
+gQQ(){return this.fH},
+gDj(){return this.fR},
+gCI(){return this.dn},
+gP_(){return this.ej},
+gT5(){return this.eu},
+gR1(){return this.f_},
+gPO(){return this.j7}}
 var z=a.updateTypes(["z<ay>(cL,z<ay>)","z<ay>?(cL,z<ay>)","r(ay)","~(j,z<ay>?(cL,z<ay>))","z<ay>(k,z<ay>)","z<ay>(ee,k,z<ay>{start:a_?})","z<ay>?(j,z<ay>[k])","z<ay>?(j?,j,z<ay>)","z<ay>?(ay,a_?)","ay?(k)","ay(j,k)","r(j)","j(j)"])
-A.cH2.prototype={
+A.cH5.prototype={
 $1(d){var x=this.a
-return E.e.a5(B.eq(B.L(x),B.U(x),B.ac(x),0,0,0,0,0).dt(B.eq(B.L(d),B.U(d),B.ac(d),0,0,0,0,0)).a,864e8)},
-$S:90}
-A.cHp.prototype={
+return E.e.a5(B.eq(B.L(x),B.U(x),B.ac(x),0,0,0,0,0).dr(B.eq(B.L(d),B.U(d),B.ac(d),0,0,0,0,0)).a,864e8)},
+$S:91}
+A.cHs.prototype={
 $2(d,e){return B.d([G.eU(F.cj,G.fZ(e),0,d,!1,"",!1,!1,!1,null,null,null,!1)],y.t)},
 $S:z+4}
-A.cHo.prototype={
+A.cHr.prototype={
 $2(d,e){return this.a.bY(B.b("(?<![^ ])(?:"+d+")(?![^ ])",!0,!1,!1),e)},
 $S:z+3}
-A.cH3.prototype={
+A.cH6.prototype={
 $2(d,e){return B.d([],y.t)},
 $S:z+0}
-A.cH4.prototype={
+A.cH7.prototype={
 $2(d,e){return this.a.$2(2,e)},
 $S:z+0}
-A.cH5.prototype={
+A.cH8.prototype={
 $2(d,e){return this.a.$2(1,e)},
 $S:z+0}
-A.cHg.prototype={
+A.cHj.prototype={
 $2(d,e){return this.a.$2(-2,e)},
 $S:z+0}
-A.cHh.prototype={
+A.cHk.prototype={
 $2(d,e){return this.a.$2(0,e)},
 $S:z+0}
-A.cHi.prototype={
+A.cHl.prototype={
 $2(d,e){return B.d([],y.t)},
 $S:z+0}
-A.cHj.prototype={
+A.cHm.prototype={
 $2(d,e){return this.a.$2(-1,e)},
 $S:z+0}
-A.cHk.prototype={
+A.cHn.prototype={
 $2(d,e){var x,w=this,v=d.b,u=v[1]
 u.toString
 x=B.b_(u,null)
@@ -801,19 +801,19 @@ v.toString
 v=E.c.ab(v,"s")?x*7:x
 return w.a.$2(v,e)},
 $S:z+0}
-A.cHl.prototype={
+A.cHo.prototype={
 $2(d,e){return this.a.$2(0,e)},
 $S:z+0}
-A.cHm.prototype={
+A.cHp.prototype={
 $2(d,e){var x=d.b,w=x[1]
 x=C.qK.h(0,w==null?x[2]:w)
 x.toString
 return this.a.$2(B.dH(this.b)-x+7,e)},
 $S:z+0}
-A.cHn.prototype={
+A.cHq.prototype={
 $2(d,e){return this.a.$2(7,e)},
 $S:z+0}
-A.cH6.prototype={
+A.cH9.prototype={
 $2(d,e){var x,w=d.b,v=w[1]
 w=C.qK.h(0,v==null?w[2]:v)
 w.toString
@@ -821,13 +821,13 @@ x=E.e.S(w-B.dH(this.a),7)
 w=x===0?-7:-x
 return this.b.$2(w,e)},
 $S:z+0}
-A.cH7.prototype={
+A.cHa.prototype={
 $2(d,e){return this.a.$2(-7,e)},
 $S:z+0}
-A.cH8.prototype={
+A.cHb.prototype={
 $2(d,e){return this.a.$2(0,e)},
 $S:z+0}
-A.cH9.prototype={
+A.cHc.prototype={
 $2(d,e){var x,w,v=this,u=d.b,t=u[2]
 t.toString
 x=A.Mk(t)
@@ -838,17 +838,17 @@ u=u[4]
 u=B.b_(u==null?"":u,null)
 w=A.pX(u==null?B.L(v.a):u,t,x)
 u=v.a
-if(w.e2(u))w=A.pX(B.L(u)-1,t,x)
+if(w.e3(u))w=A.pX(B.L(u)-1,t,x)
 return v.b.$2(v.c.$1(w),e)},
 $S:z+1}
-A.cHa.prototype={
+A.cHd.prototype={
 $1(d){return d.y!=null},
 $S:z+2}
-A.cHb.prototype={
+A.cHe.prototype={
 $2(d,e){var x=this.c
 return this.a.$2(this.b.$1(A.pX(B.L(x),B.U(x)-1,B.ac(x))),e)},
 $S:z+0}
-A.cHc.prototype={
+A.cHf.prototype={
 $2(d,e){var x,w,v,u,t=d.b,s=C.kQ.h(0,t[2])
 s.toString
 x=this.a
@@ -863,7 +863,7 @@ default:t=B.al(v,s,1,0,0,0,0)
 break}u=this.b.$1(t)
 return u>=0&&u<92?this.c.$2(u,e):null},
 $S:z+1}
-A.cHd.prototype={
+A.cHg.prototype={
 $2(d,e){var x=d.b,w=x[1]
 w.toString
 w=B.b_(w,null)
@@ -873,14 +873,14 @@ x.toString
 x=E.c.ab(x,"s")?7:1
 return this.a.$2(-w*x,e)},
 $S:z+0}
-A.cHe.prototype={
+A.cHh.prototype={
 $2(d,e){var x,w=C.qK.h(0,d.b[1])
 w.toString
 x=E.e.S(B.dH(this.a)-w,7)
 w=x===0?7:x
 return this.b.$2(w,e)},
 $S:z+0}
-A.cHf.prototype={
+A.cHi.prototype={
 $2(d,e){var x,w,v,u=this,t=u.a,s=E.b.bq(t.a,E.b.gE(e))
 if(s>0){x=B.b("^(?:borra|quita|elimina|cambia|corrige|anula|cancela|deja|son)$",!0,!1,!1)
 t=t.a[s-1]
@@ -892,137 +892,137 @@ w=A.Mk(t)
 if(w==null)return null
 t=u.b
 v=A.pX(B.L(t),B.U(t),w)
-if(v.e2(t))v=A.pX(B.L(t),B.U(t)-1,w)
+if(v.e3(t))v=A.pX(B.L(t),B.U(t)-1,w)
 return u.c.$2(u.d.$1(v),e)},
 $S:z+1}
-A.cAH.prototype={
+A.cAK.prototype={
 $4$start(d,e,f,g){var x=G.fZ(f),w=g==null,v=w?this.a:g
-return B.d([G.eU(F.dH,x,0,0,!1,"",!1,!1,!1,null,null,new B.ff(d,e,v,null,!w),!1)],y.t)},
+return B.d([G.eU(F.dH,x,0,0,!1,"",!1,!1,!1,null,null,new B.fg(d,e,v,null,!w),!1)],y.t)},
 $3(d,e,f){return this.$4$start(d,e,f,null)},
 $S:z+5}
-A.cAC.prototype={
+A.cAF.prototype={
 $2(d,e){return this.a.bY(B.b("(?<![^ ])(?:"+d+")(?![^ ])",!0,!1,!1),e)},
 $S:z+3}
-A.cAy.prototype={
+A.cAB.prototype={
 $3(d,e,f){var x=A.Mk(d)
-return x==null?null:this.a.$4$start(E.aA,f,e,A.dlr(this.b,x))},
+return x==null?null:this.a.$4$start(E.aA,f,e,A.dly(this.b,x))},
 $2(d,e){return this.$3(d,e,1)},
 $S:z+6}
-A.cza.prototype={
+A.czd.prototype={
 $2(d,e){return B.d([G.eU(F.dH,G.fZ(e),0,0,!1,"",!1,!0,!1,null,null,null,!1)],y.t)},
 $S:z+0}
-A.czb.prototype={
-$2(d,e){var x=d.b[1]
-x.toString
-return this.a.$2(x,e)},
-$S:z+1}
-A.czc.prototype={
-$2(d,e){var x=d.b,w=x[1]
-if(w==null){x=x[2]
-x.toString}else x=w
-return this.a.$2(x,e)},
-$S:z+1}
-A.czd.prototype={
+A.cze.prototype={
 $2(d,e){var x=d.b[1]
 x.toString
 return this.a.$2(x,e)},
 $S:z+1}
 A.czf.prototype={
-$2(d,e){return E.b.gE(e).c==="final"?null:this.a.$2("31",e)},
+$2(d,e){var x=d.b,w=x[1]
+if(w==null){x=x[2]
+x.toString}else x=w
+return this.a.$2(x,e)},
 $S:z+1}
 A.czg.prototype={
+$2(d,e){var x=d.b[1]
+x.toString
+return this.a.$2(x,e)},
+$S:z+1}
+A.czi.prototype={
+$2(d,e){return E.b.gE(e).c==="final"?null:this.a.$2("31",e)},
+$S:z+1}
+A.czj.prototype={
 $2(d,e){return this.a.$2("1",e)},
 $S:z+1}
-A.czh.prototype={
+A.czk.prototype={
 $2(d,e){var x=d.b,w=x[2]
 w.toString
 x=x[1]
 x.toString
-return this.a.$3(w,e,B.ar(x,null))},
+return this.a.$3(w,e,B.as(x,null))},
 $S:z+1}
-A.cAX.prototype={
+A.cB_.prototype={
 $3(d,e,f){var x,w,v,u=C.kQ.h(0,e)
 u.toString
 x=d==null?1:A.Mk(d)
 if(x==null)return null
 w=this.a
 v=A.pX(B.L(w),u,x)
-if(v.dE(w))v=A.pX(B.L(w)+1,u,x)
+if(v.dD(w))v=A.pX(B.L(w)+1,u,x)
 return this.b.$4$start(E.bu,1,f,v)},
 $S:z+7}
-A.czi.prototype={
+A.czl.prototype={
 $2(d,e){var x=d.b,w=x[1]
 x=x[2]
 x.toString
 return this.a.$3(w,x,e)},
 $S:z+1}
-A.czj.prototype={
+A.czm.prototype={
 $2(d,e){var x=d.b,w=x[1]
 x=x[2]
 x.toString
 return this.a.$3(w,x,e)},
 $S:z+1}
-A.czk.prototype={
+A.czn.prototype={
 $2(d,e){var x=d.b,w=x[1]
 x=x[2]
 x.toString
 return this.a.$3(w,x,e)},
 $S:z+1}
-A.cAR.prototype={
+A.cAU.prototype={
 $1(d){var x=this.a,w=C.qK.h(0,d)
 w.toString
-return x.fj(B.ct(E.e.S(w-B.dH(x),7),0,0,0,0,0).a)},
-$S:154}
-A.czl.prototype={
+return x.fj(B.cu(E.e.S(w-B.dH(x),7),0,0,0,0,0).a)},
+$S:152}
+A.czo.prototype={
 $2(d,e){var x=d.b,w=x[1]
 w=B.b_(w==null?"":w,null)
 if(w==null)w=1
 x=x[2]
 x.toString
-return this.a.$4$start(E.aO,w,e,this.b.$1(x))},
+return this.a.$4$start(E.aP,w,e,this.b.$1(x))},
 $S:z+0}
-A.czm.prototype={
+A.czp.prototype={
 $2(d,e){var x,w,v,u=this,t=d.b,s=t[1]
 s.toString
-x=B.ar(s,null)
+x=B.as(s,null)
 w=t[2]
 A:{v="dias"===w
-if(v&&x===15){t=u.a.$3(E.aO,2,e)
-break A}if(v&&E.e.S(x,7)===0){t=u.a.$3(E.aO,E.e.a5(x,7),e)
+if(v&&x===15){t=u.a.$3(E.aP,2,e)
+break A}if(v&&E.e.S(x,7)===0){t=u.a.$3(E.aP,E.e.a5(x,7),e)
 break A}if(v){t=u.a.$3(E.e9,x,e)
-break A}if("semanas"===w){t=u.a.$3(E.aO,x,e)
+break A}if("semanas"===w){t=u.a.$3(E.aP,x,e)
 break A}if("meses"===w){t=u.a.$3(E.aA,x,e)
 break A}t=u.a.$3(E.bu,x,e)
 break A}return t},
 $S:z+0}
-A.czn.prototype={
-$2(d,e){return this.a.$2("(?:"+d+")",new A.cyW(this.b,e))},
-$S:142}
-A.cyW.prototype={
+A.czq.prototype={
+$2(d,e){return this.a.$2("(?:"+d+")",new A.cyZ(this.b,e))},
+$S:145}
+A.cyZ.prototype={
 $2(d,e){var x=this.b
 return this.a.$3(x.a,x.b,e)},
 $S:z+0}
-A.czo.prototype={
+A.czr.prototype={
 $2(d,e){var x,w,v=d.b[1]
 v.toString
 x=A.Mk(v)
 w=E.b.gE(e).y
 if(x==null||w==null||w.e)return null
-return this.a.$4$start(w.a,w.b,e,A.dlr(this.b,x))},
+return this.a.$4$start(w.a,w.b,e,A.dly(this.b,x))},
 $S:z+1}
-A.czq.prototype={
-$2(d,e){var x=B.A(e).i("o<1>"),w=B.x(new B.o(e,new A.cyU(),x),x.i("v.E"))
+A.czt.prototype={
+$2(d,e){var x=B.A(e).i("o<1>"),w=B.x(new B.o(e,new A.cyX(),x),x.i("v.E"))
 if(w.length===0)return B.d([E.b.gE(e)],y.t)
-x=B.a3(new B.o(w,new A.cyV(),B.A(w).i("o<1>")))
+x=B.a3(new B.o(w,new A.cyY(),B.A(w).i("o<1>")))
 return B.d([x==null?E.b.gE(w):x],y.t)},
 $S:z+0}
-A.cyU.prototype={
+A.cyX.prototype={
 $1(d){return d.y!=null},
 $S:z+2}
-A.cyV.prototype={
+A.cyY.prototype={
 $1(d){return d.y.e},
 $S:z+2}
-A.czr.prototype={
+A.czu.prototype={
 $2(d,e){var x,w,v,u,t,s,r=this,q=E.b.gE(e).y
 if(q==null)return null
 x=d.b
@@ -1037,96 +1037,96 @@ t=x[5]
 s=B.b_(t==null?"":t,null)
 t=s==null
 u=A.pX(t?B.L(r.a):s,w,v)
-if(t&&u.dE(r.a))u=A.pX(B.L(r.a)+1,w,v)}w=B.x(r.b.$4$start(q.a,q.b,B.d([E.b.gE(e)],y.t),u),y.D)
-E.b.C(w,E.b.b3(e,1,e.length-x[1].split(" ").length))
+if(t&&u.dD(r.a))u=A.pX(B.L(r.a)+1,w,v)}w=B.x(r.b.$4$start(q.a,q.b,B.d([E.b.gE(e)],y.t),u),y.D)
+E.b.C(w,E.b.b4(e,1,e.length-x[1].split(" ").length))
 return w},
 $S:z+1}
-A.cAt.prototype={
+A.cAw.prototype={
 $2(d,e){var x=d.y
 if(x==null||e==null)return null
-return B.d([G.eU(F.dH,d.b,0,0,!1,"",!1,!1,!1,null,null,new B.ff(x.a,x.b,x.c,e,x.e),!1)],y.t)},
+return B.d([G.eU(F.dH,d.b,0,0,!1,"",!1,!1,!1,null,null,new B.fg(x.a,x.b,x.c,e,x.e),!1)],y.t)},
 $S:z+8}
-A.czs.prototype={
+A.czv.prototype={
 $2(d,e){var x=E.b.gE(e),w=d.b[0]
 w.toString
-return this.a.$2(x,A.dmV(E.c.a8(w,2),this.b))},
+return this.a.$2(x,A.dn1(E.c.a8(w,2),this.b))},
 $S:z+1}
-A.czt.prototype={
+A.czw.prototype={
 $2(d,e){var x,w,v=d.b,u=v[1]
 u.toString
-x=B.ar(u,null)
+x=B.as(u,null)
 u=E.b.gE(e).y
 w=u==null?null:u.c
 if(w==null)w=this.a
 u=E.b.gE(e)
-switch(v[2]){case"semanas":v=w.fj(B.ct(7*x-1,0,0,0,0,0).a)
+switch(v[2]){case"semanas":v=w.fj(B.cu(7*x-1,0,0,0,0,0).a)
 break
 case"anos":v=B.al(B.L(w)+x,B.U(w),B.ac(w)-1,0,0,0,0)
 break
 default:v=B.al(B.L(w),B.U(w)+x,B.ac(w)-1,0,0,0,0)
 break}return this.b.$2(u,v)},
 $S:z+1}
-A.aKK.prototype={
+A.aKN.prototype={
 $1(d){return d.h(0,1)==null?"desde":"desde el"},
 $S:0}
-A.aKL.prototype={
+A.aKO.prototype={
 $1(d){return B.e(d.h(0,1))+", "},
 $S:0}
-A.aKM.prototype={
+A.aKP.prototype={
 $1(d){return"no, "},
 $S:0}
-A.aKV.prototype={
+A.aKY.prototype={
 $1(d){return"m\xf3vil nuevo"},
 $S:0}
-A.aKW.prototype={
+A.aKZ.prototype={
 $1(d){return B.e(d.h(0,2))+" "+B.e(d.h(0,1))},
 $S:0}
-A.aKX.prototype={
+A.aL_.prototype={
 $1(d){return"a medias"},
 $S:0}
-A.aKY.prototype={
+A.aL0.prototype={
 $1(d){return"no era "+B.e(d.h(0,1))+", era "+B.e(d.h(0,2))},
 $S:0}
-A.aKZ.prototype={
+A.aL1.prototype={
 $1(d){return"mi parte "},
 $S:0}
-A.aL_.prototype={
+A.aL2.prototype={
 $1(d){return"de eso "},
 $S:0}
-A.aL0.prototype={
+A.aL3.prototype={
 $1(d){return"borra "+B.e(d.h(0,1))},
 $S:0}
-A.aL1.prototype={
+A.aL4.prototype={
 $1(d){return"fueron "},
 $S:0}
-A.aKN.prototype={
+A.aKQ.prototype={
 $1(d){return"ponlo "},
 $S:0}
-A.aKO.prototype={
+A.aKR.prototype={
 $1(d){return B.e(d.h(0,0))+","},
 $S:0}
-A.aKP.prototype={
+A.aKS.prototype={
 $1(d){return"otra vez"},
 $S:0}
-A.aKQ.prototype={
+A.aKT.prototype={
 $1(d){return"menos "+B.e(d.h(0,1))},
 $S:0}
-A.aKR.prototype={
+A.aKU.prototype={
 $1(d){var x=d.h(0,3)
 x.toString
 return x},
 $S:0}
-A.aKS.prototype={
+A.aKV.prototype={
 $1(d){var x=d.h(0,3)
 x.toString
 return x},
 $S:0}
-A.aKT.prototype={
+A.aKW.prototype={
 $1(d){var x=d.h(0,2)
 x.toString
 return x},
 $S:0}
-A.aKU.prototype={
+A.aKX.prototype={
 $1(d){var x,w=$.xl(),v=d.h(0,2)
 v.toString
 x=w.z
@@ -1138,46 +1138,46 @@ if(w){w=d.h(0,0)
 w.toString}else w=B.e(d.h(0,2))+" "+B.e(d.h(0,4))+", "+B.e(d.h(0,3))+" "+B.e(d.h(0,5))
 return w},
 $S:0}
-A.cHr.prototype={
+A.cHu.prototype={
 $1(d){return"menos "+B.e(d.h(0,1))},
 $S:0}
-A.cHs.prototype={
+A.cHv.prototype={
 $1(d){var x=d.h(0,1)
 return"borra "+B.e(x==null?d.h(0,2):x)},
 $S:0}
-A.cHt.prototype={
+A.cHw.prototype={
 $1(d){return"eran "+B.e(d.h(0,1))},
 $S:0}
-A.cHE.prototype={
+A.cHH.prototype={
 $1(d){return"borra eso"},
 $S:0}
-A.cHP.prototype={
+A.cHS.prototype={
 $1(d){return""},
 $S:0}
-A.cI_.prototype={
+A.cI2.prototype={
 $1(d){var x,w=d.h(0,1)
 w.toString
 w=A.mK(w)
 x=d.h(0,2)
 x.toString
-x=E.h.ar(w*(100+B.ar(x,null))/100,2)
+x=E.h.ar(w*(100+B.as(x,null))/100,2)
 return B.C(x,".",",")+" euros"},
 $S:0}
-A.cIa.prototype={
+A.cId.prototype={
 $1(d){return B.e(d.h(0,2))+" euros"},
 $S:0}
-A.cIf.prototype={
+A.cIi.prototype={
 $1(d){var x,w=d.h(0,3)
 w.toString
 x=d.h(0,1)
 x.toString
-return A.a2T(d,w,x," "+B.e(d.h(0,2)))},
+return A.a2U(d,w,x," "+B.e(d.h(0,2)))},
 $S:0}
-A.cIg.prototype={
+A.cIj.prototype={
 $1(d){var x,w=d.h(0,2)
 w.toString
 w=E.c.c0(w,B.b("[\\s,]+",!0,!1,!1))
-x=new B.o(w,new A.cHq(),B.A(w).i("o<1>")).gt(0)
+x=new B.o(w,new A.cHt(),B.A(w).i("o<1>")).gt(0)
 w=d.h(0,2)
 w.toString
 if(E.c.j(w,B.b("\\d",!0,!1,!1))){w=d.h(0,0)
@@ -1186,33 +1186,33 @@ w.toString
 w=E.h.ar(A.mK(w)/(x+1),2)
 w=B.C(w,".",",")+" euros"}return w},
 $S:0}
-A.cHq.prototype={
-$1(d){return d.length>1&&!C.eU8.j(0,d)},
+A.cHt.prototype={
+$1(d){return d.length>1&&!C.eUa.j(0,d)},
 $S:3}
-A.cIh.prototype={
+A.cIk.prototype={
 $1(d){var x,w=d.h(0,1)
 w.toString
 x=d.h(0,2)
 x.toString
-return A.a2T(d,w,x,"")},
+return A.a2U(d,w,x,"")},
 $S:0}
-A.cIi.prototype={
+A.cIl.prototype={
 $1(d){return"por "+B.e(d.h(0,2))},
 $S:0}
-A.cHu.prototype={
+A.cHx.prototype={
 $1(d){return""},
 $S:0}
-A.cHv.prototype={
+A.cHy.prototype={
 $1(d){return"eran "+B.e(d.h(0,1))},
 $S:0}
-A.cHw.prototype={
+A.cHz.prototype={
 $1(d){return"menos "+B.e(d.h(0,1))},
 $S:0}
-A.cHx.prototype={
+A.cHA.prototype={
 $1(d){var x=d.h(0,1)
 return"borra "+(x==null?"el "+B.e(d.h(0,2)):x)},
 $S:0}
-A.cHy.prototype={
+A.cHB.prototype={
 $1(d){var x,w
 if(d.h(0,4)==null)x=d.h(0,5)
 else{x=d.h(0,5)
@@ -1220,10 +1220,10 @@ x.toString
 x=A.mK(x)
 w=d.h(0,2)
 w.toString
-w=E.h.ar(x*A.d4n(w),2)
+w=E.h.ar(x*A.d4t(w),2)
 x=B.C(w,".",",")+" euros"}return"no, "+B.e(x)},
 $S:0}
-A.cHz.prototype={
+A.cHC.prototype={
 $1(d){var x,w,v=d.h(0,1)
 v.toString
 x=d.h(0,3)
@@ -1231,27 +1231,27 @@ if(x==null)x=d.h(0,4)
 x.toString
 w=d.h(0,2)
 w.toString
-return A.a2T(d,v,x,w)},
+return A.a2U(d,v,x,w)},
 $S:0}
-A.cHA.prototype={
+A.cHD.prototype={
 $1(d){var x,w=d.h(0,1)
 w.toString
 w=A.mK(w)
 x=d.h(0,2)
 x.toString
-x=E.h.ar(w*(100-B.ar(x,null))/100,2)
+x=E.h.ar(w*(100-B.as(x,null))/100,2)
 return B.C(x,".",",")+" euros"},
 $S:0}
-A.cHB.prototype={
+A.cHE.prototype={
 $1(d){var x,w=d.h(0,1)
 if(w==null)w=d.h(0,3)
 w.toString
 x=d.h(0,2)
 if(x==null)x=d.h(0,4)
 x.toString
-return A.a2T(d,w,x,"")},
+return A.a2U(d,w,x,"")},
 $S:0}
-A.cHC.prototype={
+A.cHF.prototype={
 $1(d){var x,w=d.h(0,2)
 w.toString
 w=A.mK(w)
@@ -1261,10 +1261,10 @@ if(w>A.mK(x))w=B.e(d.h(0,2))+" euros"
 else{w=d.h(0,0)
 w.toString}return w},
 $S:0}
-A.cHD.prototype={
+A.cHG.prototype={
 $1(d){return B.e(d.h(0,2))+" euros"},
 $S:0}
-A.cHF.prototype={
+A.cHI.prototype={
 $1(d){var x,w=d.h(0,2)
 w.toString
 w=A.mK(w)
@@ -1274,19 +1274,19 @@ if(w<A.mK(x))w=B.e(d.h(0,2))+" euros"
 else{w=d.h(0,0)
 w.toString}return w},
 $S:0}
-A.cHG.prototype={
+A.cHJ.prototype={
 $1(d){var x,w=d.h(0,1),v=d.h(0,3),u=d.h(0,4)
 u.toString
 u=A.mK(u)
 x=d.h(0,2)
 x.toString
-x=E.h.ar(u/A.d4n(x),2)
+x=E.h.ar(u/A.d4t(x),2)
 return B.e(w)+" "+B.e(v)+" "+(B.C(x,".",",")+" euros")},
 $S:0}
-A.cHH.prototype={
+A.cHK.prototype={
 $1(d){return"a medias"},
 $S:0}
-A.cHI.prototype={
+A.cHL.prototype={
 $1(d){var x,w=d.h(0,1)
 w.toString
 w=A.mK(w)
@@ -1296,7 +1296,7 @@ if(w<A.mK(x))w=B.e(d.h(0,1))+" euros"
 else{w=d.h(0,0)
 w.toString}return w},
 $S:0}
-A.cHJ.prototype={
+A.cHM.prototype={
 $1(d){var x,w,v=d.h(0,1)
 v.toString
 v=A.mK(v)
@@ -1304,11 +1304,11 @@ x=d.h(0,3)
 x.toString
 x=A.mK(x)
 w=!1
-if(x>=v*0.1)if(x<=v*0.8){v=$.dUj()
+if(x>=v*0.1)if(x<=v*0.8){v=$.dUq()
 x=d.h(0,0)
 x.toString
-if(!v.b.test(x)){v=$.dUp()
-x=E.c.R(d.gQz(),0,d.giN())
+if(!v.b.test(x)){v=$.dUw()
+x=E.c.R(d.gQE(),0,d.giN())
 v=!v.b.test(x)}else v=w}else v=w
 else v=w
 if(v){v=d.h(0,1)
@@ -1317,37 +1317,37 @@ x=d.h(0,3)
 x.toString
 w=d.h(0,2)
 w.toString
-w=A.a2T(d,v,x,w)
+w=A.a2U(d,v,x,w)
 v=w}else{v=d.h(0,0)
 v.toString}return v},
 $S:0}
-A.cHK.prototype={
+A.cHN.prototype={
 $1(d){var x,w=d.h(0,1)
 w.toString
 x=d.h(0,2)
 x.toString
-return A.a2T(d,w,x,"")},
+return A.a2U(d,w,x,"")},
 $S:0}
-A.cHL.prototype={
+A.cHO.prototype={
 $1(d){return" a medias"},
 $S:0}
-A.cHM.prototype={
+A.cHP.prototype={
 $1(d){var x=d.h(0,2)
 x.toString
-if(E.b.B(E.c.c0(E.c.V(x),B.b("\\s+",!0,!1,!1)),A.eoj())){x=d.h(0,0)
+if(E.b.B(E.c.c0(E.c.W(x),B.b("\\s+",!0,!1,!1)),A.eoq())){x=d.h(0,0)
 x.toString}else x=B.e(d.h(0,3))+" euros"+B.e(d.h(0,2))
 return x},
 $S:0}
-A.cHN.prototype={
+A.cHQ.prototype={
 $1(d){var x,w=d.h(0,1)
 w.toString
 w=A.mK(w)
 x=d.h(0,2)
 x.toString
-x=E.h.ar(w/A.d4n(x),2)
+x=E.h.ar(w/A.d4t(x),2)
 return B.C(x,".",",")+" euros"},
 $S:0}
-A.cHO.prototype={
+A.cHR.prototype={
 $1(d){var x,w=d.h(0,2)
 w.toString
 x=$.xl()
@@ -1355,66 +1355,66 @@ if(x.z.h(0,x.h6(w))!=null)w=B.e(d.h(0,1))+" euros de eso eran "+B.e(d.h(0,2))
 else{w=d.h(0,0)
 w.toString}return w},
 $S:0}
-A.cHQ.prototype={
+A.cHT.prototype={
 $1(d){var x=d.h(0,1)
 return"menos "+B.e(x==null?d.h(0,2):x)},
 $S:0}
-A.cHR.prototype={
-$1(d){return"eran "},
-$S:0}
-A.cHS.prototype={
-$1(d){return"borra eso"},
-$S:0}
-A.cHT.prototype={
-$1(d){return"borra "+B.e(d.h(0,1))},
-$S:0}
 A.cHU.prototype={
-$1(d){return"borra "+B.e(d.h(0,1))},
+$1(d){return"eran "},
 $S:0}
 A.cHV.prototype={
 $1(d){return"borra eso"},
 $S:0}
 A.cHW.prototype={
-$1(d){return"menos "+B.e(d.h(0,1))},
+$1(d){return"borra "+B.e(d.h(0,1))},
 $S:0}
 A.cHX.prototype={
+$1(d){return"borra "+B.e(d.h(0,1))},
+$S:0}
+A.cHY.prototype={
+$1(d){return"borra eso"},
+$S:0}
+A.cHZ.prototype={
+$1(d){return"menos "+B.e(d.h(0,1))},
+$S:0}
+A.cI_.prototype={
 $1(d){var x=d.h(0,1)
 return"eran "+B.e(x==null?d.h(0,3):x)},
 $S:0}
-A.cHY.prototype={
+A.cI0.prototype={
 $1(d){return"eran "+B.e(d.h(0,1))},
 $S:0}
-A.cHZ.prototype={
+A.cI1.prototype={
 $1(d){return"no, "+B.e(d.h(0,1))},
 $S:0}
-A.cI0.prototype={
+A.cI3.prototype={
 $1(d){var x=d.h(0,2),w=d.h(0,3),v=d.h(0,1).toLowerCase()==="sube"?"m\xe1s":"menos"
 return B.e(x)+" "+B.e(w)+" euros "+v},
 $S:0}
-A.cI1.prototype={
+A.cI4.prototype={
 $1(d){return"borra todo"},
 $S:0}
-A.cI2.prototype={
+A.cI5.prototype={
 $1(d){var x=d.h(0,1)
 if(x==null)x=d.h(0,2)
 return"otra vez "+(x==null?"":x)},
 $S:0}
-A.cI3.prototype={
+A.cI6.prototype={
 $1(d){return"cada mes "},
 $S:0}
-A.cI4.prototype={
+A.cI7.prototype={
 $1(d){return"borra "+B.e(d.h(0,1))},
 $S:0}
-A.cI5.prototype={
+A.cI8.prototype={
 $1(d){return"borra eso"},
 $S:0}
-A.cI6.prototype={
+A.cI9.prototype={
 $1(d){return"otra vez "},
 $S:0}
-A.cI7.prototype={
+A.cIa.prototype={
 $1(d){return"otra vez por "+B.e(d.h(0,1))},
 $S:0}
-A.cI8.prototype={
+A.cIb.prototype={
 $1(d){var x,w=d.h(0,3)
 w.toString
 x=$.xl()
@@ -1422,10 +1422,10 @@ if(x.z.h(0,x.h6(w))!=null)w="lo de "+B.e(d.h(0,3))+" "+B.e(d.h(0,1))+" euros m\x
 else{w=d.h(0,0)
 w.toString}return w},
 $S:0}
-A.cI9.prototype={
+A.cIc.prototype={
 $1(d){return"dividido entre "+B.e(d.h(0,1))},
 $S:0}
-A.cIb.prototype={
+A.cIe.prototype={
 $1(d){var x,w,v=d.h(0,1)
 v.toString
 x=$.xl()
@@ -1437,195 +1437,195 @@ if(v)v="no era "+B.e(d.h(0,1))+", era "+B.e(d.h(0,2))
 else{v=d.h(0,0)
 v.toString}return v},
 $S:0}
-A.cIc.prototype={
+A.cIf.prototype={
 $1(d){return""},
 $S:0}
-A.cId.prototype={
+A.cIg.prototype={
 $1(d){return"me ha dado "},
 $S:0}
-A.cIe.prototype={
+A.cIh.prototype={
 $1(d){return" "},
 $S:0}
-A.cIj.prototype={
+A.cIm.prototype={
 $2(d,e){var x=this.a,w=x.a
 return x.a=B.C(w,d,e)},
-$S:183}
-A.cDO.prototype={
+$S:195}
+A.cDR.prototype={
 $1(d){return d>=0&&d<this.a.length?this.a[d].c:""},
-$S:40}
-A.cDX.prototype={
+$S:38}
+A.cE_.prototype={
 $1(d){var x,w=!1
 if(d>=0){x=this.a
 if(d<x.length){w=x[d]
 w=w.a===F.T&&w.e!=null}}return w?this.a[d]:null},
 $S:z+9}
-A.cDS.prototype={
+A.cDV.prototype={
 $2(d,e){return G.eU(F.T,d,e,0,!1,"",!0,!1,!1,null,null,null,!0)},
 $S:z+10};(function installTearOffs(){var x=a._static_1
-x(A,"eoj","ejH",11)
-x(A,"eok","eoh",12)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(B.iZ,[A.cH2,A.cHa,A.cAH,A.cAy,A.cAX,A.cAR,A.cyU,A.cyV,A.aKK,A.aKL,A.aKM,A.aKV,A.aKW,A.aKX,A.aKY,A.aKZ,A.aL_,A.aL0,A.aL1,A.aKN,A.aKO,A.aKP,A.aKQ,A.aKR,A.aKS,A.aKT,A.aKU,A.cHr,A.cHs,A.cHt,A.cHE,A.cHP,A.cI_,A.cIa,A.cIf,A.cIg,A.cHq,A.cIh,A.cIi,A.cHu,A.cHv,A.cHw,A.cHx,A.cHy,A.cHz,A.cHA,A.cHB,A.cHC,A.cHD,A.cHF,A.cHG,A.cHH,A.cHI,A.cHJ,A.cHK,A.cHL,A.cHM,A.cHN,A.cHO,A.cHQ,A.cHR,A.cHS,A.cHT,A.cHU,A.cHV,A.cHW,A.cHX,A.cHY,A.cHZ,A.cI0,A.cI1,A.cI2,A.cI3,A.cI4,A.cI5,A.cI6,A.cI7,A.cI8,A.cI9,A.cIb,A.cIc,A.cId,A.cIe,A.cDO,A.cDX])
-x(B.lt,[A.cHp,A.cHo,A.cH3,A.cH4,A.cH5,A.cHg,A.cHh,A.cHi,A.cHj,A.cHk,A.cHl,A.cHm,A.cHn,A.cH6,A.cH7,A.cH8,A.cH9,A.cHb,A.cHc,A.cHd,A.cHe,A.cHf,A.cAC,A.cza,A.czb,A.czc,A.czd,A.czf,A.czg,A.czh,A.czi,A.czj,A.czk,A.czl,A.czm,A.czn,A.cyW,A.czo,A.czq,A.czr,A.cAt,A.czs,A.czt,A.cIj,A.cDS])
+x(A,"eoq","ejO",11)
+x(A,"eor","eoo",12)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(B.j_,[A.cH5,A.cHd,A.cAK,A.cAB,A.cB_,A.cAU,A.cyX,A.cyY,A.aKN,A.aKO,A.aKP,A.aKY,A.aKZ,A.aL_,A.aL0,A.aL1,A.aL2,A.aL3,A.aL4,A.aKQ,A.aKR,A.aKS,A.aKT,A.aKU,A.aKV,A.aKW,A.aKX,A.cHu,A.cHv,A.cHw,A.cHH,A.cHS,A.cI2,A.cId,A.cIi,A.cIj,A.cHt,A.cIk,A.cIl,A.cHx,A.cHy,A.cHz,A.cHA,A.cHB,A.cHC,A.cHD,A.cHE,A.cHF,A.cHG,A.cHI,A.cHJ,A.cHK,A.cHL,A.cHM,A.cHN,A.cHO,A.cHP,A.cHQ,A.cHR,A.cHT,A.cHU,A.cHV,A.cHW,A.cHX,A.cHY,A.cHZ,A.cI_,A.cI0,A.cI1,A.cI3,A.cI4,A.cI5,A.cI6,A.cI7,A.cI8,A.cI9,A.cIa,A.cIb,A.cIc,A.cIe,A.cIf,A.cIg,A.cIh,A.cDR,A.cE_])
+x(B.lt,[A.cHs,A.cHr,A.cH6,A.cH7,A.cH8,A.cHj,A.cHk,A.cHl,A.cHm,A.cHn,A.cHo,A.cHp,A.cHq,A.cH9,A.cHa,A.cHb,A.cHc,A.cHe,A.cHf,A.cHg,A.cHh,A.cHi,A.cAF,A.czd,A.cze,A.czf,A.czg,A.czi,A.czj,A.czk,A.czl,A.czm,A.czn,A.czo,A.czp,A.czq,A.cyZ,A.czr,A.czt,A.czu,A.cAw,A.czv,A.czw,A.cIm,A.cDV])
 w(A.a8I,D.rc)})()
 B.ux(b.typeUniverse,JSON.parse('{"a8I":{"rc":[]}}'))
 var y=(function rtii(){var x=B.a4
 return{w:x("Y<j,j>"),I:x("Y<j,k>"),X:x("F<cZ>"),s:x("F<j>"),t:x("F<ay>"),a:x("+(cZ,j(e2))"),g:x("cZ"),F:x("cL"),N:x("j"),D:x("ay"),i:x("kF")}})();(function constants(){var x=a.makeConstList
-C.eFS=new B.c(F.cT,"mi parte del?(?= )")
-C.eBL=new B.c(F.cT,"la cuenta(?! (?:del agua|de la luz|del gas|del banco|corriente))(?: (?:fue|eran|era|son|de|en)(?= )| del)?")
-C.ekC=new B.c(F.cT,"(?:tras|despu\xe9s de) (?:(?:el|un) )?descuento de {s}")
-C.eJI=new B.c(F.dD,"(?:(?:y|al final|pero|con|ya|ahora) )*(?:con el descuento|con la rebaja|al final|se qued\xf3 en|se me qued\xf3 en|me lo dejaron en|me los dejaron en)(?: (?:fueron|son|pagu\xe9|por|en))? {s}")
-C.eBi=new B.c(F.dD,"(?:y |al final )?(?:pagu\xe9|he pagado|me cost\xf3|se qued\xf3 en) (?:solo )?{s}(?=$)(?<=(?:%|por ciento|descuento|rebaja)[^\\d]*\\d[\\d.,]*(?: ?(?:\u20ac|euros?))?)")
-C.ef5=new B.c(F.eu,"(?:(?:y|con|ten\xeda|ten\xedan|hab\xeda|menos|me|hicieron|hizo|han|hecho|daban|dieron|era|estaban?|al|a|rebajad[oa]s?|la tarjeta(?: [a-z\xe0-\xff]+)?|descuento|del|de|un|el) )*{p} ?(?:%|por ciento)(?: (?:de descuento|de rebaja|menos|rebajad[oa]))?(?! de (?:propina|iva|probabilidad|posibilidad|bater\xeda|probabilidades))")
-C.eyX=new B.c(F.m3,"(?:(?:y|m\xe1s|con|dej\xe9|dejamos|un|el) )*{p} ?(?:%|por ciento) de propina")
-C.e4P=new B.c(F.h7,"(?:(?:y|con|us\xe9|usando|ten\xeda|menos|un|el|unos|me|hicieron|hizo|quitaron) )+(?:(?:vale|cup\xf3n|bono|descuento|tarjeta regalo)(?: de)? {s}|{s} (?:de|del|con el|con un) (?:descuento|vale|cup\xf3n|bono|rebaja))")
-C.egm=new B.c(F.kd,"(?:pero |que )?(?:(?:antes|normalmente|originalmente|en vez de|de normal) )+(?:(?:costaban?|val\xedan?|estaban?|eran?|a) )*{s}")
-C.e5Q=new B.c(F.h8,"(?:y )?(?:la )?propina (?:fue|fueron|eran|era|son)(?: de)? {s}")
-C.exp=new B.c(F.h8,"(?:(?:y|m\xe1s|dej\xe9|dejamos|le|he|hemos|dejado|con|di) )*{s} (?:de|para la|por el) (?:propina|env\xedo|gastos de env\xedo)")
-C.em7=new B.c(F.cS,"(?:(?:y|pero|luego) )*(?<g>(?:mi )?[a-z\xe0-\xff]+ y (?:mi )?(?!yo)[a-z\xe0-\xff]+) (?:me )?(?:dan|dieron|deben|devuelven|devolvieron|pagan|pagaron|pusieron|han dado|han pagado) {s} cada (?:uno|una)")
-C.e7u=new B.c(F.cS,"(?:(?:y|pero|luego) )*(?:mis |los |las )?{n} (?:amig[oa]s|colegas|compa\xf1er[oa]s|herman[oa]s|prim[oa]s) (?:me )?(?:dieron|pagaron|pusieron|devolvieron|dan|deben|han dado) {s} cada (?:uno|una)")
-C.eum=new B.c(F.iT,"(?:y )?(?:me (?:dieron|devolvieron|devolvi\xf3|dio|han devuelto|han dado|sobraron) {s}(?: de (?:vuelta|cambio))?(?! (?:por|para) )|{s} de (?:vuelta|cambio))")
-C.eAe=new B.c(F.ev,"(?:y )?(?:pagu\xe9|he pagado|pagado|pagando) con (?:(?:un billete|uno) de )?{s}(?= ?$)")
-C.eEA=new B.c(F.ev,"(?:y )?(?:pagu\xe9|di|le di|he pagado|pagado|pagando) (?:con )?(?:(?:un billete|uno) de )?{s}(?= ?,|(?: en (?:el|la) [a-z\xe0-\xff]+)? ?,)")
-C.eFk=new B.c(F.cT,"(?:y )?cada (?:uno|cual) (?:pag\xf3|paga|puso) (?:lo suyo|la suya|el suyo|su parte)(?=.*\\d)")
-C.ek8=new B.c(F.cE,"(?:(?:y|pero|a m\xed|yo|solo|de (?:eso|esos)|ah\xed) )*(?:pago yo(?: solo)?|pagu\xe9 yo solo|me (?:tocan?|tocaron|toc\xf3)(?: pagar| poner)?|tocamos a|salimos a|mi parte(?: (?:es|era|son|fueron|eran))?|pagu\xe9 solo|solo pagu\xe9|yo pagu\xe9|yo puse|yo pago|yo pongo) {s}(?: (?:cada uno|por cabeza|por persona))?(?: de(?= (?:los|las) ))?")
-C.ejC=new B.c(F.cE,"(?:y )?cada uno (?:pag\xf3 |paga |puso )?{s}")
-C.eud=new B.c(F.cE,"(?:a )?{s} (?:por cabeza|por persona|cada uno|son m\xedos|es m\xedo)")
-C.eE0=new B.c(F.h6,"(?:(?:y|pero|yo|solo|mi parte|es|era|pago|pagu\xe9|invit\xe9|pongo|puse|a) )*{f} (?:es m\xedo|es m\xeda|era m\xedo|me toca)")
-C.eBj=new B.c(F.iS,"(?:y |pero )?{who} (?:me )?(?:paga|pagan|pag\xf3|pagaron|pone|ponen|puso|pusieron|cubre|devuelve|debe|deb\xeda|ha pagado|ha puesto) {f}")
-C.eis=new B.c(F.h6,"(?:(?:y|pero|yo|solo|mi parte|es|era|pago|pagu\xe9|invit\xe9|pongo|puse|a) )*{f}(?: de(?= (?:una?|el|la|los|las) )| del)?(?! (?:kilo|litro|hora|de hora|precio))")
-C.em0=new B.c(F.cS,"(?:(?:y|pero|luego) )*(?:{who} (?:me )?(?:paga|pagan|pag\xf3|pagaron|pone|ponen|puso|pusieron|cubre|cubri\xf3|devuelven?|devolvi\xf3|deben?|dio|dieron|pas\xf3|ha pagado|ha puesto|ha dado|ha pasado|reembolsa) {s}|{s} (?:me )?l[oa]s (?:paga|pone|devuelve|debe|pag\xf3|puso|cubre) {who}|{s} (?:son|eran|fueron) (?:de|para) (?!m\xed)(?<p>{who})(?= ?,|$)|menos {s} (?:que )?(?:pone|paga|cubre|puso|pag\xf3) {who})(?: (?:de (?:eso|ah\xed)|por (?:la|el|las|los)(?= )))?")
-C.eId=new B.c(F.ee,"(?:y )?con (?:(?:mis|otros|otras|unos) )?{n} (?:amig[oa]s|colegas|compa\xf1er[oa]s|personas m\xe1s|m\xe1s)")
-C.ejG=new B.c(F.h9,"(?:(?:y|lo|la|los|las|hay que|a) )*(?:(?:dividi(?:mos|r|d[oa]s?)|reparti(?:mos|r|d[oa]s?)|comparti(?:mos|r|d[oa]s?)|pagamos|pagado|partimos|partid[oa]) )?(?:a (?:medias|partes iguales|pachas) )?entre (?:(?:los|las|nosotros) )?{n}(?: (?:partes|personas|amig[oa]s))?")
-C.egx=new B.c(F.ew,"para {n}(?= \\d)")
-C.eH1=new B.c(F.ew,"(?<=(?:comimos|cenamos|cenar|comer|cenado|comido) ){n}(?: personas)?(?= ?,|$| \\d)|(?:y )?(?:\xe9ramos|somos|fuimos|\xedbamos|est\xe1bamos) {n}(?: personas)?|(?<!para ){n} personas")
-C.e7n=new B.c(F.ex,"(?:(?:y|lo|la|los|las|pagamos|pagado|va|vamos|fuimos|todo) )*(?:a (?:medias|partes iguales|pachas|escote)|cada (?:uno|cual) lo (?:nuestro|suyo)|{who} (?:me )?(?:pag\xf3|paga|devolvi\xf3|devuelve|puso|ha pagado) su parte|dividimos|repartimos|compartimos|partimos|compartid[oa]s?|dividid[oa]s?|cada (?:un[oa]|cual) su parte)(?: entre todos)?")
-C.e9b=new B.c(F.ee,"(?:con|entre) (?!(?:tarjeta|efectivo|el|la|un|una|los|las|bizum|paypal) ?)(?:mi )?[a-z\xe0-\xff]+(?:, ?(?:mi )?[a-z\xe0-\xff]+)*(?: y (?!yo)(?:mi )?[a-z\xe0-\xff]+)?")
-C.e8A=new B.c(F.ex,"entre(?= (?:mi )?[a-z\xe0-\xff]+(?:, ?(?:mi )?[a-z\xe0-\xff]+)* y yo)")
-C.esP=new B.c(F.ee,"(?:mi )?[a-z\xe0-\xff]+(?:, ?(?:mi )?[a-z\xe0-\xff]+)*(?= y yo)")
-C.eyd=new B.c(F.iU,"(?:que )?(?:costaban?|val\xedan?|marcaba)(?: (?:a|en))?(?= {s})")
-C.cKr=x([C.eFS,C.eBL,C.ekC,C.eJI,C.eBi,C.ef5,C.eyX,C.e4P,C.egm,C.e5Q,C.exp,C.em7,C.e7u,C.eum,C.eAe,C.eEA,C.eFk,C.ek8,C.ejC,C.eud,C.eE0,C.eBj,C.eis,C.em0,C.eId,C.ejG,C.egx,C.eH1,C.e7n,C.e9b,C.e8A,C.esP,C.eyd],B.a4("F<+(h3,j)>"))
+C.eFT=new B.c(F.cT,"mi parte del?(?= )")
+C.eBM=new B.c(F.cT,"la cuenta(?! (?:del agua|de la luz|del gas|del banco|corriente))(?: (?:fue|eran|era|son|de|en)(?= )| del)?")
+C.ekD=new B.c(F.cT,"(?:tras|despu\xe9s de) (?:(?:el|un) )?descuento de {s}")
+C.eJJ=new B.c(F.dD,"(?:(?:y|al final|pero|con|ya|ahora) )*(?:con el descuento|con la rebaja|al final|se qued\xf3 en|se me qued\xf3 en|me lo dejaron en|me los dejaron en)(?: (?:fueron|son|pagu\xe9|por|en))? {s}")
+C.eBj=new B.c(F.dD,"(?:y |al final )?(?:pagu\xe9|he pagado|me cost\xf3|se qued\xf3 en) (?:solo )?{s}(?=$)(?<=(?:%|por ciento|descuento|rebaja)[^\\d]*\\d[\\d.,]*(?: ?(?:\u20ac|euros?))?)")
+C.ef6=new B.c(F.eu,"(?:(?:y|con|ten\xeda|ten\xedan|hab\xeda|menos|me|hicieron|hizo|han|hecho|daban|dieron|era|estaban?|al|a|rebajad[oa]s?|la tarjeta(?: [a-z\xe0-\xff]+)?|descuento|del|de|un|el) )*{p} ?(?:%|por ciento)(?: (?:de descuento|de rebaja|menos|rebajad[oa]))?(?! de (?:propina|iva|probabilidad|posibilidad|bater\xeda|probabilidades))")
+C.eyY=new B.c(F.m3,"(?:(?:y|m\xe1s|con|dej\xe9|dejamos|un|el) )*{p} ?(?:%|por ciento) de propina")
+C.e4Q=new B.c(F.h7,"(?:(?:y|con|us\xe9|usando|ten\xeda|menos|un|el|unos|me|hicieron|hizo|quitaron) )+(?:(?:vale|cup\xf3n|bono|descuento|tarjeta regalo)(?: de)? {s}|{s} (?:de|del|con el|con un) (?:descuento|vale|cup\xf3n|bono|rebaja))")
+C.egn=new B.c(F.kd,"(?:pero |que )?(?:(?:antes|normalmente|originalmente|en vez de|de normal) )+(?:(?:costaban?|val\xedan?|estaban?|eran?|a) )*{s}")
+C.e5R=new B.c(F.h8,"(?:y )?(?:la )?propina (?:fue|fueron|eran|era|son)(?: de)? {s}")
+C.exq=new B.c(F.h8,"(?:(?:y|m\xe1s|dej\xe9|dejamos|le|he|hemos|dejado|con|di) )*{s} (?:de|para la|por el) (?:propina|env\xedo|gastos de env\xedo)")
+C.em8=new B.c(F.cS,"(?:(?:y|pero|luego) )*(?<g>(?:mi )?[a-z\xe0-\xff]+ y (?:mi )?(?!yo)[a-z\xe0-\xff]+) (?:me )?(?:dan|dieron|deben|devuelven|devolvieron|pagan|pagaron|pusieron|han dado|han pagado) {s} cada (?:uno|una)")
+C.e7v=new B.c(F.cS,"(?:(?:y|pero|luego) )*(?:mis |los |las )?{n} (?:amig[oa]s|colegas|compa\xf1er[oa]s|herman[oa]s|prim[oa]s) (?:me )?(?:dieron|pagaron|pusieron|devolvieron|dan|deben|han dado) {s} cada (?:uno|una)")
+C.eun=new B.c(F.iU,"(?:y )?(?:me (?:dieron|devolvieron|devolvi\xf3|dio|han devuelto|han dado|sobraron) {s}(?: de (?:vuelta|cambio))?(?! (?:por|para) )|{s} de (?:vuelta|cambio))")
+C.eAf=new B.c(F.ev,"(?:y )?(?:pagu\xe9|he pagado|pagado|pagando) con (?:(?:un billete|uno) de )?{s}(?= ?$)")
+C.eEB=new B.c(F.ev,"(?:y )?(?:pagu\xe9|di|le di|he pagado|pagado|pagando) (?:con )?(?:(?:un billete|uno) de )?{s}(?= ?,|(?: en (?:el|la) [a-z\xe0-\xff]+)? ?,)")
+C.eFl=new B.c(F.cT,"(?:y )?cada (?:uno|cual) (?:pag\xf3|paga|puso) (?:lo suyo|la suya|el suyo|su parte)(?=.*\\d)")
+C.ek9=new B.c(F.cE,"(?:(?:y|pero|a m\xed|yo|solo|de (?:eso|esos)|ah\xed) )*(?:pago yo(?: solo)?|pagu\xe9 yo solo|me (?:tocan?|tocaron|toc\xf3)(?: pagar| poner)?|tocamos a|salimos a|mi parte(?: (?:es|era|son|fueron|eran))?|pagu\xe9 solo|solo pagu\xe9|yo pagu\xe9|yo puse|yo pago|yo pongo) {s}(?: (?:cada uno|por cabeza|por persona))?(?: de(?= (?:los|las) ))?")
+C.ejD=new B.c(F.cE,"(?:y )?cada uno (?:pag\xf3 |paga |puso )?{s}")
+C.eue=new B.c(F.cE,"(?:a )?{s} (?:por cabeza|por persona|cada uno|son m\xedos|es m\xedo)")
+C.eE1=new B.c(F.h6,"(?:(?:y|pero|yo|solo|mi parte|es|era|pago|pagu\xe9|invit\xe9|pongo|puse|a) )*{f} (?:es m\xedo|es m\xeda|era m\xedo|me toca)")
+C.eBk=new B.c(F.iT,"(?:y |pero )?{who} (?:me )?(?:paga|pagan|pag\xf3|pagaron|pone|ponen|puso|pusieron|cubre|devuelve|debe|deb\xeda|ha pagado|ha puesto) {f}")
+C.eit=new B.c(F.h6,"(?:(?:y|pero|yo|solo|mi parte|es|era|pago|pagu\xe9|invit\xe9|pongo|puse|a) )*{f}(?: de(?= (?:una?|el|la|los|las) )| del)?(?! (?:kilo|litro|hora|de hora|precio))")
+C.em1=new B.c(F.cS,"(?:(?:y|pero|luego) )*(?:{who} (?:me )?(?:paga|pagan|pag\xf3|pagaron|pone|ponen|puso|pusieron|cubre|cubri\xf3|devuelven?|devolvi\xf3|deben?|dio|dieron|pas\xf3|ha pagado|ha puesto|ha dado|ha pasado|reembolsa) {s}|{s} (?:me )?l[oa]s (?:paga|pone|devuelve|debe|pag\xf3|puso|cubre) {who}|{s} (?:son|eran|fueron) (?:de|para) (?!m\xed)(?<p>{who})(?= ?,|$)|menos {s} (?:que )?(?:pone|paga|cubre|puso|pag\xf3) {who})(?: (?:de (?:eso|ah\xed)|por (?:la|el|las|los)(?= )))?")
+C.eIe=new B.c(F.ee,"(?:y )?con (?:(?:mis|otros|otras|unos) )?{n} (?:amig[oa]s|colegas|compa\xf1er[oa]s|personas m\xe1s|m\xe1s)")
+C.ejH=new B.c(F.h9,"(?:(?:y|lo|la|los|las|hay que|a) )*(?:(?:dividi(?:mos|r|d[oa]s?)|reparti(?:mos|r|d[oa]s?)|comparti(?:mos|r|d[oa]s?)|pagamos|pagado|partimos|partid[oa]) )?(?:a (?:medias|partes iguales|pachas) )?entre (?:(?:los|las|nosotros) )?{n}(?: (?:partes|personas|amig[oa]s))?")
+C.egy=new B.c(F.ew,"para {n}(?= \\d)")
+C.eH2=new B.c(F.ew,"(?<=(?:comimos|cenamos|cenar|comer|cenado|comido) ){n}(?: personas)?(?= ?,|$| \\d)|(?:y )?(?:\xe9ramos|somos|fuimos|\xedbamos|est\xe1bamos) {n}(?: personas)?|(?<!para ){n} personas")
+C.e7o=new B.c(F.ex,"(?:(?:y|lo|la|los|las|pagamos|pagado|va|vamos|fuimos|todo) )*(?:a (?:medias|partes iguales|pachas|escote)|cada (?:uno|cual) lo (?:nuestro|suyo)|{who} (?:me )?(?:pag\xf3|paga|devolvi\xf3|devuelve|puso|ha pagado) su parte|dividimos|repartimos|compartimos|partimos|compartid[oa]s?|dividid[oa]s?|cada (?:un[oa]|cual) su parte)(?: entre todos)?")
+C.e9c=new B.c(F.ee,"(?:con|entre) (?!(?:tarjeta|efectivo|el|la|un|una|los|las|bizum|paypal) ?)(?:mi )?[a-z\xe0-\xff]+(?:, ?(?:mi )?[a-z\xe0-\xff]+)*(?: y (?!yo)(?:mi )?[a-z\xe0-\xff]+)?")
+C.e8B=new B.c(F.ex,"entre(?= (?:mi )?[a-z\xe0-\xff]+(?:, ?(?:mi )?[a-z\xe0-\xff]+)* y yo)")
+C.esQ=new B.c(F.ee,"(?:mi )?[a-z\xe0-\xff]+(?:, ?(?:mi )?[a-z\xe0-\xff]+)*(?= y yo)")
+C.eye=new B.c(F.iV,"(?:que )?(?:costaban?|val\xedan?|marcaba)(?: (?:a|en))?(?= {s})")
+C.cKr=x([C.eFT,C.eBM,C.ekD,C.eJJ,C.eBj,C.ef6,C.eyY,C.e4Q,C.egn,C.e5R,C.exq,C.em8,C.e7v,C.eun,C.eAf,C.eEB,C.eFl,C.ek9,C.ejD,C.eue,C.eE1,C.eBk,C.eit,C.em1,C.eIe,C.ejH,C.egy,C.eH2,C.e7o,C.e9c,C.e8B,C.esQ,C.eye],B.a4("F<+(h3,j)>"))
 C.d1t=x(["","","dos","tres","cuatro","cinco","seis","siete","ocho","nueve","diez"],y.s)
-C.ePF=new B.an(["food","Supermercado",35,"supermercado, super, alimentaci\xf3n, comida, compra, la compra, mercado, despensa, v\xedveres, mandado, abarrotes"])
-C.eML=new B.an(["eat","Restaurantes",16,"restaurantes, restaurante, comer fuera, bares, bares y restaurantes, cafeter\xedas, salir a comer, comidas, caf\xe9s"])
-C.eMZ=new B.an(["care","Droguer\xeda",14,"droguer\xeda, higiene, belleza, cosm\xe9tica, cuidado personal, perfumer\xeda, aseo"])
-C.eNb=new B.an(["hair","Peluquer\xeda",25,"peluquer\xeda, barber\xeda, pelo"])
-C.eOx=new B.an(["clothes","Ropa",45,"ropa, moda, vestimenta, prendas"])
-C.eMz=new B.an(["shoes","Zapatos",65,"zapatos, calzado, zapatillas"])
-C.eOX=new B.an(["jewelry","Joyer\xeda",60,"joyer\xeda, joyas, accesorios, complementos"])
-C.eOV=new B.an(["tech","Tecnolog\xeda",60,"tecnolog\xeda, electr\xf3nica, inform\xe1tica, ordenador, computadora, t\xe9cnica"])
-C.eOB=new B.an(["phone","M\xf3vil",20,"m\xf3vil, celular, tel\xe9fono, telefon\xeda"])
-C.eMe=new B.an(["photo","Fotograf\xeda",80,"fotograf\xeda, fotos, c\xe1mara"])
-C.eNn=new B.an(["gaming","Videojuegos",45,"videojuegos, juegos, gaming"])
-C.eNI=new B.an(["office","Oficina",15,"oficina, trabajo, papeler\xeda"])
-C.eMi=new B.an(["school","Estudios",30,"estudios, colegio, cole, escuela, universidad, uni, educaci\xf3n, formaci\xf3n, cursos"])
-C.eOl=new B.an(["books","Libros",15,"libros, lectura"])
-C.eNr=new B.an(["home","Hogar",18,"hogar, casa, limpieza, menaje"])
-C.eOI=new B.an(["kitchen","Cocina",30,"cocina"])
-C.eOM=new B.an(["decor","Decoraci\xf3n",35,"decoraci\xf3n, deco"])
-C.eMB=new B.an(["furniture","Muebles",70,"muebles, mobiliario, decoraci\xf3n"])
-C.eNC=new B.an(["tools","Bricolaje",25,"bricolaje, herramientas, ferreter\xeda, reformas, obras, reparaciones"])
-C.eM_=new B.an(["garden","Jard\xedn",25,"jard\xedn, jardiner\xeda, plantas"])
-C.ePx=new B.an(["crafts","Manualidades",15,"manualidades, costura"])
-C.ePe=new B.an(["hobby","Aficiones",30,"aficiones, afici\xf3n, hobbies"])
-C.eMt=new B.an(["fun","Ocio",25,"ocio, diversi\xf3n, entretenimiento, tiempo libre, salir, salidas, planes"])
-C.eO9=new B.an(["party","Fiesta",30,"fiesta, fiestas, copas, celebraciones"])
-C.eNy=new B.an(["sport","Deporte",35,"deporte, deportes, gimnasio, gym, fitness"])
-C.eMM=new B.an(["outdoor","Aire libre",50,"aire libre, camping, monta\xf1a"])
-C.eLX=new B.an(["bike","Bici",40,"bici, bicicleta, ciclismo"])
-C.eOz=new B.an(["fuel","Gasolina",50,"gasolina, combustible, repostar, nafta"])
-C.eMD=new B.an(["parking","Parking",5,"parking, aparcamiento, estacionamiento"])
-C.eM3=new B.an(["car","Coche",80,"coche, carro, auto, veh\xedculo, moto"])
-C.eMY=new B.an(["transit","Transporte",12,"transporte, transportes, transporte p\xfablico, movilidad, desplazamientos, taxis"])
-C.ePn=new B.an(["travel","Viajes",180,"viajes, viaje, vacaciones"])
-C.ePm=new B.an(["kids","Ni\xf1os",25,"ni\xf1os, ni\xf1o, ni\xf1a, hijos, hijo, hija, beb\xe9, peques, familia, cr\xedos"])
-C.ePk=new B.an(["toys","Juguetes",20,"juguetes"])
-C.eOk=new B.an(["pets","Mascotas",30,"mascotas, mascota, animales"])
-C.eNk=new B.an(["health","Salud",22,"salud, farmacia, m\xe9dico, m\xe9dicos, sanidad, medicinas"])
-C.eNh=new B.an(["subs","Suscripciones",13,"suscripciones, suscripci\xf3n, abonos"])
-C.eON=new B.an(["gifts","Regalos",30,"regalos, regalo, donaciones, detalles"])
-C.eNU=new B.an(["smoke","Tabaco",6,"tabaco, fumar, cigarrillos"])
-C.eLZ=new B.an(["power","Luz",70,"luz, electricidad, energ\xeda, gas, luz y gas"])
-C.eP2=new B.an(["housing","Vivienda",300,"vivienda, alquiler, piso, hipoteca, casa, renta, facturas, recibos, gastos fijos"])
-C.eOY=new B.an(["savings","Ahorro",100,"ahorro, ahorros, inversi\xf3n, inversiones"])
-C.eNw=new B.an(["income","Sueldo",1800,"sueldo, n\xf3mina, salario, ingresos, paga"])
-C.eME=new B.an(["post","Correos",8,"correos, env\xedos"])
-C.eMw=new B.an(["gov","Impuestos",40,"impuestos, tasas, tr\xe1mites, gestiones, multas"])
-C.dhd=x([C.ePF,C.eML,C.eMZ,C.eNb,C.eOx,C.eMz,C.eOX,C.eOV,C.eOB,C.eMe,I.a1Y,C.eNn,C.eNI,C.eMi,C.eOl,C.eNr,C.eOI,C.eOM,C.eMB,C.eNC,C.eM_,C.ePx,C.ePe,C.eMt,C.eO9,C.eNy,C.eMM,C.eLX,C.eOz,C.eMD,C.eM3,C.eMY,C.ePn,C.ePm,C.ePk,C.eOk,C.eNk,C.eNh,C.eON,C.eNU,C.eLZ,C.eP2,I.a1X,C.eOY,C.eNw,C.eME,C.eMw],B.a4("F<+(j,j,t,j)>"))
+C.ePG=new B.an(["food","Supermercado",35,"supermercado, super, alimentaci\xf3n, comida, compra, la compra, mercado, despensa, v\xedveres, mandado, abarrotes"])
+C.eMM=new B.an(["eat","Restaurantes",16,"restaurantes, restaurante, comer fuera, bares, bares y restaurantes, cafeter\xedas, salir a comer, comidas, caf\xe9s"])
+C.eN_=new B.an(["care","Droguer\xeda",14,"droguer\xeda, higiene, belleza, cosm\xe9tica, cuidado personal, perfumer\xeda, aseo"])
+C.eNc=new B.an(["hair","Peluquer\xeda",25,"peluquer\xeda, barber\xeda, pelo"])
+C.eOy=new B.an(["clothes","Ropa",45,"ropa, moda, vestimenta, prendas"])
+C.eMA=new B.an(["shoes","Zapatos",65,"zapatos, calzado, zapatillas"])
+C.eOY=new B.an(["jewelry","Joyer\xeda",60,"joyer\xeda, joyas, accesorios, complementos"])
+C.eOW=new B.an(["tech","Tecnolog\xeda",60,"tecnolog\xeda, electr\xf3nica, inform\xe1tica, ordenador, computadora, t\xe9cnica"])
+C.eOC=new B.an(["phone","M\xf3vil",20,"m\xf3vil, celular, tel\xe9fono, telefon\xeda"])
+C.eMf=new B.an(["photo","Fotograf\xeda",80,"fotograf\xeda, fotos, c\xe1mara"])
+C.eNo=new B.an(["gaming","Videojuegos",45,"videojuegos, juegos, gaming"])
+C.eNJ=new B.an(["office","Oficina",15,"oficina, trabajo, papeler\xeda"])
+C.eMj=new B.an(["school","Estudios",30,"estudios, colegio, cole, escuela, universidad, uni, educaci\xf3n, formaci\xf3n, cursos"])
+C.eOm=new B.an(["books","Libros",15,"libros, lectura"])
+C.eNs=new B.an(["home","Hogar",18,"hogar, casa, limpieza, menaje"])
+C.eOJ=new B.an(["kitchen","Cocina",30,"cocina"])
+C.eON=new B.an(["decor","Decoraci\xf3n",35,"decoraci\xf3n, deco"])
+C.eMC=new B.an(["furniture","Muebles",70,"muebles, mobiliario, decoraci\xf3n"])
+C.eND=new B.an(["tools","Bricolaje",25,"bricolaje, herramientas, ferreter\xeda, reformas, obras, reparaciones"])
+C.eM0=new B.an(["garden","Jard\xedn",25,"jard\xedn, jardiner\xeda, plantas"])
+C.ePy=new B.an(["crafts","Manualidades",15,"manualidades, costura"])
+C.ePf=new B.an(["hobby","Aficiones",30,"aficiones, afici\xf3n, hobbies"])
+C.eMu=new B.an(["fun","Ocio",25,"ocio, diversi\xf3n, entretenimiento, tiempo libre, salir, salidas, planes"])
+C.eOa=new B.an(["party","Fiesta",30,"fiesta, fiestas, copas, celebraciones"])
+C.eNz=new B.an(["sport","Deporte",35,"deporte, deportes, gimnasio, gym, fitness"])
+C.eMN=new B.an(["outdoor","Aire libre",50,"aire libre, camping, monta\xf1a"])
+C.eLY=new B.an(["bike","Bici",40,"bici, bicicleta, ciclismo"])
+C.eOA=new B.an(["fuel","Gasolina",50,"gasolina, combustible, repostar, nafta"])
+C.eME=new B.an(["parking","Parking",5,"parking, aparcamiento, estacionamiento"])
+C.eM4=new B.an(["car","Coche",80,"coche, carro, auto, veh\xedculo, moto"])
+C.eMZ=new B.an(["transit","Transporte",12,"transporte, transportes, transporte p\xfablico, movilidad, desplazamientos, taxis"])
+C.ePo=new B.an(["travel","Viajes",180,"viajes, viaje, vacaciones"])
+C.ePn=new B.an(["kids","Ni\xf1os",25,"ni\xf1os, ni\xf1o, ni\xf1a, hijos, hijo, hija, beb\xe9, peques, familia, cr\xedos"])
+C.ePl=new B.an(["toys","Juguetes",20,"juguetes"])
+C.eOl=new B.an(["pets","Mascotas",30,"mascotas, mascota, animales"])
+C.eNl=new B.an(["health","Salud",22,"salud, farmacia, m\xe9dico, m\xe9dicos, sanidad, medicinas"])
+C.eNi=new B.an(["subs","Suscripciones",13,"suscripciones, suscripci\xf3n, abonos"])
+C.eOO=new B.an(["gifts","Regalos",30,"regalos, regalo, donaciones, detalles"])
+C.eNV=new B.an(["smoke","Tabaco",6,"tabaco, fumar, cigarrillos"])
+C.eM_=new B.an(["power","Luz",70,"luz, electricidad, energ\xeda, gas, luz y gas"])
+C.eP3=new B.an(["housing","Vivienda",300,"vivienda, alquiler, piso, hipoteca, casa, renta, facturas, recibos, gastos fijos"])
+C.eOZ=new B.an(["savings","Ahorro",100,"ahorro, ahorros, inversi\xf3n, inversiones"])
+C.eNx=new B.an(["income","Sueldo",1800,"sueldo, n\xf3mina, salario, ingresos, paga"])
+C.eMF=new B.an(["post","Correos",8,"correos, env\xedos"])
+C.eMx=new B.an(["gov","Impuestos",40,"impuestos, tasas, tr\xe1mites, gestiones, multas"])
+C.dhd=x([C.ePG,C.eMM,C.eN_,C.eNc,C.eOy,C.eMA,C.eOY,C.eOW,C.eOC,C.eMf,I.a1Y,C.eNo,C.eNJ,C.eMj,C.eOm,C.eNs,C.eOJ,C.eON,C.eMC,C.eND,C.eM0,C.ePy,C.ePf,C.eMu,C.eOa,C.eNz,C.eMN,C.eLY,C.eOA,C.eME,C.eM4,C.eMZ,C.ePo,C.ePn,C.ePl,C.eOl,C.eNl,C.eNi,C.eOO,C.eNV,C.eM_,C.eP3,I.a1X,C.eOZ,C.eNx,C.eMF,C.eMx],B.a4("F<+(j,j,t,j)>"))
 C.dBe=x(["konto","giro","banco","cuenta","account","bank","checking"],y.s)
 C.cLV=x(["cuenta corriente","cuenta del banco","cuenta bancaria","cuenta","banco","cuenta nomina","cuenta principal","tarjeta de debito","tarjeta","cta"],y.s)
-C.e0k=new D.h6("main","account_balance_rounded",C.dBe,C.cLV)
+C.e0l=new D.h6("main","account_balance_rounded",C.dBe,C.cLV)
 C.cHQ=x(["bargeld","bar","efectivo","cash","metalico","cartera"],y.s)
 C.cRW=x(["efectivo","metalico","cash","cartera","dinero en efectivo","dinero en mano","monedero"],y.s)
-C.e0p=new D.h6("cash","mdi_cash",C.cHQ,C.cRW)
+C.e0q=new D.h6("cash","mdi_cash",C.cHQ,C.cRW)
 C.cMD=x(["tagesgeld","spar","ahorro","saving","hucha","colchon"],y.s)
 C.dJP=x(["cuenta de ahorro","cuenta de ahorros","cuenta ahorro","cuenta remunerada","ahorros","ahorro","hucha"],y.s)
-C.e0o=new D.h6("savings","",C.cMD,C.dJP)
+C.e0p=new D.h6("savings","",C.cMD,C.dJP)
 C.d2T=x(["paypal","pay pal","cuenta de paypal","cuenta paypal"],y.s)
-C.e0A=new D.h6("paypal","",L.my,C.d2T)
+C.e0B=new D.h6("paypal","",L.my,C.d2T)
 C.cze=x(["tarjeta de credito","credito","visa","mastercard"],y.s)
-C.e0u=new D.h6("credit","",I.NK,C.cze)
+C.e0v=new D.h6("credit","",I.NK,C.cze)
 C.dv9=x(["depot","broker","acciones","inversion","bolsa","aktien","etf"],y.s)
 C.d2E=x(["broker","cuenta de valores","inversiones","bolsa","depot"],y.s)
-C.e0y=new D.h6("stocks","",C.dv9,C.d2E)
-C.dlx=x([C.e0k,C.e0p,C.e0o,C.e0A,C.e0u,C.e0y],B.a4("F<h6>"))
+C.e0z=new D.h6("stocks","",C.dv9,C.d2E)
+C.dlx=x([C.e0l,C.e0q,C.e0p,C.e0B,C.e0v,C.e0z],B.a4("F<h6>"))
 C.dRg={"la mitad":0,mitad:1,"un tercio":2,"la tercera parte":3,"la cuarta parte":4,"dos tercios":5,"un cuarto":6}
-C.dLJ=new B.Y(C.dRg,[2,2,3,3,4,1.5,4],B.a4("Y<j,eu>"))
+C.dLI=new B.Y(C.dRg,[2,2,3,3,4,1.5,4],B.a4("Y<j,eu>"))
 C.dR8={cero:0,uno:1,un:2,una:3,dos:4,tres:5,cuatro:6,cinco:7,seis:8,siete:9,ocho:10,nueve:11,diez:12,once:13,doce:14,trece:15,catorce:16,quince:17,dieciseis:18,diecisiete:19,dieciocho:20,diecinueve:21,veinte:22,veintiun:23,veintiuno:24,veintiuna:25,veintidos:26,veintitres:27,veinticuatro:28,veinticinco:29,veintiseis:30,veintisiete:31,veintiocho:32,veintinueve:33}
 C.Xd=new B.Y(C.dR8,[0,1,1,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,21,21,22,23,24,25,26,27,28,29],y.I)
-C.dXJ={dos:0,tres:1,cuatro:2,cinco:3,seis:4,siete:5,ocho:6,nueve:7,diez:8}
-C.dLW=new B.Y(C.dXJ,[2,3,4,5,6,7,8,9,10],y.I)
-C.dXC={"(?:five|5)\\s+guys":0,"(?:7|seven|siete)[\\s-]*(?:11|eleven|once)":1,"trading\\s+212":2,"(?:100|cien)\\s+montaditos":3,"(?:office|microsoft)\\s+365":4,"(?:compr\xe9|comprado|en|al)\\s+(?:el\\s+)?d[i\xed]a(?=\\s+(?:\\d+[.,]\\d|por\\s+\\d|y\\s)|\\s*$)":5,"(?:en|al)\\s+(?:el\\s+)?Dia(?=\\W|$)(?!\\s+\\d{1,2}\\s+de)":6,"tarjeta\\s+d1|(?:en|del|al)\\s+(?:el\\s+)?d1":7,"(?:la|una|d\xe9cimos? de(?: la)?)\\s+ONCE":8,"(?:en|de|por|era)\\s+mango(?=\\W|$)(?!\\s+\\d+\\s+kilo)":9,"(?:en|de)\\s+casa(?=\\s+\\d+[.,]\\d)":10,"m\xe1s\\s+o\\s+menos|o\\s+as\xed|y\\s+pico|y\\s+algo":11,"tres?\\s+cuartos\\s+de\\s+kilo|(?:un\\s+)?(?:cuarto|medio)\\s+(?:de\\s+)?kilo\\s+de":12,"(?:un\\s+)?par\\s+de\\s+(?=euros|pavos)":13,"(?:un\\s+)?par\\s+de":14,"medio\\s+euro":15,"pienso\\s+que":16,"al\\s+(?:cincuenta|50)\\s+por\\s+ciento":17,"(?:un|unos|el|al)\\s+\\S+\\s+por\\s+ciento(?:\\s+de\\s+descuento)?":18,"todos\\s+los\\s+santos":19}
-C.dMi=new B.Y(C.dXC,["Five_Guys","Seven Eleven","Trading_212","100_Montaditos","suscripci\xf3n","en Dia_Super","en Dia_Super","en D1_Super","Once_loter\xeda","en Mango_Shop","en casa"," "," ","2 ","2","50 c\xe9ntimos"," ","a medias"," ","todos_santos"],y.w)
-C.dT6={cien:0,ciento:1,doscientos:2,trescientos:3,cuatrocientos:4,quinientos:5,seiscientos:6,setecientos:7,ochocientos:8,novecientos:9,doscientas:10,trescientas:11,cuatrocientas:12,quinientas:13,seiscientas:14,setecientas:15,ochocientas:16,novecientas:17}
-C.dMj=new B.Y(C.dT6,[100,100,200,300,400,500,600,700,800,900,200,300,400,500,600,700,800,900],y.I)
-C.dYh={"pap\xe1":0,"pap\xe1s":1,"t\xe9":2,"t\xe9s":3}
-C.dMy=new B.Y(C.dYh,["papa_","papas_","teh","tehs"],y.w)
+C.dXL={dos:0,tres:1,cuatro:2,cinco:3,seis:4,siete:5,ocho:6,nueve:7,diez:8}
+C.dLW=new B.Y(C.dXL,[2,3,4,5,6,7,8,9,10],y.I)
+C.dXE={"(?:five|5)\\s+guys":0,"(?:7|seven|siete)[\\s-]*(?:11|eleven|once)":1,"trading\\s+212":2,"(?:100|cien)\\s+montaditos":3,"(?:office|microsoft)\\s+365":4,"(?:compr\xe9|comprado|en|al)\\s+(?:el\\s+)?d[i\xed]a(?=\\s+(?:\\d+[.,]\\d|por\\s+\\d|y\\s)|\\s*$)":5,"(?:en|al)\\s+(?:el\\s+)?Dia(?=\\W|$)(?!\\s+\\d{1,2}\\s+de)":6,"tarjeta\\s+d1|(?:en|del|al)\\s+(?:el\\s+)?d1":7,"(?:la|una|d\xe9cimos? de(?: la)?)\\s+ONCE":8,"(?:en|de|por|era)\\s+mango(?=\\W|$)(?!\\s+\\d+\\s+kilo)":9,"(?:en|de)\\s+casa(?=\\s+\\d+[.,]\\d)":10,"m\xe1s\\s+o\\s+menos|o\\s+as\xed|y\\s+pico|y\\s+algo":11,"tres?\\s+cuartos\\s+de\\s+kilo|(?:un\\s+)?(?:cuarto|medio)\\s+(?:de\\s+)?kilo\\s+de":12,"(?:un\\s+)?par\\s+de\\s+(?=euros|pavos)":13,"(?:un\\s+)?par\\s+de":14,"medio\\s+euro":15,"pienso\\s+que":16,"al\\s+(?:cincuenta|50)\\s+por\\s+ciento":17,"(?:un|unos|el|al)\\s+\\S+\\s+por\\s+ciento(?:\\s+de\\s+descuento)?":18,"todos\\s+los\\s+santos":19}
+C.dMi=new B.Y(C.dXE,["Five_Guys","Seven Eleven","Trading_212","100_Montaditos","suscripci\xf3n","en Dia_Super","en Dia_Super","en D1_Super","Once_loter\xeda","en Mango_Shop","en casa"," "," ","2 ","2","50 c\xe9ntimos"," ","a medias"," ","todos_santos"],y.w)
+C.dT7={cien:0,ciento:1,doscientos:2,trescientos:3,cuatrocientos:4,quinientos:5,seiscientos:6,setecientos:7,ochocientos:8,novecientos:9,doscientas:10,trescientas:11,cuatrocientas:12,quinientas:13,seiscientas:14,setecientas:15,ochocientas:16,novecientas:17}
+C.dMj=new B.Y(C.dT7,[100,100,200,300,400,500,600,700,800,900,200,300,400,500,600,700,800,900],y.I)
+C.dYi={"pap\xe1":0,"pap\xe1s":1,"t\xe9":2,"t\xe9s":3}
+C.dMx=new B.Y(C.dYi,["papa_","papas_","teh","tehs"],y.w)
 C.dRl={"primer[oa]?":0,"segund[oa]":1,"tercer[oa]?":2,"cuart[oa]":3,"ultim[oa]":4,"anterior|penultim[oa]|otr[oa]|de antes":5,"del medio|de en medio|del centro":6,"mas (?:car[oa]|grande|alt[oa])":7,"mas (?:barat[oa]|pequen[oa]|baj[oa])":8}
-C.dOF=new B.Y(C.dRl,[F.te,F.tf,F.tg,F.th,F.ti,F.ln,F.tj,F.tk,F.tl],B.a4("Y<j,kF>"))
+C.dOC=new B.Y(C.dRl,[F.te,F.tf,F.tg,F.th,F.ti,F.ln,F.tj,F.tk,F.tl],B.a4("Y<j,kF>"))
 C.dRo={treinta:0,cuarenta:1,cincuenta:2,sesenta:3,setenta:4,ochenta:5,noventa:6}
-C.dOQ=new B.Y(C.dRo,[30,40,50,60,70,80,90],y.I)
+C.dON=new B.Y(C.dRo,[30,40,50,60,70,80,90],y.I)
 C.dSf={enero:0,febrero:1,marzo:2,abril:3,mayo:4,junio:5,julio:6,agosto:7,septiembre:8,setiembre:9,octubre:10,noviembre:11,diciembre:12}
 C.kQ=new B.Y(C.dSf,[1,2,3,4,5,6,7,8,9,9,10,11,12],y.I)
-C.dXK={lunes:0,martes:1,miercoles:2,jueves:3,viernes:4,sabado:5,domingo:6,sabados:7,domingos:8}
-C.qK=new B.Y(C.dXK,[1,2,3,4,5,6,7,6,7],y.I)
-C.dTv={"cada trimestre|trimestral(?:mente)?|(?:al|por) trimestre":0,"cada semestre|semestral(?:mente)?|cada medio ano|(?:2|dos) veces al ano":1,"quincenal(?:mente)?|cada quincena":2,"bimestral(?:mente)?":3,"(?:(?:de |en )?cada mes|(?:de )?todos los meses|mensual(?:mente|es)?|(?:al|del|por) mes|de mes)":4,"cada semana|todas las semanas|semanalmente|(?:a la|por) semana":5,"cada dia|todos los dias|diariamente|(?:al|por) dia":6,"(?:cada ano|todos los anos|anual(?:mente|es)?|(?:al|por) ano)":7,"(?:es |como |son )?(?:un |una )?(?:gasto|pago|movimiento|cargo) (?:fijo|recurrente|periodico)|(?:es |como )(?:un )?(?:fijo|recurrente)|recurrente|domiciliad[oa]|(?:ponlo |apuntalo )?como fijo":8}
-C.dPK=new B.Y(C.dTv,[H.l8,H.l9,H.l7,K.r5,H.fe,H.l6,H.l5,H.la,H.fe],B.a4("Y<j,+(ee,k)>"))
-C.dUY={el:0,la:1,mi:2}
-C.eU8=new B.a2(C.dUY,3,B.a4("a2<j>"))})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"ff3","e2y",()=>{var w="he devuelto "
+C.dXM={lunes:0,martes:1,miercoles:2,jueves:3,viernes:4,sabado:5,domingo:6,sabados:7,domingos:8}
+C.qK=new B.Y(C.dXM,[1,2,3,4,5,6,7,6,7],y.I)
+C.dTw={"cada trimestre|trimestral(?:mente)?|(?:al|por) trimestre":0,"cada semestre|semestral(?:mente)?|cada medio ano|(?:2|dos) veces al ano":1,"quincenal(?:mente)?|cada quincena":2,"bimestral(?:mente)?":3,"(?:(?:de |en )?cada mes|(?:de )?todos los meses|mensual(?:mente|es)?|(?:al|del|por) mes|de mes)":4,"cada semana|todas las semanas|semanalmente|(?:a la|por) semana":5,"cada dia|todos los dias|diariamente|(?:al|por) dia":6,"(?:cada ano|todos los anos|anual(?:mente|es)?|(?:al|por) ano)":7,"(?:es |como |son )?(?:un |una )?(?:gasto|pago|movimiento|cargo) (?:fijo|recurrente|periodico)|(?:es |como )(?:un )?(?:fijo|recurrente)|recurrente|domiciliad[oa]|(?:ponlo |apuntalo )?como fijo":8}
+C.dPK=new B.Y(C.dTw,[H.l8,H.l9,H.l7,K.r5,H.fe,H.l6,H.l5,H.la,H.fe],B.a4("Y<j,+(ee,k)>"))
+C.dUZ={el:0,la:1,mi:2}
+C.eUa=new B.a2(C.dUZ,3,B.a4("a2<j>"))})();(function lazyInitializers(){var x=a.lazyFinal
+x($,"ffc","e2F",()=>{var w="he devuelto "
 return B.d([D.aV("premios? para","chuches para"),D.aV("premio (?:planeta|nadal|nobel|cervantes)","libro"),D.aV("^\\W*(?:(?:y|tambi\xe9n|luego|ah|adem\xe1s) )*(?:he |hemos )?(?:ganado|gan\xe9|vendido|vend\xed|devuelto|devolv\xed) [^\\d,\u20ac$]*?(?:pero|y) (?:(?:luego|despu\xe9s) )?(?:pagu\xe9|he pagado|compr\xe9|he comprado) (?!{s})",""),D.aV("(?:devoluci\xf3n|pago|cuota) del pr\xe9stamo","pr\xe9stamo"),D.aV("ingreso en (?:el hospital|la cl\xednica|urgencias)","urgencias"),D.aV("(?:para )?(?:celebrar|festejar|celebrando) (?:(?:que )?(?:vend|he vend|cobr|he cobr|gan|he gan)|(?:la|una) venta)[^\\d,\u20ac$]*",""),D.aV("(?:porque|ya que|como|despu\xe9s de que) (?:he )?(?:devolv\xed|devuelto) (?:el|la|los|las) (?:otr[oa]s?|viej[oa]s?|primer[oa]s?|anterior(?:es)?)",""),D.aV("(?:he ganado|gan\xe9) (?:peso|kilos|m\xfasculo|tiempo)(?: (?:as\xed que|y|por eso))?",""),D.aV("(?:para )?(?:celebrar|festejar|celebrando) (?:la|el|mi|un|una) (?:prima|bonus|paga extra|sueldo|n\xf3mina|salario|aguinaldo|finiquito|devoluci\xf3n|reembolso|propinas|premio|ascenso)(?: (?:de(?:l| la)?) (?:trabajo|jefe|empresa|navidad|hacienda|renta))?",""),D.aV("(?:con|de) (?:el |parte del? )?(?:dinero|parte) de (?:la |mi )?(?:prima|bonus|paga extra|sueldo|n\xf3mina|salario|aguinaldo|finiquito|devoluci\xf3n|reembolso|propinas|premio|ascenso)(?: (?:de(?:l| la)?) (?:trabajo|jefe|empresa|navidad|hacienda|renta))?",""),D.aV("con (?:la|el|mi) (?:prima|bonus|paga extra|sueldo|n\xf3mina|salario|aguinaldo|finiquito|devoluci\xf3n|reembolso|propinas|premio|ascenso)(?: (?:de(?:l| la)?) (?:trabajo|jefe|empresa|navidad|hacienda|renta))?(?! de?)",""),D.aV("(?:me )?(?:he gastado|gast\xe9) (?:la|el|mi|parte de la|parte del) (?:prima|bonus|paga extra|sueldo|n\xf3mina|salario|aguinaldo|finiquito|devoluci\xf3n|reembolso|propinas|premio|ascenso)(?: (?:de(?:l| la)?) (?:trabajo|jefe|empresa|navidad|hacienda|renta))? en","gastado"),D.aV("impuesto sobre (?:la|el) (?:renta|patrimonio)","impuestos"),D.aV("(?:sobre )?(?:c\xf3mo |para )(?:negociar|pedir) (?:tu|el|mi|un) (?:sueldo|salario|aumento)",""),D.aV("(?:sobre )?(?:c\xf3mo |para )ganar (?:m\xe1s )?dinero",""),D.aV("prima (?:anual )?del? (?:seguro|coche)","seguro"),D.aV("seguro de (?:devoluci\xf3n|cancelaci\xf3n|reembolso)","seguro"),D.aV("(?:gastos|costes?|portes|env\xedo) (?:de|por) (?:la )?(?:devoluci\xf3n|devolver(?:l[oa]s?)?)","gastos de env\xedo"),D.aV("venta de garaje","mercadillo"),D.aV("(?:he recibido|recib\xed|ha llegado|me ha llegado|lleg\xf3) (?:(?:el|un|mi) (?:pedido|paquete|recibo)|la factura)(?: del?)?",""),D.aV("(?:he devuelto|devolv\xed|devolvimos|hemos devuelto) (?:el|la|los|las) ((?:(?:coche|furgoneta|moto|bici|patinete) (?:de alquiler|alquilad[oa])|libros? (?:a|de) la biblioteca)),?(?: y)? (?:he pagado|pagu\xe9|pagamos|me cobraron|me han cobrado)","$1"),D.aV("(?:(?:pero|que) )?(?:{w} )?me (?:l[oa]s? )?(?:devolver\xe1n?|pagar\xe1n?|dar\xe1n?|va a (?:devolver|pagar|dar)|reembolsar\xe1n?|tiene que (?:devolver|pagar))(?: (?:luego|ma\xf1ana|despu\xe9s|pronto))?(?![\\s,]*(?:unos )?(?:{s}|(?:la|su|una) (?:mitad|parte|tercera)|un tercio|algo))",""),D.aV("(?:(?:pero|que) )?(?:todav\xeda|a\xfan) no (?:me )?(?:l[oa]s? )?(?:han?|he) (?:devuelto|reembolsado|recibido|pagado|vendido|cobrado)",""),D.aV("(?:pero |que )?no (?:me l[oa]s?|me) (?:han?|quieren?|quisieron) (?:devuelto|reembolsado|devolver|reembolsar)",""),D.aV("(?:porque|ya que) (?:me )?(?:lo |la )?(?:cobraron|hab\xedan cobrado|han cobrado|pagu\xe9|cobr\xf3) (?:dos veces|de m\xe1s|doble|el doble)",""),D.aV("para ganar (?=(?:un|una|el|la|m\xfasculo|peso|tiempo))","para "),D.aV("(?:subvenci\xf3n|ayuda|apoyo) del (?:ayuntamiento|gobierno|estado)","ayuda del estado"),D.aV("(fianza|se\xf1al|dep\xf3sito) devuelt[oa]","me han devuelto la $1"),D.aV("me (?:ha |han )?(?:indemnizado|indemniz\xf3|indemnizaron|compensado|compens\xf3)(?: con)?","me han devuelto"),D.aV("me (?:he sacado|saqu\xe9) ({s}) (?:de |con )?","he ganado $1 "),D.aV("me (?:tocaron|han tocado) (?={s})","gan\xe9 "),D.aV("(?:he ingresado|ingres\xe9) ({s}) (?:por|de) (?=(?:clases|trabajo|horas|canguro))","he ganado $1 por "),D.aV("me (?:ha |han )?(?:devuelto|devolvi\xf3|devolvieron|dado|dio|pagado|pag\xf3) l[oa]s ({s}) que (?:le|les|yo le) (?:prest\xe9|hab\xeda prestado|dej\xe9|he prestado|deb\xeda)","me devolvi\xf3 $1"),D.aV("({t}) me (?:ha |han )?(?:prestado|prest\xf3|prestaron|dejado) ({s})","$1 me dio $2"),D.aV("(?:le )?(?:ped\xed|he pedido|cog\xed|tom\xe9) prestad[oa]s? ({s}) (?:a|de) ((?:mi |mis )?{w})","$2 me dio $1"),D.aV("(?:he |hemos )?(?:mandado|mand\xe9|enviado|envi\xe9|llevado|llev\xe9) de vuelta (?=(?:el|la|los|las|un|una|unos|unas|mi|mis) )",w),D.aV("(?:he |hemos )?(?:retornado|retorn\xe9|devuelvo) (?=(?:el|la|los|las|un|una|unos|unas|mi|mis) )",w),D.aV("(?:he |hemos )?(?:subarrendado|subarrend\xe9|realquilado|realquil\xe9|subalquilado|subalquil\xe9)","he cobrado"),D.aV("{w} me (?:ha )?(?:comprado|compr\xf3) (?:el|la|los|las|mi|mis) ({t}) por (?={s})","vend\xed $1 por "),D.aV("abono de (?:la )?(?=(?:luz|iberdrola|endesa|naturgy|factura|compa\xf1\xeda|telef\xf3nica|movistar|vodafone))","devoluci\xf3n de "),D.aV("(?:he recuperado|recuper\xe9|recuperamos) (?:la |el )?(?=fianza|dep\xf3sito|se\xf1al|dinero)","me han devuelto la ")],B.a4("F<+(cZ,j(e2))>"))})
-x($,"ff6","e2A",()=>D.cOC("de vuelta|recuperad[oa]|recuper\xe9|devuelto|devolv\xed|devolvieron|devolvi\xf3|devoluci\xf3n|reembols[oa]|reembolsado|reembolsaron|vend[i\xed]|vendido|venta","(?:gastos de )?(?:env\xedo|gesti\xf3n|limpieza|tramitaci\xf3n)|comisi\xf3n|comisiones|portes|tasas?|tarifa|da\xf1os|reparaciones","menos|descontando|se quedaron(?: con)?|me (?:quitaron|cobraron|descontaron)|restando","no|todav\xeda|a\xfan|quiero|voy a","de|del|por|la|el|los|las|en|un|una|con|y|pero|que|de comisi\xf3n|wallapop|vinted|ebay|correos|gastos|pagu\xe9|fueron|cost\xf3|euros"))
-x($,"f6I","d_d",()=>{var w=C.kQ.gci()
+x($,"fff","e2H",()=>D.cOF("de vuelta|recuperad[oa]|recuper\xe9|devuelto|devolv\xed|devolvieron|devolvi\xf3|devoluci\xf3n|reembols[oa]|reembolsado|reembolsaron|vend[i\xed]|vendido|venta","(?:gastos de )?(?:env\xedo|gesti\xf3n|limpieza|tramitaci\xf3n)|comisi\xf3n|comisiones|portes|tasas?|tarifa|da\xf1os|reparaciones","menos|descontando|se quedaron(?: con)?|me (?:quitaron|cobraron|descontaron)|restando","no|todav\xeda|a\xfan|quiero|voy a","de|del|por|la|el|los|las|en|un|una|con|y|pero|que|de comisi\xf3n|wallapop|vinted|ebay|correos|gastos|pagu\xe9|fueron|cost\xf3|euros"))
+x($,"f6R","d_j",()=>{var w=C.kQ.gci()
 return"("+w.aa(w,"|")+")"})
-x($,"evl","dqs",()=>A.e6S())
-x($,"ff9","e2D",()=>D.blM("vac\xed[oa]s?|llen[oa]s?|borra|quita|elimina|cambia|corrige|digo|perd\xf3n|otr[oa]s?|cada\\s+(?:mes|semana|a\xf1o|d\xeda)|cobr[\xe9oa]|cobrado|n\xf3mina|vend\xed|vendido|devolv\xed|devuelto|ganado|gan\xe9|gratis|cumplea\xf1os|navidad|reyes|(?:madre|padre|padres|mam\xe1|pap\xe1|abuel[oa]s?|jef[ea]|suegr[oa]s?)\\s+me\\s+(?:ha\\s+|han\\s+)?(?:dio|dieron|dado|dan?)","c\xe9ntimos?",C.dLW,C.cKr,"euros?|pavos|pesos",E.c.Sl(E.c.Sl("(\\d+) con (\\d\\d)(?! ?(?:%|por|de|euros))"," ?","\\s*")," ","\\s+"),"tambi\xe9n|adem\xe1s|luego|despu\xe9s|ah|eh|pues|y|e|pero|o sea|as\xed que|en|con|de|por|a|entre|que|un|una|el|la|lo",C.dLJ,"eran?|son|es|fue|fueron|sali\xf3(?: por)?|salieron|costaron|cost\xf3","(?!(?:yo|me|se|lo|la|le|que|y|he|ha|no|solo|nos|os|parte)(?![a-z\xe0-\xff]))(?:(?:mi|mis|el|la|los|las|un|una)\\s+)?[a-z\xe0-\xff]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?"))
-x($,"f4a","dUj",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:madre|padre|padres|mam\xe1|pap\xe1|abuel[oa]s?|suegr[oa]s?|hacienda|empresa|jefe|jefa|banco|casero|cliente)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"))
-x($,"f4j","dUp",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:cobrado|cobr\xe9|n\xf3mina|sueldo|ingresado|devuelto|devolvieron|vendido|vend\xed|dado|regalado)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"))
-x($,"ff8","e2C",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:con|ten\xeda|tiene|hab\xeda|menos|y|me|hicieron|hizo|han|hecho|daban|dieron|era|estaba|al)\\s+)*(?:(?:un|el)\\s+)?(?:descuento\\s+(?:del?\\s+)?(?:un\\s+)?)?(\\d\\d?)\\s*(?:%|por\\s*ciento)(?:\\s+(?:de\\s+)?(?:descuento|rebaja|dto|menos))?(?!\\s+de\\s+propina)"))
-x($,"ff7","e2B",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:y|m\xe1s|con|dej\xe9|dejamos|a\xf1ade|suma|le|he\\s+dejado)\\s+)*(?:(?:un|el)\\s+)?(\\d\\d?)\\s*(?:%|por\\s*ciento)\\s+de\\s+propina(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"))
-x($,"ffb","e2F",()=>B.d([new B.c(A.du("^\\W*(?:(?:y|pero|al\\s+final)\\s+)*(?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+de\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:l[oa]s?\\s+)(?:devuelvo|devolv\xed|he\\s+devuelto|voy\\s+a\\s+devolver)(?=\\W*$)"),new A.cHr()),new B.c(A.du("^\\W*(?:(?:al\\s+final|pero|bueno)[\\s,]+)+(?:((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+no|no\\s+((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+))(?=\\W*$)"),new A.cHs()),new B.c(A.du("^\\W*(?:(?:no|perd\xf3n|espera)[\\s,]+)*(?:fueron|eran|son|cost\xf3|costaron)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:y\\s+)?no\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHt()),new B.c(A.du("^\\W*(?:(?:al\\s+final|pero)\\s+)*(?:no\\s+(?:compr\xe9|compramos|he\\s+comprado|pagu\xe9|he\\s+pagado|gast\xe9)\\s+nada|la\\s+cuenta\\s+la\\s+(?:pag\xf3|ha\\s+pagado|pagaron)\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)(?=\\W*$)"),new A.cHE()),new B.c(A.du("[\\s,]+la\\s+mitad\\s+(?:del|de\\s+la)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+(?:est\xe1|estaba|viene|ven\xeda)\\s+\\S+$"),new A.cHP()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:y|m\xe1s|con)\\s+)*(?:(?:un|el)\\s+)?(\\d\\d?)\\s*(?:%|por\\s*ciento)\\s+de\\s+propina(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cI_()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:cada\\s+uno\\s+(?:pag\xf3|paga|ha\\s+pagado|puso)\\s+(?:lo\\s+suyo|su\\s+parte)[\\s,]+)?(?:(?:y|pero)\\s+)?yo\\s+(?:solo\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cIa()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+me\\s+(?:debe|devuelve|da|ha\\s+dado|paga|pag\xf3)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:de|por)\\s+((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+de\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cIf()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+entre\\s+((?:[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+[\\s,]+){1,5}?)y\\s+(?:yo|[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cIg()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:con|menos)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+de\\s+(?:descuento|rebaja|vale)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cIh()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:estaban?|costaban?|val\xedan?|marcaba)\\s+(?:a\\s+|en\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:y|pero)\\s+)?(?:me\\s+)?l[oa]s?\\s+(?:llev\xe9|he\\s+llevado|compr\xe9|consegu\xed|saqu\xe9|dejaron)\\s+(?:por|a|en)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cIi()),new B.c(A.du("(?<=\\d(?:\\s+euros?)?)\\s+(?:en|de)\\s+(?:rebajas|oferta)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHu()),new B.c(A.du("^\\W*(?:(?:ahora|me\\s+lo|lo)\\s+)*(?:ha\\s+(?:subido|bajado)|han\\s+(?:subido|bajado)|subi\xf3|baj\xf3)\\s+a\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHv()),new B.c(A.du("^\\W*(?:quita|resta|menos)\\s+(?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+[\\s,]+(?:que\\s+(?:son|eran|fueron)\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHw()),new B.c(A.du("^\\W*(?:me|nos)\\s+(?:invitaron|invit\xf3|han\\s+invitado|ha\\s+invitado(?:\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)?)\\s+(?:a\\s+)((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)|^\\W*(?:me|nos)\\s+(?:invitaron|invit\xf3)\\s+al\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cHx()),new B.c(A.du("^(\\W*(?:(?:no|espera|perd\xf3n)[\\s,]+)*)(?:eran|fueron|son)\\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)\\s+(?!euros?|con|y|por|de)([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)[\\s,]+(a\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHy()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:di|he\\s+dado|le\\s+di|pagu\xe9|he\\s+pagado)\\s+(?:con\\s+)?(?:(?:un\\s+billete\\s+de|uno\\s+de)\\s+)?)(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)((?:\\s+(?:en|a|al)\\s+(?:el\\s+|la\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)?)[\\s,]+(?:y\\s+)?(?:me\\s+(?:devolvieron|devolvi\xf3|han\\s+devuelto|dieron|han\\s+dado|sobraron|sobr\xf3)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?:\\s+de\\s+(?:vuelta|cambio))?|(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+de\\s+(?:vuelta|cambio))"),new A.cHz()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:menos\\s+(?:(?:el|un)\\s+)?|con\\s+(?:un\\s+|el\\s+)?(?=\\d\\d?\\s*(?:%|por\\s*ciento)\\s+de\\s+(?:descuento|rebaja))|con\\s+descuento\\s+del?\\s+(?:un\\s+)?|rebajad[oa]s?\\s+(?:un|el|al)\\s+)(\\d\\d?)\\s*(?:%|por\\s*ciento)(?:\\s+de\\s+descuento)?"),new A.cHA()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:pero|y|con|usando|us\xe9|ten\xeda|menos)\\s+)+(?:un\\s+|el\\s+)?(?:vale|cup\xf3n|bono|descuento|tarjeta\\s+regalo)\\s+(?:de\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?!\\s*(?:%|por\\s*ciento))|(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+menos\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:de\\s+|del\\s+)(?:un\\s+)?(?:vale|cup\xf3n|bono|descuento)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHB()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:y\\s+)?con\\s+(?:la\\s+)?propina\\s+(?:son\\s+|fueron\\s+|hacen\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHC()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:pero|y|me|l[oa]s?|estaban?|han|ha)\\s+)*(?:rebajad[oa]s?|dejaron|dej\xf3|dejado|bajaron|baj\xf3)\\s+(?:a|en|por)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHD()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:de|a)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:por|a)\\s+(?:solo\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHF()),new B.c(A.du("^((?:[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+){0,5}(?:cenar|comer|cenado|comido|\xe9ramos|somos|fuimos|ido))\\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)([^\\d]*?)(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)([^\\d]*)(?:a\\s+)?partes\\s+iguales(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHG()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])a\\s+partes\\s+iguales(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHH()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:pero\\s+)?(?:antes|costaban?|val\xedan?|en\\s+vez\\s+de)\\s+(?:costaban?\\s+|val\xedan?\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHI()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)((?:\\s+(?:de|en)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)?)[\\s,.]+(?:(?:y|pero|luego)\\s+)*(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+(?:me\\s+(?:l[oa]s?\\s+)?(?:ha\\s+|han\\s+)?(?:dado|devuelto|pagado|dio|dieron|devolvi\xf3|devolvieron|devuelve|debe|deben|da|pag\xf3|pas\xf3|hizo\\s+un\\s+bizum\\s+de|ha\\s+hecho\\s+un\\s+bizum\\s+de)|pone|puso|ha\\s+puesto|paga|pag\xf3|ha\\s+pagado)\\s+(?:ya\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHJ()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:pero|y|de\\s+(?:eso|esos|los\\s+cuales))[\\s,]+)*(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:(?:son|eran)\\s+de\\s+(?=(?:mi|mis)\\s)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?|(?:me\\s+)?(?:l[oa]s?)\\s+(?:paga|pag\xf3|pone|puso|debe|devuelve|da|ha\\s+pagado|ha\\s+puesto)\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)(?=\\W*$)"),new A.cHK()),new B.c(A.du("[\\s,]*(?:(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:y|pero)\\s+)?(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+(?:pone|paga|puso|pag\xf3|ha\\s+pagado|ha\\s+puesto)\\s+la\\s+mitad(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHL()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)((?:\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+){0,3}?)[\\s,]+(?:(?:pero|y)\\s+)?(?:(?:mi\\s+parte|lo\\s+m\xedo)(?:\\s+(?:es|era|son|fueron|eran))?|(?:yo\\s+)?(?:solo\\s+)?(?:pago|pagu\xe9|puse|pongo)(?:\\s+solo)?|a\\s+m\xed\\s+me\\s+(?:toca|tocan|toc\xf3|tocaron))\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHM()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:y\\s+)?(?:(?:lo|la)\\s+)?(?:dividid[oa]|dividimos|repartid[oa]|repartimos|compartimos|compartid[oa]|pagamos)\\s+(?:entre|en|por)\\s+(?:los\\s+)?(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)(?:\\s+(?:partes|personas))?(?=\\W*$)"),new A.cHN()),new B.c(A.du("^\\W*(?:(?:quita|resta|menos)\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:que\\s+)?(?:eran|fueron|son)\\s+(?:de\\s+|para\\s+|por\\s+)?(?!(?:de|en|con|mi|mis|lo|la|el|los|las|tuy|suy)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cHO()),new B.c(A.du("^\\W*(?:y\\s+|pero\\s+)?(?:(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:me\\s+)?l[oa]s\\s+(?:paga|pag\xf3|pone|puso|debe|devuelve|da)\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?|(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+(?:pone|puso|ha\\s+puesto)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d))(?=\\W*$)"),new A.cHQ()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:en\\s+)?el\\s+(?:ticket|tique|recibo)\\s+(?:dice|pone|marca)(?:\\s+que\\s+(?:son|eran|fueron))?\\s+(?=(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$))"),new A.cHR()),new B.c(A.du("^\\W*(?:(?:pero|luego|al\\s+final)\\s+)*(?:l[oa]s?\\s+)?(?:he\\s+devuelto|devolv\xed|hemos\\s+devuelto)(?:\\s+(?:todo|toda|eso))?(?=\\W*$)"),new A.cHS()),new B.c(A.du("^\\W*(?:y\\s+)?((?:el|la|lo\\s+del?|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+no\\s+cuentan?(?=\\W*$)"),new A.cHT()),new B.c(A.du("^\\W*(?:y\\s+|pero\\s+|no\\s+)?((?:el|la|los|las)\\s+(?!mitad|parte|resto|otr)[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+(?:me\\s+)?l[oa]s?\\s+(?:pag\xf3|ha\\s+pagado|paga|puso|invit\xf3)\\s+(?!yo)\\D+$"),new A.cHU()),new B.c(A.du("^\\W*(?:(?:pero|al\\s+final|no)\\s+)*(?:(?:me|nos)\\s+)?(?:invita|invit\xf3|ha\\s+invitado|han\\s+invitado|invitaron)(?:\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)?(?=\\W*$)"),new A.cHV()),new B.c(A.du("^\\W*(?:(?:pero|y)\\s+)?(?:us\xe9|he\\s+usado|con|ten\xeda|menos)\\s+(?:un|el)\\s+(?:vale|cup\xf3n|bono)\\s+de\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHW()),new B.c(A.du("^\\W*(?:(?:y|pero|con|me|hicieron|hizo|han|hecho|un|el)\\s+)+(?:descuento|rebaja)[\\s,]+(?:(?:son|fueron|pagu\xe9|al\\s+final|o\\s+sea|as\xed\\s+que)\\s+)*(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)|^\\W*(?:menos\\s+)?(?:un\\s+)?(\\d\\d?)\\s*(?:%|por\\s*ciento)(?:\\s+(?:menos|de\\s+(?:descuento|rebaja)))?[\\s,]+(?:(?:o\\s+sea|as\xed\\s+que|son|al\\s+final)\\s+)+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHX()),new B.c(A.du("^\\W*(?:y\\s+)?(?:(?:lo\\s+)?redonde(?:\xe9|amos|ado|a|\xf3)|lo\\s+dej\xe9)\\s+(?:a|en)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHY()),new B.c(A.du("^\\W*(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:en\\s+realidad|mejor|perd\xf3n|quise\\s+decir)(?=\\W*$)"),new A.cHZ()),new B.c(A.du("^\\W*(sube|baja)(?:le)?\\s+(?:a\\s+)?((?:el|la)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cI0()),new B.c(A.du("^\\W*(?:(?:pero|al\\s+final)\\s+)*(?:lo\\s+)?(?:pag\xf3|ha\\s+pagado|paga)\\s+todo\\s+(?!yo)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?(?=\\W*$)|^\\W*(?:(?:pero|al\\s+final)\\s+)*todo\\s+lo\\s+(?:pag\xf3|ha\\s+pagado|paga)\\s+(?!yo)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?(?=\\W*$)"),new A.cI1()),new B.c(A.du("^\\W*(?:y\\s+)?((?:ayer|anteayer|hoy)\\s+)?otr[oa](\\s+(?:ayer|anteayer|hoy))?(?=\\W*$)"),new A.cI2()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:se\\s+(?:paga|cobra)|me\\s+lo\\s+cobran|se\\s+cobra)\\s+(?=el\\s+(?:d\xeda\\s+)?\\d)"),new A.cI3()),new B.c(A.du("^\\W*(?:(?:no|pero)[\\s,]+)*((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+(?:estaban?|est\xe1|est\xe1n|ven\xedan?|iban?)\\s+incluid[oa]s?(?=\\W*$)"),new A.cI4()),new B.c(A.du("^\\W*(?:(?:pero|al\\s+final|lo)\\s+)*(?:pag\xf3|ha\\s+pagado)\\s+(?!con(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|en(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|todo(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|por(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|el(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|la(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|un)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?(?=\\W*$)"),new A.cI5()),new B.c(A.du("^\\W*(?:y\\s+)?igual\\s+(?=(?:ayer|anteayer|hoy|el)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))"),new A.cI6()),new B.c(A.du("^\\W*(?:y\\s+)?(?:otr[oa]|un[oa]\\s+m\xe1s)\\s+(?:de|por|a)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cI7()),new B.c(A.du("^\\W*(?:a\xf1ade|suma|agrega|pon)(?:le)?\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(\\s+m\xe1s)?\\s+(?:a|al|a\\s+la|a\\s+lo\\s+del?)\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cI8()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:\xe9ramos|fuimos|somos)\\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)(?=\\W*$)"),new A.cI9()),new B.c(A.du("^\\W*(?:no\\s+)?(?:el|la)\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+era\\s+(?:en\\s+realidad\\s+)?(?:un|una)\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cIb()),new B.c(A.du("^\\W*solo\\s+(?=(?:el|la|lo\\s+del?)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+(?:fue|era|con|en)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))"),new A.cIc()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])me\\s+(?:ha|han)\\s+(?:pasado|enviado|mandado|hecho\\s+un\\s+bizum\\s+de)\\s+(?=(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d))"),new A.cId()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:de\\s+)?ida\\s+y\\s+vuelta(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cIe())],B.a4("F<+(cZ,j(e2))>")))
-x($,"f6B","azd",()=>B.b("^(?:euros?|eur|e|pavos|pavetes|napos|pesos?|dolar(?:es)?|usd|libras|soles|bolivares)$",!0,!1,!1))
-x($,"f1e","da_",()=>B.b("^(?:centimos?|centavos?|cents?)$",!0,!1,!1))
-x($,"f9e","dYC",()=>B.b("([\u20ac$\xa3])?\\s?(\\d{1,3}(?:[.,]\\d{3})+(?:[.,]\\d{1,2})?(?!\\d)|\\d+(?:[.,:']\\d{1,2}(?!\\d))?)\\s?([\u20ac$\xa3])?(\\s?%|[\xba\xaa\xb0]|k\\b|e\\b)?|[a-z\xe0-\xf6\xf8-\xff][\\w\xe0-\xf6\xf8-\xff'&+-]*(?:\\.com\\b)?|&|[.,;:!?\xa1\xbf]",!1,!1,!1))
-x($,"f1B","dS8",()=>B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\\d])(?:(?:a|sobre|hasta|desde|de|para|hacia|antes de|despu\xe9s de|a eso de)\\s+)(?:las?)\\s+(?:\\d{1,2}(?:[:.,]\\d\\d)?|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)(?![\\d.,]*\\d)(?!\\s*(?:\u20ac|euros?))(?:\\s+(?:y|menos)\\s+(?:media|cuarto|pico|diez|veinte|cinco|veinticinco|\\d{1,2}))?(?:\\s+en\\s+punto|\\s*h(?:oras)?\\b)?(?:\\s+de\\s+la\\s+(?:ma\xf1ana|tarde|noche|madrugada)|\\s+del\\s+mediod\xeda)?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1])",!1,!1,!1))
-x($,"f5e","dVd",()=>B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1])(?:son|es)\\s+las?\\s+[a-z\\d:]+(?:\\s+(?:y|menos)\\s+[a-z\\d]+)?(?:\\s+de\\s+la\\s+(?:ma\xf1ana|tarde|noche|madrugada)|\\s+en\\s+punto)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1])",!1,!1,!1))
-x($,"f71","dWz",()=>{var w,v,u,t,s=B.D(y.g,y.N)
-for(w=C.dMi.gdv(),w=w.gH(w);w.k();){v=w.gu()
+x($,"evu","dqz",()=>A.e6Z())
+x($,"ffi","e2K",()=>D.blP("vac\xed[oa]s?|llen[oa]s?|borra|quita|elimina|cambia|corrige|digo|perd\xf3n|otr[oa]s?|cada\\s+(?:mes|semana|a\xf1o|d\xeda)|cobr[\xe9oa]|cobrado|n\xf3mina|vend\xed|vendido|devolv\xed|devuelto|ganado|gan\xe9|gratis|cumplea\xf1os|navidad|reyes|(?:madre|padre|padres|mam\xe1|pap\xe1|abuel[oa]s?|jef[ea]|suegr[oa]s?)\\s+me\\s+(?:ha\\s+|han\\s+)?(?:dio|dieron|dado|dan?)","c\xe9ntimos?",C.dLW,C.cKr,"euros?|pavos|pesos",E.c.Sq(E.c.Sq("(\\d+) con (\\d\\d)(?! ?(?:%|por|de|euros))"," ?","\\s*")," ","\\s+"),"tambi\xe9n|adem\xe1s|luego|despu\xe9s|ah|eh|pues|y|e|pero|o sea|as\xed que|en|con|de|por|a|entre|que|un|una|el|la|lo",C.dLI,"eran?|son|es|fue|fueron|sali\xf3(?: por)?|salieron|costaron|cost\xf3","(?!(?:yo|me|se|lo|la|le|que|y|he|ha|no|solo|nos|os|parte)(?![a-z\xe0-\xff]))(?:(?:mi|mis|el|la|los|las|un|una)\\s+)?[a-z\xe0-\xff]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?"))
+x($,"f4j","dUq",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:madre|padre|padres|mam\xe1|pap\xe1|abuel[oa]s?|suegr[oa]s?|hacienda|empresa|jefe|jefa|banco|casero|cliente)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"))
+x($,"f4s","dUw",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:cobrado|cobr\xe9|n\xf3mina|sueldo|ingresado|devuelto|devolvieron|vendido|vend\xed|dado|regalado)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"))
+x($,"ffh","e2J",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:con|ten\xeda|tiene|hab\xeda|menos|y|me|hicieron|hizo|han|hecho|daban|dieron|era|estaba|al)\\s+)*(?:(?:un|el)\\s+)?(?:descuento\\s+(?:del?\\s+)?(?:un\\s+)?)?(\\d\\d?)\\s*(?:%|por\\s*ciento)(?:\\s+(?:de\\s+)?(?:descuento|rebaja|dto|menos))?(?!\\s+de\\s+propina)"))
+x($,"ffg","e2I",()=>A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:y|m\xe1s|con|dej\xe9|dejamos|a\xf1ade|suma|le|he\\s+dejado)\\s+)*(?:(?:un|el)\\s+)?(\\d\\d?)\\s*(?:%|por\\s*ciento)\\s+de\\s+propina(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"))
+x($,"ffk","e2M",()=>B.d([new B.c(A.du("^\\W*(?:(?:y|pero|al\\s+final)\\s+)*(?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+de\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:l[oa]s?\\s+)(?:devuelvo|devolv\xed|he\\s+devuelto|voy\\s+a\\s+devolver)(?=\\W*$)"),new A.cHu()),new B.c(A.du("^\\W*(?:(?:al\\s+final|pero|bueno)[\\s,]+)+(?:((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+no|no\\s+((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+))(?=\\W*$)"),new A.cHv()),new B.c(A.du("^\\W*(?:(?:no|perd\xf3n|espera)[\\s,]+)*(?:fueron|eran|son|cost\xf3|costaron)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:y\\s+)?no\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHw()),new B.c(A.du("^\\W*(?:(?:al\\s+final|pero)\\s+)*(?:no\\s+(?:compr\xe9|compramos|he\\s+comprado|pagu\xe9|he\\s+pagado|gast\xe9)\\s+nada|la\\s+cuenta\\s+la\\s+(?:pag\xf3|ha\\s+pagado|pagaron)\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)(?=\\W*$)"),new A.cHH()),new B.c(A.du("[\\s,]+la\\s+mitad\\s+(?:del|de\\s+la)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+(?:est\xe1|estaba|viene|ven\xeda)\\s+\\S+$"),new A.cHS()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:y|m\xe1s|con)\\s+)*(?:(?:un|el)\\s+)?(\\d\\d?)\\s*(?:%|por\\s*ciento)\\s+de\\s+propina(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cI2()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:cada\\s+uno\\s+(?:pag\xf3|paga|ha\\s+pagado|puso)\\s+(?:lo\\s+suyo|su\\s+parte)[\\s,]+)?(?:(?:y|pero)\\s+)?yo\\s+(?:solo\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cId()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+me\\s+(?:debe|devuelve|da|ha\\s+dado|paga|pag\xf3)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:de|por)\\s+((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+de\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cIi()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+entre\\s+((?:[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+[\\s,]+){1,5}?)y\\s+(?:yo|[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cIj()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:con|menos)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+de\\s+(?:descuento|rebaja|vale)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cIk()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:estaban?|costaban?|val\xedan?|marcaba)\\s+(?:a\\s+|en\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:y|pero)\\s+)?(?:me\\s+)?l[oa]s?\\s+(?:llev\xe9|he\\s+llevado|compr\xe9|consegu\xed|saqu\xe9|dejaron)\\s+(?:por|a|en)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cIl()),new B.c(A.du("(?<=\\d(?:\\s+euros?)?)\\s+(?:en|de)\\s+(?:rebajas|oferta)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHx()),new B.c(A.du("^\\W*(?:(?:ahora|me\\s+lo|lo)\\s+)*(?:ha\\s+(?:subido|bajado)|han\\s+(?:subido|bajado)|subi\xf3|baj\xf3)\\s+a\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHy()),new B.c(A.du("^\\W*(?:quita|resta|menos)\\s+(?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+[\\s,]+(?:que\\s+(?:son|eran|fueron)\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHz()),new B.c(A.du("^\\W*(?:me|nos)\\s+(?:invitaron|invit\xf3|han\\s+invitado|ha\\s+invitado(?:\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)?)\\s+(?:a\\s+)((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)|^\\W*(?:me|nos)\\s+(?:invitaron|invit\xf3)\\s+al\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cHA()),new B.c(A.du("^(\\W*(?:(?:no|espera|perd\xf3n)[\\s,]+)*)(?:eran|fueron|son)\\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)\\s+(?!euros?|con|y|por|de)([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)[\\s,]+(a\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHB()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:(?:di|he\\s+dado|le\\s+di|pagu\xe9|he\\s+pagado)\\s+(?:con\\s+)?(?:(?:un\\s+billete\\s+de|uno\\s+de)\\s+)?)(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)((?:\\s+(?:en|a|al)\\s+(?:el\\s+|la\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)?)[\\s,]+(?:y\\s+)?(?:me\\s+(?:devolvieron|devolvi\xf3|han\\s+devuelto|dieron|han\\s+dado|sobraron|sobr\xf3)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?:\\s+de\\s+(?:vuelta|cambio))?|(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+de\\s+(?:vuelta|cambio))"),new A.cHC()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:menos\\s+(?:(?:el|un)\\s+)?|con\\s+(?:un\\s+|el\\s+)?(?=\\d\\d?\\s*(?:%|por\\s*ciento)\\s+de\\s+(?:descuento|rebaja))|con\\s+descuento\\s+del?\\s+(?:un\\s+)?|rebajad[oa]s?\\s+(?:un|el|al)\\s+)(\\d\\d?)\\s*(?:%|por\\s*ciento)(?:\\s+de\\s+descuento)?"),new A.cHD()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:pero|y|con|usando|us\xe9|ten\xeda|menos)\\s+)+(?:un\\s+|el\\s+)?(?:vale|cup\xf3n|bono|descuento|tarjeta\\s+regalo)\\s+(?:de\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?!\\s*(?:%|por\\s*ciento))|(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+menos\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:de\\s+|del\\s+)(?:un\\s+)?(?:vale|cup\xf3n|bono|descuento)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHE()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:y\\s+)?con\\s+(?:la\\s+)?propina\\s+(?:son\\s+|fueron\\s+|hacen\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHF()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:pero|y|me|l[oa]s?|estaban?|han|ha)\\s+)*(?:rebajad[oa]s?|dejaron|dej\xf3|dejado|bajaron|baj\xf3)\\s+(?:a|en|por)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHG()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:de|a)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:por|a)\\s+(?:solo\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHI()),new B.c(A.du("^((?:[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+){0,5}(?:cenar|comer|cenado|comido|\xe9ramos|somos|fuimos|ido))\\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)([^\\d]*?)(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)([^\\d]*)(?:a\\s+)?partes\\s+iguales(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHJ()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])a\\s+partes\\s+iguales(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHK()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:pero\\s+)?(?:antes|costaban?|val\xedan?|en\\s+vez\\s+de)\\s+(?:costaban?\\s+|val\xedan?\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHL()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)((?:\\s+(?:de|en)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)?)[\\s,.]+(?:(?:y|pero|luego)\\s+)*(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+(?:me\\s+(?:l[oa]s?\\s+)?(?:ha\\s+|han\\s+)?(?:dado|devuelto|pagado|dio|dieron|devolvi\xf3|devolvieron|devuelve|debe|deben|da|pag\xf3|pas\xf3|hizo\\s+un\\s+bizum\\s+de|ha\\s+hecho\\s+un\\s+bizum\\s+de)|pone|puso|ha\\s+puesto|paga|pag\xf3|ha\\s+pagado)\\s+(?:ya\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHM()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:(?:pero|y|de\\s+(?:eso|esos|los\\s+cuales))[\\s,]+)*(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:(?:son|eran)\\s+de\\s+(?=(?:mi|mis)\\s)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?|(?:me\\s+)?(?:l[oa]s?)\\s+(?:paga|pag\xf3|pone|puso|debe|devuelve|da|ha\\s+pagado|ha\\s+puesto)\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)(?=\\W*$)"),new A.cHN()),new B.c(A.du("[\\s,]*(?:(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:y|pero)\\s+)?(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+(?:pone|paga|puso|pag\xf3|ha\\s+pagado|ha\\s+puesto)\\s+la\\s+mitad(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cHO()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)((?:\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+){0,3}?)[\\s,]+(?:(?:pero|y)\\s+)?(?:(?:mi\\s+parte|lo\\s+m\xedo)(?:\\s+(?:es|era|son|fueron|eran))?|(?:yo\\s+)?(?:solo\\s+)?(?:pago|pagu\xe9|puse|pongo)(?:\\s+solo)?|a\\s+m\xed\\s+me\\s+(?:toca|tocan|toc\xf3|tocaron))\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHP()),new B.c(A.du("(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)[\\s,]+(?:y\\s+)?(?:(?:lo|la)\\s+)?(?:dividid[oa]|dividimos|repartid[oa]|repartimos|compartimos|compartid[oa]|pagamos)\\s+(?:entre|en|por)\\s+(?:los\\s+)?(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)(?:\\s+(?:partes|personas))?(?=\\W*$)"),new A.cHQ()),new B.c(A.du("^\\W*(?:(?:quita|resta|menos)\\s+)?(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:que\\s+)?(?:eran|fueron|son)\\s+(?:de\\s+|para\\s+|por\\s+)?(?!(?:de|en|con|mi|mis|lo|la|el|los|las|tuy|suy)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cHR()),new B.c(A.du("^\\W*(?:y\\s+|pero\\s+)?(?:(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:me\\s+)?l[oa]s\\s+(?:paga|pag\xf3|pone|puso|debe|devuelve|da)\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?|(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?\\s+(?:pone|puso|ha\\s+puesto)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d))(?=\\W*$)"),new A.cHT()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:en\\s+)?el\\s+(?:ticket|tique|recibo)\\s+(?:dice|pone|marca)(?:\\s+que\\s+(?:son|eran|fueron))?\\s+(?=(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$))"),new A.cHU()),new B.c(A.du("^\\W*(?:(?:pero|luego|al\\s+final)\\s+)*(?:l[oa]s?\\s+)?(?:he\\s+devuelto|devolv\xed|hemos\\s+devuelto)(?:\\s+(?:todo|toda|eso))?(?=\\W*$)"),new A.cHV()),new B.c(A.du("^\\W*(?:y\\s+)?((?:el|la|lo\\s+del?|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+no\\s+cuentan?(?=\\W*$)"),new A.cHW()),new B.c(A.du("^\\W*(?:y\\s+|pero\\s+|no\\s+)?((?:el|la|los|las)\\s+(?!mitad|parte|resto|otr)[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+(?:me\\s+)?l[oa]s?\\s+(?:pag\xf3|ha\\s+pagado|paga|puso|invit\xf3)\\s+(?!yo)\\D+$"),new A.cHX()),new B.c(A.du("^\\W*(?:(?:pero|al\\s+final|no)\\s+)*(?:(?:me|nos)\\s+)?(?:invita|invit\xf3|ha\\s+invitado|han\\s+invitado|invitaron)(?:\\s+(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?)?(?=\\W*$)"),new A.cHY()),new B.c(A.du("^\\W*(?:(?:pero|y)\\s+)?(?:us\xe9|he\\s+usado|con|ten\xeda|menos)\\s+(?:un|el)\\s+(?:vale|cup\xf3n|bono)\\s+de\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cHZ()),new B.c(A.du("^\\W*(?:(?:y|pero|con|me|hicieron|hizo|han|hecho|un|el)\\s+)+(?:descuento|rebaja)[\\s,]+(?:(?:son|fueron|pagu\xe9|al\\s+final|o\\s+sea|as\xed\\s+que)\\s+)*(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)|^\\W*(?:menos\\s+)?(?:un\\s+)?(\\d\\d?)\\s*(?:%|por\\s*ciento)(?:\\s+(?:menos|de\\s+(?:descuento|rebaja)))?[\\s,]+(?:(?:o\\s+sea|as\xed\\s+que|son|al\\s+final)\\s+)+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cI_()),new B.c(A.du("^\\W*(?:y\\s+)?(?:(?:lo\\s+)?redonde(?:\xe9|amos|ado|a|\xf3)|lo\\s+dej\xe9)\\s+(?:a|en)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cI0()),new B.c(A.du("^\\W*(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)\\s+(?:en\\s+realidad|mejor|perd\xf3n|quise\\s+decir)(?=\\W*$)"),new A.cI1()),new B.c(A.du("^\\W*(sube|baja)(?:le)?\\s+(?:a\\s+)?((?:el|la)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cI3()),new B.c(A.du("^\\W*(?:(?:pero|al\\s+final)\\s+)*(?:lo\\s+)?(?:pag\xf3|ha\\s+pagado|paga)\\s+todo\\s+(?!yo)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?(?=\\W*$)|^\\W*(?:(?:pero|al\\s+final)\\s+)*todo\\s+lo\\s+(?:pag\xf3|ha\\s+pagado|paga)\\s+(?!yo)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?(?=\\W*$)"),new A.cI4()),new B.c(A.du("^\\W*(?:y\\s+)?((?:ayer|anteayer|hoy)\\s+)?otr[oa](\\s+(?:ayer|anteayer|hoy))?(?=\\W*$)"),new A.cI5()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:se\\s+(?:paga|cobra)|me\\s+lo\\s+cobran|se\\s+cobra)\\s+(?=el\\s+(?:d\xeda\\s+)?\\d)"),new A.cI6()),new B.c(A.du("^\\W*(?:(?:no|pero)[\\s,]+)*((?:el|la|los|las)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+(?:estaban?|est\xe1|est\xe1n|ven\xedan?|iban?)\\s+incluid[oa]s?(?=\\W*$)"),new A.cI7()),new B.c(A.du("^\\W*(?:(?:pero|al\\s+final|lo)\\s+)*(?:pag\xf3|ha\\s+pagado)\\s+(?!con(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|en(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|todo(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|por(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|el(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|la(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])|un)(?!(?:yo|me|se|lo|la|que|y|he|ha|no|solo|mi\\s+parte)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))(?:(?:mi|mis|el|la|un|una)\\s+)?[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+(?:\\s+de\\s+(?:piso|clase|trabajo|oficina))?(?=\\W*$)"),new A.cI8()),new B.c(A.du("^\\W*(?:y\\s+)?igual\\s+(?=(?:ayer|anteayer|hoy|el)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))"),new A.cI9()),new B.c(A.du("^\\W*(?:y\\s+)?(?:otr[oa]|un[oa]\\s+m\xe1s)\\s+(?:de|por|a)\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(?=\\W*$)"),new A.cIa()),new B.c(A.du("^\\W*(?:a\xf1ade|suma|agrega|pon)(?:le)?\\s+(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d)(\\s+m\xe1s)?\\s+(?:a|al|a\\s+la|a\\s+lo\\s+del?)\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cIb()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:\xe9ramos|fuimos|somos)\\s+(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|[2-9]|1\\d)(?=\\W*$)"),new A.cIc()),new B.c(A.du("^\\W*(?:no\\s+)?(?:el|la)\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)\\s+era\\s+(?:en\\s+realidad\\s+)?(?:un|una)\\s+([a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+)(?=\\W*$)"),new A.cIe()),new B.c(A.du("^\\W*solo\\s+(?=(?:el|la|lo\\s+del?)\\s+[a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc&]+\\s+(?:fue|era|con|en)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc]))"),new A.cIf()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])me\\s+(?:ha|han)\\s+(?:pasado|enviado|mandado|hecho\\s+un\\s+bizum\\s+de)\\s+(?=(?<![\\d.,])([\u20ac$]?\\d[\\d.,]*\\d|\\d)(?:\\s*(?:\u20ac|euros?|pesos))?(?![\\d.,]*\\d))"),new A.cIg()),new B.c(A.du("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])(?:de\\s+)?ida\\s+y\\s+vuelta(?![a-z\xe1\xe9\xed\xf3\xfa\xf1\xfc])"),new A.cIh())],B.a4("F<+(cZ,j(e2))>")))
+x($,"f6K","azg",()=>B.b("^(?:euros?|eur|e|pavos|pavetes|napos|pesos?|dolar(?:es)?|usd|libras|soles|bolivares)$",!0,!1,!1))
+x($,"f1n","da5",()=>B.b("^(?:centimos?|centavos?|cents?)$",!0,!1,!1))
+x($,"f9n","dYJ",()=>B.b("([\u20ac$\xa3])?\\s?(\\d{1,3}(?:[.,]\\d{3})+(?:[.,]\\d{1,2})?(?!\\d)|\\d+(?:[.,:']\\d{1,2}(?!\\d))?)\\s?([\u20ac$\xa3])?(\\s?%|[\xba\xaa\xb0]|k\\b|e\\b)?|[a-z\xe0-\xf6\xf8-\xff][\\w\xe0-\xf6\xf8-\xff'&+-]*(?:\\.com\\b)?|&|[.,;:!?\xa1\xbf]",!1,!1,!1))
+x($,"f1K","dSf",()=>B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\\d])(?:(?:a|sobre|hasta|desde|de|para|hacia|antes de|despu\xe9s de|a eso de)\\s+)(?:las?)\\s+(?:\\d{1,2}(?:[:.,]\\d\\d)?|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)(?![\\d.,]*\\d)(?!\\s*(?:\u20ac|euros?))(?:\\s+(?:y|menos)\\s+(?:media|cuarto|pico|diez|veinte|cinco|veinticinco|\\d{1,2}))?(?:\\s+en\\s+punto|\\s*h(?:oras)?\\b)?(?:\\s+de\\s+la\\s+(?:ma\xf1ana|tarde|noche|madrugada)|\\s+del\\s+mediod\xeda)?(?![a-z\xe1\xe9\xed\xf3\xfa\xf1])",!1,!1,!1))
+x($,"f5n","dVk",()=>B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1])(?:son|es)\\s+las?\\s+[a-z\\d:]+(?:\\s+(?:y|menos)\\s+[a-z\\d]+)?(?:\\s+de\\s+la\\s+(?:ma\xf1ana|tarde|noche|madrugada)|\\s+en\\s+punto)(?![a-z\xe1\xe9\xed\xf3\xfa\xf1])",!1,!1,!1))
+x($,"f7a","dWG",()=>{var w,v,u,t,s=B.D(y.g,y.N)
+for(w=C.dMi.gds(),w=w.gH(w);w.k();){v=w.gu()
 u=v.a
 t=E.c.j(u,"ONCE")||E.c.j(u,"Dia(?=")
 s.n(0,B.b("(?<![a-z\xe1\xe9\xed\xf3\xfa\xf1\\d_])(?:"+u+")(?![a-z\xe1\xe9\xed\xf3\xfa\xf1_])",t,!1,!1),v.b)}return s})
-x($,"fd9","e1a",()=>B.b("^(?:personas|amigos|minutos|horas|dias|semanas|meses|anos|percent|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|mas|menos)$",!0,!1,!1))
-x($,"f0e","dQW",()=>{var w,v,u,t=B.D(y.N,B.a4("ub"))
+x($,"fdi","e1h",()=>B.b("^(?:personas|amigos|minutos|horas|dias|semanas|meses|anos|percent|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|mas|menos)$",!0,!1,!1))
+x($,"f0n","dR2",()=>{var w,v,u,t=B.D(y.N,B.a4("ub"))
 for(w=0;w<47;++w){v=C.dhd[w].a
 u=v[0]
-t.n(0,u,A.egM(u,v[1],v[2],v[3]))}return t})
-x($,"ff5","xl",()=>{var w=$.dQW(),v=D.dN("de del la el los las lo al un una unos unas para mi mis tu"),u=D.dN("restaurante cafeteria bar cantina taberna tasca meson italiano chino indio japones mexicano pizzeria asador buffet chiringuito terraza\n"),t=D.dN("suscripcion membresia billete billetes entrada entradas app factura recibo juego juegos clase clases paquete pedido cuota tarifa comida cena compra ropa mensualidad cosas pago\n"),s=D.dN("viaje vacaciones coche carro bar mercado entrada entradas bebe perro gato piso casa juego movil celular telefono jardin mesa copias caballo curso clase clases cosas cosa compras comida comidas salir fiesta billete paquete cocina corte recibo factura familia crema colegio cole universidad reyes boda cumpleanos terraza once disco play switch bajo cartas seguro varios apple cajetilla barra papel limpieza agua regla metro base\n"),r=B.b("^(?:mis )?compras?(?: online)?$|^shopping$|^einkaufen$",!0,!1,!1),q=B.a4("F<ni>"),p=y.N
+t.n(0,u,A.egT(u,v[1],v[2],v[3]))}return t})
+x($,"ffe","xl",()=>{var w=$.dR2(),v=D.dN("de del la el los las lo al un una unos unas para mi mis tu"),u=D.dN("restaurante cafeteria bar cantina taberna tasca meson italiano chino indio japones mexicano pizzeria asador buffet chiringuito terraza\n"),t=D.dN("suscripcion membresia billete billetes entrada entradas app factura recibo juego juegos clase clases paquete pedido cuota tarifa comida cena compra ropa mensualidad cosas pago\n"),s=D.dN("viaje vacaciones coche carro bar mercado entrada entradas bebe perro gato piso casa juego movil celular telefono jardin mesa copias caballo curso clase clases cosas cosa compras comida comidas salir fiesta billete paquete cocina corte recibo factura familia crema colegio cole universidad reyes boda cumpleanos terraza once disco play switch bajo cartas seguro varios apple cajetilla barra papel limpieza agua regla metro base\n"),r=B.b("^(?:mis )?compras?(?: online)?$|^shopping$|^einkaufen$",!0,!1,!1),q=B.a4("F<ni>"),p=y.N
 q=B.br(["pets",B.d([D.dB("Perro","perros?|perra|hund|dog","correa|cachorro|canin|pasead"),D.dB("Gato","gatos?|gata|katze|cat","aren|rascador"),D.dB("Caballo","caballos?|hipica|pferd|horse","herra|heno|equit|silla"),D.dB("Acuario","peces|acuarios?","pecera|(?:pez|peces)(?![a-z])"),D.dB("P\xe1jaros","pajaros?|aves","alpiste|jaula")],q),"car",B.d([D.dB("Coche","coche|carro|auto","rueda|neumat|taller|mecan|aceite|freno|itv|parabrisas|peaje|parking|aparca|multa|autoescuela|lavado|bateria"),D.dB("Moto","moto|motocicleta","moto"),D.dB("Bici","bici|bicicleta","bici"),D.dB("Parking","parking|aparcamiento","aparca|zona azul|parquim")],q),"transit",B.d([D.dB("Autob\xfas y tren","metro|bus|autobus|tren|trenes|renfe","metro|bus|tren|tranvia|billete|abono|bono|cercanias|ave"),D.dB("Taxi","taxis?|uber|cabify","taxi|uber|cabify|bolt")],q),"health",B.d([D.dB("Dentista","dentista","dent|empaste|endodon|ortodon|bracket|implante|boca"),D.dB("M\xe9dico","medicos?|doctor","medic[oa]|doctor|consult|fisio|clinic|hospital|psico|gineco|pediat|dermat"),D.dB("Farmacia","farmacia|medicinas","farmac|medicament|medicin|pastill|jarabe|receta|ibuprof|paracet|aspirin|vitamin|antibio")],q)],p,B.a4("z<ni>"))
-p=B.bw($.dTD(),p)
-p.C(0,$.db7())
-return D.aRR(w,u,null,q,p,v,t,r,"food =38: mercadona, mercadonna, mercadolona, carrefour, carrefour express, carrefour market, lidl, aldi, dia_super, alcampo, eroski, consum, bonpreu, bon preu, esclat, caprabo, condis, hipercor, supercor, ahorram\xe1s, ahorra m\xe1s, ahorramas, gadis, froiz, masymas, m\xe1s y m\xe1s, hiperdino, covir\xe1n, coviran, bm, la plaza de dia, el \xe1rbol, simply, s\xe1nchez romero, costco, makro, spar, sorli, veritas, herbolario navarro, ametller, ametller origen, uvesco, lupa, familia, supersol, charter, plusfresc, valvi, walmart, soriana, chedraui, bodega aurrera, aurrera, la comer, superama, heb, \xe9xito, ara, ol\xedmpica, jumbo, l\xedder, tottus, wong, vea, plaza vea, coto, disco supermercado, tienda inglesa, metro supermercado, d1_super\nfood =9: oxxo, seven eleven, kwik e mart, opencor, tambo, okxxo\nfood eat =8: granier, vivari, santa gloria, la tahona, casa mira\nfood home clothes =70: corte ingl\xe9s, el corte ingl\xe9s, falabella, ripley, liverpool, coppel, target, sears\neat =6: starbucks, costa coffee, dunkin, dunkin donuts, rodilla, faborit, caf\xe9 de indias, llaollao, sm\xf6oy, juan valdez, caf\xe9 y t\xe9, manolo bakes, valor\neat =13: mcdonald's, mcdonalds, mc donalds, mcdonald, mcauto, burger king, burguer king, kfc, telepizza, domino's, dominos, dominos pizza, papa johns, papa john's, pizza hut, five_guys, goiko, goiko grill, tgb, the good burger, taco bell, subway, pans, pans and company, cien montaditos, 100 montaditos, montaditos, vips, foster's hollywood, fosters hollywood, foster hollywood, ginos, la tagliatella, tagliatella, la mafia, wok, udon, muerde la pasta, lizarr\xe1n, el pollo campero, pollo campero, popeyes, carl's junior, carls junior, ribs, honest greens, grosso napoletano, vicio, sibuya, nostrum\neat =22: glovo, just eat, justeat, uber eats, ubereats, deliveroo, rappi, didi food, pedidos ya, pedidosya, too good to go\ncare =18: primor, druni, sephora, douglas, arenal, clarel, bodybell, rituals, kiko, lush, body shop, the body shop, yves rocher, perfumer\xedas if, if perfumer\xedas, marvimundo, dm, rossmann, equivalenza, natura\nclothes =45: zara, mango_shop, primark, h&m, h y m, hm, bershka, pull and bear, pull & bear, pull bear, stradivarius, massimo dutti, uniqlo, lefties, springfield, cortefiel, desigual, oysho, women'secret, womensecret, women secret, tezenis, intimissimi, calzedonia, c&a, c y a, kiabi, levi's, levis, scalpers, shein, asos, zalando, vinted, parfois, bimba y lola, sfera, \xe1lvaro moreno, silbon, punto roma, el ganso, ck, calvin klein, tommy hilfiger, lacoste\nshoes clothes =65: foot locker, footlocker, camper, pikolinos, vans, converse, birkenstock, dr martens, merkal, marypaz, geox, snipes, deichmann, crocs, clarks\nsport clothes fun =50: nike, adidas, puma, decathlon, decatl\xf3n, decatlon, sprinter, intersport, jd sports, jd, forum sport, base deportes, under armour, new balance, asics, innova sport, mart\xed\ntech =90: media markt, mediamarkt, fnac, pccomponentes, pc componentes, apple store, apple, worten, phone house, xiaomi, samsung, coolmod, cex, back market, elektra, best buy, tien21\ngaming fun tech =45: game, game stop, gamestop, playstation store, playstation plus, ps plus, xbox game pass, game pass, nintendo online, nintendo eshop, epic games\nhome furniture =30: zara home, h&m home, maisons du monde, casa_shop, tiger, flying tiger, muy mucho, la tienda home, gato preto, primeriti\nhome food =8: bazar chino, bazar, tienda de chinos, el chino, action, normal, todo a cien, tedi\nfurniture home =80: ikea, conforama, jysk, kave home, sklum, westwing, muebles la f\xe1brica, merkamueble, banak importa, tok y stok\ntools home garden =40: leroy merlin, leroy merl\xedn, leroy, brico depot, bricodepot, bricomart, obramat, bauhaus, bricor, aki, brico, sodimac, easy, home depot, wurth, cadena 88\ngarden home =25: verdecora, jardiland\ncrafts hobby fun =18: manualidades abacus, abacus, tiger manualidades, la mercer\xeda de la abuela\nbooks fun school =18: casa del libro, la casa del libro, gandhi, el ateneo, crisol, carlin, amazon kindle, el s\xf3tano, planeta agostini\nfuel car transit =48: repsol, cepsa, moeve, galp, shell, bp, ballenoil, petroprix, plenoil, petronor, avia, campsa, esso, q8, pemex, ypf, copec, terpel, primax, petroper\xfa, plenergy, tesla supercharger, iberdrola carga, zunder, wenea, ionity\ncar =60: norauto, midas, feu vert, aurgi, euromaster, autodoc, race, oscaro, carglass, confortauto\ntransit =12: uber, cabify, bolt, free now, freenow, didi, indrive, renfe, ouigo, iryo, avlo, alsa, avanza, blablacar, bla bla car, flixbus, emt, tmb, fgc, lime, bird patinete, dott, tier, bicing, sevici, valenbisi, zity, wible, sharenow, free2move, acciona moto, cooltra, transmilenio, metro de madrid, sube, tarjeta sube, monbus, socibus, damas\ntravel transit fun =160: airbnb, booking, booking.com, vueling, iberia, ryanair, easyjet, air europa, volotea, binter, wizz air, lufthansa, latam, avianca, aerom\xe9xico, volaris, viva aerobus, aerol\xedneas argentinas, expedia, trivago, edreams, logitravel, atr\xe1palo, halc\xf3n viajes, viajes el corte ingl\xe9s, nh, meli\xe1, barcel\xf3, ibis, paradores, parador, hertz, europcar, sixt, avis, goldcar, record go, bale\xe0ria, trasmediterr\xe1nea, despegar, hostelworld, skyscanner\nkids clothes =30: pr\xe9natal, prenatal, mayoral, zippy, mothercare, chicco, bebitus\ntoys kids fun gifts =28: toys r us, toysrus, juguettos, imaginarium, toy planet, drim, abacus juguetes, juguetr\xf3nica, eurekakids, lego store, disney store\npets =35: kiwoko, tiendanimal, tienda animal, zooplus, mascoteros, petco, maskota, miscota\nhealth =45: sanitas consulta, vitaldent, general \xf3ptica, alain afflelou, afflelou, multi\xf3pticas, visionlab, \xf3ptica universitaria, specsavers, amplifon, gaes, doctoralia, mifarma, promofarma, farmatodo, farmacias del ahorro, cruz verde, holland & barrett\nsubs fun =13: netflix, spotify, disney plus, disney+, disney, hbo, hbo max, max_tv, amazon prime, prime video, prime, movistar plus, movistar+, dazn, filmin, apple music, apple tv, apple one, icloud, google one, google drive, dropbox, youtube premium, youtube music, youtube, crunchyroll, skyshowtime, sky showtime, atresplayer, mitele, rakuten tv, audible, storytel, kindle unlimited, nextory, tidal, deezer, twitch, office 365, microsoft 365, adobe, photoshop, canva, chatgpt, chat gpt, claude, notion, tinder, bumble, duolingo, strava, linkedin, linkedin premium, el pa\xeds, el mundo, la vanguardia, vix, blim, paramount plus, paramount+\nsport fun =32: basic fit, basic-fit, mcfit, mc fit, vivagym, viva gym, altafit, anytime fitness, synergym, go fit, metropolitan, holmes place, dir, fitup, smart fit, smartfit, sportia, brooklyn fitboxing, urban sports, gympass, andjoy, fitness park\nphone subs housing =30: movistar, vodafone, orange, yoigo, masm\xf3vil, m\xe1sm\xf3vil, mas movil, pepephone, lowi, digi, simyo, jazztel, o2, finetwork, lebara, euskaltel, telcel, claro, entel, wom, at&t, telef\xf3nica, rep\xfablica m\xf3vil, amena\npower housing =70: iberdrola, endesa, naturgy, repsol luz, totalenergies, total energies, holaluz, octopus energy, octopus, edp, curenerg\xeda, energ\xeda xxi, cfe, edenor, edesur, enel, nedgia\nhousing =45: canal de isabel ii, canal de isabel segunda, aig\xfces de barcelona, aguas de barcelona, emasa, securitas direct, securitas, prosegur, idealista, bluespace\ninsurance car housing =60: mapfre, mutua madrile\xf1a, l\xednea directa, linea directa, axa, allianz, generali, zurich, verti, qualitas auto, g\xe9nesis, pelayo, direct seguros, santa luc\xeda, santaluc\xeda, ocaso, catalana occidente, reale\ninsurance health =60: sanitas, adeslas, dkv, asisa, segurcaixa\npost office home =8: correos express, seur, mrw, dhl, ups, fedex, gls, nacex, inpost, celeritas, packlink, servientrega, estafeta\ngifts gov =20: unicef, cruz roja, m\xe9dicos sin fronteras, c\xe1ritas, save the children, greenpeace, wwf, aldeas infantiles, interm\xf3n, oxfam, teaming, gofundme, wikipedia\ngifts =25: interflora, etsy, smartbox, wonderbox, la vida es bella, colvin\nfun =12: cinesa, yelmo, yelmo cines, kin\xe9polis, ocine, cin\xe9polis, cinemex, cinemark, parque warner, port aventura, portaventura, isla m\xe1gica, tibidabo, siam park, terra m\xedtica, prado, museo del prado, reina sof\xeda, ticketmaster, entradas.com, fever, taquilla.com, el corte ingl\xe9s entradas, bernab\xe9u, camp nou, codere, bet365, once_loter\xeda, loter\xedas\nsavings =100: myinvestor, indexa, indexa capital, trade republic, degiro, etoro, coinbase, binance, finizens, scalable, trading_212\n? =30: amazon, ebay, wallapop, milanuncios, aliexpress, ali express, temu, mercado libre, mercadolibre, linio, miravia, klarna, el rastro, rastro, mercadillo, centro comercial, internet compra, tienda online, cosas, compras, cosillas, cosa, varios, tonter\xedas, chorradas, caprichos, capricho\n",A.eok(),"eat =3: caf\xe9, caf\xe9s, cafecito, cafelito, caf\xe9 con leche, caf\xe9 solo, cortado, cortados, cortadito, carajillo, americano, capuchino, cappuccino, latte, descafeinado, caf\xe9 con hielo, manchado, teh, tehs, infusi\xf3n, matcha, chai, chocolate caliente, churros, chocolate con churros, porras, helado, helados, granizado, horchata, batido, smoothie, gofre, crepe, tostada, tostadas, tostada con tomate, pincho de tortilla, pincho, pinchos, pintxo, pintxos, tapa, montadito, montaditos, empanadilla, arepa, arepas, empanada, empanadas, donut, donuts, medialunas, tinto de verano, merienda, almuerzo r\xe1pido, desayuno, desayunos, desayunar, merendar, desayunado, merendado\neat =5: ca\xf1a, ca\xf1as, ca\xf1ita, ca\xf1itas, cerveza, cervezas, cervecita, cervecitas, birra, birras, chela, chelas, tercio, tercios, quinto, clara, vermut, verm\xfa, copa de vino, copas de vino, vinito, refresco, chupito, chupitos, sidra, tubo, jarra de cerveza\nfun eat =12: copa, copas, cubata, cubatas, gintonic, gin tonic, gin t\xf3nic, c\xf3ctel, c\xf3cteles, mojito, mojitos, ronda, ronda de cervezas, botell\xf3n\neat =13: men\xfa, men\xfa del d\xeda, bocadillo, bocadillos, bocata, bocatas, bocadillo de jam\xf3n, s\xe1ndwich, hamburguesa, hamburguesas, pizza, pizzas, kebab, kebabs, durum, falafel, shawarma, burrito, burritos, taco, tacos, nachos, quesadilla, perrito, perrito caliente, perritos, hot dog, ramen, sushi, poke, noodles, fideos chinos, curry, dumplings, tapas, tapeo, raci\xf3n, raciones, paella, pollo asado, comida r\xe1pida, ensaladilla, patatas bravas, bravas, croquetas, calamares, food truck, completo, chifa, ceviche, pupusas, tamales, chorip\xe1n, plato combinado, plato del d\xeda, brunch, comida del trabajo\neat =25: comida, comidas, almuerzo, almuerzos, almorzar, cena, cenas, cenar, cenita, comer, comido, cenado, comer fuera, comida fuera, cena fuera, cena de empresa, cena de navidad, restaurante, restaurantes, comida a domicilio, comida para llevar, para llevar, domicilio, buffet, buf\xe9, asador, marisquer\xeda, mes\xf3n, pizzer\xeda, hamburgueser\xeda, kebab turco, parrillada, asado, barbacoa, italiano, chino, japon\xe9s, mexicano, indio, tailand\xe9s, argentino, vegetariano, taquer\xeda, comida china, comida japonesa, comida italiana, comida india\neat =7: cafeter\xeda, cafeter\xedas, bar, bares, helader\xeda, churrer\xeda, teter\xeda, cantina, comedor, chiringuito, terraza, taberna, tasca, bodega, cervecer\xeda, bar de tapas, fonda, antro\nfood =35: compra, la compra, compra semanal, compra de la semana, compra del mes, compra grande, supermercado, supermercados, s\xfaper, super, hipermercado, mercado, mercadillo de fruta, alimentaci\xf3n, comida para la semana, comida para casa, ultramarinos, tienda de alimentaci\xf3n, tienda del barrio, tienda de la esquina, chinos, despensa, mandado, v\xedveres, abarrotes, verduler\xeda, fruter\xeda, frutero, herbolario\nfood =4: leche, pan, barra de pan, barra, pan de molde, huevos, huevo, docena de huevos, mantequilla, margarina, queso, queso fresco, queso rallado, yogur, yogures, nata, harina, az\xfacar, sal, pimienta, arroz, pasta, macarrones, espaguetis, cereales, avena, granola, miel, mermelada, crema de cacahuete, nocilla, k\xe9tchup, mayonesa, mostaza, aceite, aceite de oliva, vinagre, especias, tofu, hummus, tortillas, tortilla, alubias, jud\xedas, lentejas, garbanzos, frijoles, tomate, tomates, patatas, papas, papa, cebolla, cebollas, ajo, ajos, zanahorias, pepino, pepinos, lechuga, ensalada, espinacas, br\xf3coli, champi\xf1ones, setas, pimientos, aguacate, aguacates, palta, ma\xedz, calabac\xedn, berenjena, fruta, frutas, verdura, verduras, manzanas, manzana, pl\xe1tanos, pl\xe1tano, bananas, naranjas, limones, limas, fresas, frutillas, ar\xe1ndanos, uvas, mel\xf3n, sand\xeda, pi\xf1a, mango, mangos, peras, melocotones, cerezas, kiwis, mandarinas, nueces, almendras, cacahuetes, pipas, pasas, frutos secos, coca cola, cocacola, pepsi, fanta, limonada, zumo, zumos, zumo de naranja, jugo, jugos, agua, agua con gas, botella de agua, garrafa de agua, bebida energ\xe9tica, monster, red bull, bolsitas de t\xe9, caf\xe9 molido, caf\xe9 en grano, c\xe1psulas de caf\xe9, leche de avena, leche de almendras, leche de soja, chocolate, tableta de chocolate, chuches, chucher\xedas, golosinas, caramelos, chicle, chicles, patatas fritas, palomitas, galletas, aperitivos, snacks, bollos, boller\xeda, magdalenas, palmera, napolitana, croissant, cruas\xe1n, ensaimada, baguette, pizza congelada, congelados, platos preparados, barritas, hielo, hielos, caldo, sopa, gazpacho, aceitunas, at\xfan, pan rallado, levadura, tarta, pastel, pasteles, rosc\xf3n, turr\xf3n, polvorones, mazap\xe1n, uvas de nochevieja\nfood =12: carne, ternera, carne picada, filetes, pollo, pechuga, pechugas, cerdo, lomo, bacon, beicon, jam\xf3n, jam\xf3n serrano, jam\xf3n ib\xe9rico, chorizo, salchich\xf3n, fuet, embutido, embutidos, fiambre, salchichas, pavo, salm\xf3n, merluza, bacalao, pescado, gambas, langostinos, marisco, mejillones, pulpo, vino, vinos, botella de vino, vino tinto, vino blanco, cava, champ\xe1n, vodka, whisky, ginebra, ron, tequila, licor, alcohol, pack de cervezas, caja de cervezas, carnicer\xeda, carnicero, pescader\xeda, pescadero, charcuter\xeda, panader\xeda, panadero, pasteler\xeda, confiter\xeda, tarta de cumplea\xf1os\ncare =8: champ\xfa, acondicionador, mascarilla, gel, gel de ducha, jab\xf3n, jab\xf3n de manos, pasta de dientes, dent\xedfrico, cepillo de dientes, hilo dental, enjuague bucal, colutorio, desodorante, maquinilla, maquinillas, cuchillas, cuchillas de afeitar, espuma de afeitar, aftershave, crema, crema hidratante, crema de manos, crema facial, crema solar, protector solar, b\xe1lsamo labial, cacao labial, algod\xf3n, bastoncillos, discos de algod\xf3n, tampones, compresas, pa\xf1uelos, kleenex, toallitas, gomina, laca, tinte, tinte de pelo, gomas de pelo, cepillo del pelo, peine, pinzas, corta\xfa\xf1as, lima de u\xf1as, condones, preservativos, gel hidroalcoh\xf3lico, desmaquillante, droguer\xeda, productos de higiene\ncare =22: maquillaje, pintalabios, labial, r\xedmel, base de maquillaje, corrector, esmalte, esmalte de u\xf1as, pintau\xf1as, perfume, colonia, cosm\xe9ticos, cosm\xe9tica, s\xe9rum, contorno de ojos, plancha del pelo, secador, secador de pelo, rizador, cepillo el\xe9ctrico, perfumer\xeda\nhair care =22: peluquer\xeda, peluquero, peluquera, corte de pelo, corte de cabello, corte, cortarme el pelo, cortado el pelo, mechas, barbero, barber\xeda, sal\xf3n de belleza, est\xe9tica\ncare =35: manicura, pedicura, u\xf1as, depilaci\xf3n, depilarme, l\xe1ser, limpieza facial, masaje, masajes, spa, balneario, sauna, sol\xe1rium, tatuaje, tattoo, piercing, cejas, pesta\xf1as\nclothes =32: camisa, camisas, camiseta, camisetas, polo, blusa, top, jersey, jers\xe9is, jerseys, su\xe9ter, sudadera, sudaderas, rebeca, chaqueta, chaquetas, vaqueros, tejanos, jeans, pantal\xf3n, pantalones, pantalones cortos, bermudas, leggings, mallas, ch\xe1ndal, falda, vestido, vestidos, traje, americana de vestir, abrigo, chaquet\xf3n, gabardina, chubasquero, anorak, plumas, plum\xedfero, parka, chaleco, corbata, cintur\xf3n, bufanda, guantes, gorro, gorra, sombrero, ba\xf1ador, bikini, pijama, pijamas, bata, uniforme, ropa, ropa de deporte, ropa de invierno, disfraz, esmoquin, remera, playera, campera, chamarra, buzo, conjunto\nkids clothes =25: ropa de beb\xe9, ropa del beb\xe9, ropa para el beb\xe9, ropa de ni\xf1o, ropa de los ni\xf1os, ropa para los ni\xf1os\nclothes =12: calcetines, calcetas, ropa interior, calzoncillos, bragas, sujetador, sost\xe9n, medias, pantis, tintorer\xeda, lavander\xeda, modista, sastre, arreglo de ropa, bajos del pantal\xf3n\nclothes jewelry =40: bolso, bolsos, cartera, monedero, gafas de sol, paraguas, mochila, ri\xf1onera\nshoes clothes =65: zapatos, zapato, zapatillas, zapatillas de deporte, tenis, deportivas, bambas, botas, botines, sandalias, tacones, chanclas, zapatillas de casa, pantuflas, mocasines, zapater\xeda, zapatero, plantillas, cordones, botas de monta\xf1a, botas de f\xfatbol\njewelry clothes gifts =70: reloj, collar, pendientes, aretes, pulsera, anillo, anillo de compromiso, alianzas, joya, joyas, joyer\xeda, relojer\xeda, broche\ntech =22: cargador, cargador del m\xf3vil, cable, cable usb, cable hdmi, adaptador, bater\xeda externa, powerbank, pendrive, memoria usb, usb, tarjeta de memoria, rat\xf3n, alfombrilla, funda, funda del m\xf3vil, protector de pantalla, alargador, alargadera, regleta, ladr\xf3n, pilas, tinta, cartuchos, cartuchos de tinta, t\xf3ner, router, webcam, bater\xedas\ntech =90: auriculares, cascos, airpods, teclado, altavoz, altavoces, altavoz bluetooth, disco duro, ssd, monitor, impresora, esc\xe1ner, smartwatch, reloj inteligente, pulsera de actividad, kindle, alexa, proyector, barra de sonido, mando a distancia, tarjeta gr\xe1fica, dron, cambio de pantalla, pantalla del m\xf3vil, arreglar el m\xf3vil, reparaci\xf3n del m\xf3vil, reparaci\xf3n del ordenador\ntech =650: port\xe1til, ordenador, ordenadores, ordenador port\xe1til, computadora, laptop, pc, macbook, imac, tablet, ipad, iphone, tel\xe9fono nuevo, m\xf3vil nuevo, tel\xe9fono m\xf3vil nuevo, celular nuevo, televisi\xf3n, televisor, tele, smart tv, c\xe1mara, c\xe1mara de fotos\ntech gaming =45: mando, mando de la play, rat\xf3n gaming\ngaming fun tech =350: playstation, play, xbox, nintendo switch, nintendo, switch, consola, videoconsola, steam deck\ngaming fun =35: videojuego, videojuegos, juego de la play, juego del ordenador, juego, juegos, steam, skins, dlc, pavos de fortnite\nmusic fun tech =30: cuerdas de guitarra, vinilo, vinilos, disco, discos, cd, partituras, p\xfaas, baquetas\nmusic fun hobby =250: guitarra, piano, ukelele, viol\xedn, bater\xeda, bajo, micr\xf3fono, amplificador\nmusic kids school fun =40: clase de guitarra, clases de guitarra, clases de piano, clases de m\xfasica, clases de canto\noffice school =8: bol\xedgrafo, bol\xedgrafos, boli, bolis, l\xe1piz, l\xe1pices, cuaderno, cuadernos, libreta, papel, folios, paquete de folios, sobres, grapas, grapadora, carpeta, carpetas, archivador, subrayador, subrayadores, rotulador, rotuladores, goma de borrar, regla, post its, calculadora, agenda, calendario, papeler\xeda, material de oficina, pegamento, celo, fotocopias, copias, impresi\xf3n, copister\xeda, imprimir\nschool office =40: material escolar, libros de texto, libros del cole, academia, clases particulares, clases de ingl\xe9s, clase de ingl\xe9s, curso, curso de ingl\xe9s, curso online, seminario, excursi\xf3n, excursi\xf3n del cole, comedor escolar, comedor del cole, udemy, tasas de examen, examen, oposiciones\nschool =600: matr\xedcula, matr\xedcula de la universidad, m\xe1ster, universidad, colegio, cole, mensualidad del colegio, colegiatura\nbooks fun school =16: libro, libros, novela, c\xf3mic, c\xf3mics, tebeo, manga, ebook, audiolibro, librer\xeda, cuento, cuentos\nbooks fun subs =3: revista, revistas, peri\xf3dico, prensa, quiosco, kiosco, diario\nhome care =6: papel higi\xe9nico, papel de cocina, rollo de cocina, servilletas, lavavajillas, pastillas del lavavajillas, fregasuelos, detergente, suavizante, lej\xeda, amoniaco, productos de limpieza, cosas de limpieza, limpiacristales, estropajos, estropajo, bayetas, bayeta, bolsas de basura, papel de aluminio, papel film, film transparente, papel de horno, bolsas de congelar, escoba, fregona, mocho, cubo, recogedor, guantes de goma, ambientador, insecticida, matamoscas, bombilla, bombillas, cerillas, antical, desatascador, quitamanchas, tendedero, pinzas de la ropa, perchas, tabla de planchar, cubo de basura, cosas de la casa, cosas para casa, limpieza\nhome clothes =8: lavadoras, lavander\xeda autoservicio, colada\nkitchen home furniture =22: sart\xe9n, sartenes, olla, ollas, cazo, cacerola, plato, platos, cuenco, cuencos, bol, taza, tazas, vaso, vasos, copas de cristal, cubiertos, tenedores, cucharas, cuchillo, cuchillos, tabla de cortar, bandeja de horno, sacacorchos, abrelatas, abridor, t\xe1per, t\xe1pers, tupper, tuppers, vajilla, trapos de cocina, manopla, b\xe1scula de cocina, filtro de agua, pelador, rallador, colador, fiambrera, menaje\nkitchen home tech =60: tostadora, hervidor, batidora, licuadora, cafetera, microondas, freidora de aire, airfryer, air fryer, robot de cocina, thermomix, olla expr\xe9s, sandwichera, exprimidor\nhome tech furniture =300: aspiradora, aspirador, roomba, lavadora, secadora, nevera, frigor\xedfico, refrigeradora, heladera, congelador, lavaplatos, horno, vitrocer\xe1mica, cocina, plancha, ventilador, calefactor, estufa, radiador, aire acondicionado, deshumidificador, humidificador, m\xe1quina de coser, electrodom\xe9stico, electrodom\xe9sticos, detector de humo\nhome housing =45: asistenta, limpiadora, se\xf1ora de la limpieza, chica de la limpieza, persona de la limpieza, empleada del hogar, muchacha\ndecor furniture home =30: vela, velas, jarr\xf3n, marco, marcos, p\xf3ster, cuadro, cuadros, espejo, alfombra, cortinas, cortina, persianas, estores, almohada, almohadas, coj\xedn, cojines, manta, mantas, colcha, edred\xf3n, n\xf3rdico, s\xe1banas, funda n\xf3rdica, toalla, toallas, alfombrilla de ba\xf1o, felpudo, cortina de ducha, mantel, l\xe1mpara, l\xe1mparas, flexo, luces de navidad, despertador, caja de almacenaje, cajas de almacenaje, cesta, decoraci\xf3n, adornos, \xe1rbol de navidad, adornos de navidad, bel\xe9n, papel pintado, perchero\nfurniture =230: sof\xe1, sof\xe1s, sill\xf3n, butaca, silla, sillas, mesa, mesita, mesa de centro, mesa del comedor, escritorio, silla de oficina, estanter\xeda, estanter\xedas, estante, balda, baldas, armario, c\xf3moda, vitrina, mesilla, mesita de noche, cama, somier, colch\xf3n, taburete, taburetes, mueble, muebles, mueble de la tele, cuna\ntools home decor =18: destornillador, tornillos, tuercas, clavos, martillo, brocas, llave inglesa, alicates, sierra, metro para medir, escalera, caja de herramientas, lija, pintura, brocha, brochas, rodillo, pintura de pared, barniz, yeso, masilla, silicona, pegamento fuerte, superglue, cinta americana, cinta aislante, madera, tablas, azulejos, grifo, alcachofa de la ducha, bisagras, tacos de pared, candado, cerradura, copia de llaves, copia de la llave, llaves, enchufe, interruptor, ferreter\xeda, bricolaje, herramientas, herramienta, material de obra\ntools home housing =110: taladro, taladradora, manitas, fontanero, plomero, electricista, cerrajero, pintor, carpintero, alba\xf1il, reparaci\xf3n, reparaciones, arreglo, reforma, t\xe9cnico de la caldera, revisi\xf3n de la caldera, caldera\ngarden home decor =16: planta, plantas, semillas, tierra, tierra para macetas, sustrato, abono de plantas, fertilizante, maceta, macetas, manguera, regadera, pala, rastrillo, tijeras de podar, vivero, jardiner\xeda, jard\xedn, carb\xf3n, carb\xf3n para la barbacoa, c\xe9sped\ngarden home furniture =180: cortac\xe9sped, parrilla, muebles de jard\xedn, sombrilla, jardinero, piscina hinchable\ncrafts hobby fun =13: lana, ovillos, tela, telas, hilo, hilos, agujas, abalorios, lienzo, lienzos, acuarelas, acr\xedlicos, pinturas, ceras, l\xe1pices de colores, pinceles, manualidades, material de manualidades, pegatinas, purpurina, plastilina, arcilla, mercer\xeda, costura\nhobby fun =35: maqueta, maquetas, miniaturas, warhammer, cartas pok\xe9mon, sobres de cartas, cromos, coleccionables, telescopio, clase de cer\xe1mica, clases de cer\xe1mica, cer\xe1mica, clases de baile, clase de baile, clases de cocina, clases de pintura\nfun =12: cine, pel\xedcula, pel\xedculas, peli, pelis, entradas de cine, entrada de cine, entradas del cine, teatro, entradas del teatro, museo, museos, exposici\xf3n, galer\xeda, zoo, zool\xf3gico, acuario, parque de atracciones, parque acu\xe1tico, feria, atracciones, circo, bolos, bolera, minigolf, escape room, sala de escape, karaoke, bingo, recreativos, billar, patinaje, pista de hielo, karts, mon\xf3logo, mon\xf3logos, visita guiada, tour, paseo en barco, loter\xeda, d\xe9cimo, d\xe9cimos, d\xe9cimo de loter\xeda, loter\xeda de navidad, quiniela, primitiva, euromillones, bonoloto, rasca, cup\xf3n, casino, apuesta, apuestas, juego de mesa, juegos de mesa, puzle, puzzle, baraja, cartas, ocio\nfun party =45: concierto, conciertos, entradas del concierto, entrada del concierto, festival, espect\xe1culo, \xf3pera, ballet, musical, entradas, entrada, discoteca, disco, entrada de la discoteca, noche de fiesta, salir de fiesta, fiesta, partido, partido de f\xfatbol, entradas del partido, entradas del f\xfatbol, guardarropa, salir\nparty fun home =18: globos, decoraci\xf3n de fiesta, fuegos artificiales, petardos, platos de papel, fiesta de cumplea\xf1os, cotill\xf3n, confeti, pi\xf1ata, bengalas\nsport fun =35: gimnasio, gym, gimnasia, cuota del gimnasio, yoga, clase de yoga, clases de yoga, pilates, clase de pilates, spinning, entrenador personal, entrenador, nataci\xf3n, clases de nataci\xf3n, piscina, escalada, roc\xf3dromo, boulder, tenis de mesa, clases de tenis, pista de tenis, p\xe1del, pista de p\xe1del, clases de p\xe1del, b\xe1dminton, squash, golf, f\xfatbol, f\xfatbol sala, club de f\xfatbol, artes marciales, karate, k\xe1rate, judo, boxeo, equitaci\xf3n, clases de equitaci\xf3n, esqu\xed, forfait, forf\xe1it, snowboard, surf, clase de surf, clases de surf, inscripci\xf3n de la carrera, carrera, dorsal, marat\xf3n, media marat\xf3n, crossfit\nsport fun =28: bal\xf3n, pelota, pelotas, pala de p\xe1del, pelotas de p\xe1del, raqueta, mancuernas, pesas, esterilla, esterilla de yoga, comba, gafas de nataci\xf3n, gafas de nadar, gorro de piscina, prote\xednas, prote\xedna, creatina, botella de deporte, bolsa de deporte, monopat\xedn, patines, esqu\xeds, cinta de correr, bici est\xe1tica, camiseta de f\xfatbol\noutdoor sport travel fun =45: tienda de campa\xf1a, saco de dormir, hornillo, linterna, frontal, nevera port\xe1til, camping, ca\xf1a de pescar, cebo, licencia de pesca, pesca, kayak, bastones\nbike transit sport car =28: bici, bicicleta, bicis, taller de bicis, arreglo de la bici, c\xe1mara de la bici, candado de la bici, casco, casco de la bici, luces de la bici, bomba de la bici, rueda de la bici, cadena de la bici, patinete el\xe9ctrico, patinete\nfuel car transit =50: gasolina, tanque, llenar el tanque, gasoil, gas\xf3leo, di\xe9sel, combustible, gasolinera, estaci\xf3n de servicio, repostar, repostado, echar gasolina, echado gasolina, echar gasoil, dep\xf3sito lleno, llenar el dep\xf3sito, llenado el dep\xf3sito, llen\xe9 el dep\xf3sito, lleno, nafta, bencina, sin plomo, tanquear\nfuel car transit =15: cargar el coche, carga del coche, recarga del coche, punto de carga, electrolinera\nparking car fuel transit =4: parking, p\xe1rking, aparcamiento, aparcar, aparcado, parqu\xedmetro, zona azul, zona verde, ora, estacionamiento, estacionar, ticket del parking, garaje\ncar fuel transit =9: lavado del coche, lavar el coche, lavado de coche, autolavado, t\xfanel de lavado, lavadero, peaje, peajes, autopista, l\xedquido limpiaparabrisas, ambientador del coche, caseta\ncar fuel transit =180: lavado, coche, carro, taller, mec\xe1nico, reparaci\xf3n del coche, revisi\xf3n del coche, arreglo del coche, cambio de aceite, neum\xe1ticos, neum\xe1tico, ruedas, rueda, ruedas del coche, frenos, pastillas de freno, itv, parabrisas, luna del coche, limpiaparabrisas, escobillas, bater\xeda del coche, aceite del motor, recambios, letra del coche, pr\xe9stamo del coche, plazo del coche, impuesto de circulaci\xf3n, autoescuela, clases de conducir, clase de conducir, pr\xe1ctica de coche, carnet de conducir, gr\xfaa, moto, motocicleta, revisi\xf3n de la moto, casco de la moto\ncar fuel transit gov =70: multa, multas, multa de aparcamiento, multa de tr\xe1fico, multa de velocidad\ninsurance car housing =70: seguro del coche, seguro de coche, seguro de la moto, seguro del auto\ntransit =6: autob\xfas, autobuses, bus, buses, billete de autob\xfas, billete de bus, metro, billete de metro, tranv\xeda, metrob\xfas, bonob\xfas, bono metro, bonometro, bono de metro, bono transporte, abono transporte, abono de transporte, abono mensual, tarjeta de transporte, tarjeta metro, billete, billetes, recarga de la tarjeta de transporte, colectivo, micro, pesero, combi, bicimad, patinete compartido, transporte p\xfablico, pasaje\ntransit =30: tren, trenes, billete de tren, billetes de tren, cercan\xedas, ave, billete de ave, renfe cercan\xedas, ferry, vuelta a casa en tren\ntransit =12: taxi, taxis, carrera de taxi, coche compartido, lanzadera\ntravel transit fun =180: vuelo, vuelos, avi\xf3n, billete de avi\xf3n, billetes de avi\xf3n, pasaje de avi\xf3n, pasajes de avi\xf3n, hotel, hoteles, noche de hotel, hostal, albergue, pensi\xf3n de viaje, casa rural, apartamento de vacaciones, viaje, viajes, vacaciones, escapada, crucero, alojamiento, resort, alquiler de coche, coche de alquiler, seguro de viaje, excursi\xf3n de fin de semana\ntravel transit fun =35: maleta, maletas, facturar maleta, facturaci\xf3n de maleta, equipaje, adaptador de viaje, visado, fotos de carnet, tasa tur\xedstica, souvenir, souvenirs, recuerdos, consigna, taquilla\nkids care =18: pa\xf1ales, pa\xf1al, toallitas del beb\xe9, potitos, potito, leche de f\xf3rmula, leche del beb\xe9, chupete, chupetes, biber\xf3n, biberones, cosas del beb\xe9, cosas para el beb\xe9, baberos, babero, beb\xe9, cosas de los ni\xf1os\nkids =150: carrito, carrito del beb\xe9, cochecito, silla del coche, silla de paseo, trona, vigilabeb\xe9s, guarder\xeda, guarde, canguro, ni\xf1era, pensi\xf3n alimenticia, campamento, campamento de verano, extraescolares, extraescolar, ludoteca\nkids fun =9: parque de bolas, tiovivo\nkids gifts =10: paga de los ni\xf1os, paga de la ni\xf1a, paga del ni\xf1o, paga semanal de los ni\xf1os, ratoncito p\xe9rez\ntoys kids fun gifts =22: juguete, juguetes, lego, legos, mu\xf1eca, mu\xf1eco, mu\xf1ecas, barbie, peluche, peluches, playmobil, coche de juguete, cometa, pompas de jab\xf3n, jugueter\xeda\npets =25: comida para el perro, comida del perro, comida de perro, comida para perros, comida para el gato, comida del gato, comida de gato, comida para gatos, comida de las mascotas, pienso, pienso del perro, pienso del gato, pienso para el perro, pienso para el gato, croquetas del perro, croquetas para el perro, alpiste, comida de peces, comida para peces, comida para los peces, pienso para peces, peces, peces de colores, pez dorado, pez de colores, plantas para el acuario, plantas de acuario, filtro del acuario, filtro para el acuario, bomba del acuario, cosas para el acuario, arena del gato, arena para el gato, arena de gato, arenero, chuches del perro, chuches para el perro, premios para el perro, correa, correa del perro, collar del perro, juguete del perro, juguete para el perro, juguete del gato, bolsitas para el perro, cama del perro, cama para el perro, rascador, tienda de mascotas, tienda de animales, heno, antiparasitario, antipulgas, pecera, mascota, mascotas, perro, perra, gato, gata, gatito, cachorro, h\xe1mster, conejo, caballo, pienso del caballo, herrador, herraduras, jaula\npets health =70: veterinario, veterinaria, vete, vacuna del perro, vacunas del perro, vacuna del gato, peluquer\xeda canina, peluquero del perro, paseador de perros, residencia canina, guarder\xeda canina, adiestrador, seguro del perro\nhealth care =12: medicina, medicinas, medicamento, medicamentos, medicaci\xf3n, receta, recetas, analg\xe9sicos, aspirina, aspirinas, ibuprofeno, paracetamol, jarabe, jarabe para la tos, spray nasal, colirio, tiritas, vendas, curitas, vitaminas, vitamina, suplementos, antibi\xf3tico, antibi\xf3ticos, term\xf3metro, antihistam\xednico, pastillas, pastillas para la garganta, p\xedldora, p\xedldoras, farmacia, botica, botiqu\xedn, test de embarazo, test de covid, l\xedquido de lentillas, pomada, tapones para los o\xeddos, inhalador, magnesio, mascarillas\nhealth =65: m\xe9dico, m\xe9dicos, doctor, doctora, consulta, consulta m\xe9dica, consulta del m\xe9dico, hospital, cl\xednica, dentista, dentistas, odont\xf3logo, limpieza dental, limpieza de boca, empaste, endodoncia, corona dental, ortodoncia, ortodoncista, brackets, implante, terapia, terapeuta, psic\xf3logo, psic\xf3loga, psiquiatra, fisio, fisioterapia, fisioterapeuta, quiropr\xe1ctico, dermat\xf3logo, dermat\xf3loga, \xf3ptica, \xf3ptico, oculista, oftalm\xf3logo, revisi\xf3n de la vista, lentillas, lentes de contacto, radiograf\xeda, resonancia, an\xe1lisis de sangre, anal\xedtica, vacuna, vacunas, operaci\xf3n, cirug\xeda, urgencias, ambulancia, ginec\xf3logo, ginec\xf3loga, pediatra, pod\xf3logo, oste\xf3pata, acupuntura, aud\xedfono, muletas, traumat\xf3logo, nutricionista, logopeda\nhealth =160: gafas, gafas nuevas, gafas graduadas, lentes, anteojos\nsubs =12: suscripci\xf3n, suscripciones, suscripci\xf3n mensual, streaming, vpn, almacenamiento en la nube, suscripci\xf3n del peri\xf3dico, membres\xeda, patreon, hosting, dominio, antivirus\nphone subs housing =18: factura del m\xf3vil, factura del tel\xe9fono, factura del celular, recibo del m\xf3vil, tarifa del m\xf3vil, tarifa m\xf3vil, contrato del m\xf3vil, l\xednea del m\xf3vil, sim, tarjeta sim, saldo del m\xf3vil, recarga del m\xf3vil, recarga del celular, recargar el m\xf3vil, datos m\xf3viles, m\xf3vil, celular, tel\xe9fono\nsubs housing tech =40: internet, factura de internet, wifi, fibra, fibra y m\xf3vil, adsl, tel\xe9fono fijo, l\xednea fija\nhousing =800: alquiler, alquiler del piso, renta, renta del piso, hipoteca, cuota de la hipoteca, piso, apartamento, departamento, habitaci\xf3n, alquiler de la habitaci\xf3n, fianza, arriendo, entrada del piso\npower housing =70: luz, factura de la luz, cuenta de la luz, cuenta del gas, recibo de la luz, electricidad, factura de la electricidad, gas, factura del gas, recibo del gas, bombona, bombona de butano, butano, calefacci\xf3n, luz y gas, gas natural\nhousing =45: agua del piso, factura del agua, cuenta del agua, recibo del agua, comunidad, gastos de comunidad, cuota de la comunidad, recibo de la comunidad, comunidad de vecinos, basuras, tasa de basuras, tasa de basura, ibi, contribuci\xf3n, mudanza, cami\xf3n de mudanza, trastero, alarma, recibo, recibos, factura, facturas, expensas, administraci\xf3n\ninsurance housing =60: seguro, seguros, seguro de hogar, seguro del hogar, seguro de la casa, seguro de vida, seguro de responsabilidad civil, seguro del piso\ninsurance health =60: seguro m\xe9dico, seguro de salud, seguro dental, mutua, mutua m\xe9dica\ngifts =30: regalo, regalos, regalito, regalo de cumplea\xf1os, regalo de navidad, regalos de navidad, regalos de reyes, regalo de reyes, reyes, regalo de boda, regalo de bodas, boda, tarjeta regalo, cheque regalo, amigo invisible, detalle, detallito, regalo del d\xeda de la madre, regalo del d\xeda del padre, bautizo, comuni\xf3n\ngifts home =22: flores, ramo, ramo de flores, rosas, tulipanes, florister\xeda, florista\ngifts =4: tarjeta de cumplea\xf1os, tarjeta de felicitaci\xf3n, tarjeta de navidad, postal, postales, papel de regalo, bolsa de regalo\ngifts gov =20: donaci\xf3n, donaciones, donativo, limosna, ong, iglesia, colecta, mendigo, crowdfunding\nsmoke food fun =6: tabaco, cigarrillos, cigarros, cajetilla, cajetilla de tabaco, paquete de tabaco, paquete de cigarrillos, estanco, papel de liar, tabaco de liar, filtros, mechero, encendedor, vaper, vapeador, l\xedquido para vapear, puro, puros, cachimba, shisha, cannabis\npost office home =7: sello, sellos, env\xedo, env\xedos, gastos de env\xedo, paquete, paquetes, mensajero, mensajer\xeda, correos, carta certificada, burofax\ngov housing =50: gestor, gestor\xeda, asesor, asesor\xeda, abogado, abogada, notario, notar\xeda, pasaporte, renovaci\xf3n del pasaporte, dni, renovar el dni, certificado, partida de nacimiento, comisi\xf3n, comisi\xf3n del banco, comisiones, comisiones del banco, intereses, tasa, tasas, tr\xe1mite, cuota de aut\xf3nomos, aut\xf3nomos, seguridad social, sindicato\ngov housing =250: impuestos, impuesto, declaraci\xf3n de la renta, irpf, iva, hacienda\nsavings =100: etf, fondo indexado, fondo de inversi\xf3n, fondos, acciones, cripto, criptomonedas, bitcoin, plan de pensiones, inversi\xf3n\nincome =1800: n\xf3mina, sueldo, salario, paga extra, pensi\xf3n, jubilaci\xf3n, quincena, aguinaldo\nincome =250: bonus, bono del trabajo, prima, trabajo extra, trabajillo, chapuza, comisi\xf3n de ventas, paro, prestaci\xf3n por desempleo, prestaci\xf3n, subsidio, ayuda del estado, beca, dividendo, dividendos, horas extra, derechos de autor, finiquito, ayuda del alquiler\n",s)})
-x($,"f3k","dTD",()=>D.dN("vuelta asi yo tu el ella nosotros nosotras ellos ellas usted ustedes me te se nos os le les lo la los las mi mis su sus nuestro nuestra mio mia\nun una unos unas uno este esta esto estos estas ese esa eso esos esas aquel aquella aquello otro otra otros otras algun alguna algo alguno mismo misma mismos mismas\nde del en a al con por para desde hasta sin sobre entre hacia segun como contra tras ante bajo\ny e o u ni pero sino que porque pues si no ya tambien tampoco ademas luego despues entonces mas menos muy tan tanto mucho mucha muchos muchas poco poca todo toda todos todas cada solo solamente nada casi aproximadamente unicamente bastante alrededor mas_o_menos\nhe ha hemos han has habia haber hube hay hubo hacer hecho hago hice hizo hicimos hacemos\nsoy es son era eran fue fueron sido ser sera seria serian esta estan estaba estaban estuve estuvo estuvimos estado estar estoy estamos estando siendo\ngaste gasto gastos gastado gastar gastamos gastando gastaron pague pago pagos pagado pagar pagamos pagando pagaron pag\xf3 compre comprado comprar compramos comprando compraron costo costado costar costaron cuesta cuestan cobraron cobro valio valia vale valen valido dejado deje dejamos dejo\ncogido coger cogi cogimos pillado pille pillar pillamos llevado lleve llevar llevamos tomado tome tomar tomamos tomando ido ir voy vamos iba fui fuimos vuelto venir vine venido traido traje traer\npuesto poner pon pongo ponme ponle ponlo ponla puse apunta apuntar apuntame apuntalo anota anotar anotame anade anadir anademe agrega agregar agregame registra registrar mete meter metido meteme guarda_esto quiero quisiera querria queria necesito necesitaba tengo tenia tenido tener tuve tuvimos tuvo puedes puede podrias podria puedo dame\npedido pedir pedi pedimos encargado encargue salido sali salio salieron salimos sale salen tocado toco toca subio subido\nhoy ayer anteayer antier anoche manana tarde noche mediodia madrugada dia dias semana semanas mes meses ano anos ahora antes pronto temprano momento rato vez veces pasado pasada proximo proxima siguiente ultimo ultima ultimos ultimas primero primera primer segundo segunda tercero tercera\nlunes martes miercoles jueves viernes sabado domingo finde\nenero febrero marzo abril mayo junio julio agosto septiembre setiembre octubre noviembre diciembre\neuro euros eur centimo centimos centavo centavos pavo_moneda pavos pelas dolar dolares peso pesos sol soles total totales importe precio cantidad cuenta_total suma\neh em ehm mmm hmm ah ay oh uy bueno vale ok okay venga hola gracias favor oye mira ver vamos digamos digo perdon espera perdona claro exacto exactamente bien mal creo supongo imagino quizas quiz\xe1 igual seguro_que sabes verdad vaya jo joder hostia ostras uff uf puf\nnuevo nueva nuevos nuevas viejo vieja bueno buena buenos buenas gran grande grandes pequeno pequena caro cara baratos barato barata rico rica rapido rapida bonito bonita par\ndonde cuando quien cual cuanto cuantos cuanta cuantas aqui alli ahi alla cerca dentro fuera\ntienda sitio lugar mi_casa sitios tiendas\nmarido mujer novio novia\npersona personas gente\ntarjeta debito credito visa\nunidad unidades paquete_de bolsa cosa\ndinero gastarme comprarme comprarle\n"))
-x($,"ffc","db7",()=>D.dN("subelo subela bajalo bajala dado dio di doy dimos dar dieron da enviado envie envio enviar mandado mande mandar mando transferido transferi transferir transferencia prestado preste presto prestar devuelto devolvi devolvio devolver devolvieron debo debe debia regalado regale cobrado cobre cobramos cobrar ganado gane ganamos vendido vendi vender encontrado encontre recibido recibi ingresado ingrese ingreso ingresar ingresaron donado done perdido perdi alquilado alquile arreglado arregle reservado reserve invitado invite reparado repare ido visitado visto usado renovado renove contratado\nsaque sacado sacar saca saco retire retirado retirar retirada cajero reintegro extraje deposite depositado depositar deposito recargue recargado recargar recarga recargo cargue cargado mueve movi movido mover muevo transfiere transfiero pasa pase paso pasar pasado_v traspasa traspase traspasado traspasar traspaso ahorre ahorrado ahorrar ahorra aparte apartado apartar aparta guarde guardado guardar guarda guardo echa echado eche envia envio invierto invertido inverti meti mete metido repartido celebrado celebramos tocado llevado llenado llene lleno descuento rebaja oferta propina reserva total pago fijo mensual \n"))
-x($,"ff4","e2z",()=>B.b("(?<![a-z])(?:nomina|sueldo|salario|paga extra|(?:he |hemos )?cobrado|cobre|cobramos|(?:me|nos) (?:ha |han )?(?:pagado|pagaron|pago|pagan|paga|dieron|dio|dado|da|devuelto|devolvieron|devolvio|devuelve|devuelven|devolvera|devolveran|ingresaron|ingresado|ingreso|transferido|transfirio|transfirieron|abonado|abonaron|enviado|envio|enviaron|mandado|mando|mandaron|presto|prestado|prestaron|regalo|regalado|regalaron|reembolsado|reembolsaron|tocado|toco|hizo|hecho|debia|debian)(?! (?:un |una )?(?:descuento|rebaja))|devolucion|devoluciones|reembolso|reintegro_dinero|cashback|he devuelto|devolvi|vendi|vendido|venta de|he ganado|gane|ganado|ganamos|premio|encontre|encontrado|ingreso de|ingreso|ingresos|herede|herencia|entrada de dinero|propinas del trabajo|beca|subsidio|paro(?! de)|recibi|he recibido|recibido|me entraron|han entrado|dividendos?)(?![a-z])",!0,!1,!1))
-x($,"ffa","e2E",()=>B.b("(?<![a-z])(?:le|les) (?:he |hemos )?(?:di|dado|doy|dimos|devuelto|devolvi|devolvimos|pague|pagado|preste|prestado|deje|dejado|mande|mandado|envie|enviado|hice|hecho|transferi|transferido|regale|regalado|debia)|(?:he |hemos )?(?:prestado|preste) (?!me)|(?:me|nos) (?:ha |han )?(?:cobrado|cobraron|cobro|cobran|costo|costado)|gastado|gaste|ingreso en el gimnasio(?![a-z])",!0,!1,!1))})()};
-(a=>{a["P/J35UW0ziBtLfIeN8icuuyFOx0="]=a.current})($__dart_deferred_initializers__);
+p=B.bv($.dTK(),p)
+p.C(0,$.dbd())
+return D.aRU(w,u,null,q,p,v,t,r,"food =38: mercadona, mercadonna, mercadolona, carrefour, carrefour express, carrefour market, lidl, aldi, dia_super, alcampo, eroski, consum, bonpreu, bon preu, esclat, caprabo, condis, hipercor, supercor, ahorram\xe1s, ahorra m\xe1s, ahorramas, gadis, froiz, masymas, m\xe1s y m\xe1s, hiperdino, covir\xe1n, coviran, bm, la plaza de dia, el \xe1rbol, simply, s\xe1nchez romero, costco, makro, spar, sorli, veritas, herbolario navarro, ametller, ametller origen, uvesco, lupa, familia, supersol, charter, plusfresc, valvi, walmart, soriana, chedraui, bodega aurrera, aurrera, la comer, superama, heb, \xe9xito, ara, ol\xedmpica, jumbo, l\xedder, tottus, wong, vea, plaza vea, coto, disco supermercado, tienda inglesa, metro supermercado, d1_super\nfood =9: oxxo, seven eleven, kwik e mart, opencor, tambo, okxxo\nfood eat =8: granier, vivari, santa gloria, la tahona, casa mira\nfood home clothes =70: corte ingl\xe9s, el corte ingl\xe9s, falabella, ripley, liverpool, coppel, target, sears\neat =6: starbucks, costa coffee, dunkin, dunkin donuts, rodilla, faborit, caf\xe9 de indias, llaollao, sm\xf6oy, juan valdez, caf\xe9 y t\xe9, manolo bakes, valor\neat =13: mcdonald's, mcdonalds, mc donalds, mcdonald, mcauto, burger king, burguer king, kfc, telepizza, domino's, dominos, dominos pizza, papa johns, papa john's, pizza hut, five_guys, goiko, goiko grill, tgb, the good burger, taco bell, subway, pans, pans and company, cien montaditos, 100 montaditos, montaditos, vips, foster's hollywood, fosters hollywood, foster hollywood, ginos, la tagliatella, tagliatella, la mafia, wok, udon, muerde la pasta, lizarr\xe1n, el pollo campero, pollo campero, popeyes, carl's junior, carls junior, ribs, honest greens, grosso napoletano, vicio, sibuya, nostrum\neat =22: glovo, just eat, justeat, uber eats, ubereats, deliveroo, rappi, didi food, pedidos ya, pedidosya, too good to go\ncare =18: primor, druni, sephora, douglas, arenal, clarel, bodybell, rituals, kiko, lush, body shop, the body shop, yves rocher, perfumer\xedas if, if perfumer\xedas, marvimundo, dm, rossmann, equivalenza, natura\nclothes =45: zara, mango_shop, primark, h&m, h y m, hm, bershka, pull and bear, pull & bear, pull bear, stradivarius, massimo dutti, uniqlo, lefties, springfield, cortefiel, desigual, oysho, women'secret, womensecret, women secret, tezenis, intimissimi, calzedonia, c&a, c y a, kiabi, levi's, levis, scalpers, shein, asos, zalando, vinted, parfois, bimba y lola, sfera, \xe1lvaro moreno, silbon, punto roma, el ganso, ck, calvin klein, tommy hilfiger, lacoste\nshoes clothes =65: foot locker, footlocker, camper, pikolinos, vans, converse, birkenstock, dr martens, merkal, marypaz, geox, snipes, deichmann, crocs, clarks\nsport clothes fun =50: nike, adidas, puma, decathlon, decatl\xf3n, decatlon, sprinter, intersport, jd sports, jd, forum sport, base deportes, under armour, new balance, asics, innova sport, mart\xed\ntech =90: media markt, mediamarkt, fnac, pccomponentes, pc componentes, apple store, apple, worten, phone house, xiaomi, samsung, coolmod, cex, back market, elektra, best buy, tien21\ngaming fun tech =45: game, game stop, gamestop, playstation store, playstation plus, ps plus, xbox game pass, game pass, nintendo online, nintendo eshop, epic games\nhome furniture =30: zara home, h&m home, maisons du monde, casa_shop, tiger, flying tiger, muy mucho, la tienda home, gato preto, primeriti\nhome food =8: bazar chino, bazar, tienda de chinos, el chino, action, normal, todo a cien, tedi\nfurniture home =80: ikea, conforama, jysk, kave home, sklum, westwing, muebles la f\xe1brica, merkamueble, banak importa, tok y stok\ntools home garden =40: leroy merlin, leroy merl\xedn, leroy, brico depot, bricodepot, bricomart, obramat, bauhaus, bricor, aki, brico, sodimac, easy, home depot, wurth, cadena 88\ngarden home =25: verdecora, jardiland\ncrafts hobby fun =18: manualidades abacus, abacus, tiger manualidades, la mercer\xeda de la abuela\nbooks fun school =18: casa del libro, la casa del libro, gandhi, el ateneo, crisol, carlin, amazon kindle, el s\xf3tano, planeta agostini\nfuel car transit =48: repsol, cepsa, moeve, galp, shell, bp, ballenoil, petroprix, plenoil, petronor, avia, campsa, esso, q8, pemex, ypf, copec, terpel, primax, petroper\xfa, plenergy, tesla supercharger, iberdrola carga, zunder, wenea, ionity\ncar =60: norauto, midas, feu vert, aurgi, euromaster, autodoc, race, oscaro, carglass, confortauto\ntransit =12: uber, cabify, bolt, free now, freenow, didi, indrive, renfe, ouigo, iryo, avlo, alsa, avanza, blablacar, bla bla car, flixbus, emt, tmb, fgc, lime, bird patinete, dott, tier, bicing, sevici, valenbisi, zity, wible, sharenow, free2move, acciona moto, cooltra, transmilenio, metro de madrid, sube, tarjeta sube, monbus, socibus, damas\ntravel transit fun =160: airbnb, booking, booking.com, vueling, iberia, ryanair, easyjet, air europa, volotea, binter, wizz air, lufthansa, latam, avianca, aerom\xe9xico, volaris, viva aerobus, aerol\xedneas argentinas, expedia, trivago, edreams, logitravel, atr\xe1palo, halc\xf3n viajes, viajes el corte ingl\xe9s, nh, meli\xe1, barcel\xf3, ibis, paradores, parador, hertz, europcar, sixt, avis, goldcar, record go, bale\xe0ria, trasmediterr\xe1nea, despegar, hostelworld, skyscanner\nkids clothes =30: pr\xe9natal, prenatal, mayoral, zippy, mothercare, chicco, bebitus\ntoys kids fun gifts =28: toys r us, toysrus, juguettos, imaginarium, toy planet, drim, abacus juguetes, juguetr\xf3nica, eurekakids, lego store, disney store\npets =35: kiwoko, tiendanimal, tienda animal, zooplus, mascoteros, petco, maskota, miscota\nhealth =45: sanitas consulta, vitaldent, general \xf3ptica, alain afflelou, afflelou, multi\xf3pticas, visionlab, \xf3ptica universitaria, specsavers, amplifon, gaes, doctoralia, mifarma, promofarma, farmatodo, farmacias del ahorro, cruz verde, holland & barrett\nsubs fun =13: netflix, spotify, disney plus, disney+, disney, hbo, hbo max, max_tv, amazon prime, prime video, prime, movistar plus, movistar+, dazn, filmin, apple music, apple tv, apple one, icloud, google one, google drive, dropbox, youtube premium, youtube music, youtube, crunchyroll, skyshowtime, sky showtime, atresplayer, mitele, rakuten tv, audible, storytel, kindle unlimited, nextory, tidal, deezer, twitch, office 365, microsoft 365, adobe, photoshop, canva, chatgpt, chat gpt, claude, notion, tinder, bumble, duolingo, strava, linkedin, linkedin premium, el pa\xeds, el mundo, la vanguardia, vix, blim, paramount plus, paramount+\nsport fun =32: basic fit, basic-fit, mcfit, mc fit, vivagym, viva gym, altafit, anytime fitness, synergym, go fit, metropolitan, holmes place, dir, fitup, smart fit, smartfit, sportia, brooklyn fitboxing, urban sports, gympass, andjoy, fitness park\nphone subs housing =30: movistar, vodafone, orange, yoigo, masm\xf3vil, m\xe1sm\xf3vil, mas movil, pepephone, lowi, digi, simyo, jazztel, o2, finetwork, lebara, euskaltel, telcel, claro, entel, wom, at&t, telef\xf3nica, rep\xfablica m\xf3vil, amena\npower housing =70: iberdrola, endesa, naturgy, repsol luz, totalenergies, total energies, holaluz, octopus energy, octopus, edp, curenerg\xeda, energ\xeda xxi, cfe, edenor, edesur, enel, nedgia\nhousing =45: canal de isabel ii, canal de isabel segunda, aig\xfces de barcelona, aguas de barcelona, emasa, securitas direct, securitas, prosegur, idealista, bluespace\ninsurance car housing =60: mapfre, mutua madrile\xf1a, l\xednea directa, linea directa, axa, allianz, generali, zurich, verti, qualitas auto, g\xe9nesis, pelayo, direct seguros, santa luc\xeda, santaluc\xeda, ocaso, catalana occidente, reale\ninsurance health =60: sanitas, adeslas, dkv, asisa, segurcaixa\npost office home =8: correos express, seur, mrw, dhl, ups, fedex, gls, nacex, inpost, celeritas, packlink, servientrega, estafeta\ngifts gov =20: unicef, cruz roja, m\xe9dicos sin fronteras, c\xe1ritas, save the children, greenpeace, wwf, aldeas infantiles, interm\xf3n, oxfam, teaming, gofundme, wikipedia\ngifts =25: interflora, etsy, smartbox, wonderbox, la vida es bella, colvin\nfun =12: cinesa, yelmo, yelmo cines, kin\xe9polis, ocine, cin\xe9polis, cinemex, cinemark, parque warner, port aventura, portaventura, isla m\xe1gica, tibidabo, siam park, terra m\xedtica, prado, museo del prado, reina sof\xeda, ticketmaster, entradas.com, fever, taquilla.com, el corte ingl\xe9s entradas, bernab\xe9u, camp nou, codere, bet365, once_loter\xeda, loter\xedas\nsavings =100: myinvestor, indexa, indexa capital, trade republic, degiro, etoro, coinbase, binance, finizens, scalable, trading_212\n? =30: amazon, ebay, wallapop, milanuncios, aliexpress, ali express, temu, mercado libre, mercadolibre, linio, miravia, klarna, el rastro, rastro, mercadillo, centro comercial, internet compra, tienda online, cosas, compras, cosillas, cosa, varios, tonter\xedas, chorradas, caprichos, capricho\n",A.eor(),"eat =3: caf\xe9, caf\xe9s, cafecito, cafelito, caf\xe9 con leche, caf\xe9 solo, cortado, cortados, cortadito, carajillo, americano, capuchino, cappuccino, latte, descafeinado, caf\xe9 con hielo, manchado, teh, tehs, infusi\xf3n, matcha, chai, chocolate caliente, churros, chocolate con churros, porras, helado, helados, granizado, horchata, batido, smoothie, gofre, crepe, tostada, tostadas, tostada con tomate, pincho de tortilla, pincho, pinchos, pintxo, pintxos, tapa, montadito, montaditos, empanadilla, arepa, arepas, empanada, empanadas, donut, donuts, medialunas, tinto de verano, merienda, almuerzo r\xe1pido, desayuno, desayunos, desayunar, merendar, desayunado, merendado\neat =5: ca\xf1a, ca\xf1as, ca\xf1ita, ca\xf1itas, cerveza, cervezas, cervecita, cervecitas, birra, birras, chela, chelas, tercio, tercios, quinto, clara, vermut, verm\xfa, copa de vino, copas de vino, vinito, refresco, chupito, chupitos, sidra, tubo, jarra de cerveza\nfun eat =12: copa, copas, cubata, cubatas, gintonic, gin tonic, gin t\xf3nic, c\xf3ctel, c\xf3cteles, mojito, mojitos, ronda, ronda de cervezas, botell\xf3n\neat =13: men\xfa, men\xfa del d\xeda, bocadillo, bocadillos, bocata, bocatas, bocadillo de jam\xf3n, s\xe1ndwich, hamburguesa, hamburguesas, pizza, pizzas, kebab, kebabs, durum, falafel, shawarma, burrito, burritos, taco, tacos, nachos, quesadilla, perrito, perrito caliente, perritos, hot dog, ramen, sushi, poke, noodles, fideos chinos, curry, dumplings, tapas, tapeo, raci\xf3n, raciones, paella, pollo asado, comida r\xe1pida, ensaladilla, patatas bravas, bravas, croquetas, calamares, food truck, completo, chifa, ceviche, pupusas, tamales, chorip\xe1n, plato combinado, plato del d\xeda, brunch, comida del trabajo\neat =25: comida, comidas, almuerzo, almuerzos, almorzar, cena, cenas, cenar, cenita, comer, comido, cenado, comer fuera, comida fuera, cena fuera, cena de empresa, cena de navidad, restaurante, restaurantes, comida a domicilio, comida para llevar, para llevar, domicilio, buffet, buf\xe9, asador, marisquer\xeda, mes\xf3n, pizzer\xeda, hamburgueser\xeda, kebab turco, parrillada, asado, barbacoa, italiano, chino, japon\xe9s, mexicano, indio, tailand\xe9s, argentino, vegetariano, taquer\xeda, comida china, comida japonesa, comida italiana, comida india\neat =7: cafeter\xeda, cafeter\xedas, bar, bares, helader\xeda, churrer\xeda, teter\xeda, cantina, comedor, chiringuito, terraza, taberna, tasca, bodega, cervecer\xeda, bar de tapas, fonda, antro\nfood =35: compra, la compra, compra semanal, compra de la semana, compra del mes, compra grande, supermercado, supermercados, s\xfaper, super, hipermercado, mercado, mercadillo de fruta, alimentaci\xf3n, comida para la semana, comida para casa, ultramarinos, tienda de alimentaci\xf3n, tienda del barrio, tienda de la esquina, chinos, despensa, mandado, v\xedveres, abarrotes, verduler\xeda, fruter\xeda, frutero, herbolario\nfood =4: leche, pan, barra de pan, barra, pan de molde, huevos, huevo, docena de huevos, mantequilla, margarina, queso, queso fresco, queso rallado, yogur, yogures, nata, harina, az\xfacar, sal, pimienta, arroz, pasta, macarrones, espaguetis, cereales, avena, granola, miel, mermelada, crema de cacahuete, nocilla, k\xe9tchup, mayonesa, mostaza, aceite, aceite de oliva, vinagre, especias, tofu, hummus, tortillas, tortilla, alubias, jud\xedas, lentejas, garbanzos, frijoles, tomate, tomates, patatas, papas, papa, cebolla, cebollas, ajo, ajos, zanahorias, pepino, pepinos, lechuga, ensalada, espinacas, br\xf3coli, champi\xf1ones, setas, pimientos, aguacate, aguacates, palta, ma\xedz, calabac\xedn, berenjena, fruta, frutas, verdura, verduras, manzanas, manzana, pl\xe1tanos, pl\xe1tano, bananas, naranjas, limones, limas, fresas, frutillas, ar\xe1ndanos, uvas, mel\xf3n, sand\xeda, pi\xf1a, mango, mangos, peras, melocotones, cerezas, kiwis, mandarinas, nueces, almendras, cacahuetes, pipas, pasas, frutos secos, coca cola, cocacola, pepsi, fanta, limonada, zumo, zumos, zumo de naranja, jugo, jugos, agua, agua con gas, botella de agua, garrafa de agua, bebida energ\xe9tica, monster, red bull, bolsitas de t\xe9, caf\xe9 molido, caf\xe9 en grano, c\xe1psulas de caf\xe9, leche de avena, leche de almendras, leche de soja, chocolate, tableta de chocolate, chuches, chucher\xedas, golosinas, caramelos, chicle, chicles, patatas fritas, palomitas, galletas, aperitivos, snacks, bollos, boller\xeda, magdalenas, palmera, napolitana, croissant, cruas\xe1n, ensaimada, baguette, pizza congelada, congelados, platos preparados, barritas, hielo, hielos, caldo, sopa, gazpacho, aceitunas, at\xfan, pan rallado, levadura, tarta, pastel, pasteles, rosc\xf3n, turr\xf3n, polvorones, mazap\xe1n, uvas de nochevieja\nfood =12: carne, ternera, carne picada, filetes, pollo, pechuga, pechugas, cerdo, lomo, bacon, beicon, jam\xf3n, jam\xf3n serrano, jam\xf3n ib\xe9rico, chorizo, salchich\xf3n, fuet, embutido, embutidos, fiambre, salchichas, pavo, salm\xf3n, merluza, bacalao, pescado, gambas, langostinos, marisco, mejillones, pulpo, vino, vinos, botella de vino, vino tinto, vino blanco, cava, champ\xe1n, vodka, whisky, ginebra, ron, tequila, licor, alcohol, pack de cervezas, caja de cervezas, carnicer\xeda, carnicero, pescader\xeda, pescadero, charcuter\xeda, panader\xeda, panadero, pasteler\xeda, confiter\xeda, tarta de cumplea\xf1os\ncare =8: champ\xfa, acondicionador, mascarilla, gel, gel de ducha, jab\xf3n, jab\xf3n de manos, pasta de dientes, dent\xedfrico, cepillo de dientes, hilo dental, enjuague bucal, colutorio, desodorante, maquinilla, maquinillas, cuchillas, cuchillas de afeitar, espuma de afeitar, aftershave, crema, crema hidratante, crema de manos, crema facial, crema solar, protector solar, b\xe1lsamo labial, cacao labial, algod\xf3n, bastoncillos, discos de algod\xf3n, tampones, compresas, pa\xf1uelos, kleenex, toallitas, gomina, laca, tinte, tinte de pelo, gomas de pelo, cepillo del pelo, peine, pinzas, corta\xfa\xf1as, lima de u\xf1as, condones, preservativos, gel hidroalcoh\xf3lico, desmaquillante, droguer\xeda, productos de higiene\ncare =22: maquillaje, pintalabios, labial, r\xedmel, base de maquillaje, corrector, esmalte, esmalte de u\xf1as, pintau\xf1as, perfume, colonia, cosm\xe9ticos, cosm\xe9tica, s\xe9rum, contorno de ojos, plancha del pelo, secador, secador de pelo, rizador, cepillo el\xe9ctrico, perfumer\xeda\nhair care =22: peluquer\xeda, peluquero, peluquera, corte de pelo, corte de cabello, corte, cortarme el pelo, cortado el pelo, mechas, barbero, barber\xeda, sal\xf3n de belleza, est\xe9tica\ncare =35: manicura, pedicura, u\xf1as, depilaci\xf3n, depilarme, l\xe1ser, limpieza facial, masaje, masajes, spa, balneario, sauna, sol\xe1rium, tatuaje, tattoo, piercing, cejas, pesta\xf1as\nclothes =32: camisa, camisas, camiseta, camisetas, polo, blusa, top, jersey, jers\xe9is, jerseys, su\xe9ter, sudadera, sudaderas, rebeca, chaqueta, chaquetas, vaqueros, tejanos, jeans, pantal\xf3n, pantalones, pantalones cortos, bermudas, leggings, mallas, ch\xe1ndal, falda, vestido, vestidos, traje, americana de vestir, abrigo, chaquet\xf3n, gabardina, chubasquero, anorak, plumas, plum\xedfero, parka, chaleco, corbata, cintur\xf3n, bufanda, guantes, gorro, gorra, sombrero, ba\xf1ador, bikini, pijama, pijamas, bata, uniforme, ropa, ropa de deporte, ropa de invierno, disfraz, esmoquin, remera, playera, campera, chamarra, buzo, conjunto\nkids clothes =25: ropa de beb\xe9, ropa del beb\xe9, ropa para el beb\xe9, ropa de ni\xf1o, ropa de los ni\xf1os, ropa para los ni\xf1os\nclothes =12: calcetines, calcetas, ropa interior, calzoncillos, bragas, sujetador, sost\xe9n, medias, pantis, tintorer\xeda, lavander\xeda, modista, sastre, arreglo de ropa, bajos del pantal\xf3n\nclothes jewelry =40: bolso, bolsos, cartera, monedero, gafas de sol, paraguas, mochila, ri\xf1onera\nshoes clothes =65: zapatos, zapato, zapatillas, zapatillas de deporte, tenis, deportivas, bambas, botas, botines, sandalias, tacones, chanclas, zapatillas de casa, pantuflas, mocasines, zapater\xeda, zapatero, plantillas, cordones, botas de monta\xf1a, botas de f\xfatbol\njewelry clothes gifts =70: reloj, collar, pendientes, aretes, pulsera, anillo, anillo de compromiso, alianzas, joya, joyas, joyer\xeda, relojer\xeda, broche\ntech =22: cargador, cargador del m\xf3vil, cable, cable usb, cable hdmi, adaptador, bater\xeda externa, powerbank, pendrive, memoria usb, usb, tarjeta de memoria, rat\xf3n, alfombrilla, funda, funda del m\xf3vil, protector de pantalla, alargador, alargadera, regleta, ladr\xf3n, pilas, tinta, cartuchos, cartuchos de tinta, t\xf3ner, router, webcam, bater\xedas\ntech =90: auriculares, cascos, airpods, teclado, altavoz, altavoces, altavoz bluetooth, disco duro, ssd, monitor, impresora, esc\xe1ner, smartwatch, reloj inteligente, pulsera de actividad, kindle, alexa, proyector, barra de sonido, mando a distancia, tarjeta gr\xe1fica, dron, cambio de pantalla, pantalla del m\xf3vil, arreglar el m\xf3vil, reparaci\xf3n del m\xf3vil, reparaci\xf3n del ordenador\ntech =650: port\xe1til, ordenador, ordenadores, ordenador port\xe1til, computadora, laptop, pc, macbook, imac, tablet, ipad, iphone, tel\xe9fono nuevo, m\xf3vil nuevo, tel\xe9fono m\xf3vil nuevo, celular nuevo, televisi\xf3n, televisor, tele, smart tv, c\xe1mara, c\xe1mara de fotos\ntech gaming =45: mando, mando de la play, rat\xf3n gaming\ngaming fun tech =350: playstation, play, xbox, nintendo switch, nintendo, switch, consola, videoconsola, steam deck\ngaming fun =35: videojuego, videojuegos, juego de la play, juego del ordenador, juego, juegos, steam, skins, dlc, pavos de fortnite\nmusic fun tech =30: cuerdas de guitarra, vinilo, vinilos, disco, discos, cd, partituras, p\xfaas, baquetas\nmusic fun hobby =250: guitarra, piano, ukelele, viol\xedn, bater\xeda, bajo, micr\xf3fono, amplificador\nmusic kids school fun =40: clase de guitarra, clases de guitarra, clases de piano, clases de m\xfasica, clases de canto\noffice school =8: bol\xedgrafo, bol\xedgrafos, boli, bolis, l\xe1piz, l\xe1pices, cuaderno, cuadernos, libreta, papel, folios, paquete de folios, sobres, grapas, grapadora, carpeta, carpetas, archivador, subrayador, subrayadores, rotulador, rotuladores, goma de borrar, regla, post its, calculadora, agenda, calendario, papeler\xeda, material de oficina, pegamento, celo, fotocopias, copias, impresi\xf3n, copister\xeda, imprimir\nschool office =40: material escolar, libros de texto, libros del cole, academia, clases particulares, clases de ingl\xe9s, clase de ingl\xe9s, curso, curso de ingl\xe9s, curso online, seminario, excursi\xf3n, excursi\xf3n del cole, comedor escolar, comedor del cole, udemy, tasas de examen, examen, oposiciones\nschool =600: matr\xedcula, matr\xedcula de la universidad, m\xe1ster, universidad, colegio, cole, mensualidad del colegio, colegiatura\nbooks fun school =16: libro, libros, novela, c\xf3mic, c\xf3mics, tebeo, manga, ebook, audiolibro, librer\xeda, cuento, cuentos\nbooks fun subs =3: revista, revistas, peri\xf3dico, prensa, quiosco, kiosco, diario\nhome care =6: papel higi\xe9nico, papel de cocina, rollo de cocina, servilletas, lavavajillas, pastillas del lavavajillas, fregasuelos, detergente, suavizante, lej\xeda, amoniaco, productos de limpieza, cosas de limpieza, limpiacristales, estropajos, estropajo, bayetas, bayeta, bolsas de basura, papel de aluminio, papel film, film transparente, papel de horno, bolsas de congelar, escoba, fregona, mocho, cubo, recogedor, guantes de goma, ambientador, insecticida, matamoscas, bombilla, bombillas, cerillas, antical, desatascador, quitamanchas, tendedero, pinzas de la ropa, perchas, tabla de planchar, cubo de basura, cosas de la casa, cosas para casa, limpieza\nhome clothes =8: lavadoras, lavander\xeda autoservicio, colada\nkitchen home furniture =22: sart\xe9n, sartenes, olla, ollas, cazo, cacerola, plato, platos, cuenco, cuencos, bol, taza, tazas, vaso, vasos, copas de cristal, cubiertos, tenedores, cucharas, cuchillo, cuchillos, tabla de cortar, bandeja de horno, sacacorchos, abrelatas, abridor, t\xe1per, t\xe1pers, tupper, tuppers, vajilla, trapos de cocina, manopla, b\xe1scula de cocina, filtro de agua, pelador, rallador, colador, fiambrera, menaje\nkitchen home tech =60: tostadora, hervidor, batidora, licuadora, cafetera, microondas, freidora de aire, airfryer, air fryer, robot de cocina, thermomix, olla expr\xe9s, sandwichera, exprimidor\nhome tech furniture =300: aspiradora, aspirador, roomba, lavadora, secadora, nevera, frigor\xedfico, refrigeradora, heladera, congelador, lavaplatos, horno, vitrocer\xe1mica, cocina, plancha, ventilador, calefactor, estufa, radiador, aire acondicionado, deshumidificador, humidificador, m\xe1quina de coser, electrodom\xe9stico, electrodom\xe9sticos, detector de humo\nhome housing =45: asistenta, limpiadora, se\xf1ora de la limpieza, chica de la limpieza, persona de la limpieza, empleada del hogar, muchacha\ndecor furniture home =30: vela, velas, jarr\xf3n, marco, marcos, p\xf3ster, cuadro, cuadros, espejo, alfombra, cortinas, cortina, persianas, estores, almohada, almohadas, coj\xedn, cojines, manta, mantas, colcha, edred\xf3n, n\xf3rdico, s\xe1banas, funda n\xf3rdica, toalla, toallas, alfombrilla de ba\xf1o, felpudo, cortina de ducha, mantel, l\xe1mpara, l\xe1mparas, flexo, luces de navidad, despertador, caja de almacenaje, cajas de almacenaje, cesta, decoraci\xf3n, adornos, \xe1rbol de navidad, adornos de navidad, bel\xe9n, papel pintado, perchero\nfurniture =230: sof\xe1, sof\xe1s, sill\xf3n, butaca, silla, sillas, mesa, mesita, mesa de centro, mesa del comedor, escritorio, silla de oficina, estanter\xeda, estanter\xedas, estante, balda, baldas, armario, c\xf3moda, vitrina, mesilla, mesita de noche, cama, somier, colch\xf3n, taburete, taburetes, mueble, muebles, mueble de la tele, cuna\ntools home decor =18: destornillador, tornillos, tuercas, clavos, martillo, brocas, llave inglesa, alicates, sierra, metro para medir, escalera, caja de herramientas, lija, pintura, brocha, brochas, rodillo, pintura de pared, barniz, yeso, masilla, silicona, pegamento fuerte, superglue, cinta americana, cinta aislante, madera, tablas, azulejos, grifo, alcachofa de la ducha, bisagras, tacos de pared, candado, cerradura, copia de llaves, copia de la llave, llaves, enchufe, interruptor, ferreter\xeda, bricolaje, herramientas, herramienta, material de obra\ntools home housing =110: taladro, taladradora, manitas, fontanero, plomero, electricista, cerrajero, pintor, carpintero, alba\xf1il, reparaci\xf3n, reparaciones, arreglo, reforma, t\xe9cnico de la caldera, revisi\xf3n de la caldera, caldera\ngarden home decor =16: planta, plantas, semillas, tierra, tierra para macetas, sustrato, abono de plantas, fertilizante, maceta, macetas, manguera, regadera, pala, rastrillo, tijeras de podar, vivero, jardiner\xeda, jard\xedn, carb\xf3n, carb\xf3n para la barbacoa, c\xe9sped\ngarden home furniture =180: cortac\xe9sped, parrilla, muebles de jard\xedn, sombrilla, jardinero, piscina hinchable\ncrafts hobby fun =13: lana, ovillos, tela, telas, hilo, hilos, agujas, abalorios, lienzo, lienzos, acuarelas, acr\xedlicos, pinturas, ceras, l\xe1pices de colores, pinceles, manualidades, material de manualidades, pegatinas, purpurina, plastilina, arcilla, mercer\xeda, costura\nhobby fun =35: maqueta, maquetas, miniaturas, warhammer, cartas pok\xe9mon, sobres de cartas, cromos, coleccionables, telescopio, clase de cer\xe1mica, clases de cer\xe1mica, cer\xe1mica, clases de baile, clase de baile, clases de cocina, clases de pintura\nfun =12: cine, pel\xedcula, pel\xedculas, peli, pelis, entradas de cine, entrada de cine, entradas del cine, teatro, entradas del teatro, museo, museos, exposici\xf3n, galer\xeda, zoo, zool\xf3gico, acuario, parque de atracciones, parque acu\xe1tico, feria, atracciones, circo, bolos, bolera, minigolf, escape room, sala de escape, karaoke, bingo, recreativos, billar, patinaje, pista de hielo, karts, mon\xf3logo, mon\xf3logos, visita guiada, tour, paseo en barco, loter\xeda, d\xe9cimo, d\xe9cimos, d\xe9cimo de loter\xeda, loter\xeda de navidad, quiniela, primitiva, euromillones, bonoloto, rasca, cup\xf3n, casino, apuesta, apuestas, juego de mesa, juegos de mesa, puzle, puzzle, baraja, cartas, ocio\nfun party =45: concierto, conciertos, entradas del concierto, entrada del concierto, festival, espect\xe1culo, \xf3pera, ballet, musical, entradas, entrada, discoteca, disco, entrada de la discoteca, noche de fiesta, salir de fiesta, fiesta, partido, partido de f\xfatbol, entradas del partido, entradas del f\xfatbol, guardarropa, salir\nparty fun home =18: globos, decoraci\xf3n de fiesta, fuegos artificiales, petardos, platos de papel, fiesta de cumplea\xf1os, cotill\xf3n, confeti, pi\xf1ata, bengalas\nsport fun =35: gimnasio, gym, gimnasia, cuota del gimnasio, yoga, clase de yoga, clases de yoga, pilates, clase de pilates, spinning, entrenador personal, entrenador, nataci\xf3n, clases de nataci\xf3n, piscina, escalada, roc\xf3dromo, boulder, tenis de mesa, clases de tenis, pista de tenis, p\xe1del, pista de p\xe1del, clases de p\xe1del, b\xe1dminton, squash, golf, f\xfatbol, f\xfatbol sala, club de f\xfatbol, artes marciales, karate, k\xe1rate, judo, boxeo, equitaci\xf3n, clases de equitaci\xf3n, esqu\xed, forfait, forf\xe1it, snowboard, surf, clase de surf, clases de surf, inscripci\xf3n de la carrera, carrera, dorsal, marat\xf3n, media marat\xf3n, crossfit\nsport fun =28: bal\xf3n, pelota, pelotas, pala de p\xe1del, pelotas de p\xe1del, raqueta, mancuernas, pesas, esterilla, esterilla de yoga, comba, gafas de nataci\xf3n, gafas de nadar, gorro de piscina, prote\xednas, prote\xedna, creatina, botella de deporte, bolsa de deporte, monopat\xedn, patines, esqu\xeds, cinta de correr, bici est\xe1tica, camiseta de f\xfatbol\noutdoor sport travel fun =45: tienda de campa\xf1a, saco de dormir, hornillo, linterna, frontal, nevera port\xe1til, camping, ca\xf1a de pescar, cebo, licencia de pesca, pesca, kayak, bastones\nbike transit sport car =28: bici, bicicleta, bicis, taller de bicis, arreglo de la bici, c\xe1mara de la bici, candado de la bici, casco, casco de la bici, luces de la bici, bomba de la bici, rueda de la bici, cadena de la bici, patinete el\xe9ctrico, patinete\nfuel car transit =50: gasolina, tanque, llenar el tanque, gasoil, gas\xf3leo, di\xe9sel, combustible, gasolinera, estaci\xf3n de servicio, repostar, repostado, echar gasolina, echado gasolina, echar gasoil, dep\xf3sito lleno, llenar el dep\xf3sito, llenado el dep\xf3sito, llen\xe9 el dep\xf3sito, lleno, nafta, bencina, sin plomo, tanquear\nfuel car transit =15: cargar el coche, carga del coche, recarga del coche, punto de carga, electrolinera\nparking car fuel transit =4: parking, p\xe1rking, aparcamiento, aparcar, aparcado, parqu\xedmetro, zona azul, zona verde, ora, estacionamiento, estacionar, ticket del parking, garaje\ncar fuel transit =9: lavado del coche, lavar el coche, lavado de coche, autolavado, t\xfanel de lavado, lavadero, peaje, peajes, autopista, l\xedquido limpiaparabrisas, ambientador del coche, caseta\ncar fuel transit =180: lavado, coche, carro, taller, mec\xe1nico, reparaci\xf3n del coche, revisi\xf3n del coche, arreglo del coche, cambio de aceite, neum\xe1ticos, neum\xe1tico, ruedas, rueda, ruedas del coche, frenos, pastillas de freno, itv, parabrisas, luna del coche, limpiaparabrisas, escobillas, bater\xeda del coche, aceite del motor, recambios, letra del coche, pr\xe9stamo del coche, plazo del coche, impuesto de circulaci\xf3n, autoescuela, clases de conducir, clase de conducir, pr\xe1ctica de coche, carnet de conducir, gr\xfaa, moto, motocicleta, revisi\xf3n de la moto, casco de la moto\ncar fuel transit gov =70: multa, multas, multa de aparcamiento, multa de tr\xe1fico, multa de velocidad\ninsurance car housing =70: seguro del coche, seguro de coche, seguro de la moto, seguro del auto\ntransit =6: autob\xfas, autobuses, bus, buses, billete de autob\xfas, billete de bus, metro, billete de metro, tranv\xeda, metrob\xfas, bonob\xfas, bono metro, bonometro, bono de metro, bono transporte, abono transporte, abono de transporte, abono mensual, tarjeta de transporte, tarjeta metro, billete, billetes, recarga de la tarjeta de transporte, colectivo, micro, pesero, combi, bicimad, patinete compartido, transporte p\xfablico, pasaje\ntransit =30: tren, trenes, billete de tren, billetes de tren, cercan\xedas, ave, billete de ave, renfe cercan\xedas, ferry, vuelta a casa en tren\ntransit =12: taxi, taxis, carrera de taxi, coche compartido, lanzadera\ntravel transit fun =180: vuelo, vuelos, avi\xf3n, billete de avi\xf3n, billetes de avi\xf3n, pasaje de avi\xf3n, pasajes de avi\xf3n, hotel, hoteles, noche de hotel, hostal, albergue, pensi\xf3n de viaje, casa rural, apartamento de vacaciones, viaje, viajes, vacaciones, escapada, crucero, alojamiento, resort, alquiler de coche, coche de alquiler, seguro de viaje, excursi\xf3n de fin de semana\ntravel transit fun =35: maleta, maletas, facturar maleta, facturaci\xf3n de maleta, equipaje, adaptador de viaje, visado, fotos de carnet, tasa tur\xedstica, souvenir, souvenirs, recuerdos, consigna, taquilla\nkids care =18: pa\xf1ales, pa\xf1al, toallitas del beb\xe9, potitos, potito, leche de f\xf3rmula, leche del beb\xe9, chupete, chupetes, biber\xf3n, biberones, cosas del beb\xe9, cosas para el beb\xe9, baberos, babero, beb\xe9, cosas de los ni\xf1os\nkids =150: carrito, carrito del beb\xe9, cochecito, silla del coche, silla de paseo, trona, vigilabeb\xe9s, guarder\xeda, guarde, canguro, ni\xf1era, pensi\xf3n alimenticia, campamento, campamento de verano, extraescolares, extraescolar, ludoteca\nkids fun =9: parque de bolas, tiovivo\nkids gifts =10: paga de los ni\xf1os, paga de la ni\xf1a, paga del ni\xf1o, paga semanal de los ni\xf1os, ratoncito p\xe9rez\ntoys kids fun gifts =22: juguete, juguetes, lego, legos, mu\xf1eca, mu\xf1eco, mu\xf1ecas, barbie, peluche, peluches, playmobil, coche de juguete, cometa, pompas de jab\xf3n, jugueter\xeda\npets =25: comida para el perro, comida del perro, comida de perro, comida para perros, comida para el gato, comida del gato, comida de gato, comida para gatos, comida de las mascotas, pienso, pienso del perro, pienso del gato, pienso para el perro, pienso para el gato, croquetas del perro, croquetas para el perro, alpiste, comida de peces, comida para peces, comida para los peces, pienso para peces, peces, peces de colores, pez dorado, pez de colores, plantas para el acuario, plantas de acuario, filtro del acuario, filtro para el acuario, bomba del acuario, cosas para el acuario, arena del gato, arena para el gato, arena de gato, arenero, chuches del perro, chuches para el perro, premios para el perro, correa, correa del perro, collar del perro, juguete del perro, juguete para el perro, juguete del gato, bolsitas para el perro, cama del perro, cama para el perro, rascador, tienda de mascotas, tienda de animales, heno, antiparasitario, antipulgas, pecera, mascota, mascotas, perro, perra, gato, gata, gatito, cachorro, h\xe1mster, conejo, caballo, pienso del caballo, herrador, herraduras, jaula\npets health =70: veterinario, veterinaria, vete, vacuna del perro, vacunas del perro, vacuna del gato, peluquer\xeda canina, peluquero del perro, paseador de perros, residencia canina, guarder\xeda canina, adiestrador, seguro del perro\nhealth care =12: medicina, medicinas, medicamento, medicamentos, medicaci\xf3n, receta, recetas, analg\xe9sicos, aspirina, aspirinas, ibuprofeno, paracetamol, jarabe, jarabe para la tos, spray nasal, colirio, tiritas, vendas, curitas, vitaminas, vitamina, suplementos, antibi\xf3tico, antibi\xf3ticos, term\xf3metro, antihistam\xednico, pastillas, pastillas para la garganta, p\xedldora, p\xedldoras, farmacia, botica, botiqu\xedn, test de embarazo, test de covid, l\xedquido de lentillas, pomada, tapones para los o\xeddos, inhalador, magnesio, mascarillas\nhealth =65: m\xe9dico, m\xe9dicos, doctor, doctora, consulta, consulta m\xe9dica, consulta del m\xe9dico, hospital, cl\xednica, dentista, dentistas, odont\xf3logo, limpieza dental, limpieza de boca, empaste, endodoncia, corona dental, ortodoncia, ortodoncista, brackets, implante, terapia, terapeuta, psic\xf3logo, psic\xf3loga, psiquiatra, fisio, fisioterapia, fisioterapeuta, quiropr\xe1ctico, dermat\xf3logo, dermat\xf3loga, \xf3ptica, \xf3ptico, oculista, oftalm\xf3logo, revisi\xf3n de la vista, lentillas, lentes de contacto, radiograf\xeda, resonancia, an\xe1lisis de sangre, anal\xedtica, vacuna, vacunas, operaci\xf3n, cirug\xeda, urgencias, ambulancia, ginec\xf3logo, ginec\xf3loga, pediatra, pod\xf3logo, oste\xf3pata, acupuntura, aud\xedfono, muletas, traumat\xf3logo, nutricionista, logopeda\nhealth =160: gafas, gafas nuevas, gafas graduadas, lentes, anteojos\nsubs =12: suscripci\xf3n, suscripciones, suscripci\xf3n mensual, streaming, vpn, almacenamiento en la nube, suscripci\xf3n del peri\xf3dico, membres\xeda, patreon, hosting, dominio, antivirus\nphone subs housing =18: factura del m\xf3vil, factura del tel\xe9fono, factura del celular, recibo del m\xf3vil, tarifa del m\xf3vil, tarifa m\xf3vil, contrato del m\xf3vil, l\xednea del m\xf3vil, sim, tarjeta sim, saldo del m\xf3vil, recarga del m\xf3vil, recarga del celular, recargar el m\xf3vil, datos m\xf3viles, m\xf3vil, celular, tel\xe9fono\nsubs housing tech =40: internet, factura de internet, wifi, fibra, fibra y m\xf3vil, adsl, tel\xe9fono fijo, l\xednea fija\nhousing =800: alquiler, alquiler del piso, renta, renta del piso, hipoteca, cuota de la hipoteca, piso, apartamento, departamento, habitaci\xf3n, alquiler de la habitaci\xf3n, fianza, arriendo, entrada del piso\npower housing =70: luz, factura de la luz, cuenta de la luz, cuenta del gas, recibo de la luz, electricidad, factura de la electricidad, gas, factura del gas, recibo del gas, bombona, bombona de butano, butano, calefacci\xf3n, luz y gas, gas natural\nhousing =45: agua del piso, factura del agua, cuenta del agua, recibo del agua, comunidad, gastos de comunidad, cuota de la comunidad, recibo de la comunidad, comunidad de vecinos, basuras, tasa de basuras, tasa de basura, ibi, contribuci\xf3n, mudanza, cami\xf3n de mudanza, trastero, alarma, recibo, recibos, factura, facturas, expensas, administraci\xf3n\ninsurance housing =60: seguro, seguros, seguro de hogar, seguro del hogar, seguro de la casa, seguro de vida, seguro de responsabilidad civil, seguro del piso\ninsurance health =60: seguro m\xe9dico, seguro de salud, seguro dental, mutua, mutua m\xe9dica\ngifts =30: regalo, regalos, regalito, regalo de cumplea\xf1os, regalo de navidad, regalos de navidad, regalos de reyes, regalo de reyes, reyes, regalo de boda, regalo de bodas, boda, tarjeta regalo, cheque regalo, amigo invisible, detalle, detallito, regalo del d\xeda de la madre, regalo del d\xeda del padre, bautizo, comuni\xf3n\ngifts home =22: flores, ramo, ramo de flores, rosas, tulipanes, florister\xeda, florista\ngifts =4: tarjeta de cumplea\xf1os, tarjeta de felicitaci\xf3n, tarjeta de navidad, postal, postales, papel de regalo, bolsa de regalo\ngifts gov =20: donaci\xf3n, donaciones, donativo, limosna, ong, iglesia, colecta, mendigo, crowdfunding\nsmoke food fun =6: tabaco, cigarrillos, cigarros, cajetilla, cajetilla de tabaco, paquete de tabaco, paquete de cigarrillos, estanco, papel de liar, tabaco de liar, filtros, mechero, encendedor, vaper, vapeador, l\xedquido para vapear, puro, puros, cachimba, shisha, cannabis\npost office home =7: sello, sellos, env\xedo, env\xedos, gastos de env\xedo, paquete, paquetes, mensajero, mensajer\xeda, correos, carta certificada, burofax\ngov housing =50: gestor, gestor\xeda, asesor, asesor\xeda, abogado, abogada, notario, notar\xeda, pasaporte, renovaci\xf3n del pasaporte, dni, renovar el dni, certificado, partida de nacimiento, comisi\xf3n, comisi\xf3n del banco, comisiones, comisiones del banco, intereses, tasa, tasas, tr\xe1mite, cuota de aut\xf3nomos, aut\xf3nomos, seguridad social, sindicato\ngov housing =250: impuestos, impuesto, declaraci\xf3n de la renta, irpf, iva, hacienda\nsavings =100: etf, fondo indexado, fondo de inversi\xf3n, fondos, acciones, cripto, criptomonedas, bitcoin, plan de pensiones, inversi\xf3n\nincome =1800: n\xf3mina, sueldo, salario, paga extra, pensi\xf3n, jubilaci\xf3n, quincena, aguinaldo\nincome =250: bonus, bono del trabajo, prima, trabajo extra, trabajillo, chapuza, comisi\xf3n de ventas, paro, prestaci\xf3n por desempleo, prestaci\xf3n, subsidio, ayuda del estado, beca, dividendo, dividendos, horas extra, derechos de autor, finiquito, ayuda del alquiler\n",s)})
+x($,"f3t","dTK",()=>D.dN("vuelta asi yo tu el ella nosotros nosotras ellos ellas usted ustedes me te se nos os le les lo la los las mi mis su sus nuestro nuestra mio mia\nun una unos unas uno este esta esto estos estas ese esa eso esos esas aquel aquella aquello otro otra otros otras algun alguna algo alguno mismo misma mismos mismas\nde del en a al con por para desde hasta sin sobre entre hacia segun como contra tras ante bajo\ny e o u ni pero sino que porque pues si no ya tambien tampoco ademas luego despues entonces mas menos muy tan tanto mucho mucha muchos muchas poco poca todo toda todos todas cada solo solamente nada casi aproximadamente unicamente bastante alrededor mas_o_menos\nhe ha hemos han has habia haber hube hay hubo hacer hecho hago hice hizo hicimos hacemos\nsoy es son era eran fue fueron sido ser sera seria serian esta estan estaba estaban estuve estuvo estuvimos estado estar estoy estamos estando siendo\ngaste gasto gastos gastado gastar gastamos gastando gastaron pague pago pagos pagado pagar pagamos pagando pagaron pag\xf3 compre comprado comprar compramos comprando compraron costo costado costar costaron cuesta cuestan cobraron cobro valio valia vale valen valido dejado deje dejamos dejo\ncogido coger cogi cogimos pillado pille pillar pillamos llevado lleve llevar llevamos tomado tome tomar tomamos tomando ido ir voy vamos iba fui fuimos vuelto venir vine venido traido traje traer\npuesto poner pon pongo ponme ponle ponlo ponla puse apunta apuntar apuntame apuntalo anota anotar anotame anade anadir anademe agrega agregar agregame registra registrar mete meter metido meteme guarda_esto quiero quisiera querria queria necesito necesitaba tengo tenia tenido tener tuve tuvimos tuvo puedes puede podrias podria puedo dame\npedido pedir pedi pedimos encargado encargue salido sali salio salieron salimos sale salen tocado toco toca subio subido\nhoy ayer anteayer antier anoche manana tarde noche mediodia madrugada dia dias semana semanas mes meses ano anos ahora antes pronto temprano momento rato vez veces pasado pasada proximo proxima siguiente ultimo ultima ultimos ultimas primero primera primer segundo segunda tercero tercera\nlunes martes miercoles jueves viernes sabado domingo finde\nenero febrero marzo abril mayo junio julio agosto septiembre setiembre octubre noviembre diciembre\neuro euros eur centimo centimos centavo centavos pavo_moneda pavos pelas dolar dolares peso pesos sol soles total totales importe precio cantidad cuenta_total suma\neh em ehm mmm hmm ah ay oh uy bueno vale ok okay venga hola gracias favor oye mira ver vamos digamos digo perdon espera perdona claro exacto exactamente bien mal creo supongo imagino quizas quiz\xe1 igual seguro_que sabes verdad vaya jo joder hostia ostras uff uf puf\nnuevo nueva nuevos nuevas viejo vieja bueno buena buenos buenas gran grande grandes pequeno pequena caro cara baratos barato barata rico rica rapido rapida bonito bonita par\ndonde cuando quien cual cuanto cuantos cuanta cuantas aqui alli ahi alla cerca dentro fuera\ntienda sitio lugar mi_casa sitios tiendas\nmarido mujer novio novia\npersona personas gente\ntarjeta debito credito visa\nunidad unidades paquete_de bolsa cosa\ndinero gastarme comprarme comprarle\n"))
+x($,"ffl","dbd",()=>D.dN("subelo subela bajalo bajala dado dio di doy dimos dar dieron da enviado envie envio enviar mandado mande mandar mando transferido transferi transferir transferencia prestado preste presto prestar devuelto devolvi devolvio devolver devolvieron debo debe debia regalado regale cobrado cobre cobramos cobrar ganado gane ganamos vendido vendi vender encontrado encontre recibido recibi ingresado ingrese ingreso ingresar ingresaron donado done perdido perdi alquilado alquile arreglado arregle reservado reserve invitado invite reparado repare ido visitado visto usado renovado renove contratado\nsaque sacado sacar saca saco retire retirado retirar retirada cajero reintegro extraje deposite depositado depositar deposito recargue recargado recargar recarga recargo cargue cargado mueve movi movido mover muevo transfiere transfiero pasa pase paso pasar pasado_v traspasa traspase traspasado traspasar traspaso ahorre ahorrado ahorrar ahorra aparte apartado apartar aparta guarde guardado guardar guarda guardo echa echado eche envia envio invierto invertido inverti meti mete metido repartido celebrado celebramos tocado llevado llenado llene lleno descuento rebaja oferta propina reserva total pago fijo mensual \n"))
+x($,"ffd","e2G",()=>B.b("(?<![a-z])(?:nomina|sueldo|salario|paga extra|(?:he |hemos )?cobrado|cobre|cobramos|(?:me|nos) (?:ha |han )?(?:pagado|pagaron|pago|pagan|paga|dieron|dio|dado|da|devuelto|devolvieron|devolvio|devuelve|devuelven|devolvera|devolveran|ingresaron|ingresado|ingreso|transferido|transfirio|transfirieron|abonado|abonaron|enviado|envio|enviaron|mandado|mando|mandaron|presto|prestado|prestaron|regalo|regalado|regalaron|reembolsado|reembolsaron|tocado|toco|hizo|hecho|debia|debian)(?! (?:un |una )?(?:descuento|rebaja))|devolucion|devoluciones|reembolso|reintegro_dinero|cashback|he devuelto|devolvi|vendi|vendido|venta de|he ganado|gane|ganado|ganamos|premio|encontre|encontrado|ingreso de|ingreso|ingresos|herede|herencia|entrada de dinero|propinas del trabajo|beca|subsidio|paro(?! de)|recibi|he recibido|recibido|me entraron|han entrado|dividendos?)(?![a-z])",!0,!1,!1))
+x($,"ffj","e2L",()=>B.b("(?<![a-z])(?:le|les) (?:he |hemos )?(?:di|dado|doy|dimos|devuelto|devolvi|devolvimos|pague|pagado|preste|prestado|deje|dejado|mande|mandado|envie|enviado|hice|hecho|transferi|transferido|regale|regalado|debia)|(?:he |hemos )?(?:prestado|preste) (?!me)|(?:me|nos) (?:ha |han )?(?:cobrado|cobraron|cobro|cobran|costo|costado)|gastado|gaste|ingreso en el gimnasio(?![a-z])",!0,!1,!1))})()};
+(a=>{a["v1WDIvWSLHFkX9e295MOWhI95ZQ="]=a.current})($__dart_deferred_initializers__);
