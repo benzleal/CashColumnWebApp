@@ -37,23 +37,23 @@ aj(){return new C.a18()}}
 C.a18.prototype={
 dm(){var x,w,v,u=this
 u.f4()
-if(u.d==null){x=u.c.aZ(y.D).f.ga4J()
+if(u.d==null){x=u.c.aZ(y.D).f.ga4I()
 w=A.C(new A.Z(Date.now(),0,!1))
 v=u.a.c
 if(v==null)v=x.length===0||B.a.j(x,w)?w:B.a.gD(x)
 u.d=v
 u.G8()}},
-G8(){return this.b0D()},
-b0D(){var x=0,w=A.S(y.v),v,u=this,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f
+G8(){return this.b0E()},
+b0E(){var x=0,w=A.S(y.v),v,u=this,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$G8=A.O(function(d,e){if(d===1)return A.P(e,w)
 for(;;)switch(x){case 0:i={}
 h=u.c.aZ(y.D).f
 g=++u.w
 f=u.d
 f.toString
-t=h.a4I(f)
-s=h.aul(t)
-r=h.boj(t,s)
+t=h.a4H(f)
+s=h.aum(t)
+r=h.bok(t,s)
 u.N(new C.ciI(u,r))
 if(t.length===0){x=1
 break}q=A.h("Steuer-{0}",[u.d])
@@ -81,23 +81,23 @@ case 5:j=new Uint8Array(A.e1(E.d4I().Cj(p)))
 if(u.c!=null&&g===u.w)u.N(new C.ciJ(i,u,j))
 case 1:return A.Q(v,w)}})
 return A.R($async$G8,w)},
-b7I(){var x,w=this,v=w.f
+b7J(){var x,w=this,v=w.f
 if(v==null)return
 A.aH(3,A.il(),2)
 x=A.h("CashColumn-Steuer-{0}.zip",[w.d])
 A.d2k(v,A.h("Steuerbelege sichern",B.d),x,"application/zip").de(new C.ciK(w),y.c).j5(new C.ciL(w))},
-aIU(){A.aH(0,A.b8(),null)
+aIV(){A.aH(0,A.b8(),null)
 A.GJ(new A.xN(this.e))
 var x=this.c
 x.toString
 A.fY(x,A.h("Liste kopiert. F\xfcg sie in dein Steuerprogramm, Excel oder eine KI ein.",B.d),100,null)},
-K(a0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=a0.H(y.s).f,f=a0.H(y.D).f,e=y.e,d=A.bt(f.ga4J(),e)
+K(a0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=a0.H(y.s).f,f=a0.H(y.D).f,e=y.e,d=A.bt(f.ga4I(),e)
 d.B(0,A.C(new A.Z(Date.now(),0,!1)))
 x=A.y(d,A.J(d).c)
 B.a.cc(x,new C.ciO())
 d=i.d
 d.toString
-w=f.a4I(d)
+w=f.a4H(d)
 v=new A.k(w,new C.ciP(),A.r(w).i("k<1>")).gC(0)
 u=B.a.ca(w,0,new C.ciQ(),e)
 t=w.length===0
@@ -115,7 +115,7 @@ if(t)r=A.h("In {0} gibt es noch keine steuerrelevanten Buchungen. Beim Buchen ti
 else{r=w.length
 m=A.mQ(r,A.h("Buchung",B.d),A.h("Buchungen",B.d))
 k=u>0?"+":""
-k=A.h("Summe {0}",[A.d3(k+A.cq(u,h),h)])
+k=A.h("Summe {0}",[A.d3(k+A.cr(u,h),h)])
 k=A.E(k," ","\xa0")
 r=A.h("{0} {1}, {2} mit Beleg \xb7 {3}",[r,m,v,A.E(k,"-\u20ac","-\u2060\u20ac")])}p=A.d([d,B.d3,A.I(r,h,h,h,h,h,A.M(h,h,p,h,h,h,h,h,h,h,h,16,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e)
 d=i.r
@@ -127,9 +127,9 @@ p.push(A.I(A.h("Das Foto dient dir als Nachweis. Es ersetzt keine Pflicht, Origi
 r=A.as(p,B.ag,h,B.k,B.J)
 if(t)q=A.h("Als ZIP sichern",B.d)
 else q=i.f==null?A.h("Wird vorbereitet \u2026",B.d):A.h("Als ZIP sichern (Liste + Fotos)",B.d)
-q=s.$3(D.bmQ,q,!d||i.f==null?h:i.gb7H())
+q=s.$3(D.bmQ,q,!d||i.f==null?h:i.gb7I())
 p=A.h("Liste kopieren",B.d)
-return A.as(A.d([new A.fs(r,28,D.arv,h),B.bo,new A.fs(A.as(A.d([q,B.mW,s.$3(B.Iv,p,t?h:i.gaIT())],e),B.l,h,B.k,B.J),28,B.a0,h)],e),B.c0,h,B.k,B.J)}}
+return A.as(A.d([new A.fs(r,28,D.arv,h),B.bo,new A.fs(A.as(A.d([q,B.mW,s.$3(B.Iv,p,t?h:i.gaIU())],e),B.l,h,B.k,B.J),28,B.a0,h)],e),B.c0,h,B.k,B.J)}}
 var z=a.updateTypes(["~()","Fi(T)"])
 C.cX1.prototype={
 $1(d){return new C.Fi(this.a,null)},
@@ -166,7 +166,7 @@ $2(d,e){return d+e.b},
 $S:116}
 C.ciN.prototype={
 $3(d,e,f){var x=null,w=A.e3(this.a),v=f==null,u=this.b,t=A.aB(d,v?u.r:u.f,x,x,x,x)
-return new A.dR(new A.a6(x,w,A.aJ(A.d([B.lm,t,B.db,A.b5(A.I(e,x,x,x,x,x,A.M(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,B.H,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),B.l,x,B.k,B.n,x),x),f,x,26,1.03,x)},
+return new A.dR(new A.a6(x,w,A.aJ(A.d([B.ll,t,B.db,A.b5(A.I(e,x,x,x,x,x,A.M(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,B.H,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),B.l,x,B.k,B.n,x),x),f,x,26,1.03,x)},
 $S:1236}
 C.ciR.prototype={
 $0(){var x=this.b,w=this.a
@@ -179,8 +179,8 @@ C.ciM.prototype={
 $0(){return this.a.d=this.b},
 $S:1};(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=C.a18.prototype,"gb7H","b7I",0)
-x(w,"gaIT","aIU",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(w=C.a18.prototype,"gb7I","b7J",0)
+x(w,"gaIU","aIV",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(A.j3,[C.cX1,C.ciK,C.ciL,C.ciP,C.ciN])
 w(C.Fi,A.ah)
 w(C.a18,A.an)
@@ -191,4 +191,4 @@ var y={s:A.a3("oS"),F:A.a3("G<kS>"),u:A.a3("G<n>"),c:A.a3("cE"),D:A.a3("wu"),w:A
 D.arp=new A.ad(16,8,16,8)
 D.arv=new A.ad(18,20,18,16)
 D.bmQ=new A.a(983841,"MaterialIcons",!1)})()};
-(a=>{a["GJfUbMosc5uaZ5sd4eqL921teN0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ZkFHz8O2FmkhK9HF3nQTqLtHalQ="]=a.current})($__dart_deferred_initializers__);

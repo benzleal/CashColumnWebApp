@@ -18,7 +18,7 @@ x=u.b
 w=x[3]
 if(w!=null){x=w
 x.toString
-return B.ak(B.ar(x,null),12,31,0,0,0,0)}w=C.kR.h(0,x[1])
+return B.ak(B.ar(x,null),12,31,0,0,0,0)}w=C.kQ.h(0,x[1])
 w.toString
 x=x[2]
 v=B.b2(x==null?"":x,null)
@@ -974,7 +974,7 @@ $2(d,e){var x,w,v=this,u=d.b,t=u[2]
 t.toString
 x=A.Mz(t)
 if(x==null)return null
-t=C.kR.h(0,u[3])
+t=C.kQ.h(0,u[3])
 t.toString
 u=u[4]
 u=B.b2(u==null?"":u,null)
@@ -991,7 +991,7 @@ $2(d,e){var x=this.c
 return this.a.$2(this.b.$1(A.q_(B.C(x),B.H(x)-1,B.a9(x))),e)},
 $S:z+0}
 A.cSy.prototype={
-$2(d,e){var x,w,v,u,t,s=d.b,r=C.kR.h(0,s[2])
+$2(d,e){var x,w,v,u,t,s=d.b,r=C.kQ.h(0,s[2])
 r.toString
 x=this.a
 w=r>B.H(x)?1:0
@@ -1080,7 +1080,7 @@ w.toString}else w=x
 return this.a.$3(v,e,B.ar(w,null))},
 $S:z+1}
 A.cCj.prototype={
-$3(d,e,f){var x,w,v,u=C.kR.h(0,e)
+$3(d,e,f){var x,w,v,u=C.kQ.h(0,e)
 u.toString
 x=d==null?1:A.Mz(d)
 if(x==null)return null
@@ -1109,7 +1109,7 @@ return this.a.$3(w,x,e)},
 $S:z+1}
 A.cCd.prototype={
 $1(d){var x=this.a
-return x.fl(B.cr(E.e.S(A.cEL(d)-B.dE(x),7),0,0,0,0,0).a)},
+return x.fl(B.cn(E.e.S(A.cEL(d)-B.dE(x),7),0,0,0,0,0).a)},
 $S:164}
 A.cBD.prototype={
 $2(d,e){var x=d.b,w=x[1]
@@ -1174,7 +1174,7 @@ v=A.Mz(w==null?"":w)
 if(v==null)v=q.e?B.a9(q.c):1
 if(x[2]!=null){w=r.a
 u=B.ak(B.C(w),B.H(w),B.a9(w)+1,0,0,0,0)}else if(x[6]!=null){w=r.a
-u=A.q_(B.C(w),B.H(w)+1,v)}else{w=C.kR.h(0,x[4])
+u=A.q_(B.C(w),B.H(w)+1,v)}else{w=C.kQ.h(0,x[4])
 w.toString
 t=x[5]
 s=B.b2(t==null?"":t,null)
@@ -1207,7 +1207,7 @@ u=E.a.gD(e).y
 w=u==null?null:u.c
 if(w==null)w=this.a
 u=E.a.gD(e)
-switch(v[2]){case"semanas":v=w.fl(B.cr(7*x-1,0,0,0,0,0).a)
+switch(v[2]){case"semanas":v=w.fl(B.cn(7*x-1,0,0,0,0,0).a)
 break
 case"anos":v=B.ak(B.C(w)+x,B.H(w),B.a9(w)-1,0,0,0,0)
 break
@@ -1830,7 +1830,7 @@ C.exO=new B.b(F.dF,"(?:e |no fim )?(?:paguei|custou-me|ficou em) (?:s\xf3 )?{s}(
 C.en3=new B.b(F.ew,"(?:(?:com|e|tinha|menos|a) )*{f} (?:de desconto|a menos)")
 C.ehN=new B.b(F.ew,"(?:a|por|com) {f} do pre\xe7o")
 C.eOX=new B.b(F.ew,"(?:(?:e|com|tinha|tinham|havia|menos|fizeram-me|fizeram|me|tiraram-me|tiraram|abateram|deram-me|era|estavam?|a|em|desconto|de|um) )*{p} ?(?:%|por cento)(?: (?:de desconto|de promo\xe7\xe3o|a menos|menos))?(?! (?:de (?:gorjeta|iva|servi\xe7o)|a mais))")
-C.eQg=new B.b(F.m8,"(?:(?:e|mais|com|deixei|deix\xe1mos|dei|um) )*{p} ?(?:%|por cento) (?:de gorjeta|de servi\xe7o|a mais)")
+C.eQg=new B.b(F.m7,"(?:(?:e|mais|com|deixei|deix\xe1mos|dei|um) )*{p} ?(?:%|por cento) (?:de gorjeta|de servi\xe7o|a mais)")
 C.evh=new B.b(F.h8,"(?:(?:e|com|usei|usando|tinha|tive|menos|um|o|uns|me|fizeram-me|fizeram|tiraram-me|tiraram|abateram-me|abateram|deram-me|descontaram) )+(?:(?:vale|cup\xe3o|cupom|desconto|cart\xe3o presente|cart\xe3o oferta|cashback)(?: de)? {s}|{s} (?:de|do|em|no|com o|com um) (?:desconto|vale|cup\xe3o|cupom|cart\xe3o|tal\xe3o|cashback|pontos|seguro|seguradora))")
 C.eKD=new B.b(F.h8,"(?:e |mas )?(?:abateram-me|abateram|tiraram-me|tiraram|descontaram-me|descontaram) {s}")
 C.egj=new B.b(F.kf,"(?:mas |que )?(?:(?:antes|normalmente|originalmente|em vez de|a etiqueta dizia|etiqueta dizia|o pre\xe7o era) )+(?:(?:custavam?|valiam?|estavam?|eram?|a) )*{s}")
@@ -1929,13 +1929,13 @@ C.eVl=new B.al(["post","Correios",8,"correios, envios"])
 C.eTn=new B.al(["gov","Impostos",40,"impostos, taxas, burocracia, multas"])
 C.dLU=x([C.eU7,C.eTU,C.eX0,C.eTw,C.eTq,C.eXa,C.eTQ,C.eTK,C.eWd,C.eVR,I.a2A,C.eVj,C.eUY,C.eUv,C.eV0,C.eTr,C.eWo,C.eV5,C.eTm,C.eTB,C.eWS,C.eVA,C.eUQ,C.eW2,C.eX5,C.eWf,C.eVx,C.eXj,C.eWB,C.eWQ,C.eXi,C.eWu,C.eX6,C.eUk,C.eWX,C.eTG,C.eWt,C.eX9,C.eXg,C.eVG,C.eUK,C.eUI,I.a2z,C.eVE,C.eTZ,C.eVl,C.eTn],B.a3("G<+(j,j,t,j)>"))
 C.dW9={janeiro:0,fevereiro:1,marco:2,abril:3,maio:4,junho:5,julho:6,agosto:7,setembro:8,outubro:9,novembro:10,dezembro:11}
-C.kR=new B.Y(C.dW9,[1,2,3,4,5,6,7,8,9,10,11,12],y.I)
+C.kQ=new B.Y(C.dW9,[1,2,3,4,5,6,7,8,9,10,11,12],y.I)
 C.dY8={zero:0,um:1,uma:2,dois:3,duas:4,tres:5,quatro:6,cinco:7,seis:8,sete:9,oito:10,nove:11,dez:12,onze:13,doze:14,treze:15,catorze:16,quatorze:17,quinze:18,dezasseis:19,dezesseis:20,dezassete:21,dezessete:22,dezoito:23,dezanove:24,dezenove:25}
 C.zU=new B.Y(C.dY8,[0,1,1,2,2,3,4,5,6,7,8,9,10,11,12,13,14,14,15,16,16,17,17,18,19,19],y.I)
 C.dTC={dois:0,duas:1,"tr\xeas":2,quatro:3,cinco:4,seis:5,sete:6,oito:7,nove:8,dez:9}
 C.dQA=new B.Y(C.dTC,[2,2,3,4,5,6,7,8,9,10],y.I)
 C.dU6={"cada trimestre|trimestral(?:mente)?|(?:ao|por) trimestre":0,"cada semestre|semestral(?:mente)?|(?:2|duas) vezes (?:por|ao) ano":1,"quinzenal(?:mente)?|cada quinzena|(?:por|toda) quinzena|semana sim ,? ?semana nao":2,"bimestral(?:mente)?":3,"(?:(?:em )?cada mes|(?:de )?todos os meses|(?:de )?todo (?:o )?mes|mensal(?:mente)?|mensais|(?:ao|por|a_) mes)":4,"cada semana|todas as semanas|toda semana|semanal(?:mente)?|(?:a_|por) semana":5,"cada dia|todos os dias|todo (?:o )?dia|diariamente|diario|(?:ao|por) dia":6,"(?:cada ano|todos os anos|todo (?:o )?ano|anual(?:mente)?|anuais|(?:ao|por) ano)":7,"(?:eh |como |sao )?(?:um |uma )?(?:gasto|pagamento|movimento|despesa|custo|conta) (?:fix[oa]|recorrente)|(?:eh |como )(?:um |uma )?(?:fix[oa]|recorrente)|recorrente|(?:por |em |com |no )?debito (?:direto|automatico)":8}
-C.dR2=new B.Y(C.dU6,[H.lc,H.ld,H.lb,K.r8,H.ff,H.la,H.l9,H.le,H.ff],B.a3("Y<j,+(ea,m)>"))
+C.dR2=new B.Y(C.dU6,[H.lb,H.lc,H.la,K.r8,H.ff,H.l9,H.l8,H.ld,H.ff],B.a3("Y<j,+(ea,m)>"))
 C.dUQ={cem:0,cento:1,duzentos:2,trezentos:3,quatrocentos:4,quinhentos:5,seiscentos:6,setecentos:7,oitocentos:8,novecentos:9,duzentas:10,trezentas:11,quatrocentas:12,quinhentas:13,seiscentas:14,setecentas:15,oitocentas:16,novecentas:17}
 C.dR6=new B.Y(C.dUQ,[100,100,200,300,400,500,600,700,800,900,200,300,400,500,600,700,800,900],y.I)
 C.dZr={segunda:0,terca:1,quarta:2,quinta:3,sexta:4,sabado:5,domingo:6}
@@ -1945,13 +1945,13 @@ C.Y_=new B.Y(C.dSQ,[20,30,40,50,50,60,70,80,90],y.I)
 C.dVi={"\xe9":0,"\xe0":1,"\xe0s":2,"p\xf4r":3,"est\xe1":4}
 C.dRy=new B.Y(C.dVi,["eh","a_","as_","por_","esta_"],B.a3("Y<j,j>"))
 C.dTI={"primeir[oa]":0,"segund[oa]":1,"terceir[oa]":2,"quart[oa]":3,"ultim[oa]":4,"anterior|penultim[oa]|outr[oa]|de antes":5,"do meio":6,"mais (?:car[oa]|alt[oa])|maior":7,"mais (?:barat[oa]|baix[oa])|menor":8}
-C.dRO=new B.Y(C.dTI,[F.tk,F.tl,F.tm,F.tn,F.to,F.lr,F.tp,F.tq,F.tr],B.a3("Y<j,kG>"))
+C.dRO=new B.Y(C.dTI,[F.tk,F.tl,F.tm,F.tn,F.to,F.lq,F.tp,F.tq,F.tr],B.a3("Y<j,kG>"))
 C.dZs={"a metade":0,metade:1,"um ter\xe7o":2,"a ter\xe7a parte":3,"dois ter\xe7os":4,"a quarta parte":5,"um quarto":6}
 C.dRU=new B.Y(C.dZs,[2,2,3,3,1.5,4,4],B.a3("Y<j,ev>"))})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"fib","e4J",()=>{var w="devolveram-me",v="devolvi "
 return B.d([D.aV("(?:pr[\xe9\xea]mio) (?:leya|cam\xf5es|nobel|saramago)","livro"),D.aV("envio da devolu\xe7\xe3o","portes"),D.aV("^\\W*(?:(?:e|tamb\xe9m|depois|ah|ainda) )*(?:ganhei|vendi|devolvi) [^\\d,\u20ac$]*?(?:mas|e) (?:depois )?(?:paguei|comprei) (?!{s})",""),D.aV("(?:devolu\xe7\xe3o|reembolso|pagamento) do empr\xe9stimo","empr\xe9stimo"),D.aV("(?:para )?(?:festejar|celebrar|comemorar) (?:(?:a|uma) venda|(?:que )?(?:vendi|ganhei|recebi))[^\\d,\u20ac$]*",""),D.aV("(?:porque|j\xe1 que|como) (?:devolvi|mandei de volta) (?:o|a|os|as) (?:outr[oa]s?|velh[oa]s?|primeir[oa]s?|antig[oa]s?)",""),D.aV("ganhei (?:peso|quilos|m\xfasculo|tempo)(?: (?:por isso|ent\xe3o))?",""),D.aV("(?:para )?(?:festejar|celebrar|comemorar) (?:o |a |um |uma )(?:meu |minha )?(?:pr[\xe9\xea]mio|b[\xf3\xf4]nus|subs\xeddio|sal\xe1rio|ordenado|d\xe9cimo terceiro|reembolso|devolu\xe7\xe3o|gorjetas|promo\xe7\xe3o|aumento|indemniza\xe7\xe3o)(?: (?:do|da|de|dos) (?:trabalho|chefe|empresa|natal|f\xe9rias|irs|finan\xe7as|ir))?",""),D.aV("com (?:o )?dinheiro (?:do|da|dos|das) (?:meu |minha )?(?:pr[\xe9\xea]mio|b[\xf3\xf4]nus|subs\xeddio|sal\xe1rio|ordenado|d\xe9cimo terceiro|reembolso|devolu\xe7\xe3o|gorjetas|promo\xe7\xe3o|aumento|indemniza\xe7\xe3o)(?: (?:do|da|de|dos) (?:trabalho|chefe|empresa|natal|f\xe9rias|irs|finan\xe7as|ir))?",""),D.aV("com (?:o |a |as )(?:meu |minha )?(?:pr[\xe9\xea]mio|b[\xf3\xf4]nus|subs\xeddio|sal\xe1rio|ordenado|d\xe9cimo terceiro|reembolso|devolu\xe7\xe3o|gorjetas|promo\xe7\xe3o|aumento|indemniza\xe7\xe3o)(?: (?:do|da|de|dos) (?:trabalho|chefe|empresa|natal|f\xe9rias|irs|finan\xe7as|ir))?",""),D.aV("(?:gastei|usei) (?:o|a|as|parte do|parte da) (?:meu |minha )?(?:pr[\xe9\xea]mio|b[\xf3\xf4]nus|subs\xeddio|sal\xe1rio|ordenado|d\xe9cimo terceiro|reembolso|devolu\xe7\xe3o|gorjetas|promo\xe7\xe3o|aumento|indemniza\xe7\xe3o)(?: (?:do|da|de|dos) (?:trabalho|chefe|empresa|natal|f\xe9rias|irs|finan\xe7as|ir))? (?:em|num|numa|no|na|para)","gastei"),D.aV("imposto (?:sobre|de) (?:o |a )?(?:rendimentos?|renda)","impostos"),D.aV("(?:sobre |para |como )+(?:negociar|pedir) (?:o|um) (?:meu )?(?:sal\xe1rio|ordenado|aumento)",""),D.aV("(?:sobre |para |como )+ganhar (?:mais )?dinheiro",""),D.aV("sem juros",""),D.aV("(?:estavam?|j\xe1) (?:estava |estavam )?(?:esgotad[oa]s?|vendid[oa]s?)(?: (?:por isso|ent\xe3o))?",""),D.aV("comiss\xe3o (?:da|do|para a|para o) (?:imobili\xe1ria|ag\xeancia|corretor|mediador)a?","renda imobili\xe1ria"),D.aV("pr[\xe9\xea]mio (?:anual )?do seguro","seguro"),D.aV("seguro de (?:cancelamento|devolu\xe7\xe3o|reembolso)","seguro"),D.aV("(?:portes|custos?|taxa|frete) (?:de|da|do) devolu\xe7\xe3o","portes"),D.aV("(?:recebi|chegou|chegou-me) (?:a (?:minha )?(?:encomenda|fatura|conta)|o (?:meu )?(?:pacote|pedido))(?: d[aeo])?",""),D.aV("(?:devolvi|entreguei|devolvemos) (?:o |a |os |as )((?:(?:carro|carrinha|mota|scooter|bicicleta|trotinete) (?:de aluguer|alugad[oa]|de aluguel)|livros? (?:\xe0|da|na) biblioteca)),?(?: e)?(?: (?:paguei|pag\xe1mos|pagamos))?(?= {s}| {w} {s})","$1"),D.aV("(?:(?:mas|que) )?(?:[oa] )?(?:{w} )?(?:depois |logo |ainda )?(?:me (?:vai )?(?:devolve|paga|d\xe1|devolver|pagar)|(?:devolve|paga|d\xe1|devolver|pagar)-me|vai (?:devolver|pagar)(?:-me)?)(?: (?:depois|amanh\xe3|logo|isso))?(?=\\W*$|,|(?<!\\d.*)\\s+{s}\\W*$)",""),D.aV("(?:mas )?(?:ainda|nunca) (?:n\xe3o )?(?:me )?(?:[oa]s? )?(?:devolveram|reembolsaram|recebi|pagaram|foi devolvid[oa]|foram devolvid[oa]s|vendi)",""),D.aV("(?:mas )?n\xe3o me (?:devolveram|reembolsaram|pagaram)",""),D.aV("porque (?:me )?(?:tinham )?(?:cobraram|cobrado|paguei|cobrou)(?:-me)? (?:duas vezes|a mais|em dobro|a dobrar)",""),D.aV("(?:apoio|subs\xeddio|ajuda) (?:da|do) (?:c\xe2mara|estado|governo|junta)","subs\xeddio"),D.aV("entrada (?:extra|de dinheiro)","recebi"),D.aV("(cau\xe7\xe3o|sinal|dep\xf3sito) devolvid[oa]","devolveram-me a $1"),D.aV("(?:indemnizaram|indemnizou|compensaram)-me(?: com)?|me indenizaram(?: em)?",w),D.aV("fiz ({s}) a (?=vender|dar|fazer|limpar|tomar)","ganhei $1 a "),D.aV("(?:creditou|creditaram)-me|me (?:creditou|creditaram)",w),D.aV("(?:sa\xedram|calharam|saiu)-me (?={s})","ganhei "),D.aV("(?:garrafas|latas|vasilhame) (?:devolvid|entregue)[oa]?s?","devolvi garrafas"),D.aV("(?:devolveu|pagou|deu)-me os ({s}) que (?:eu )?lhe (?:emprestei|tinha emprestado|dei)","deu-me $1"),D.aV("me (?:devolveu|pagou|deu) os ({s}) que (?:eu )?(?:lhe )?(?:emprestei|tinha emprestado|dei)(?: (?:para|pra|a) el[ea])?","me deu $1"),D.aV("(?:pedi|peguei) ({s}) emprestad[oa]s? (?:ao?|do|da|com o|com a) ((?:meu |minha )?{w})","$2 deu-me $1"),D.aV("(?:mandei|enviei|levei) (?:de volta|para tr\xe1s) (?=(?:o|a|os|as|um|uma) )",v),D.aV("(?:mandei|enviei) (?=(?:o|a|os|as) {w} de volta)",v),D.aV("(?:subaluguei|sublocamos|subloquei)","recebi"),D.aV("[oa] {w} (?:comprou-me|me comprou) (?:o|a|os|as) ({t}) por (?={s})","vendi $1 por "),D.aV("cr\xe9dito (?=d[aeo] (?:edp|galp|endesa|meo|nos|vodafone|\xe1gua|luz|conta))","reembolso "),D.aV("(?:recuperei|recuper\xe1mos|recebi de volta) (?=(?:a cau\xe7\xe3o|o dep\xf3sito|o sinal))","devolveram-me "),D.aV("(?:fez-me|me fez|mandou-me|me mandou) (?:um |uma )?(?:mb ?way|mbway|pix|transfer\xeancia) (?:de )?(?={s})","deu-me ")],B.a3("G<+(d0,j(e0))>"))})
 x($,"fie","e4L",()=>D.cPN("de volta|recuperei|devolvi|devolveram|devolveu|devolu\xe7\xe3o|reembolso|reembolsaram|vendi|vendid[oa]s?|venda","portes|envio|frete|comiss\xe3o|comiss\xf5es|taxas?|limpeza|danos|estragos|repara\xe7\xf5es","menos|ficaram com|descontaram|descontando|tirando","n\xe3o|ainda|quero|vou","de|do|da|dos|das|por|pela|pelo|pelos|a|o|os|as|em|um|uma|e|mas|na|no|vinted|olx|ebay|ctt|paguei|euros"))
-x($,"f8P","d0O",()=>{var w=C.kR.gck()
+x($,"f8P","d0O",()=>{var w=C.kQ.gck()
 return"("+w.ac(w,"|")+")"})
 x($,"eEM","dxD",()=>A.ec_())
 x($,"fih","e4O",()=>D.bmv("vazi[oa]s?|chei[oa]s?|apaga|tira|elimina|remove|exclui|muda|corrige|digo|desculpa|outr[oa]s?|cada\\s+(?:m\xeas|semana|ano|dia)|todos\\s+os\\s+meses|por\\s+m\xeas|recebi\\s+(?:o|a|um|uma)|ganhei|sal\xe1rio|ordenado|vendi|devolvi|gr\xe1tis|pelos\\s+anos|de\\s+anos|anivers\xe1rio|natal|p\xe1scoa|(?:m\xe3e|pai|pais|mam\xe3|pap\xe1|av\xf3s?|av\xf4s?|v\xf3|v\xf4|chefe|patr\xe3o|sogr[oa]s?|tios?|tias?)\\s+(?:me\\s+(?:deu|deram|d\xe1|mandou)|(?:deu|deram|d\xe1|mandou)-me)|(?:empresa|patr\xe3o|chefe|cliente)\\s+(?:pagou-me|deu-me|me\\s+pagou)","c\xeantimos?|centavos?",C.dQA,C.cIZ,"euros?|reais|real|paus",null,"tamb\xe9m|depois|al\xe9m disso|ah|ent\xe3o|e|mas|ou seja|por isso|ent\xe3o|em|com|de|por|a|entre|que|um|uma|o|j\xe1|s\xf3|no fim",C.dRU,"eram?|s\xe3o|\xe9|foi|foram|saiu(?: por)?|sa\xedram|custaram|custou|deu","(?!(?:eu|me|se|o|a|lhe|que|e|j\xe1|n\xe3o|s\xf3|nos|os|as|parte|mas|depois|cada|isso|quem)(?![a-z\xe0-\xff]))(?:(?:o|a|os|as|um|uma) )?(?!(?:conta|total|soma|jantar|almo\xe7o|renda)(?![a-z\xe0-\xff]))(?:(?:meu|minha|meus|minhas) )?(?!(?:parte|metade)(?![a-z\xe0-\xff]))[a-z\xe0-\xff]+(?: de (?:casa|quarto|turma|trabalho|equipa))?"))
@@ -1981,4 +1981,4 @@ x($,"f5r","dVe",()=>D.dK("assim volta eu tu voce voces ele ela nos_ eles elas me
 x($,"fik","dd_",()=>D.dK("dar dei demos deram dou dado dada enviar enviei enviou enviaram enviado envia mandar mandei mandou mandaram mandado manda mando transferir transferi transferiu transferiram transferido transfere transferencia transferencias emprestar emprestei emprestou emprestaram emprestado empresto devolver devolvi devolveu devolveram devolvido devolvem devo deve devia deviam oferecer ofereci ofereceu ofereceram receber recebi recebeu recebemos recebido recebo ganhar ganhei ganhou ganhamos ganho ganha vender vendi vendeu vendemos vendido encontrar encontrei encontrado achei achado entrou entraram entrada_ caiu cairam depositar depositei depositou depositaram depositado deposito deposita doar doei doado perder perdi perdido alugar aluguei alugado arranjar_ arranjei consertar consertei reparei reservar reservei reservado convidar convidei visitar visitei visto_ renovar renovei renovado contratei contratado assinei subscrevi creditaram creditado\nlevantar levantei levantou levantamos levantado levantamento levanta sacar saquei sacou sacamos sacado saque saca multibanco multicaixa atm carregar carreguei carregado carregamos recarregar recarreguei recarregado retirar retirei retirado retira tirar tirei tiramos tirado mover movi movido move passar passei passado_ passa passo mudar mudei muda guardar guardei guardado guarda poupar poupei poupado poupa economizar economizei economizado separar separei separado separa juntei juntar investir investi investido aplicar apliquei aplicado meter metido encher enchi enchemos dividir dividi dividido divide dividimos rachar rachei rachamos rachado desconto promocao oferta_ gorjeta gorjetas reserva total pago fixo fixa mensal pix mbway mb way ted doc transferindo celebrar comemorar vinha vindo\n"))
 x($,"fic","e4K",()=>B.c("(?<![a-z])(?:salario|ordenado|vencimento|recebi|recebemos|recebido|recebo|(?:me|nos_?) (?:deu|deram|da|dao|pagou|pagaram|paga|pagam|devolveu|devolveram|devolve|devolvem|devolvera|enviou|enviaram|mandou|mandaram|transferiu|transferiram|emprestou|emprestaram|ofereceu|ofereceram|depositou|depositaram|reembolsou|reembolsaram|creditaram|devia|deviam|passou|passaram|fez um pix|fizeram um pix)|(?:deu|deram|pagou|pagaram|paga|devolveu|devolveram|devolve|enviou|enviaram|mandou|mandaram|transferiu|transferiram|emprestou|emprestaram|ofereceu|ofereceram|depositou|depositaram|reembolsou|reembolsaram|creditaram|devia|deviam|passou|passaram) (?:me|nos_|pra mim|para mim|a mim)|(?:caiu|entrou|cairam|entraram|pingou|pingaram)|devolucao|devolucoes|reembolso|reembolsos|estorno|restituicao|cashback|devolvi|vendi|vendemos|vendido|venda d[aeo]s?|ganhei|ganhamos|premio|encontrei|achei \\$?\\d+|herdei|heranca|entrada_? de dinheiro|bolsa de estudos?|subsidio|abono|dividendos?|rendimentos?|receita de \\$?\\d+|a receber|ganho com)(?![a-z])",!0,!1,!1))
 x($,"fii","e4P",()=>B.c("(?<![a-z])(?:lhes? (?:dei|demos|devolvi|paguei|emprestei|mandei|enviei|transferi|devia|ofereci|deixei)|(?:dei|demos|devolvi|devolvemos|paguei|emprestei|mandei|enviei|transferi|ofereci|deixei) (?:lhes?|\\$?\\d+ (?:ao?|a_|para|pra|pro) (?!mim|conta)[a-z]+|(?:ao?|a_|para|pra|pro) (?!mim|conta)[a-z]+ (?:[a-z]+ )?\\$?\\d)|emprestei|gastei|gasto|(?:me|nos_?) (?:cobrou|cobraram|custou|custaram)|(?:cobrou|cobraram|custou|custaram) me)(?![a-z])",!0,!1,!1))})()};
-(a=>{a["6OgYXwlaxQkOKjgnICGfOmqgUrE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["CcOfzMvhQPZlzVTpP6XD8sgxIGc="]=a.current})($__dart_deferred_initializers__);
