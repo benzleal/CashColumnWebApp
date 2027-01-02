@@ -11927,7 +11927,7 @@ q.id$!==$&&A.aC()
 q.id$=h
 i=h}q.awS(new A.Ws(k,new A.Ox(p,null),j,i,null))
 q.a6t()
-if(!$.fO())A.d8n("3.18.108")
+if(!$.fO())A.d8n("3.18.109")
 return A.Q(null,r)}})
 return A.R($async$AF,r)},
 epg(a,b){var s,r,q,p,o,n,m=null,l={}
@@ -12366,7 +12366,7 @@ m=A.dmD()
 m.cK(0,new A.cUJ())
 s=m
 r=t.N
-J.jX(s,a,A.bo(["build","1150562-20270102125605","url",n],r,r))
+J.jX(s,a,A.bo(["build","8c8da48-20270102131917","url",n],r,r))
 try{j.window.localStorage.setItem("cc_art",B.aM.kr(s,k))}catch(l){}},
 cUK:function cUK(){},
 cUL:function cUL(){},
@@ -16594,8 +16594,8 @@ q=p+(o.length===0?"":" ("+o+")")}s=2
 return A.z(A.i4(!0,new A.cW3(n,m,b,q,new A.cW2(n)),!1,a,t.H),$async$cVY)
 case 2:return A.Q(null,r)}})
 return A.R($async$cVY,r)},
-ejR(){var s,r=A.c("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1,!1).p("1150562-20270102125605")
-if(r==null)return"Build 1150562-20270102125605"
+ejR(){var s,r=A.c("^(\\w+)-(\\d{4})(\\d{2})(\\d{2})(\\d{2})(\\d{2})",!0,!1,!1).p("8c8da48-20270102131917")
+if(r==null)return"Build 8c8da48-20270102131917"
 s=r.b
 return"Build "+A.e(s[4])+"."+A.e(s[3])+"."+A.e(s[2])+" "+A.e(s[5])+":"+A.e(s[6])+" \xb7 "+A.e(s[1])},
 dpT(a){var s
@@ -19191,7 +19191,7 @@ e6D(a,b){var s,r=a.a
 if($.aDS===r||b.gan(0))return
 $.aDS=r
 if(A.oy(a)){s=A.dmD().h(0,r)
-r=!(!t.J.b(s)||!J.q(s.h(0,"build"),"1150562-20270102125605"))}else r=!0
+r=!(!t.J.b(s)||!J.q(s.h(0,"build"),"8c8da48-20270102131917"))}else r=!0
 if(r)return
 r=$.del
 $.del=r+1
@@ -68496,7 +68496,7 @@ c=p.$1("Bewertungen und Rezensionen")
 b=r.$1(new A.aud(b2,b5,a9))
 a=A.aaX(B.t,new A.cit(b2),10,a9,B.b8,B.bH,new A.ciu(),!1)
 a0=p.$1("Neue Funktionen")
-a1=r.$1(A.H("Version Beta 3.18.108",a9,a9,a9,a9,a9,A.M(a9,a9,b1?B.dY:B.e_,a9,a9,a9,a9,a9,a9,a9,a9,14,a9,a9,a9,a9,a9,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9))
+a1=r.$1(A.H("Version Beta 3.18.109",a9,a9,a9,a9,a9,A.M(a9,a9,b1?B.dY:B.e_,a9,a9,a9,a9,a9,a9,a9,a9,14,a9,a9,a9,a9,a9,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9))
 a2=r.$1(A.H("Die erste Version.",a9,a9,a9,a9,a9,o,a9,a9))
 a3=p.$1("App-Datenschutz")
 a4=b1?B.oq:B.oe
@@ -69431,7 +69431,7 @@ var $async$xw=A.O(function(b,c){if(b===1)return A.P(c,r)
 for(;;)switch(s){case 0:s=3
 return A.z(A.ayE(),$async$xw)
 case 3:m=c
-if(m==null||m==="1150562-20270102125605"||p.c==null){s=1
+if(m==null||m==="8c8da48-20270102131917"||p.c==null){s=1
 break}if(A.dhM()){q=A.ayU(m)
 s=1
 break}o=new A.Z(Date.now(),0,!1)
@@ -81493,8 +81493,8 @@ n=A.a_(a3,B.b0,s).w.b
 m=A.a_(a3,B.bj,s).w.r
 l=a3.aW(a1).f
 l=$.fO()||l.aC
-k=A.AP().a>0?17:0
-j=(A.AP().a>0?17:0)>0?10:0
+k=A.AP().a>0?18:0
+j=(A.AP().a>0?18:0)>0?6:0
 i=l?8:56
 l=m.d>0?20:16
 h=new A.aa(q,p-m.b-(60+k-j)-i-15-(64+l))
@@ -81969,8 +81969,8 @@ i=A.H(i,n,n,n,n,n,A.M(n,n,h.L(0.8),n,n,n,n,n,n,n,n,14,n,n,n,n,n,!0,n,n,n,n,n,n,n
 g=r.as||!k||r.aC?A.h("Du hilfst mir damit riesig!",B.d):A.h("Ich entwickle das Projekt als Student nebenbei und freue mich sehr, wenn es dir hilft.",B.d)
 h=A.bO(A.bO(new A.ae(new A.ad(0,l,0,l),A.as(A.d([i,B.dw,A.H(g,n,n,n,n,n,A.M(n,n,h.L(0.8),n,n,n,n,n,n,n,n,14,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),B.a5,n)],p),B.l,n,B.k,B.J),n),n,n,n),n,n,n)
 g=A.epV()
-if(!k||r.aC)l="beta-v3.18.108_tester"
-else l=r.as||!k||r.aC?"beta-v3.18.108_supporter":"beta-v3.18.108"
+if(!k||r.aC)l="beta-v3.18.109_tester"
+else l=r.as||!k||r.aC?"beta-v3.18.109_supporter":"beta-v3.18.109"
 return A.jr(new A.dO(new A.aL(0,1/0,b.d,1/0),A.as(A.d([s,h,A.aR(B.D,new A.ae(B.hi,A.H(g+" \xb7 "+l,n,n,n,n,n,A.M(n,n,r.as||!k||r.aC?A.djh(j).a:j.r.L(0.8),n,n,n,n,n,"JetBrainsMono",n,n,11.5,n,n,n,n,n,!0,n,0.3,n,n,n,n,n,n),B.a5,n),n),B.B,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,new A.bmg(a),n,n,n,n,n,n,n,n,n,n)],p),B.l,n,B.ho,B.m),n),B.t,n,B.b8,n,!1,B.ad)},
 $S:202}
 A.bmf.prototype={
@@ -82014,7 +82014,7 @@ A.bme.prototype={
 $0(){return A.agw(this.a,!1)},
 $S:1}
 A.bmg.prototype={
-$0(){return A.euz("CashColumn","Beta 3.18.108",this.a)},
+$0(){return A.euz("CashColumn","Beta 3.18.109",this.a)},
 $S:1}
 A.blN.prototype={
 $1(a){var s,r,q=this,p=null,o=A.h("Alles l\xf6schen und neu starten?",B.d)
@@ -82813,7 +82813,7 @@ $1(a){var s=null,r=this.a.r
 return A.aH(A.d([A.H(a,s,s,s,s,s,A.M(s,s,r,s,s,s,s,s,s,s,s,15,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s),A.aA(B.wR,r,s,s,18,s)],t.p),B.l,s,B.k,B.J,s)},
 $S:79}
 A.cHT.prototype={
-$1(a){return a.a==="3.18.108"},
+$1(a){return a.a==="3.18.109"},
 $S:1147}
 A.cHU.prototype={
 $1(a){return a.b},
@@ -92754,7 +92754,7 @@ if(q==null)s=a.I(t.P).f.r.L(0.6)
 else{s=t.P
 s=this.e?a.I(s).f.r:a.I(s).f.fy}return new A.dS(new A.a6(r,p,new A.ae(B.hj,A.bO(A.cf(B.z,A.H(this.c,r,r,r,r,r,A.M(r,r,s,r,r,r,r,r,r,r,r,20,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r),B.Y),r,r,r),r),r),q,r,26,1.03,r)}}
 A.adN.prototype={
-J(a){var s,r=this,q=null,p=r.c,o=a.I(t.P).f.f,n=A.cf(B.z,A.H(p,q,q,q,q,q,A.M(q,q,o,q,q,q,q,q,q,q,q,28,q,q,B.aA,q,q,!0,q,q,q,q,q,q,q,q),q,q),B.Y),m=r.e,l=m!=null,k=l?8:20,j=A.AP().a>0?17:0,i=(A.AP().a>0?17:0)>0?10:0
+J(a){var s,r=this,q=null,p=r.c,o=a.I(t.P).f.f,n=A.cf(B.z,A.H(p,q,q,q,q,q,A.M(q,q,o,q,q,q,q,q,q,q,q,28,q,q,B.aA,q,q,!0,q,q,q,q,q,q,q,q),q,q),B.Y),m=r.e,l=m!=null,k=l?8:20,j=A.AP().a>0?18:0,i=(A.AP().a>0?18:0)>0?6:0
 if(!r.w)s=n
 else{s=A.a_(a,B.b6,t.w).w.ax?B.a8:B.ba
 s=new A.fa(new A.dW(n,new A.be(p,t.W)),s,q,B.K6,B.K6,new A.bdk(),A.m2(),q)}s=A.d([new A.ae(B.as7,s,q)],t.p)
