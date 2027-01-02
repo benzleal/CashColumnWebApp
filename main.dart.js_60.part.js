@@ -124,7 +124,7 @@ A.eEp=new B.b("25 boekingen. Handig hoor!","Over de 25, en het loopt.")
 A.ePD=new B.b("50 boekingen. Halve honderd!","De halve honderd is vol.")
 A.ePH=new B.b("100 boekingen. Drie cijfers!","Drie cijfers. Petje af!")
 A.eoh=new B.b("200 boekingen. Vakwerk.","Over de 200. Vakwerk.")
-A.dRb=new B.cY([10,A.ewu,25,A.eEp,50,A.ePD,100,A.ePH,200,A.eoh],B.a3("cY<m,+(j,j)>"))
+A.dRb=new B.cZ([10,A.ewu,25,A.eEp,50,A.ePD,100,A.ePH,200,A.eoh],B.a3("cZ<m,+(j,j)>"))
 A.cJT=x(["De eerste boodschappen staan."],y.d)
 A.dfi=x(["Het eerste etentje is geboekt."],y.d)
 A.dG2=x(["Bezorgd en geboekt."],y.d)
@@ -200,4 +200,4 @@ A.ezO=new B.b("misc","overig*,divers*,geen categorie,extra*,anders")
 A.cY9=x([A.efM,A.ecD,A.eKK,A.e7g,A.eMG,A.eyS,A.eHc,A.eKd,A.eEd,A.emx,A.ear,A.eMy,A.efl,A.eOo,A.eK2,A.eIZ,A.eGS,A.ee1,A.e7e,A.ev8,A.eKa,A.eCe,A.enn,A.ecg,A.eeE,A.eIz,A.eq2,A.ekU,A.eAy,A.eqr,D.a2f,A.e8e,A.exk,A.eBS,A.eby,A.ezO],B.a3("G<+(j,j)>"))
 A.e30=new B.qV(A.dOc,A.dLg,A.d0X,A.dFy,A.czx,A.cE_,A.cYl,"verzeker*,huur*,wonen*,woning*,appartement*,stroom*,elektricit*,energie*,water,verwarming*,gas,rekening*,vaste lasten,internet*,mobiel*,telefoon*,bank,sparen,spaar*",A.f4c,A.cY9)
 A.a9X=A.e30})()};
-(a=>{a["/RxiMm4O8dZCscobqkUDdvznvW4="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["NNbAlH4V25oFy2uzwbBtTObuANs="]=a.current})($__dart_deferred_initializers__);

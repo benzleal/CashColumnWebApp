@@ -125,7 +125,7 @@ A.etQ=new B.b("25 movimientos. \xa1Qu\xe9 soltura!","M\xe1s de 25, y sobre rueda
 A.epf=new B.b("50 movimientos. \xa1Medio centenar!","Medio centenar superado.")
 A.e8P=new B.b("100 movimientos. \xa1Tres cifras!","Tres cifras. \xa1Chap\xf3!")
 A.egl=new B.b("200 movimientos. Todo un arte.","M\xe1s de 200. Todo un arte.")
-A.dRf=new B.cY([10,A.eqJ,25,A.etQ,50,A.epf,100,A.e8P,200,A.egl],B.a3("cY<m,+(j,j)>"))
+A.dRf=new B.cZ([10,A.eqJ,25,A.etQ,50,A.epf,100,A.e8P,200,A.egl],B.a3("cZ<m,+(j,j)>"))
 A.cYV=x(["La primera compra est\xe1 anotada."],y.d)
 A.dJh=x(["La primera comida est\xe1 anotada."],y.d)
 A.cRC=x(["Entregado y anotado."],y.d)
@@ -200,4 +200,4 @@ A.ee2=new B.b("misc","vario*,otro*,sin categoria,extras,cosas")
 A.czt=x([A.exo,A.eI5,A.eNB,E.a27,A.eKh,A.eky,A.ezf,A.eHK,A.eJp,A.eCC,A.es3,A.ern,A.ePC,A.ehM,A.eBR,A.ea2,F.a2u,A.eJS,A.epA,A.eDk,A.ecc,A.eaJ,A.eEy,A.evA,A.eg2,A.evi,A.eQo,A.eE5,A.eE4,A.eCt,A.eMU,A.eF3,A.ehF,A.eqD,A.eEF,A.ee2],B.a3("G<+(j,j)>"))
 A.e32=new B.qV(A.dOe,A.cEV,A.cPV,A.d9A,A.cB3,A.cRI,A.dmI,"segur*,alquiler*,vivienda*,piso,electric*,luz,energia*,agua,calefaccion*,gas,factura*,suministro*,internet*,movil*,telefon*,banco*,ahorro*",A.f4e,A.czt)
 A.a9R=A.e32})()};
-(a=>{a["shW96aquUPTLdZ1+O64y7JD6TxI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["t9j/ZP+4VSt2HrToe21NBUcd8SQ="]=a.current})($__dart_deferred_initializers__);

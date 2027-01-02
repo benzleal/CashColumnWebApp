@@ -123,7 +123,7 @@ A.e9G=new B.b("25 wpis\xf3w. Jest wprawa!","Ponad 25 i dobrze idzie.")
 A.ea5=new B.b("50 wpis\xf3w. P\xf3\u0142 setki!","P\xf3\u0142 setki za tob\u0105.")
 A.eGq=new B.b("100 wpis\xf3w. Trzy cyfry!","Trzy cyfry. Szacunek!")
 A.eH9=new B.b("200 wpis\xf3w. Robota na medal.","Ponad 200. Robota na medal.")
-A.dR8=new B.cY([10,A.eGo,25,A.e9G,50,A.ea5,100,A.eGq,200,A.eH9],B.a3("cY<m,+(j,j)>"))
+A.dR8=new B.cZ([10,A.eGo,25,A.e9G,50,A.ea5,100,A.eGq,200,A.eH9],B.a3("cZ<m,+(j,j)>"))
 A.cTN=x(["Pierwsze zakupy zapisane."],y.d)
 A.dlw=x(["Pierwszy obiad zapisany."],y.d)
 A.dKM=x(["Dostarczone i zapisane."],y.d)
@@ -200,4 +200,4 @@ A.eck=new B.b("misc","rozne,inne,pozostale,bez kategorii,extra")
 A.djR=x([A.ej8,A.eep,A.eKg,A.eme,A.eO1,A.ew8,A.eQG,A.eBo,A.exH,A.ekK,A.e8I,A.eCl,A.eQk,A.eM8,A.enT,A.ed_,A.ed3,A.ee4,A.eMY,A.emi,A.ex9,A.epT,A.efK,A.euC,A.eFJ,A.eL0,A.ezU,A.et9,A.emk,A.ezI,A.eLN,A.enq,A.eoA,A.eLx,A.eBK,A.eck],B.a3("G<+(j,j)>"))
 A.e33=new B.qV(A.dO9,A.dtA,A.cCZ,A.d2U,A.d_H,A.do4,A.cO7,"ubezpiecz*,czynsz*,mieszkan*,wynaj*,prad*,energi*,woda*,ogrzewan*,gaz,rachunk*,oplat*,media,internet*,telefon*,komork*,bank*,oszczedn*",A.f4g,A.djR)
 A.a9O=A.e33})()};
-(a=>{a["4yq/ktai7GcYaF9If4SDXXqTJjU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["90CyD7avQnrbUZU9a+WTP5RDbic="]=a.current})($__dart_deferred_initializers__);
