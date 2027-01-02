@@ -1043,7 +1043,7 @@ $2(d,e){return this.a.bY(B.c("(?<![^ ])(?:"+d+")(?![^ ])",!0,!1,!1),e)},
 $S:z+3}
 A.cCy.prototype={
 $3(d,e,f){var x=A.MG(d)
-return x==null?null:this.a.$4$start(E.aA,f,e,A.dnU(this.b,x))},
+return x==null?null:this.a.$4$start(E.aB,f,e,A.dnU(this.b,x))},
 $2(d,e){return this.$3(d,e,1)},
 $S:z+7}
 A.cC5.prototype={
@@ -1130,7 +1130,7 @@ if(v&&x===15){t=u.a.$3(E.aQ,2,e)
 break A}if(v&&E.e.S(x,7)===0){t=u.a.$3(E.aQ,E.e.a7(x,7),e)
 break A}if(v){t=u.a.$3(E.eb,x,e)
 break A}if("semanas"===w){t=u.a.$3(E.aQ,x,e)
-break A}if("meses"===w){t=u.a.$3(E.aA,x,e)
+break A}if("meses"===w){t=u.a.$3(E.aB,x,e)
 break A}t=u.a.$3(E.bv,x,e)
 break A}return t},
 $S:z+0}
@@ -1981,4 +1981,4 @@ x($,"f6k","dW1",()=>D.dK("assim volta eu tu voce voces ele ela nos_ eles elas me
 x($,"fjd","ddJ",()=>D.dK("dar dei demos deram dou dado dada enviar enviei enviou enviaram enviado envia mandar mandei mandou mandaram mandado manda mando transferir transferi transferiu transferiram transferido transfere transferencia transferencias emprestar emprestei emprestou emprestaram emprestado empresto devolver devolvi devolveu devolveram devolvido devolvem devo deve devia deviam oferecer ofereci ofereceu ofereceram receber recebi recebeu recebemos recebido recebo ganhar ganhei ganhou ganhamos ganho ganha vender vendi vendeu vendemos vendido encontrar encontrei encontrado achei achado entrou entraram entrada_ caiu cairam depositar depositei depositou depositaram depositado deposito deposita doar doei doado perder perdi perdido alugar aluguei alugado arranjar_ arranjei consertar consertei reparei reservar reservei reservado convidar convidei visitar visitei visto_ renovar renovei renovado contratei contratado assinei subscrevi creditaram creditado\nlevantar levantei levantou levantamos levantado levantamento levanta sacar saquei sacou sacamos sacado saque saca multibanco multicaixa atm carregar carreguei carregado carregamos recarregar recarreguei recarregado retirar retirei retirado retira tirar tirei tiramos tirado mover movi movido move passar passei passado_ passa passo mudar mudei muda guardar guardei guardado guarda poupar poupei poupado poupa economizar economizei economizado separar separei separado separa juntei juntar investir investi investido aplicar apliquei aplicado meter metido encher enchi enchemos dividir dividi dividido divide dividimos rachar rachei rachamos rachado desconto promocao oferta_ gorjeta gorjetas reserva total pago fixo fixa mensal pix mbway mb way ted doc transferindo celebrar comemorar vinha vindo\n"))
 x($,"fj5","e5x",()=>B.c("(?<![a-z])(?:salario|ordenado|vencimento|recebi|recebemos|recebido|recebo|(?:me|nos_?) (?:deu|deram|da|dao|pagou|pagaram|paga|pagam|devolveu|devolveram|devolve|devolvem|devolvera|enviou|enviaram|mandou|mandaram|transferiu|transferiram|emprestou|emprestaram|ofereceu|ofereceram|depositou|depositaram|reembolsou|reembolsaram|creditaram|devia|deviam|passou|passaram|fez um pix|fizeram um pix)|(?:deu|deram|pagou|pagaram|paga|devolveu|devolveram|devolve|enviou|enviaram|mandou|mandaram|transferiu|transferiram|emprestou|emprestaram|ofereceu|ofereceram|depositou|depositaram|reembolsou|reembolsaram|creditaram|devia|deviam|passou|passaram) (?:me|nos_|pra mim|para mim|a mim)|(?:caiu|entrou|cairam|entraram|pingou|pingaram)|devolucao|devolucoes|reembolso|reembolsos|estorno|restituicao|cashback|devolvi|vendi|vendemos|vendido|venda d[aeo]s?|ganhei|ganhamos|premio|encontrei|achei \\$?\\d+|herdei|heranca|entrada_? de dinheiro|bolsa de estudos?|subsidio|abono|dividendos?|rendimentos?|receita de \\$?\\d+|a receber|ganho com)(?![a-z])",!0,!1,!1))
 x($,"fjb","e5C",()=>B.c("(?<![a-z])(?:lhes? (?:dei|demos|devolvi|paguei|emprestei|mandei|enviei|transferi|devia|ofereci|deixei)|(?:dei|demos|devolvi|devolvemos|paguei|emprestei|mandei|enviei|transferi|ofereci|deixei) (?:lhes?|\\$?\\d+ (?:ao?|a_|para|pra|pro) (?!mim|conta)[a-z]+|(?:ao?|a_|para|pra|pro) (?!mim|conta)[a-z]+ (?:[a-z]+ )?\\$?\\d)|emprestei|gastei|gasto|(?:me|nos_?) (?:cobrou|cobraram|custou|custaram)|(?:cobrou|cobraram|custou|custaram) me)(?![a-z])",!0,!1,!1))})()};
-(a=>{a["LVH3wZ/jWjidiYfVpcLvDuJQqZY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Pm3YeQzCYtmAjZfmJZXwggkgDJY="]=a.current})($__dart_deferred_initializers__);

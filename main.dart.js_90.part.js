@@ -559,7 +559,7 @@ case 7:w="[$-415]mmmm\\ yyyy"
 break
 default:w=null}return w},
 d6N(){var w,v=$.bS
-A:{if(D.aB===v||D.dU===v){w="dd\\.mm\\.yyyy"
+A:{if(D.aC===v||D.dU===v){w="dd\\.mm\\.yyyy"
 break A}if(D.dh===v){w="dd\\-mm\\-yyyy"
 break A}if(D.aL===v){w="[$-409]d\\ mmm\\ yyyy"
 break A}w="dd\\/mm\\/yyyy"
@@ -6807,7 +6807,7 @@ d0.j3(5,4)
 d0.j3(6,A.oD(new B.am(c0,new A.bJT(),B.r(c0).i("am<1,j>")),28,45))
 for(d1=-Math.abs(c2),c3=0;c3<o.length;++c3)d0.j3(7+c3,Math.max(18,(B.cp(d1,c5).length+2)*1.15+2))},
 aSi(){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i="Keine Einf\xfcgefunktion gefunden (Stand Dezember 2026)",h=k.FT(B.h("Hilfe",D.d),B.h("Hilfe",D.d),B.h("Export vom {0}",[B.m3(k.d)]),5),g=$.bS
-if(g===D.aB||g===D.aL){w=k.G4(!0,"FFFFFFFF",k.c.a,1)
+if(g===D.aC||g===D.aL){w=k.G4(!0,"FFFFFFFF",k.c.a,1)
 g=B.h("Steuerprogramm",D.d)
 h.bZ(A.dD("B6"),new A.cB(new A.cL(g,j,j)),w)
 g=B.h("So kommen die Zahlen hinein",D.d)
@@ -6817,9 +6817,9 @@ h.bZ(A.dD("D6"),new A.cB(new A.cL(g,j,j)),w)
 h.lV(5,22)}g=x.cY
 v=B.d([],g)
 u=$.bS
-if(u===D.aB||u===D.aL)D.a.A(v,B.d([new B.ay(B.h("WISO Steuer (am Computer installiert)",D.d),B.h("Ganzen Block kopieren und in eine Tabelle mit Datum, Bezeichnung und Betrag einf\xfcgen. Im eigenen Modul f\xfcr die Einnahmen-\xdcberschuss-Rechnung klappt das nicht.",D.d),B.h("Berichte von Nutzern im Buhl-Forum",D.d)),new B.ay(B.h("WISO Steuer im Browser",D.d),B.h("Unklar. Bitte zuerst mit einem Block ausprobieren.",D.d),B.h("Im Buhl-Forum gefragt, aber nicht beantwortet",D.d)),new B.ay("SteuerSparErkl\xe4rung",B.h("Spalte f\xfcr Spalte kopieren, dann Rechtsklick und \u201eSpalte einf\xfcgen\u201c.",D.d),B.h("Bericht eines Nutzers im Steuertipps-Forum zur Version 2020",D.d)),new B.ay("ELSTER",B.h("Einzeln eintippen. Die Summen rechts im Blatt \u201eSteuer\u201c helfen dabei.",D.d),B.h(i,D.d)),new B.ay("Taxfix",B.h("Einzeln eintippen.",D.d),B.h(i,D.d))],g))
+if(u===D.aC||u===D.aL)D.a.A(v,B.d([new B.ay(B.h("WISO Steuer (am Computer installiert)",D.d),B.h("Ganzen Block kopieren und in eine Tabelle mit Datum, Bezeichnung und Betrag einf\xfcgen. Im eigenen Modul f\xfcr die Einnahmen-\xdcberschuss-Rechnung klappt das nicht.",D.d),B.h("Berichte von Nutzern im Buhl-Forum",D.d)),new B.ay(B.h("WISO Steuer im Browser",D.d),B.h("Unklar. Bitte zuerst mit einem Block ausprobieren.",D.d),B.h("Im Buhl-Forum gefragt, aber nicht beantwortet",D.d)),new B.ay("SteuerSparErkl\xe4rung",B.h("Spalte f\xfcr Spalte kopieren, dann Rechtsklick und \u201eSpalte einf\xfcgen\u201c.",D.d),B.h("Bericht eines Nutzers im Steuertipps-Forum zur Version 2020",D.d)),new B.ay("ELSTER",B.h("Einzeln eintippen. Die Summen rechts im Blatt \u201eSteuer\u201c helfen dabei.",D.d),B.h(i,D.d)),new B.ay("Taxfix",B.h("Einzeln eintippen.",D.d),B.h(i,D.d))],g))
 g=$.bS
-t=g===D.aB||g===D.aL?7:5
+t=g===D.aC||g===D.aL?7:5
 for(g=v.length,u=k.c,s=u.d,r=0;r<v.length;v.length===g||(0,B.p)(v),++r){q=v[r]
 p=k.b73(!0,s,1,!0)
 o=""+t
@@ -6955,16 +6955,16 @@ else{w=B.mQ(i,B.h("Buchung",D.d),B.h("Buchungen",D.d))
 t=r.length===1?B.h("aus {0}",[D.a.gD(r)]):B.h("von {0} bis {1}",[D.a.gD(r),D.a.gG(r)])
 t=""+i+" "+w+" "+t
 i=t}w=x.iG
-i=B.d([B.H(i,l,l,l,l,l,B.L(l,l,k.f,l,l,l,l,l,l,l,l,16,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l)],w)
+i=B.d([B.H(i,l,l,l,l,l,B.M(l,l,k.f,l,l,l,l,l,l,l,l,16,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l)],w)
 t=!q
-if(t)D.a.A(i,B.d([D.d4,B.H(B.h("Ein Blatt pro Jahr mit Summen und Diagrammen, dazu deine Fixposten, ein Steuer-Blatt zum Kopieren und alle Buchungen zum Filtern. Die Datei ist nicht verschl\xfcsselt.",D.d),l,l,l,l,l,B.L(l,l,k.r,l,l,l,l,l,l,l,l,13,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l)],w))
+if(t)D.a.A(i,B.d([D.d4,B.H(B.h("Ein Blatt pro Jahr mit Summen und Diagrammen, dazu deine Fixposten, ein Steuer-Blatt zum Kopieren und alle Buchungen zum Filtern. Die Datei ist nicht verschl\xfcsselt.",D.d),l,l,l,l,l,B.M(l,l,k.r,l,l,l,l,l,l,l,l,13,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l)],w))
 i=B.as(i,D.af,l,D.k,D.I)
 s=p?this.gaMj():l
 n=B.e5(d)
 m=B.aA(C.bfC,o,l,l,l,l)
 if(this.e)t=B.h("Hat nicht geklappt",D.d)
 else t=!t||p?B.h("Excel-Datei sichern",D.d):B.h("Wird vorbereitet \u2026",D.d)
-return B.as(B.d([new B.fs(i,28,D.H5,l),D.bq,new B.fs(new B.dS(new B.a6(l,n,B.aH(B.d([D.ln,m,D.dd,B.b7(B.H(t,l,l,l,l,l,B.L(l,l,o,l,l,l,l,l,l,l,l,17,l,l,D.H,l,l,!0,l,l,l,l,l,l,l,l),l,l),1,l)],w),D.l,l,D.k,D.m,l),l),s,l,26,1.03,l),28,D.a1,l)],w),D.c0,l,D.k,D.I)}}
+return B.as(B.d([new B.fs(i,28,D.H5,l),D.bq,new B.fs(new B.dS(new B.a6(l,n,B.aH(B.d([D.ln,m,D.dd,B.b7(B.H(t,l,l,l,l,l,B.M(l,l,o,l,l,l,l,l,l,l,l,17,l,l,D.H,l,l,!0,l,l,l,l,l,l,l,l),l,l),1,l)],w),D.l,l,D.k,D.m,l),l),s,l,26,1.03,l),28,D.a1,l)],w),D.c0,l,D.k,D.I)}}
 A.L_.prototype={
 u(d,e){return D.a.u(this.a,e)},
 ik(d,e){var w=this.a
@@ -15904,4 +15904,4 @@ w($,"f9X","dcV",()=>A.dqo(":A-Z_a-z\xc0-\xd6\xd8-\xf6\xf8-\u02ff\u0370-\u037d\u0
 w($,"f9V","dcU",()=>A.dqo(":A-Z_a-z\xc0-\xd6\xd8-\xf6\xf8-\u02ff\u0370-\u037d\u037f-\u1fff\u200c-\u200d\u2070-\u218f\u2c00-\u2fef\u3001-\ud7ff\uf900-\ufdcf\ufdf0-\ufffd\ud800\udc00-\udb7f\udfff-.0-9\xb7\u0300-\u036f\u203f-\u2040",!1,null,!0))
 w($,"f3f","dci",()=>new A.crF().$0())
 w($,"fia","e57",()=>new A.ajq(new A.cKb(),5,B.E(B.a3("zJ"),B.a3("bL<hj>")),B.a3("ajq<zJ,bL<hj>>")))})()};
-(a=>{a["DKYspWelz5OGOv0acylf2wqdYpw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vzKzYTDQ+nXLFJ/dzRoqP7EMjTg="]=a.current})($__dart_deferred_initializers__);

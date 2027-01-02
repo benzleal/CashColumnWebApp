@@ -117,13 +117,13 @@ m=A.mQ(r,A.h("Buchung",B.d),A.h("Buchungen",B.d))
 k=u>0?"+":""
 k=A.h("Summe {0}",[A.cY(k+A.cp(u,h),h)])
 k=A.D(k," ","\xa0")
-r=A.h("{0} {1}, {2} mit Beleg \xb7 {3}",[r,m,v,A.D(k,"-\u20ac","-\u2060\u20ac")])}p=A.d([d,B.d3,A.H(r,h,h,h,h,h,A.L(h,h,p,h,h,h,h,h,h,h,h,16,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e)
+r=A.h("{0} {1}, {2} mit Beleg \xb7 {3}",[r,m,v,A.D(k,"-\u20ac","-\u2060\u20ac")])}p=A.d([d,B.d3,A.H(r,h,h,h,h,h,A.M(h,h,p,h,h,h,h,h,h,h,h,16,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e)
 d=i.r
-if(d>0)B.a.A(p,A.d([B.d4,A.H(A.h("Fehlende Fotos: {0}",[d]),h,h,h,h,h,A.L(h,h,g.fy,h,h,h,h,h,h,h,h,16,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e))
+if(d>0)B.a.A(p,A.d([B.d4,A.H(A.h("Fehlende Fotos: {0}",[d]),h,h,h,h,h,A.M(h,h,g.fy,h,h,h,h,h,h,h,h,16,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e))
 d=!t
-if(d)B.a.A(p,A.d([B.d4,A.H(A.h("Die Liste ist nach Datum und Uhrzeit sortiert, mit Notiz. Die Fotos hei\xdfen wie Datum und Buchung, z.\xa0B. 2026-03-14_15-32_Handwerker_45,00.jpg.",B.d),h,h,h,h,h,A.L(h,h,q,h,h,h,h,h,h,h,h,13,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e))
+if(d)B.a.A(p,A.d([B.d4,A.H(A.h("Die Liste ist nach Datum und Uhrzeit sortiert, mit Notiz. Die Fotos hei\xdfen wie Datum und Buchung, z.\xa0B. 2026-03-14_15-32_Handwerker_45,00.jpg.",B.d),h,h,h,h,h,A.M(h,h,q,h,h,h,h,h,h,h,h,13,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h)],e))
 p.push(B.bq)
-p.push(A.H(A.h("Das Foto dient dir als Nachweis. Es ersetzt keine Pflicht, Originale aufzubewahren, falls du eine hast.",B.d),h,h,h,h,h,A.L(h,h,q,h,h,h,h,h,h,h,h,13,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h))
+p.push(A.H(A.h("Das Foto dient dir als Nachweis. Es ersetzt keine Pflicht, Originale aufzubewahren, falls du eine hast.",B.d),h,h,h,h,h,A.M(h,h,q,h,h,h,h,h,h,h,h,13,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h))
 r=A.as(p,B.af,h,B.k,B.I)
 if(t)q=A.h("Als ZIP sichern",B.d)
 else q=i.f==null?A.h("Wird vorbereitet \u2026",B.d):A.h("Als ZIP sichern (Liste + Fotos)",B.d)
@@ -166,7 +166,7 @@ $2(d,e){return d+e.b},
 $S:123}
 C.cjo.prototype={
 $3(d,e,f){var x=null,w=A.e5(this.a),v=f==null,u=this.b,t=A.aA(d,v?u.r:u.f,x,x,x,x)
-return new A.dS(new A.a6(x,w,A.aH(A.d([B.ln,t,B.dd,A.b7(A.H(e,x,x,x,x,x,A.L(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,B.H,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),B.l,x,B.k,B.m,x),x),f,x,26,1.03,x)},
+return new A.dS(new A.a6(x,w,A.aH(A.d([B.ln,t,B.dd,A.b7(A.H(e,x,x,x,x,x,A.M(x,x,v?u.r:u.f,x,x,x,x,x,x,x,x,17,x,x,B.H,x,x,!0,x,x,x,x,x,x,x,x),x,x),1,x)],y.u),B.l,x,B.k,B.m,x),x),f,x,26,1.03,x)},
 $S:1237}
 C.cjs.prototype={
 $0(){var x=this.b,w=this.a
@@ -191,4 +191,4 @@ var y={s:A.a3("oX"),F:A.a3("G<kU>"),u:A.a3("G<n>"),c:A.a3("cF"),D:A.a3("wu"),w:A
 D.aru=new A.ad(16,8,16,8)
 D.arB=new A.ad(18,20,18,16)
 D.bmV=new A.a(983841,"MaterialIcons",!1)})()};
-(a=>{a["WbaT7uKXWWaMpNAZa0sr+AGw1dc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["34QxqmsCwjDflvWJG+nfrCYEsgo="]=a.current})($__dart_deferred_initializers__);

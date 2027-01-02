@@ -905,7 +905,7 @@ $2(d,e){return this.a.bY(B.c("(?<![^ ])(?:"+d+")(?![^ ])",!0,!1,!1),e)},
 $S:z+3}
 A.cCv.prototype={
 $3(d,e,f){var x=A.MD(d)
-return x==null?null:this.a.$4$start(E.aA,f,e,A.dnR(this.b,x))},
+return x==null?null:this.a.$4$start(E.aB,f,e,A.dnR(this.b,x))},
 $2(d,e){return this.$3(d,e,1)},
 $S:z+6}
 A.cB7.prototype={
@@ -991,7 +991,7 @@ if(v&&x===15){t=u.a.$3(E.aQ,2,e)
 break A}if(v&&E.e.S(x,7)===0){t=u.a.$3(E.aQ,E.e.a7(x,7),e)
 break A}if(v){t=u.a.$3(E.eb,x,e)
 break A}if("semanas"===w){t=u.a.$3(E.aQ,x,e)
-break A}if("meses"===w){t=u.a.$3(E.aA,x,e)
+break A}if("meses"===w){t=u.a.$3(E.aB,x,e)
 break A}t=u.a.$3(E.bv,x,e)
 break A}return t},
 $S:z+0}
@@ -1628,4 +1628,4 @@ x($,"f6h","dW4",()=>D.dK("vuelta asi yo tu el ella nosotros nosotras ellos ellas
 x($,"fi9","ddr",()=>D.dK("subelo subela bajalo bajala dado dio di doy dimos dar dieron da enviado envie envio enviar mandado mande mandar mando transferido transferi transferir transferencia prestado preste presto prestar devuelto devolvi devolvio devolver devolvieron debo debe debia regalado regale cobrado cobre cobramos cobrar ganado gane ganamos vendido vendi vender encontrado encontre recibido recibi ingresado ingrese ingreso ingresar ingresaron donado done perdido perdi alquilado alquile arreglado arregle reservado reserve invitado invite reparado repare ido visitado visto usado renovado renove contratado\nsaque sacado sacar saca saco retire retirado retirar retirada cajero reintegro extraje deposite depositado depositar deposito recargue recargado recargar recarga recargo cargue cargado mueve movi movido mover muevo transfiere transfiero pasa pase paso pasar pasado_v traspasa traspase traspasado traspasar traspaso ahorre ahorrado ahorrar ahorra aparte apartado apartar aparta guarde guardado guardar guarda guardo echa echado eche envia envio invierto invertido inverti meti mete metido repartido celebrado celebramos tocado llevado llenado llene lleno descuento rebaja oferta propina reserva total pago fijo mensual \n"))
 x($,"fi1","e50",()=>B.c("(?<![a-z])(?:nomina|sueldo|salario|paga extra|(?:he |hemos )?cobrado|cobre|cobramos|(?:me|nos) (?:ha |han )?(?:pagado|pagaron|pago|pagan|paga|dieron|dio|dado|da|devuelto|devolvieron|devolvio|devuelve|devuelven|devolvera|devolveran|ingresaron|ingresado|ingreso|transferido|transfirio|transfirieron|abonado|abonaron|enviado|envio|enviaron|mandado|mando|mandaron|presto|prestado|prestaron|regalo|regalado|regalaron|reembolsado|reembolsaron|tocado|toco|hizo|hecho|debia|debian)(?! (?:un |una )?(?:descuento|rebaja))|devolucion|devoluciones|reembolso|reintegro_dinero|cashback|he devuelto|devolvi|vendi|vendido|venta de|he ganado|gane|ganado|ganamos|premio|encontre|encontrado|ingreso de|ingreso|ingresos|herede|herencia|entrada de dinero|propinas del trabajo|beca|subsidio|paro(?! de)|recibi|he recibido|recibido|me entraron|han entrado|dividendos?)(?![a-z])",!0,!1,!1))
 x($,"fi7","e55",()=>B.c("(?<![a-z])(?:le|les) (?:he |hemos )?(?:di|dado|doy|dimos|devuelto|devolvi|devolvimos|pague|pagado|preste|prestado|deje|dejado|mande|mandado|envie|enviado|hice|hecho|transferi|transferido|regale|regalado|debia)|(?:he |hemos )?(?:prestado|preste) (?!me)|(?:me|nos) (?:ha |han )?(?:cobrado|cobraron|cobro|cobran|costo|costado)|gastado|gaste|ingreso en el gimnasio(?![a-z])",!0,!1,!1))})()};
-(a=>{a["0MSMjMxVJVF2GUft+ikffzUx+8Y="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["hrd827zq7fCW6xj6RCj+yQYH/J4="]=a.current})($__dart_deferred_initializers__);
